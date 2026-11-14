@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" alt="Groen-Liberale Unie. Groen. Liberaal. Eerlijk." width="100%">
 </p>
 
-**[Website](https://glu-2028.github.io/programma/)** · **[Alle punten](punten/README.md)** · **[Rekensom](punten/06-begroting-en-rekensom/README.md)** · **[Brochure (pdf)](assets/GLU-verkiezingsprogramma.pdf)** · **[Meeschrijven](CONTRIBUTING.md)**
+**[Website](https://glu-2028.github.io/programma/)** · **[Alle punten](punten/README.md)** · **[Wat betekent dit voor jou?](voor-jou/README.md)** · **[Rekensom](punten/06-begroting-en-rekensom/README.md)** · **[Brochure (pdf)](assets/GLU-verkiezingsprogramma.pdf)** · **[Meeschrijven](CONTRIBUTING.md)**
 
 # Nederland weer op koers
 
@@ -54,6 +54,10 @@ Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pu
 | 34 | [Democratie en referendum](punten/34-democratie/README.md) | Grote veranderingen leggen we voor aan de kiezer. Verder geen nieuwe bestuurslagen of ingewikkelde systemen. |
 | 35 | [Water en klimaatadaptatie](punten/35-water-en-klimaatadaptatie/README.md) | Water en bodem bepalen waar we bouwen, een sterk Deltaprogramma, en de waterschappen gaan op in de provincies. |
 
+## Wat betekent dit voor jou?
+
+Zes voorbeelden, van starter tot boer: wat je als eerste merkt, wat je wint en wat je inlevert. Zie [Wat betekent dit voor jou?](voor-jou/README.md)
+
 ## Zo pakken we het aan
 
 Nederland is niet in één kabinetsperiode te repareren. Daarom kiezen we vijf prioriteiten voor de eerste vier jaar:
@@ -99,6 +103,7 @@ punten/
   01-belasting/README.md  Eén map per punt: in het kort, uitwerking, kritiek
   ...
   35-water-en-klimaatadaptatie/README.md
+voor-jou/README.md        Wat betekent dit voor jou? Zes voorbeelden
 achtergrond/bronnen.md    Bronnen die op meerdere plekken terugkomen
 assets/                   Brochure (pdf), banner en opmaak van de website
 brochure/                 Bron van de brochure en het script dat de pdf maakt
