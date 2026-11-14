@@ -43,13 +43,13 @@ function blokken(html) {
   }).join('');
 }
 
-function punt(map) {
+function punt(map, thema) {
   const tekst = lees(`punten/${map}/README.md`);
   const [, nr, titel] = tekst.match(/^# (\d+)\. (.+)$/m);
   const romp = tekst.replace(/^# .+\n/, '');
   const zin = romp.match(/^> (.+)$/m)?.[1] ?? '';
   const rest = romp.replace(/^> .+\n/m, '');
-  return `<div class="punt"><div class="punt-kop"><span class="nr">${nr}</span><div><h1>${titel}</h1><p class="zin">${marked.parseInline(zin)}</p></div></div>
+  return `<div class="punt"><p class="eyebrow">${thema}</p><div class="punt-kop"><span class="nr">${nr}</span><div><h1>${titel}</h1><p class="zin">${marked.parseInline(zin)}</p></div></div>
 ${blokken(md(rest))}</div>`;
 }
 
@@ -91,12 +91,7 @@ h1{margin:0}
 .omslag h1{font-size:96px;line-height:.95;letter-spacing:-2px}
 .motto{font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:32px}
 .groot{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.1;margin:0}
-.url{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:26px;color:var(--goud)}
-.thema h1{font-size:60px;line-height:1;margin:14px 0 18px}
-.thema-zin{font-size:20px;line-height:1.4;max-width:560px;margin:0 0 32px;color:#DDEBE3}
-.thema ul{list-style:none;margin:0;padding:18px 0 0;border-top:3px solid var(--goud);max-width:580px}
-.thema li{margin:0 0 12px;font-size:15px;line-height:1.45}
-.thema li b{color:var(--goud);font-weight:600}`;
+.url{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:26px;color:var(--goud)}`;
 const groen = (binnen, klasse = '') => `<!doctype html><html lang="nl"><head><meta charset="utf-8"><style>${groenCss}</style></head>
 <body><div class="p ${klasse}"><div class="ring"></div>${logo}${binnen}</div></body></html>`;
 
@@ -121,15 +116,16 @@ code{font-size:9pt;background:var(--groen-zacht);padding:1px 4px;border-radius:3
 pre{display:none}
 .lead{font-size:14pt;line-height:1.45;color:var(--groen-donker)}
 .inhoud{columns:2;column-gap:28px}
-.inh-thema{break-inside:avoid;margin-bottom:14px}
-.inh-thema h3{margin:0 0 4px;font-size:12.5pt}
-.inh-thema ol{list-style:none;margin:0;padding:0;font-size:9.5pt}
-.inh-thema li{display:flex;gap:6px;margin:2px 0}
-.inh-thema .n{flex:none;width:20px;text-align:right;font-weight:600;color:var(--groen)}
-.inh-thema .t{flex:1}
-.inh-thema .pg{flex:none;color:var(--grijs);font-variant-numeric:tabular-nums}
+.inhoud h3{margin:12px 0 4px;font-size:12pt;break-after:avoid}
+.inhoud ol{list-style:none;margin:0;padding:0;font-size:9.5pt}
+.inhoud li{display:flex;gap:6px;margin:0 0 5px;break-inside:avoid}
+.inhoud .n{flex:none;width:22px;text-align:right;font-weight:600;color:var(--groen)}
+.inhoud .t{flex:1;line-height:1.3}
+.inhoud .t small{display:block;color:var(--grijs);font-size:7.5pt}
+.inhoud .pg{flex:none;color:var(--grijs);font-variant-numeric:tabular-nums}
+.punt>.eyebrow{font-size:8.5pt;margin-bottom:6px;break-after:avoid}
 .punt+.punt{margin-top:34px}
-.punt-kop{break-after:avoid;display:flex;gap:14px;align-items:flex-start;padding-bottom:12px;border-bottom:3px solid var(--goud);margin-bottom:6px}
+.punt-kop{break-after:avoid;break-inside:avoid;display:flex;gap:14px;align-items:flex-start;padding-bottom:12px;border-bottom:3px solid var(--goud);margin-bottom:6px}
 .nr{flex:none;width:44px;height:44px;border-radius:50%;background:var(--groen);color:#fff;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18pt;display:flex;align-items:center;justify-content:center}
 .punt-kop h1{margin:0;font-size:22pt;line-height:1.1;color:var(--groen)}
 .punt-kop .zin{margin:6px 0 0;font-size:11.5pt;color:var(--grijs);font-style:italic}
@@ -146,7 +142,6 @@ const wit = (binnen) => `<!doctype html><html lang="nl"><head><meta charset="utf
 const delen = [];
 delen.push({ id: 'omslag', groen: true, html: groen(`
   <div style="margin-top:190px;display:flex;flex-direction:column;gap:26px">
-    <div class="eyebrow">Het volledige programma</div>
     <h1>Nederland weer op koers.</h1>
     <div class="motto">Groen. Liberaal. Eerlijk.</div>
   </div>
@@ -162,16 +157,9 @@ delen.push({ id: 'intro', html: wit(`
   ${links(marked.parse(sectie('Zo pakken we het aan')))}
   ${links(marked.parse(sectie('Eerlijk over de rekening')))}`) });
 delen.push({ id: 'inhoud', html: null });
-data.thema.forEach((t, i) => {
-  delen.push({ id: `thema-${t.id}`, groen: true, html: groen(`
-    <div style="margin-top:180px">
-      <div class="eyebrow">Thema ${i + 1} van ${data.thema.length}</div>
-      <h1>${t.titel}</h1>
-      <p class="thema-zin">${t.zin}</p>
-      <ul>${t.punten.map((p) => `<li><b>${p.nr}. ${p.titel}.</b> ${p.zin}</li>`).join('')}</ul>
-    </div>`, 'thema') });
-  delen.push({ id: `punten-${t.id}`, punten: t.punten.map((p) => p.nr), html: wit(t.punten.map((p) => punt(p.map)).join('\n')) });
-});
+// Alle punten op nummer, met het thema klein boven elk punt.
+const alle = data.thema.flatMap((t) => t.punten.map((p) => ({ ...p, thema: t.titel }))).sort((x, y) => x.nr - y.nr);
+delen.push({ id: 'punten', punten: alle.map((p) => p.nr), html: wit(alle.map((p) => punt(p.map, p.thema)).join('\n')) });
 delen.push({ id: 'voor-jou', html: wit(`<p class="eyebrow">Zes voorbeelden</p><h1 class="pagina-kop">Wat betekent dit voor jou?</h1>
   ${md(lees('voor-jou/README.md').replace(/^# .+\n/, ''))}`) });
 delen.push({ id: 'bronnen', html: wit(`<p class="eyebrow">Achtergrond</p><h1 class="pagina-kop">Bronnen</h1>
@@ -186,13 +174,10 @@ delen.push({ id: 'achter', groen: true, html: groen(`
   </div>`) });
 
 function inhoud(paginas) {
-  return wit(`<p class="eyebrow">Inhoud</p><h1 class="pagina-kop">${aantal} punten in ${data.thema.length} thema's</h1>
-  <div class="inhoud">${data.thema.map((t) => `<div class="inh-thema"><h3>${t.titel}</h3><ol>${t.punten.map((p) =>
-    `<li><span class="n">${p.nr}.</span><span class="t">${p.titel}</span><span class="pg">${paginas[`punt-${p.nr}`] ?? ''}</span></li>`).join('')}</ol></div>`).join('')}
-  <div class="inh-thema"><h3>Tot slot</h3><ol>
-    <li><span class="n"></span><span class="t">Wat betekent dit voor jou?</span><span class="pg">${paginas['voor-jou'] ?? ''}</span></li>
-    <li><span class="n"></span><span class="t">Bronnen</span><span class="pg">${paginas.bronnen ?? ''}</span></li></ol></div>
-  </div>`);
+  const regel = (n, t, pg) => `<li><span class="n">${n}</span><span class="t">${t}</span><span class="pg">${pg ?? ''}</span></li>`;
+  return wit(`<p class="eyebrow">Inhoud</p><h1 class="pagina-kop">Het programma in ${aantal} punten</h1>
+  <div class="inhoud"><ol>${alle.map((p) => regel(`${p.nr}.`, `${p.titel}<small>${p.thema}</small>`, paginas[`punt-${p.nr}`])).join('')}</ol>
+  <h3>Tot slot</h3><ol>${regel('', 'Wat betekent dit voor jou?', paginas['voor-jou'])}${regel('', 'Bronnen', paginas.bronnen)}</ol></div>`);
 }
 
 const browser = await chromium.launch({ executablePath: process.env.CHROME || undefined, args: ['--allow-file-access-from-files'] });

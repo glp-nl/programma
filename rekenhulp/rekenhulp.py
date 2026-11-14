@@ -47,6 +47,9 @@ GLU_OVERGANG = dict(
     naam="GLU na 8 jaar",
     tarief=0.37,            # punt 1: start rond het huidige basistarief (36 tot 38%)
     korting=4_500,          # algemene korting per volwassene (vervangt ook de zorgtoeslag)
+    zorgdeel=1_500,         # deel van de korting dat de zorgtoeslag vervangt (de helft van de huidige
+                            #     maximale zorgtoeslag voor partners); wordt altijd uitbetaald, ook
+                            #     aan een partner zonder inkomen
     werkkorting_pct=0.30,   # werkkorting: 30% van het arbeidsinkomen ...
     werkkorting_max=5_300,  # ... tot maximaal 5.300 euro (bereikt bij 17.667 euro)
     toptarief_grens=80_000, # tweede tarief boven 80.000 euro ...
@@ -242,7 +245,7 @@ def glu_huishouden(h: Huishouden, G):
         ouder = G["ouderenkorting"] if p.aow_leeftijd else 0
         t = b - G["korting"] - werk - ouder
         if t < 0 and not heeft_recht_op_uitbetaling:
-            t = 0   # partner zonder inkomen: korting niet uitbetaald
+            t = max(t, -G["zorgdeel"])   # partner zonder inkomen: alleen het zorgdeel uitbetaald
         bruto += p.loon + p.winst + p.aow + p.pensioen
         belasting += t
     kids = [k for k in h.kinderen if k < 18]
