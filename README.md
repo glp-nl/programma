@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" alt="Groen-Liberaal Platform. Groen. Liberaal. Eerlijk." width="100%">
 </p>
 
-**[Website](https://glu-nl.github.io/programma/)** · **[Alle punten](punten/README.md)** · **[Wat betekent dit voor jou?](voor-jou/README.md)** · **[Rekensom](punten/06-begroting-en-rekensom/README.md)** · **[Brochure (pdf)](assets/GLP-programma-op-hoofdlijnen.pdf)** · **[Meeschrijven](CONTRIBUTING.md)**
+**[Website](https://glu-nl.github.io/programma/)** · **[Waar we voor staan](kern/README.md)** · **[Alle punten](punten/README.md)** · **[Wat betekent dit voor jou?](voor-jou/README.md)** · **[Rekensom](punten/06-begroting-en-rekensom/README.md)** · **[Brochure (pdf)](assets/GLP-programma-op-hoofdlijnen.pdf)**  · **[Waar we voor staan (pdf)](assets/GLP-waar-we-voor-staan.pdf)** · **[Meeschrijven](CONTRIBUTING.md)**
 
 # Nederland weer op koers
 

@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "pdf": "node build-pdf.mjs",
-    "programma": "node build-programma.mjs"
+    "programma": "node build-programma.mjs",
+    "kern": "node build-kern.mjs"
   },
   "dependencies": {
     "@fontsource/inter": "^5.0.0",
