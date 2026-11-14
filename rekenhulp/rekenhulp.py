@@ -249,7 +249,10 @@ def glp_huishouden(h: Huishouden, G):
         if jongste is not None and jongste < 12 and arbeid > 0 and i == ouder_idx:
             werk += G["ouderkorting"]
         ouder = G["ouderenkorting"] if p.aow_leeftijd else 0
-        t = b - G["korting"] - werk - ouder
+        # algemene korting, optioneel afbouwend boven een middeninkomen (standaard uit)
+        alg = max(G.get("zorgdeel", 0), G["korting"] - G.get("korting_afbouw", 0) * max(0, ink - G.get("korting_afbouw_vanaf", 0))) \
+            if G.get("korting_afbouw") else G["korting"]
+        t = b - alg - werk - ouder
         if t < 0 and not heeft_recht_op_uitbetaling:
             # partner zonder inkomen: alleen het zorgdeel uitbetaald, de hele korting
             # als er een minderjarig kind is (zorg voor kinderen thuis)
