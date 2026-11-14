@@ -5,7 +5,7 @@
 ## In het kort
 
 1. **Jaar 1 en 2:** begroting op orde, kabinet van vakmensen, stroomnet en landbouwakkoord. Werkenden merken het meteen: een tijdelijke werkbonus en geen kleine terugvorderingen van toeslagen meer.
-2. **Jaar 3 en 4:** nieuw belastingstelsel, laag btw-tarief alleen voor boodschappen, toeslagen vervangen, nieuwe regels voor werk en migratie.
+2. **Jaar 3 en 4:** nieuw belastingstelsel, laag btw-tarief alleen voor boodschappen, cultuur en sport, toeslagen vervangen, nieuwe regels voor werk en migratie.
 3. **Jaar 5 tot 8:** begroting sluit, belasting stap voor stap omlaag.
 
 ## Uitwerking

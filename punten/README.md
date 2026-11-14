@@ -32,7 +32,7 @@ Wil je iets aanpassen? Open de map van dat punt en bewerk alleen dat bestand. Ko
 | 20 | [Invoering in acht jaar](20-invoering/README.md) | Eerst de begroting op orde, dan het nieuwe stelsel, daarna belasting omlaag. |
 | 21 | [Armoede en schulden](21-armoede-en-schulden/README.md) | Werk is de beste weg uit armoede; een kleine schuld blijft klein en de overheid jaagt niemand dieper de put in. |
 | 22 | [Jeugdzorg](22-jeugdzorg/README.md) | Lichte hulp terug naar gezin, school en huisarts; zware zorg landelijk geregeld en goed betaald. |
-| 23 | [Cultuur en media](23-cultuur-en-media/README.md) | Wie geeft aan cultuur, wordt beloond; het Rijk zorgt voor erfgoed en de top, en één sterke publieke omroep. |
+| 23 | [Cultuur en media](23-cultuur-en-media/README.md) | Geld volgt de bezoeker: lage btw op kaartjes, een cultuurtegoed voor jongeren, minder vaste subsidie en één sterke publieke omroep. |
 | 24 | [Digitale overheid en AI](24-digitaal-en-ai/README.md) | Een overheid die digitaal werkt zoals Estland, strenge regels als de overheid AI gebruikt, en ruimte voor innovatie. |
 | 25 | [Pensioen](25-pensioen/README.md) | De overgang naar het nieuwe stelsel afmaken zonder nieuwe draai, en daarna meer keuzevrijheid. |
 | 26 | [Energierekening](26-energierekening/README.md) | De vervuiler betaalt, het huishouden houdt over: minder belasting op stroom, de CO₂-opbrengst terug naar mensen. |

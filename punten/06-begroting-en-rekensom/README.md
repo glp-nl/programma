@@ -5,7 +5,7 @@
 ## In het kort
 
 - De overheid geeft nooit meer uit dan er binnenkomt. Dat leggen we vast in de wet.
-- Eerst het tekort weg, daarna de belasting omlaag. Daarvoor geldt het lage btw-tarief alleen nog voor boodschappen. Uit eten, cultuur en sport gaan naar 21%.
+- Eerst het tekort weg, daarna de belasting omlaag. Daarvoor geldt het lage btw-tarief alleen nog voor boodschappen, cultuur en sport. Uit eten en hotels gaan naar 21%.
 
 ## Uitwerking
 
@@ -32,7 +32,7 @@ De opgave is ruwweg 45 tot 50 miljard euro per jaar in 2035. Wij kiezen voor het
 | --- | --- | --- |
 | **Opgave: tekort wegwerken** | circa 30 | [2,9% van het bbp](https://www.rijksoverheid.nl/themas/overheid-en-democratie/prinsjesdag/ontwikkeling-overheidsfinancien) |
 | **Opgave: NAVO-norm in 2035** | 16 tot 19 | [Kabinetsraming](https://nos.nl/l/2571023); tot 2030 is de stap kleiner, want dan geldt [2,8%](https://zoek.officielebekendmakingen.nl/kst-1253220.pdf) |
-| Btw: laag tarief alleen nog voor boodschappen, de rest naar 21% | 4 tot 6 | Het hele verlaagde tarief kostte [13,4 in 2023](https://zoek.officielebekendmakingen.nl/blg-1086482.pdf); voedsel blijft laag belast. Eigen schatting, voedselaandeel niet nagezocht |
+| Btw: laag tarief alleen nog voor boodschappen, cultuur en sport, de rest naar 21% | 3 tot 5 | Het hele verlaagde tarief kostte [13,4 in 2023](https://zoek.officielebekendmakingen.nl/blg-1086482.pdf); voedsel, cultuur en sport blijven laag belast. Eigen schatting, voedselaandeel niet nagezocht |
 | Kleinere rijksdienst en minder externe inhuur | 2 tot 3 | Bestaande taakstelling is [circa 1](https://eerstekamer.nl/9370000/1/j4nvi0xeni9vr2l_j9vvkyblr2b3ny8/vmrglo8yr2xn/f=/vmrflnyh4jzd.pdf); externe inhuur kost [3,2 in totaal](https://www.binnenlandsbestuur.nl/carriere/aantal-rijksambtenaren-stijgt-externe-inhuur-licht-gedaald). Eigen schatting |
 | Subsidies doorlichten en laten vervallen | 1 tot 3 | Eigen schatting, nog te onderbouwen |
 | Fossiele regelingen afbouwen | 3 tot 6 | Totaal [29,6](https://www.iisd.org/system/files/2026-11/fossil-fuel-subsidies-inventory-nl-2026.pdf), maar [ongeveer de helft ligt vast in internationale afspraken](https://www.taxence.nl/?p=139429). Eigen schatting |
@@ -45,22 +45,22 @@ De opgave is ruwweg 45 tot 50 miljard euro per jaar in 2035. Wij kiezen voor het
 | Tabaksaccijns verder omhoog, samen met buurlanden | 0 | Hogere accijns levert [volgens het kabinet geen extra opbrengst meer op](https://zoek.officielebekendmakingen.nl/ah-1258625.pdf); dit is gezondheidsbeleid |
 | Ontwikkelingshulp naar 0,2%, alleen noodhulp | 1 tot 2 | Nu [0,55%, dalend naar 0,45%](https://zoek.officielebekendmakingen.nl/kst-1239049.pdf). Eigen schatting ([punt 29](../29-ontwikkelingshulp/README.md)) |
 | Jeugdzorg: lichte hulp terug naar gezin en school, zware zorg naar het Rijk | 0,5 tot 1 | De Hervormingsagenda rekende op [ruim 1](https://zoek.officielebekendmakingen.nl/kst-36800-XVI-73.odt). Eigen schatting ([punt 22](../22-jeugdzorg/README.md)) |
-| Cultuur en omroep: kleiner, met giftenaftrek en matchfunding | 0 tot 0,3 | Eigen schatting ([punt 23](../23-cultuur-en-media/README.md)) |
+| Cultuur en omroep: minder vaste subsidie, kleinere omroep, met giftenaftrek, matchfunding en cultuurtegoed | 0,2 tot 0,5 | Eigen schatting ([punt 23](../23-cultuur-en-media/README.md)) |
 | Toeslagen en CO₂-prijs landbouw | 0 | Gaan volledig terug naar burgers en boeren |
 | **Kosten: leraren beter betaald, minder lesuren** | min 1 tot 3 | Eigen schatting; deels betaald uit minder overhead bij schoolbesturen en ministerie |
 | **Kosten: extra publiek geld voor onderzoek en ontwikkeling** | min 0 tot 1 | Alleen wat vrijkomt uit afgebouwde bedrijfssubsidies. Volledig 3% met publiek geld zou [11 extra over vier jaar](https://zoek.officielebekendmakingen.nl/blg-1207429.pdf) kosten; dat beloven we niet |
 | **Kosten: mantelzorg, politie en justitie** | min 1 tot 2 | Eigen schatting |
 | **Kosten: digitale overheid en Caribisch Nederland** | min 0,5 tot 1 | Eigen schatting ([punt 24](../24-digitaal-en-ai/README.md) en [punt 28](../28-caribisch-nederland/README.md)) |
 | **Kosten: werkbonus in jaar 1 en 2** | min 1 tot 2, tijdelijk | Eigen keuze |
-| **Gedekt na acht jaar** | **18 tot 43** |  |
-| **Nog open na acht jaar** | **3 tot 31** |  |
+| **Gedekt na acht jaar** | **17 tot 42** |  |
+| **Nog open na acht jaar** | **4 tot 32** |  |
 
 Nog niet in de tabel: legalisering van cannabis en paddenstoelen levert naar schatting 0,5 tot 1 miljard per jaar op ([punt 19: Veiligheid, gemeenten en mobiliteit](../19-veiligheid-gemeenten-mobiliteit/README.md)).
 
 Sociale zekerheid en zorg zijn samen [ruim de helft van alle rijksuitgaven](https://www.rijksoverheid.nl/onderwerpen/verantwoordingsdag/rijksjaarverslag-inkomsten-en-uitgaven) (117 en 111 van de 447 miljard in 2025). Het gat sluit dus niet zonder daar te kiezen. Wat ons pakket oplevert, en wat er dan nog kan:
 
-1. **Wat dit betekent:** in het gunstige geval resteert na acht jaar nog ongeveer 3 miljard. Valt het tegen, dan blijft er ruim 30 miljard open. Dat gat wordt elk jaar kleiner, omdat de hypotheekrenteaftrek, de AOW-leeftijd en het gelijke tarief voor gepensioneerden steeds meer opleveren. Naar eigen schatting is de begroting dan rond 2040 sluitend.
-2. **De btw:** boodschappen blijven laag belast. Horeca, cultuur, sport, logies en bloemen gaan naar 21%. Dat raakt vooral uitgaven waar mensen zelf voor kiezen.
+1. **Wat dit betekent:** in het gunstige geval resteert na acht jaar nog ongeveer 4 miljard. Valt het tegen, dan blijft er ruim 30 miljard open. Dat gat wordt elk jaar kleiner, omdat de hypotheekrenteaftrek, de AOW-leeftijd en het gelijke tarief voor gepensioneerden steeds meer opleveren. Naar eigen schatting is de begroting dan rond 2040 sluitend.
+2. **De btw:** boodschappen, cultuur en sport blijven laag belast. Horeca, logies en bloemen gaan naar 21%. Dat raakt vooral uitgaven waar mensen zelf voor kiezen.
 3. **Wat we bewust niet doen:** boodschappen duurder maken, het eigen risico in de zorg verhogen, btw heffen op zorg en onderwijs, of alleenstaande ouderen een lagere AOW geven. Dat levert veel op, maar raakt de mensen die het minst kunnen dragen.
 4. **Sneller kan:** één btw-tarief van 21% voor alles, ook voor boodschappen, levert ongeveer 4 miljard extra op. Daar kiezen wij niet voor.
 5. **De belastingverlaging naar 33% wacht** tot de begroting sluit. Dat is de prijs van de regel dat we niet meer uitgeven dan er binnenkomt.
