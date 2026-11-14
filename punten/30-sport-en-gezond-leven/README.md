@@ -35,7 +35,7 @@ Ongeveer de helft van de volwassenen heeft overgewicht, en [ernstig overgewicht 
 
 Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
-- **Betutteling:** een suikerheffing is een belasting op een keuze van mensen. Voor een liberale partij is dat een uitzondering, die we alleen verdedigen omdat het de fabrikant aanzet tot minder suiker en de suikervrije keuze niets kost.
+- **Betutteling:** een suikerheffing is een belasting op een keuze van mensen. Voor een liberaal programma is dat een uitzondering, die we alleen verdedigen omdat het de fabrikant aanzet tot minder suiker en de suikervrije keuze niets kost.
 - **Effect op gewicht:** het Britse onderzoek vond een [daling van obesitas bij meisjes van 10 en 11 jaar, maar niet bij jongens en jongere kinderen](https://www.foodingredientsfirst.com/news/sugar-tax-may-have-prevented-5000-cases-of-obesity-in-young-girls-flags-new-research.html). De frisdrankindustrie betwijfelt of het effect blijvend is.
 - **Kindtegoed:** kinderen die al sporten, krijgen het ook. Critici zien liever een regeling alleen voor gezinnen met weinig geld; wij kiezen voor eenvoud zonder inkomenstoets.
 - **Beweegkorting:** wie door ziekte of handicap niet kan sporten, profiteert minder. Programma's moeten daarom ook aangepast bewegen en begeleiding aanbieden. Critici vrezen ook dat het bijhouden van beweging via een app de privacy raakt; de gegevens blijven bij de deelnemer en de verzekeraar ziet alleen of iemand meedoet.

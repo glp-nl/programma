@@ -10,7 +10,7 @@
 
 ## Uitwerking
 
-Een partij die zegt dat bestuur anders moet, moet de kiezer ook vragen of hij dat wil. Tegelijk willen we de overheid niet ingewikkelder maken.
+Wie zegt dat bestuur anders moet, moet de kiezer ook vragen of hij dat wil. Tegelijk willen we de overheid niet ingewikkelder maken.
 
 **Onze lijn: de kiezer heeft het laatste woord over grote veranderingen, zonder extra bureaucratie.**
 
