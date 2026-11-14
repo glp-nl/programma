@@ -7,8 +7,8 @@ thema:
     punten:
       - nr: 1
         map: 01-belasting
-        titel: "Belasting: één tarief"
-        zin: "Eén tarief op inkomen met een vaste korting; minder belasting op werk, meer op vervuiling."
+        titel: "Belasting: twee tarieven"
+        zin: "Twee tarieven op inkomen met vaste kortingen; minder belasting op werk, meer op vervuiling."
       - nr: 2
         map: 02-toeslagen
         titel: "Toeslagen vervangen"
@@ -36,7 +36,7 @@ thema:
       - nr: 6
         map: 06-begroting-en-rekensom
         titel: "Begroting en rekensom"
-        zin: "Nooit meer uitgeven dan er binnenkomt, vastgelegd in de wet. Hier staat de hele rekensom."
+        zin: "Elk jaar een kleiner tekort, op weg naar een begroting die sluit. Hier staat de hele rekensom."
       - nr: 7
         map: 07-bestuur
         titel: "Bestuur door vakmensen"
@@ -159,12 +159,16 @@ thema:
         zin: "We kunnen niet alles in één keer repareren. Eerst vijf prioriteiten, dan het nieuwe stelsel, daarna de belasting omlaag."
   - id: wereld
     titel: "Koninkrijk en wereld"
-    zin: "Eén Koninkrijk, realistisch en Europees in de wereld."
+    zin: "Eén Koninkrijk, realistisch in de wereld, samen in Europa waar het moet."
     punten:
       - nr: 31
         map: 31-buitenland
         titel: "Buitenland"
         zin: "Realistisch en Europees: Oekraïne steunen tot een rechtvaardige vrede, internationaal recht als maatstaf, en zakendoen met China zonder naïef te zijn."
+      - nr: 36
+        map: 36-europa
+        titel: "Europa: samen waar het moet, zelf waar het kan"
+        zin: "Samenwerken waar Europa sterker maakt, zelf beslissen over al het andere. Geen gezamenlijke schulden en geen Europese belastingen."
       - nr: 28
         map: 28-caribisch-nederland
         titel: "Caribisch Nederland"

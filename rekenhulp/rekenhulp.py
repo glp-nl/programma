@@ -1,0 +1,383 @@
+#!/usr/bin/env python3
+"""Rekenhulp GLU: wat betekent het programma voor een huishouden?
+
+Vergelijkt het besteedbaar inkomen per jaar:
+  - nu (regels 2026),
+  - GLU na acht jaar (37% en boven 80.000 euro 49,5%, hypotheekrenteaftrek voor driekwart afgebouwd),
+  - GLU eindbeeld (33% en boven 80.000 euro 45%, aftrekposten volledig weg).
+
+Dit is geen doorrekening. Het is een open rekenvoorbeeld met versimpelingen,
+die allemaal in README.md staan. Alle parameters staan bovenaan, met bron.
+
+Gebruik:
+  python3 rekenhulp.py                 # de voorbeeldhuishoudens
+  python3 rekenhulp.py --markdown      # zelfde, als markdown-tabel
+  python3 rekenhulp.py --json mijn.json  # je eigen huishouden (zie voorbeeld.json)
+"""
+import argparse
+import json
+from dataclasses import dataclass, field
+from typing import List, Optional
+
+# ---------------------------------------------------------------------------
+# Parameters 2026 (bron: Belastingdienst, Dienst Toeslagen, SVB; zie README)
+# ---------------------------------------------------------------------------
+NU = dict(
+    schijf1_grens=38_883, schijf2_grens=78_426,
+    tarief1=0.3575, tarief2=0.3756, tarief3=0.4950,
+    tarief1_aow=0.1785,                      # AOW-gerechtigden betalen geen AOW-premie
+    ahk_max=3_115, ahk_afbouw_vanaf=29_736, ahk_afbouw=0.06398,
+    ahk_max_aow=1_556, ahk_afbouw_aow=0.03196,  # bouwt af tot 0 bij 78.426
+    ouderenkorting=2_067, ouderenkorting_grens=46_002, ouderenkorting_afbouw=0.15,
+    alleenstaande_ouderenkorting=540,
+    iack_vanaf=6_239, iack_pct=0.1145, iack_max=3_032,  # combinatiekorting, kind < 12
+    zelfstandigenaftrek=1_200, mkb_vrijstelling=0.127,
+    aftrek_max_tarief=0.3756,                 # aftrekbeperking HRA en mkb-vrijstelling
+    eigenwoningforfait=0.0035,
+    zorgtoeslag_max_alleen=1_548, zorgtoeslag_max_partners=2_952,
+    zorgtoeslag_drempel=29_736, zorgtoeslag_afbouw=0.1373,
+    kgb_per_kind=2_580, kgb_12_15=724, kgb_16_17=964, kgb_alo_kop=3_416,
+    kgb_grens_alleen=29_736, kgb_grens_partners=39_141, kgb_afbouw=0.076,
+    kinderbijslag_0_5=1_180, kinderbijslag_6_11=1_433, kinderbijslag_12_17=1_686,
+)
+
+# GLU-varianten. Tarief en korting zijn de voorbeeldgetallen uit punt 1;
+# de echte bedragen volgen uit een doorrekening.
+GLU_OVERGANG = dict(
+    naam="GLU na 8 jaar",
+    tarief=0.37,            # punt 1: start rond het huidige basistarief (36 tot 38%)
+    korting=4_500,          # algemene korting per volwassene (vervangt ook de zorgtoeslag)
+    werkkorting_pct=0.30,   # werkkorting: 30% van het arbeidsinkomen ...
+    werkkorting_max=5_300,  # ... tot maximaal 5.300 euro (bereikt bij 17.667 euro)
+    toptarief_grens=80_000, # tweede tarief boven 80.000 euro ...
+    toptarief=0.495,        # ... gelijk aan het huidige toptarief; in het eindbeeld 45%
+    ouderkorting=3_000,     # werkende ouder met kind onder 12 (minstverdienende partner of alleenstaande ouder); vervangt de combinatiekorting
+    kindbedrag=1_000,       # aanname: vervangt het kindgebonden budget, altijd uitbetaald
+    kindbedrag_12plus=700,  # extra per kind van 12 tot 18, zoals nu in het kindgebonden budget
+    alo_bedrag=3_500,       # extra voor alleenstaande ouders, zoals de huidige alleenstaande-ouderkop
+    aow_premie_gat=0.179,   # AOW'ers betalen geen AOW-premie: 17,9 procentpunt minder ...
+    premiegrens=38_883,     # ... over het inkomen tot de premiegrens, net als nu
+    ouderenkorting=1_200,   # aanname: kleinere ouderenkorting blijft, zodat AOW'ers er niet op achteruitgaan
+    zorgbijdrage_grens=150_000,  # boven 150.000 euro: zorgbijdrage zonder maximum
+    zorgbijdrage_pct=0.0485,     # zelfde percentage als de huidige bijdrage voor zelfstandigen
+    hra_rest=0.25,          # punt 13: na acht jaar is driekwart afgebouwd
+    mkb_rest=0.5,           # punt 6: mkb-winstvrijstelling stap voor stap weg boven de grens ...
+    mkb_klein_grens=50_000, # ... maar over de eerste 50.000 euro winst blijft hij volledig,
+                            #     zodat zzp'ers met een kleine winst er niet op achteruitgaan
+    btw_horeca_stijging=1.21 / 1.09 - 1,
+    garantie=True,          # punt 2: overgangsgarantie, niemand netto minder dan in het oude stelsel
+)
+GLU_EIND = dict(GLU_OVERGANG, naam="GLU eindbeeld", tarief=0.33, toptarief=0.45, garantie=False,
+                hra_rest=0.0, mkb_rest=0.0)
+
+
+@dataclass
+class Persoon:
+    loon: float = 0           # bruto loon per jaar
+    winst: float = 0          # winst uit onderneming (zzp)
+    urencriterium: bool = False
+    aow: float = 0            # bruto AOW per jaar
+    pensioen: float = 0       # aanvullend pensioen per jaar
+    aow_leeftijd: bool = False
+
+
+@dataclass
+class Huishouden:
+    naam: str
+    personen: List[Persoon]
+    kinderen: List[int] = field(default_factory=list)  # leeftijden
+    hypotheekrente: float = 0
+    woz: float = 0
+    huurtoeslag: float = 0     # wat je nu krijgt; blijft in de overgang als woonbudget
+    horeca_uitgaven: float = 0  # uit eten, hotels, bloemen per jaar
+    toelichting: str = ""
+
+
+# ---------------------------------------------------------------------------
+# Huidig stelsel 2026
+# ---------------------------------------------------------------------------
+def box1_belasting(inkomen, aow):
+    p = NU
+    t1 = p["tarief1_aow"] if aow else p["tarief1"]
+    b = min(inkomen, p["schijf1_grens"]) * t1
+    b += max(0, min(inkomen, p["schijf2_grens"]) - p["schijf1_grens"]) * p["tarief2"]
+    b += max(0, inkomen - p["schijf2_grens"]) * p["tarief3"]
+    return b
+
+
+def arbeidskorting(a, aow):
+    if a <= 0:
+        return 0
+    if a <= 11_965:
+        k = 0.08324 * a
+    elif a <= 25_845:
+        k = 996 + 0.31009 * (a - 11_965)
+    elif a <= 45_592:
+        k = 5_300 + 0.0195 * (a - 25_845)
+    elif a <= 132_920:
+        k = 5_685 - 0.0651 * (a - 45_592)
+    else:
+        k = 0
+    return k / 2 if aow else k   # AOW-tabel is ongeveer de helft
+
+
+def nu_persoon(p: Persoon, jongste_kind: Optional[int], alleenstaand: bool,
+               hra_aftrek: float, iack_recht: bool = True):
+    P = NU
+    arbeid = p.loon + p.winst
+    winst_belastbaar = p.winst
+    aftrek_beperkt = 0.0
+    if p.winst > 0:
+        if p.urencriterium:
+            winst_belastbaar -= P["zelfstandigenaftrek"]
+        mkb = P["mkb_vrijstelling"] * max(0, winst_belastbaar)
+        winst_belastbaar -= mkb
+        aftrek_beperkt += mkb
+    aftrek_beperkt += hra_aftrek
+    inkomen = p.loon + winst_belastbaar + p.aow + p.pensioen - hra_aftrek
+    bruto_belasting = box1_belasting(max(0, inkomen), p.aow_leeftijd)
+    # aftrekbeperking: aftrek in de derde schijf telt maar tegen 37,56%
+    voor_aftrek = inkomen + aftrek_beperkt
+    in_schijf3 = min(aftrek_beperkt, max(0, voor_aftrek - P["schijf2_grens"]))
+    bruto_belasting += in_schijf3 * (P["tarief3"] - P["aftrek_max_tarief"])
+
+    if p.aow_leeftijd:
+        ahk = max(0, P["ahk_max_aow"] - P["ahk_afbouw_aow"] * max(0, inkomen - P["ahk_afbouw_vanaf"]))
+        ok = max(0, P["ouderenkorting"] - P["ouderenkorting_afbouw"] * max(0, inkomen - P["ouderenkorting_grens"]))
+        aok = P["alleenstaande_ouderenkorting"] if alleenstaand else 0
+        extra = ok + aok
+    else:
+        ahk = max(0, P["ahk_max"] - P["ahk_afbouw"] * max(0, inkomen - P["ahk_afbouw_vanaf"]))
+        extra = 0
+    ak = arbeidskorting(arbeid, p.aow_leeftijd)
+    iack = 0
+    if iack_recht and jongste_kind is not None and jongste_kind < 12 and arbeid > P["iack_vanaf"]:
+        iack = min(P["iack_max"], P["iack_pct"] * (arbeid - P["iack_vanaf"]))
+    kortingen = ahk + ak + extra + iack
+    belasting = max(0, bruto_belasting - kortingen)  # versimpeld: kortingen niet uitbetaald
+    bruto = p.loon + p.winst + p.aow + p.pensioen
+    return bruto, belasting, inkomen
+
+
+def kinderbijslag(kinderen):
+    P = NU
+    t = 0
+    for k in kinderen:
+        if k < 6:
+            t += P["kinderbijslag_0_5"]
+        elif k < 12:
+            t += P["kinderbijslag_6_11"]
+        elif k < 18:
+            t += P["kinderbijslag_12_17"]
+    return t
+
+
+def nu_huishouden(h: Huishouden):
+    P = NU
+    alleen = len(h.personen) == 1
+    jongste = min(h.kinderen) if h.kinderen else None
+    hra = max(0, h.hypotheekrente - P["eigenwoningforfait"] * h.woz) if h.hypotheekrente else 0
+    # HRA bij de hoogste verdiener
+    idx = max(range(len(h.personen)), key=lambda i: h.personen[i].loon + h.personen[i].winst + h.personen[i].pensioen)
+    # combinatiekorting: alleenstaande ouder of de minstverdienende werkende partner
+    arb = [p.loon + p.winst for p in h.personen]
+    iack_idx = min(range(len(h.personen)), key=lambda i: arb[i])
+    bruto = belasting = toets = 0
+    for i, p in enumerate(h.personen):
+        b, t, ink = nu_persoon(p, jongste, alleen, hra if i == idx else 0, iack_recht=(i == iack_idx))
+        bruto += b
+        belasting += t
+        toets += ink
+    # zorgtoeslag
+    zt_max = P["zorgtoeslag_max_alleen"] if alleen else P["zorgtoeslag_max_partners"]
+    zt = max(0, zt_max - P["zorgtoeslag_afbouw"] * max(0, toets - P["zorgtoeslag_drempel"]))
+    # kindgebonden budget
+    kgb = 0
+    if h.kinderen:
+        kids = [k for k in h.kinderen if k < 18]
+        m = P["kgb_per_kind"] * len(kids)
+        m += sum(P["kgb_12_15"] for k in kids if 12 <= k <= 15)
+        m += sum(P["kgb_16_17"] for k in kids if k >= 16)
+        if alleen:
+            m += P["kgb_alo_kop"]
+        grens = P["kgb_grens_alleen"] if alleen else P["kgb_grens_partners"]
+        kgb = max(0, m - P["kgb_afbouw"] * max(0, toets - grens))
+    kb = kinderbijslag(h.kinderen)
+    netto = bruto - belasting + zt + kgb + kb + h.huurtoeslag
+    return dict(bruto=bruto, belasting=belasting, zorgtoeslag=zt, kgb=kgb, garantie=0,
+                kinderbijslag=kb, huurtoeslag=h.huurtoeslag, btw_extra=0,
+                kindtegoed=0, netto=netto)
+
+
+# ---------------------------------------------------------------------------
+# GLU-stelsel
+# ---------------------------------------------------------------------------
+def glu_huishouden(h: Huishouden, G):
+    P = NU
+    hra_basis = max(0, h.hypotheekrente - P["eigenwoningforfait"] * h.woz) if h.hypotheekrente else 0
+    hra = hra_basis * G["hra_rest"]
+    idx = max(range(len(h.personen)), key=lambda i: h.personen[i].loon + h.personen[i].winst + h.personen[i].pensioen)
+    ouder_idx = min(range(len(h.personen)), key=lambda i: h.personen[i].loon + h.personen[i].winst)
+    bruto = belasting = 0
+    for i, p in enumerate(h.personen):
+        winst = p.winst
+        if winst > 0:
+            # zelfstandigenaftrek weg; mkb-vrijstelling gefaseerd
+            vrij = P["mkb_vrijstelling"] * (min(winst, G["mkb_klein_grens"])
+                                            + G["mkb_rest"] * max(0, winst - G["mkb_klein_grens"]))
+            winst -= vrij
+        inkomen = p.loon + winst + p.aow + p.pensioen - (hra if i == idx else 0)
+        ink = max(0, inkomen)
+        b = ink * G["tarief"] + max(0, ink - G["toptarief_grens"]) * (G["toptarief"] - G["tarief"])
+        if p.aow_leeftijd:
+            b -= min(ink, G["premiegrens"]) * G["aow_premie_gat"]
+        # extra bijdrage hoge inkomens via de zorg, niet via het tarief
+        b += max(0, p.loon + p.winst + p.pensioen + p.aow - G["zorgbijdrage_grens"]) * G["zorgbijdrage_pct"]
+        heeft_recht_op_uitbetaling = (p.loon + p.winst + p.aow) > 0 or p.pensioen > 0
+        arbeid = p.loon + p.winst
+        werk = min(G["werkkorting_max"], G["werkkorting_pct"] * arbeid)
+        jongste = min(h.kinderen) if h.kinderen else None
+        if jongste is not None and jongste < 12 and arbeid > 0 and i == ouder_idx:
+            werk += G["ouderkorting"]
+        ouder = G["ouderenkorting"] if p.aow_leeftijd else 0
+        t = b - G["korting"] - werk - ouder
+        if t < 0 and not heeft_recht_op_uitbetaling:
+            t = 0   # partner zonder inkomen: korting niet uitbetaald
+        bruto += p.loon + p.winst + p.aow + p.pensioen
+        belasting += t
+    kids = [k for k in h.kinderen if k < 18]
+    kindbedrag = G["kindbedrag"] * len(kids) + G["kindbedrag_12plus"] * len([k for k in kids if k >= 12])
+    if kids and len(h.personen) == 1:
+        kindbedrag += G["alo_bedrag"]
+    kb = kinderbijslag(h.kinderen)
+    kindtegoed = 150 * len([k for k in kids if k >= 4])
+    btw = h.horeca_uitgaven * G["btw_horeca_stijging"]
+    netto = bruto - belasting + kindbedrag + kb + h.huurtoeslag + kindtegoed - btw
+    garantie = 0.0
+    if G.get("garantie"):
+        oud = nu_huishouden(h)["netto"]
+        garantie = max(0.0, oud - netto)
+        netto += garantie
+    return dict(bruto=bruto, belasting=belasting, zorgtoeslag=0, kgb=kindbedrag, garantie=garantie,
+                kinderbijslag=kb, huurtoeslag=h.huurtoeslag, btw_extra=btw,
+                kindtegoed=kindtegoed, netto=netto)
+
+
+# ---------------------------------------------------------------------------
+# Voorbeeldhuishoudens (de mensen van de pagina 'Wat betekent dit voor jou?')
+# ---------------------------------------------------------------------------
+VOORBEELDEN = [
+    Huishouden("De starter (Sanne)", [Persoon(loon=42_000)], horeca_uitgaven=1_200,
+               toelichting="verpleegkundige, fulltime, huurt; geen huurtoeslag"),
+    Huishouden("Het gezin (Mark en Fatima)", [Persoon(loon=55_000), Persoon(loon=32_000)],
+               kinderen=[6, 9], hypotheekrente=11_000, woz=450_000, horeca_uitgaven=2_000,
+               toelichting="twee werkenden, kinderen van 6 en 9, hypotheek van circa 320.000"),
+    Huishouden("De zzp'er (Daan)", [Persoon(winst=85_000, urencriterium=True)], horeca_uitgaven=1_500,
+               toelichting="ICT-consultant, eenmanszaak, huurt"),
+    Huishouden("De gepensioneerde (Wil)", [Persoon(aow=20_929, pensioen=15_000, aow_leeftijd=True)],
+               horeca_uitgaven=800, toelichting="alleenstaand, AOW plus 15.000 pensioen, huis afbetaald"),
+    Huishouden("De student (Lisa)", [Persoon(loon=8_000)], horeca_uitgaven=600,
+               toelichting="bijbaan van 8.000 per jaar; basisbeurs buiten beschouwing"),
+    Huishouden("Alleen AOW", [Persoon(aow=20_929, aow_leeftijd=True)], horeca_uitgaven=300,
+               toelichting="alleenstaand, alleen AOW, huurt zonder huurtoeslag"),
+    Huishouden("Hoger inkomen", [Persoon(loon=100_000)], horeca_uitgaven=2_500,
+               toelichting="alleenstaand, loondienst"),
+    Huishouden("Hoog inkomen", [Persoon(loon=200_000)], horeca_uitgaven=4_000,
+               toelichting="alleenstaand, loondienst"),
+    Huishouden("Alleenstaande ouder", [Persoon(loon=30_000)], kinderen=[5], horeca_uitgaven=400,
+               toelichting="werkt, 30.000 euro, kind van 5, huurt"),
+    Huishouden("Eenverdiener", [Persoon(loon=50_000), Persoon()], kinderen=[3, 7], horeca_uitgaven=800,
+               toelichting="50.000 euro, partner zonder inkomen, kinderen van 3 en 7"),
+    Huishouden("Zzp'er met laag inkomen", [Persoon(winst=30_000, urencriterium=True)], horeca_uitgaven=400,
+               toelichting="30.000 euro winst, huurt"),
+    Huishouden("Laag inkomen", [Persoon(loon=24_000)], huurtoeslag=2_400, horeca_uitgaven=300,
+               toelichting="alleenstaand, parttime, huurtoeslag 200 per maand"),
+]
+
+
+def bereken(h):
+    nu = nu_huishouden(h)
+    a = glu_huishouden(h, GLU_OVERGANG)
+    b = glu_huishouden(h, GLU_EIND)
+    return nu, a, b
+
+
+def eur(x):
+    s = f"{abs(x):,.0f}".replace(",", ".")
+    return ("min " if x < 0 else "") + s
+
+
+def plus(x):
+    s = f"{abs(x):,.0f}".replace(",", ".")
+    return ("+" if x >= 0 else "−") + s
+
+
+def tekst(h):
+    nu, a, b = bereken(h)
+    print(f"\n{h.naam}  ({h.toelichting})")
+    rijen = ["bruto", "belasting", "zorgtoeslag", "kgb", "kinderbijslag", "huurtoeslag",
+             "kindtegoed", "btw_extra", "garantie", "netto"]
+    labels = dict(bruto="Bruto inkomen", belasting="Belasting (min = uitbetaald)",
+                  zorgtoeslag="Zorgtoeslag", kgb="Kindgebonden budget / kindbedrag",
+                  kinderbijslag="Kinderbijslag", huurtoeslag="Huurtoeslag / woonbudget",
+                  kindtegoed="Kindtegoed sport en cultuur", btw_extra="Extra btw horeca",
+                  garantie="Overgangsgarantie",
+                  netto="Besteedbaar per jaar")
+    print(f"  {'':34}{'Nu':>10}{'GLU 8 jr':>12}{'GLU eind':>12}")
+    for r in rijen:
+        print(f"  {labels[r]:34}{eur(nu[r]):>10}{eur(a[r]):>12}{eur(b[r]):>12}")
+    print(f"  {'Verschil met nu, per jaar':34}{'':>10}{plus(a['netto']-nu['netto']):>12}{plus(b['netto']-nu['netto']):>12}")
+    print(f"  {'Verschil met nu, per maand':34}{'':>10}{plus((a['netto']-nu['netto'])/12):>12}{plus((b['netto']-nu['netto'])/12):>12}")
+
+
+def markdown(hs):
+    print("| Huishouden | Besteedbaar nu | GLU na 8 jaar | GLU eindbeeld |")
+    print("| --- | --- | --- | --- |")
+    for h in hs:
+        nu, a, b = bereken(h)
+        print(f"| {h.naam}: {h.toelichting} | {eur(nu['netto'])} | "
+              f"{plus(a['netto']-nu['netto'])} per jaar ({plus((a['netto']-nu['netto'])/12)} per maand) | "
+              f"{plus(b['netto']-nu['netto'])} per jaar ({plus((b['netto']-nu['netto'])/12)} per maand) |")
+
+
+def kalibreer(hs):
+    """Welke korting per volwassene maakt elk huishouden even rijk als nu?"""
+    print("Algemene korting per volwassene (naast de werkkorting) waarbij het huishouden er niet op achteruitgaat")
+    print(f"  {'':34}{'na 8 jaar':>16}{'eindbeeld':>16}")
+    for h in hs:
+        nu = nu_huishouden(h)["netto"]
+        uit = []
+        for G in (dict(GLU_OVERGANG, garantie=False), GLU_EIND):
+            lo, hi = 0, 30_000
+            for _ in range(60):
+                mid = (lo + hi) / 2
+                if glu_huishouden(h, dict(G, korting=mid))["netto"] < nu:
+                    lo = mid
+                else:
+                    hi = mid
+            uit.append(hi)
+        print(f"  {h.naam:34}{eur(uit[0]):>16}{eur(uit[1]):>16}")
+
+
+def laad_json(pad):
+    d = json.load(open(pad))
+    personen = [Persoon(**p) for p in d.pop("personen")]
+    return [Huishouden(personen=personen, **d)]
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--json", help="eigen huishouden als JSON-bestand")
+    ap.add_argument("--markdown", action="store_true")
+    ap.add_argument("--kalibreer", action="store_true",
+                    help="toon per huishouden de korting waarbij het er niet op achteruitgaat")
+    args = ap.parse_args()
+    hs = laad_json(args.json) if args.json else VOORBEELDEN
+    if args.kalibreer:
+        kalibreer(hs)
+    elif args.markdown:
+        markdown(hs)
+    else:
+        for h in hs:
+            tekst(h)
+        print("\nRekenvoorbeeld, geen doorrekening. Zie README.md voor alle aannames.")

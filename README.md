@@ -14,16 +14,16 @@ Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pu
 
 > **Status: concept.** De naam is een werktitel. Bedragen zijn indicatief en nog niet doorgerekend door het CPB.
 
-## Het programma in 35 punten
+## Het programma in 36 punten
 
 | # | Punt | In één zin |
 | --- | --- | --- |
-| 1 | [Belasting: één tarief](punten/01-belasting/README.md) | Eén tarief op inkomen met een vaste korting; minder belasting op werk, meer op vervuiling. |
+| 1 | [Belasting: twee tarieven](punten/01-belasting/README.md) | Twee tarieven op inkomen met vaste kortingen; minder belasting op werk, meer op vervuiling. |
 | 2 | [Toeslagen vervangen](punten/02-toeslagen/README.md) | Toeslagen verdwijnen in acht jaar; één korting en rechtstreeks betaalde kinderopvang. |
 | 3 | [Werk en sociale zekerheid](punten/03-werk/README.md) | Makkelijker aannemen, korte maar stevige WW en snel naar nieuw werk (Deens model). |
 | 4 | [Vermogen en winst](punten/04-vermogen-en-winst/README.md) | Winst in het bedrijf onbelast (Ests model); vermogen belast op echt rendement. |
 | 5 | [Een kleinere overheid](punten/05-kleinere-overheid/README.md) | Minder ministeries, inhuur en subsidies; regels moeten zich bewijzen, anders stoppen ze. |
-| 6 | [Begroting en rekensom](punten/06-begroting-en-rekensom/README.md) | Nooit meer uitgeven dan er binnenkomt, vastgelegd in de wet. Hier staat de hele rekensom. |
+| 6 | [Begroting en rekensom](punten/06-begroting-en-rekensom/README.md) | Elk jaar een kleiner tekort, op weg naar een begroting die sluit. Hier staat de hele rekensom. |
 | 7 | [Bestuur door vakmensen](punten/07-bestuur/README.md) | Ministers op kennis gekozen, de Kamer beslist; op termijn één Kamer. |
 | 8 | [Rechtsstaat en vrijheid](punten/08-rechtsstaat/README.md) | Onafhankelijke rechters, privacy als grondrecht en menselijke maat. |
 | 9 | [Migratie](punten/09-migratie/README.md) | Wie vlucht is welkom, blijven moet je verdienen, puntensysteem voor talent. |
@@ -53,6 +53,7 @@ Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pu
 | 33 | [Justitie en gevangenissen](punten/33-justitie-en-gevangenissen/README.md) | Snel en zeker straffen: snelrecht, genoeg cellen, en gedetineerden die werken en meebetalen. |
 | 34 | [Democratie en referendum](punten/34-democratie/README.md) | Grote veranderingen leggen we voor aan de kiezer. Verder geen nieuwe bestuurslagen of ingewikkelde systemen. |
 | 35 | [Water en klimaatadaptatie](punten/35-water-en-klimaatadaptatie/README.md) | Water en bodem bepalen waar we bouwen, een sterk Deltaprogramma, en de waterschappen gaan op in de provincies. |
+| 36 | [Europa: samen waar het moet, zelf waar het kan](punten/36-europa/README.md) | Samenwerken waar Europa sterker maakt, zelf beslissen over al het andere. Geen gezamenlijke schulden en geen Europese belastingen. |
 
 ## Wat betekent dit voor jou?
 
@@ -63,7 +64,7 @@ Zes voorbeelden, van starter tot boer: wat je als eerste merkt, wat je wint en w
 Nederland is niet in één kabinetsperiode te repareren. Daarom kiezen we vijf prioriteiten voor de eerste vier jaar:
 
 1. Begroting op orde
-2. Werk moet lonen: één tarief, geen toeslagen
+2. Werk moet lonen: twee tarieven, geen toeslagen, en iedereen die werkt houdt meer over
 3. Migratie: blijven moet je verdienen
 4. Groen en stroom: stroomnet, landbouwakkoord, CO₂-prijs
 5. Een kleinere overheid met vakmensen aan het roer
@@ -78,9 +79,9 @@ Meer in [punt 20: Invoering](punten/20-invoering/README.md).
 
 ## Eerlijk over de rekening
 
-Een simpel belastingstelsel waarin werken loont, een overheid die niet meer uitgeeft dan er binnenkomt en zich beperkt tot haar kerntaken, en een land dat investeert in onderwijs, techniek en een schone leefomgeving. Niet alles kan tegelijk en niet iedereen gaat er direct op vooruit. Wij beloven daarom een volgorde en een eerlijke rekening, geen wonderen.
+Een simpel belastingstelsel waarin werken loont, een overheid die elk jaar minder tekort heeft tot ze niet meer uitgeeft dan er binnenkomt, en die zich beperkt tot haar kerntaken, en een land dat investeert in onderwijs, techniek en een schone leefomgeving. Niet alles kan tegelijk en niet iedereen gaat er direct op vooruit. Wij beloven daarom een volgorde en een eerlijke rekening, geen wonderen.
 
-Wie wat bijdraagt en hoe het tekort dicht gaat, staat zwart op wit in [de rekensom](punten/06-begroting-en-rekensom/README.md). Bij elk punt staan ook de sterkste tegenargumenten. Eén kanttekening geldt voor het hele programma:
+Het verhaal is simpel: eerst de rekening betalen, dan investeren, dan de belasting omlaag. Wie wat bijdraagt en hoe het tekort dicht gaat, staat zwart op wit in [de rekensom](punten/06-begroting-en-rekensom/README.md). Bij elk punt staan ook de sterkste tegenargumenten. Eén kanttekening geldt voor het hele programma:
 
 - **Buitenlandse voorbeelden:** wat in Denemarken, Zweden of Estland werkt, werkt hier niet vanzelf. Die landen zijn kleiner, hebben andere instituties en meer onderling vertrouwen.
 
@@ -103,6 +104,7 @@ punten/
   01-belasting/README.md  Eén map per punt: in het kort, uitwerking, kritiek
   ...
   35-water-en-klimaatadaptatie/README.md
+  36-europa/README.md
 voor-jou/README.md        Wat betekent dit voor jou? Zes voorbeelden
 achtergrond/bronnen.md    Bronnen die op meerdere plekken terugkomen
 assets/                   Brochure (pdf), banner en opmaak van de website

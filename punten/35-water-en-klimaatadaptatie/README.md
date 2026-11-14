@@ -31,4 +31,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-[← Democratie en referendum](../34-democratie/README.md) · [Alle punten](../README.md)
+[← Democratie en referendum](../34-democratie/README.md) · [Alle punten](../README.md) · [Europa →](../36-europa/README.md)

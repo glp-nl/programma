@@ -13,7 +13,7 @@
 We willen binnen de EU het land zijn waar technologiebedrijven het snelst groeien, met op termijn 3% van het bbp aan onderzoek en ontwikkeling, vooral betaald door bedrijven.
 
 - **Startpunt:** Nederland geeft ongeveer [2,2% van het bbp uit aan R&D](https://www.taxence.nl/nieuws/het-3-rd-actieplan-investeren-in-een-toekomstbestendige-economie/), terwijl Duitsland, België en Zweden de 3% al halen. Het [innovatielandschap leunt zwaar op ASML en een handvol grote bedrijven](https://ioplus.nl/nl/posts/nederlandse-high-techsector-is-veruit-de-grootste-private-investeerder-in-rd-). Wij willen dat breder maken.
-- **Belastingklimaat:** de lage flat tax, geen nieuwe heffingen op innovatie en een eenvoudige aftrek voor R&D.
+- **Belastingklimaat:** lage en eenvoudige tarieven, geen nieuwe heffingen op innovatie en een eenvoudige aftrek voor R&D.
 - **Kapitaal om op te schalen:** starters in Europa lopen tegen een [kapitaaltekort](https://ioplus.nl/nl/posts/nederlands-kabinet-investeert-een-half-miljard-in-technologie) aan ten opzichte van de VS. Wij maken het voor pensioenfondsen en particuliere beleggers makkelijker om in groeibedrijven te investeren.
 - **Talent:** meer bèta en techniek in het onderwijs ([punt 16: Onderwijs als fundament](../16-onderwijs/README.md)) en een selectief puntensysteem voor kennismigranten ([punt 9: Migratie](../09-migratie/README.md)).
 - **Infrastructuur:** stroomnet, snelle vergunningen en bouwgrond voor chipfabrieken, datacenters en laboratoria.

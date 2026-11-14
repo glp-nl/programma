@@ -6,7 +6,7 @@
 
 - Het mbo is gelijkwaardig aan hbo en wo; bedrijven betalen mee aan leerbanen.
 - De basisbeurs blijft voor het mbo en voor tekortstudies zoals techniek, zorg en onderwijs.
-- Voor andere studies in hbo en wo wordt de basisbeurs een lening tegen lage rente.
+- Voor andere studies in hbo en wo wordt de basisbeurs een lening tegen lage rente, die je terugbetaalt naar inkomen. Eerlijk: wie straks zo'n studie kiest, betaalt meer zelf dan nu. Wie nu studeert, houdt zijn basisbeurs.
 - De bachelor is weer in het Nederlands, tenzij de arbeidsmarkt om Engels vraagt.
 
 ## Uitwerking

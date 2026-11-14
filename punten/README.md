@@ -10,12 +10,12 @@ Wil je iets aanpassen? Open de map van dat punt en bewerk alleen dat bestand. Ko
 
 | # | Punt | In één zin |
 | --- | --- | --- |
-| 1 | [Belasting: één tarief](01-belasting/README.md) | Eén tarief op inkomen met een vaste korting; minder belasting op werk, meer op vervuiling. |
+| 1 | [Belasting: twee tarieven](01-belasting/README.md) | Twee tarieven op inkomen met vaste kortingen; minder belasting op werk, meer op vervuiling. |
 | 2 | [Toeslagen vervangen](02-toeslagen/README.md) | Toeslagen verdwijnen in acht jaar; één korting en rechtstreeks betaalde kinderopvang. |
 | 3 | [Werk en sociale zekerheid](03-werk/README.md) | Makkelijker aannemen, korte maar stevige WW en snel naar nieuw werk (Deens model). |
 | 4 | [Vermogen en winst](04-vermogen-en-winst/README.md) | Winst in het bedrijf onbelast (Ests model); vermogen belast op echt rendement. |
 | 5 | [Een kleinere overheid](05-kleinere-overheid/README.md) | Minder ministeries, inhuur en subsidies; regels moeten zich bewijzen, anders stoppen ze. |
-| 6 | [Begroting en rekensom](06-begroting-en-rekensom/README.md) | Nooit meer uitgeven dan er binnenkomt, vastgelegd in de wet. Hier staat de hele rekensom. |
+| 6 | [Begroting en rekensom](06-begroting-en-rekensom/README.md) | Elk jaar een kleiner tekort, op weg naar een begroting die sluit. Hier staat de hele rekensom. |
 | 7 | [Bestuur door vakmensen](07-bestuur/README.md) | Ministers op kennis gekozen, de Kamer beslist; op termijn één Kamer. |
 | 8 | [Rechtsstaat en vrijheid](08-rechtsstaat/README.md) | Onafhankelijke rechters, privacy als grondrecht en menselijke maat. |
 | 9 | [Migratie](09-migratie/README.md) | Wie vlucht is welkom, blijven moet je verdienen, puntensysteem voor talent. |
@@ -45,6 +45,7 @@ Wil je iets aanpassen? Open de map van dat punt en bewerk alleen dat bestand. Ko
 | 33 | [Justitie en gevangenissen](33-justitie-en-gevangenissen/README.md) | Snel en zeker straffen: snelrecht, genoeg cellen, en gedetineerden die werken en meebetalen. |
 | 34 | [Democratie en referendum](34-democratie/README.md) | Grote veranderingen leggen we voor aan de kiezer. Verder geen nieuwe bestuurslagen of ingewikkelde systemen. |
 | 35 | [Water en klimaatadaptatie](35-water-en-klimaatadaptatie/README.md) | Water en bodem bepalen waar we bouwen, een sterk Deltaprogramma, en de waterschappen gaan op in de provincies. |
+| 36 | [Europa: samen waar het moet, zelf waar het kan](36-europa/README.md) | Samenwerken waar Europa sterker maakt, zelf beslissen over al het andere. Geen gezamenlijke schulden en geen Europese belastingen. |
 
 Bronnen die in meerdere punten terugkomen staan in [achtergrond/bronnen.md](../achtergrond/bronnen.md).
 

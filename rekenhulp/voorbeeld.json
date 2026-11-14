@@ -1,0 +1,13 @@
+{
+  "naam": "Mijn huishouden",
+  "toelichting": "vul je eigen bedragen in (per jaar, bruto)",
+  "personen": [
+    {"loon": 50000},
+    {"loon": 20000}
+  ],
+  "kinderen": [3, 7],
+  "hypotheekrente": 9000,
+  "woz": 400000,
+  "huurtoeslag": 0,
+  "horeca_uitgaven": 1500
+}

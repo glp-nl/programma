@@ -7,7 +7,7 @@
 - Eén kindtegoed: elk kind van 4 tot 18 krijgt 150 euro per jaar voor sport, zwemles, muziekles of cultuur. Op school wordt elke dag bewogen.
 - Bewegen is gratis voor elk inkomen: buurtsport, open sportvelden en leefstijlprogramma's via de huisarts zonder eigen risico.
 - Werkgevers mogen een sportabonnement belastingvrij vergoeden; zorgverzekeraars mogen korting geven aan wie beweegt, ook met gratis wandelen en fietsen.
-- Frisdrank wordt belast naar suikergehalte: hoe meer suiker, hoe hoger de heffing. De suikervrije variant wordt niet duurder.
+- Frisdrank wordt belast naar suikergehalte: hoe meer suiker, hoe hoger de heffing. De suikervrije variant wordt niet duurder. Eerlijk: frisdrank met veel suiker wordt wel duurder, maar die keuze heb je zelf in de hand.
 - Sport en sportbeoefening houden het lage btw-tarief.
 - Het kindtegoed en de suikerheffing moeten zich binnen vijf jaar bewijzen, anders stoppen ze.
 
@@ -27,7 +27,7 @@ Ongeveer de helft van de volwassenen heeft overgewicht, en [ernstig overgewicht 
 - **Waarom ingrijpen hier liberaal is.** Fabrikanten bepalen hoeveel suiker er in een product zit, en de consument ziet dat nauwelijks. Een heffing naar suikergehalte zet fabrikanten aan om minder suiker toe te voegen. In het Verenigd Koninkrijk, waar een conservatieve regering de heffing invoerde, [daalde de hoeveelheid gekochte suiker en was er 12% minder ziekenhuisopnames voor het trekken van rotte tanden bij kinderen](https://www.phc.ox.ac.uk/publication/2453582). Wie de suikervrije variant kiest, betaalt niets extra.
 - **Geen suikertaks op eten.** Een heffing op alle voedingsmiddelen met veel suiker, zoals [het huidige kabinet voorbereidt](https://www.rabobank.nl/kennis/d011514263-voorgestelde-suikertaks-raakt-een-op-de-vijf-supermarktproducten), maakt een groot deel van de boodschappen duurder. Dat doen wij niet: boodschappen worden niet duurder.
 - **Bewijzen of stoppen.** Het kindtegoed en de suikerheffing hebben een meetbaar doel en een einddatum ([punt 5: Een kleinere overheid](../05-kleinere-overheid/README.md)). Het kindtegoed moet zorgen dat meer kinderen lid worden van een sport- of cultuurclub, vooral in gezinnen met weinig geld. De suikerheffing moet zorgen dat het suikergehalte van frisdrank en de hoeveelheid gekochte suiker aantoonbaar dalen. Na vier jaar volgt een onafhankelijke evaluatie; is het doel niet gehaald, dan stoppen ze na vijf jaar.
-- **Sport blijft laag belast.** Sportbeoefening houdt het lage btw-tarief van 9% ([punt 1: Belasting: één tarief](../01-belasting/README.md)).
+- **Sport blijft laag belast.** Sportbeoefening houdt het lage btw-tarief van 9% ([punt 1: Belasting: twee tarieven](../01-belasting/README.md)).
 
 **Wat het kost:** het kindtegoed kost 0,4 tot 0,5 miljard, de belastingvrije sportvergoeding 0,1 tot 0,3 miljard en buurtsport 0,05 tot 0,1 miljard per jaar. De suikerheffing levert 0,2 tot 0,4 miljard meer op dan de huidige frisdrankbelasting. Per saldo kost dit punt 0,1 tot 0,6 miljard per jaar (eigen schatting). Op termijn besparen minder overgewicht en minder chronische ziekte geld in de zorg; dat hebben we niet meegeteld.
 

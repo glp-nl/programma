@@ -4,7 +4,7 @@
 
 ## In het kort
 
-- Leraar wordt weer een topberoep: strenge selectie, goed salaris, veel vrijheid (Fins model).
+- Leraar wordt weer een topberoep: strenge selectie, goed salaris, veel vrijheid (Fins model). De selectie begint direct; het hogere salaris volgt zodra de begroting sluit ([punt 6](../06-begroting-en-rekensom/README.md)).
 - Minder lesuren en administratie, meer tijd voor goede lessen.
 - Taal en rekenen eerst.
 
