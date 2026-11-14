@@ -11,6 +11,7 @@
 Inkomen is inkomen: werk, winst en vermogen worden gelijk belast, en geld dat in het bedrijf blijft, laten we met rust.
 
 - **Winstbelasting alleen op uitgekeerde winst.** In Estland geldt [22% vennootschapsbelasting uitsluitend over uitgekeerde winst; wat opnieuw wordt geïnvesteerd blijft onbelast](https://complexdiscovery.com/estonias-dozen-twelve-years-at-no-1-in-the-2025-international-tax-competitiveness-index/). Het land staat daarmee [al dertien jaar bovenaan de belastingranglijst van de Tax Foundation](https://complexdiscovery.com/?p=69248), en Letland nam het model over. Voor een techland is dit de sterkste prikkel om te investeren.
+- **Groen zonder subsidie.** Winst die een ondernemer in het bedrijf houdt om te investeren, bijvoorbeeld in schone technologie, energieopslag of een zuiniger stal, blijft onbelast. Samen met de prijs op uitstoot ([punt 10: Groen](../10-groen/README.md)) maakt dat verduurzamen lonend, zonder subsidieloket.
 - **Geen sluiproutes.** Het tarief op uitgekeerde winst en dividend sluit aan op de tarieven op werk, zodat het niet loont om loon als winst te verpakken.
 - **Vermogen: belasting op werkelijk rendement**, tegen datzelfde tarief en met een ruime vrijstelling voor spaarders. Geen heffing meer op rendement dat nooit is behaald.
 - **Eigen huis** blijft buiten de vermogensbelasting; de aftrek verdwijnt ([punt 13: Wonen](../13-wonen/README.md)).

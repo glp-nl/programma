@@ -11,7 +11,7 @@
 - Is het land van herkomst weer veilig, dan volgt herbeoordeling. Wie aantoonbaar op schema ligt, mag de vijf jaar afmaken.
 - Een ernstig misdrijf betekent intrekking van de vergunning en uitzetting.
 - Gezinsmigratie en huwelijksmigratie beperken we zo ver als het recht toelaat.
-- Einddoel: een eigen uitzonderingspositie in de EU, zoals Denemarken.
+- Nu: het strengste beleid dat binnen de huidige regels kan. Op lange termijn: een eigen uitzonderingspositie in de EU, zoals Denemarken.
 
 ## Uitwerking
 
@@ -42,14 +42,9 @@ Wij willen gezinsmigratie van buiten de EU terugbrengen tot het minimum. Een vol
 
 * **Uitzondering voor wie hier komt werken:** wie via het puntensysteem een werkvergunning krijgt, mag partner en kinderen meenemen. Hij onderhoudt ze zelf, en de partner mag direct werken. Het gezin volgt dezelfde route van vijf jaar. Zo blijft Nederland aantrekkelijk voor het talent dat het techland nodig heeft ([punt 12: Techland van Europa](../12-techland/README.md)), zonder dat de strenge regels voor huwelijksmigratie worden uitgehold.
 
-**Einddoel: een eigen uitzonderingspositie, net als Denemarken**
+**Eerst: het strengste beleid binnen de huidige regels**
 
-- **Wat we willen:** een opt-out op het Europese asiel- en migratiebeleid, zodat Nederland zelf bepaalt wanneer een vergunning wordt ingetrokken en wie vast verblijf krijgt. De bescherming van oorlogsvluchtelingen blijft overeind.
-- **Hoe dat werkt:** een opt-out kan alleen bij een wijziging van het EU-verdrag, en [daarvoor is unanimiteit van alle lidstaten nodig](https://www.vrt.be/vrtnws/nl/2024/09/18/nederland-asiel-migratie-europese-commissie/). Nederland vroeg er in 2024 al om; de Commissie antwoordde dat [een verdragswijziging niet aan de orde is en de regels blijven gelden](https://nos.nl/l/2537599).
-- **Onze aanpak verschilt op drie punten.** Wij maken de opt-out een harde eis bij de eerstvolgende verdragswijziging, bijvoorbeeld bij uitbreiding van de EU, waar Nederland een veto heeft. Wij zoeken bondgenoten onder de [negen landen die al ruimte willen](https://www.clingendael.org/pub/2026/grenzen-verleggen/annex-debat-over-ontwikkelingen-evrm), zodat het geen Nederlands soloverzoek is. En tot die tijd voeren wij de Europese regels gewoon uit en benutten we alle ruimte die er is.
-- **Eerlijk:** een opt-out haalt alleen het EU-recht weg. Het EVRM en het verbod om mensen terug te sturen naar gevaar blijven gelden; ook Denemarken is daaraan gebonden. Andere lidstaten noemden het Nederlandse verzoek eerder [een slecht plan](https://nos.nl/l/2540315). Reken op tien jaar of langer, en op een prijs die Nederland elders in de onderhandelingen betaalt.
-
-**Wat nu al kan en wat niet**
+Veel kan nu al. Wij gebruiken die ruimte volledig en wachten daarvoor niet op een verdragswijziging.
 
 | Maatregel | Kan nu | Vraagt wijziging van EU-recht of verdrag |
 | --- | --- | --- |
@@ -61,6 +56,13 @@ Wij willen gezinsmigratie van buiten de EU terugbrengen tot het minimum. Een vol
 | Uitzetten naar een land waar gevaar dreigt | Nee | Ja, en dit is het moeilijkst te veranderen |
 
 - **Eerlijk:** Zolang de opt-out er niet is, geldt: Denemarken kan strenger zijn [dankzij een uitzonderingspositie binnen de EU](https://www.universiteitleiden.nl/in-de-media/2025/12/denemarken-als-gidsland-voor-migratiebeleid-een-model-met-beperkingen); Nederland heeft die niet. Het opzeggen van het Vluchtelingenverdrag helpt volgens een eerdere kabinetsreactie weinig, omdat [de beperkingen vooral uit het EVRM en het EU-recht komen](https://zoek.officielebekendmakingen.nl/kst-35300-VI-BF.odt). De weg loopt dus via Brussel en Straatsburg, en die kost jaren. Critici waarschuwen bovendien dat het verbod op terugsturen naar gevaar de kern van de bescherming is.
+
+**Op lange termijn: een eigen uitzonderingspositie, net als Denemarken**
+
+- **Wat we willen:** een opt-out op het Europese asiel- en migratiebeleid, zodat Nederland zelf bepaalt wanneer een vergunning wordt ingetrokken en wie vast verblijf krijgt. De bescherming van oorlogsvluchtelingen blijft overeind.
+- **Hoe dat werkt:** een opt-out kan alleen bij een wijziging van het EU-verdrag, en [daarvoor is unanimiteit van alle lidstaten nodig](https://www.vrt.be/vrtnws/nl/2024/09/18/nederland-asiel-migratie-europese-commissie/). Nederland vroeg er in 2024 al om; de Commissie antwoordde dat [een verdragswijziging niet aan de orde is en de regels blijven gelden](https://nos.nl/l/2537599).
+- **Onze aanpak verschilt op drie punten.** Wij maken de opt-out een harde eis bij de eerstvolgende verdragswijziging, bijvoorbeeld bij uitbreiding van de EU, waar Nederland een veto heeft. Wij zoeken bondgenoten onder de [negen landen die al ruimte willen](https://www.clingendael.org/pub/2026/grenzen-verleggen/annex-debat-over-ontwikkelingen-evrm), zodat het geen Nederlands soloverzoek is. En tot die tijd voeren wij de Europese regels gewoon uit en benutten we alle ruimte die er is.
+- **Eerlijk:** een opt-out haalt alleen het EU-recht weg. Het EVRM en het verbod om mensen terug te sturen naar gevaar blijven gelden; ook Denemarken is daaraan gebonden. Andere lidstaten noemden het Nederlandse verzoek eerder [een slecht plan](https://nos.nl/l/2540315). Reken op tien jaar of langer, en op een prijs die Nederland elders in de onderhandelingen betaalt.
 
 ## Kritiek en tegenargumenten
 
