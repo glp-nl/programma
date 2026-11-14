@@ -1,6 +1,6 @@
 # 2. Toeslagen vervangen
 
-> Toeslagen verdwijnen in acht jaar; één korting en rechtstreeks betaalde kinderopvang.
+> Toeslagen verdwijnen in acht jaar; vaste kortingen, een kindbedrag en rechtstreeks betaalde kinderopvang.
 
 ## In het kort
 

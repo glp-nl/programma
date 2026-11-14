@@ -8,7 +8,7 @@
 import { chromium } from 'playwright';
 import { marked } from 'marked';
 import yaml from 'js-yaml';
-import { PDFDocument, StandardFonts, rgb } from 'pdf-lib';
+import { PDFDocument, PDFName, StandardFonts, rgb } from 'pdf-lib';
 import { readFileSync, writeFileSync, unlinkSync } from 'fs';
 import { fileURLToPath } from 'url';
 import path from 'path';
@@ -49,8 +49,8 @@ function punt(map) {
   const romp = tekst.replace(/^# .+\n/, '');
   const zin = romp.match(/^> (.+)$/m)?.[1] ?? '';
   const rest = romp.replace(/^> .+\n/m, '');
-  return `<div class="punt-kop"><span class="nr">${nr}</span><div><h1>${titel}</h1><p class="zin">${marked.parseInline(zin)}</p></div></div>
-${blokken(md(rest))}`;
+  return `<div class="punt"><div class="punt-kop"><span class="nr">${nr}</span><div><h1>${titel}</h1><p class="zin">${marked.parseInline(zin)}</p></div></div>
+${blokken(md(rest))}</div>`;
 }
 
 const data = yaml.load(lees('_data/punten.yml'));
@@ -128,7 +128,8 @@ pre{display:none}
 .inh-thema .n{flex:none;width:20px;text-align:right;font-weight:600;color:var(--groen)}
 .inh-thema .t{flex:1}
 .inh-thema .pg{flex:none;color:var(--grijs);font-variant-numeric:tabular-nums}
-.punt-kop{display:flex;gap:14px;align-items:flex-start;padding-bottom:12px;border-bottom:3px solid var(--goud);margin-bottom:6px}
+.punt+.punt{margin-top:34px}
+.punt-kop{break-after:avoid;display:flex;gap:14px;align-items:flex-start;padding-bottom:12px;border-bottom:3px solid var(--goud);margin-bottom:6px}
 .nr{flex:none;width:44px;height:44px;border-radius:50%;background:var(--groen);color:#fff;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18pt;display:flex;align-items:center;justify-content:center}
 .punt-kop h1{margin:0;font-size:22pt;line-height:1.1;color:var(--groen)}
 .punt-kop .zin{margin:6px 0 0;font-size:11.5pt;color:var(--grijs);font-style:italic}
@@ -169,7 +170,7 @@ data.thema.forEach((t, i) => {
       <p class="thema-zin">${t.zin}</p>
       <ul>${t.punten.map((p) => `<li><b>${p.nr}. ${p.titel}.</b> ${p.zin}</li>`).join('')}</ul>
     </div>`, 'thema') });
-  for (const p of t.punten) delen.push({ id: `punt-${p.nr}`, html: wit(punt(p.map)) });
+  delen.push({ id: `punten-${t.id}`, punten: t.punten.map((p) => p.nr), html: wit(t.punten.map((p) => punt(p.map)).join('\n')) });
 });
 delen.push({ id: 'voor-jou', html: wit(`<p class="eyebrow">Zes voorbeelden</p><h1 class="pagina-kop">Wat betekent dit voor jou?</h1>
   ${md(lees('voor-jou/README.md').replace(/^# .+\n/, ''))}`) });
@@ -196,23 +197,36 @@ function inhoud(paginas) {
 
 const browser = await chromium.launch({ executablePath: process.env.CHROME || undefined, args: ['--allow-file-access-from-files'] });
 const tijdelijk = path.join(dir, '.render.html');
-async function render(html) {
+async function render(html, outline = false) {
   writeFileSync(tijdelijk, html);
   const page = await browser.newPage();
   await page.goto('file://' + tijdelijk, { waitUntil: 'networkidle' });
   await page.evaluate(() => document.fonts.ready);
-  const pdf = await page.pdf({ format: 'A4', printBackground: true, preferCSSPageSize: true });
+  const pdf = await page.pdf({ format: 'A4', printBackground: true, preferCSSPageSize: true, outline, tagged: outline });
   await page.close();
   return PDFDocument.load(pdf);
 }
 
-for (const d of delen) if (d.html) d.pdf = await render(d.html);
+for (const d of delen) {
+  if (!d.html) continue;
+  d.pdf = await render(d.html, Boolean(d.punten));
+  if (d.punten) {
+    // Alleen de h1's zijn bladwijzers op het hoogste niveau; h2's hangen eronder.
+    const top = [];
+    let item = d.pdf.catalog.lookup(PDFName.of('Outlines'))?.lookup(PDFName.of('First'));
+    const refs = d.pdf.getPages().map((p) => p.ref.toString());
+    while (item) { top.push(refs.indexOf(item.lookup(PDFName.of('Dest')).get(0).toString())); item = item.lookup(PDFName.of('Next')); }
+    if (top.length !== d.punten.length) console.warn(`Let op: ${d.id} heeft ${top.length} bladwijzers voor ${d.punten.length} punten.`);
+    d.start = Object.fromEntries(d.punten.map((nr, i) => [nr, top[i]]));
+  }
+}
 // De inhoud is één pagina; reken eerst de paginanummers uit, render dan de inhoud.
 const nummers = {};
 let teller = 0;
 for (const d of delen) {
   const n = d.id === 'inhoud' ? 1 : d.pdf.getPageCount();
   if (!d.groen) nummers[d.id] = teller + 1;
+  if (d.start) for (const [nr, i] of Object.entries(d.start)) nummers[`punt-${nr}`] = teller + i + 1;
   teller += n;
 }
 const inh = delen.find((d) => d.id === 'inhoud');

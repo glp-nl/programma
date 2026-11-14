@@ -19,7 +19,7 @@ Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pu
 | # | Punt | In één zin |
 | --- | --- | --- |
 | 1 | [Belasting: twee tarieven](punten/01-belasting/README.md) | Twee tarieven op inkomen met vaste kortingen; minder belasting op werk, meer op vervuiling. |
-| 2 | [Toeslagen vervangen](punten/02-toeslagen/README.md) | Toeslagen verdwijnen in acht jaar; één korting en rechtstreeks betaalde kinderopvang. |
+| 2 | [Toeslagen vervangen](punten/02-toeslagen/README.md) | Toeslagen verdwijnen in acht jaar; vaste kortingen, een kindbedrag en rechtstreeks betaalde kinderopvang. |
 | 3 | [Werk en sociale zekerheid](punten/03-werk/README.md) | Makkelijker aannemen, korte maar stevige WW en snel naar nieuw werk (Deens model). |
 | 4 | [Vermogen en winst](punten/04-vermogen-en-winst/README.md) | Winst in het bedrijf onbelast (Ests model); vermogen belast op echt rendement. |
 | 5 | [Een kleinere overheid](punten/05-kleinere-overheid/README.md) | Minder ministeries, inhuur en subsidies; regels moeten zich bewijzen, anders stoppen ze. |
@@ -72,7 +72,7 @@ Nederland is niet in één kabinetsperiode te repareren. Daarom kiezen we vijf p
 De rest komt daarna, in een vaste volgorde. Grote veranderingen in het bestuur leggen we eerst voor aan de kiezer.
 
 1. **Jaar 1 en 2: fundament.** Begroting op orde, kabinet van vakmensen, stroomnet en landbouwakkoord. Werkenden merken het meteen met een tijdelijke werkbonus.
-2. **Jaar 3 en 4: nieuw stelsel.** Eén belastingtarief, toeslagen vervangen, nieuwe regels voor werk en migratie.
+2. **Jaar 3 en 4: nieuw stelsel.** Twee belastingtarieven, toeslagen vervangen, nieuwe regels voor werk en migratie.
 3. **Jaar 5 tot 8: oogsten.** De begroting sluit en de belasting gaat stap voor stap omlaag.
 
 Meer in [punt 20: Invoering](punten/20-invoering/README.md).
