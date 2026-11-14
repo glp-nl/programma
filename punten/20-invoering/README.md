@@ -9,7 +9,7 @@
 
 1. **Jaar 1 en 2:** begroting op orde, kabinet van vakmensen, stroomnet en landbouwakkoord. Werkenden merken het meteen: een tijdelijke werkbonus en geen kleine terugvorderingen van toeslagen meer.
 2. **Jaar 3 en 4:** nieuw belastingstelsel, laag btw-tarief alleen voor boodschappen, cultuur en sport, toeslagen vervangen, nieuwe regels voor werk en migratie.
-3. **Jaar 5 tot 8:** het tekort bijna weg. Sluit de begroting, dan eerst leraren, onderzoek en mantelzorg, daarna lagere belasting.
+3. **Jaar 5 tot 8:** het tekort fors kleiner. Sluit de begroting, dan eerst leraren, onderzoek en mantelzorg, daarna lagere belasting.
 
 ## Uitwerking
 
@@ -33,7 +33,7 @@ De volgorde bepaalt of dit programma slaagt: eerst de begroting en de uitvoering
 
 1. **Jaar 1 en 2: fundament.** Vakkabinet met hoofdlijnenakkoord. Begrotingswet met een dalend tekortpad, uitgavenplafond en groeinorm voor de zorg. Vacaturestop bij de kernministeries en doorlichting van alle subsidies. CPB-doorrekening van het nieuwe belastingstelsel. Crisisaanpak stroomnet en een landbouwakkoord naar Deens voorbeeld. Start van de afbouw van de hypotheekrenteaftrek voor nieuwe leningen. Eerste lezing van de grondwetswijzigingen.
 2. **Jaar 3 en 4: stelselwijziging.** Invoering van de twee tarieven met de algemene korting, de werkkorting en de ouderkorting. Zorgtoeslag en kindgebonden budget gaan erin op. Kinderopvang rechtstreeks betaald. Nieuw ontslagrecht en kortere, hogere WW. Puntensysteem voor arbeidsmigratie. Selectieve lerarenopleiding van start. Defensie op 2,8% van het bbp in 2030.
-3. **Jaar 5 tot en met 8: het tekort bijna weg.** In het gunstige geval sluit de begroting; in het middenscenario zijn daarvoor nog keuzes in de zorg nodig. Prijs op uitstoot in de landbouw gaat in. Huurtoeslag verder afgebouwd naarmate er woningen bijkomen. Winstbelasting op uitgekeerde winst, eerst voor het mkb. Zodra de begroting sluit: eerst leraren, onderzoek en mantelzorg, daarna de belasting stapsgewijs omlaag. Op lange termijn streven we naar 33% en 45%; tot de begroting sluit en de gezinsmaatregelen betaald zijn, blijven het toptarief van 49,5% en de AOW-bijdrage van gepensioneerden bestaan. Iedereen draagt tijdelijk bij; daarna gaat de belasting voor iedereen omlaag. Naar verwachting is dat rond het tiende jaar, eerder als het meevalt. Tweede lezing van de grondwetswijzigingen na verkiezingen.
+3. **Jaar 5 tot en met 8: het tekort fors kleiner.** In het gunstige geval sluit de begroting; in het middenscenario zijn daarvoor nog keuzes in de zorg nodig. Prijs op uitstoot in de landbouw gaat in. Huurtoeslag verder afgebouwd naarmate er woningen bijkomen. Winstbelasting op uitgekeerde winst, eerst voor het mkb. Zodra de begroting sluit: eerst leraren, onderzoek en mantelzorg, daarna de belasting stapsgewijs omlaag. Op lange termijn streven we naar 33% en 45%; tot de begroting sluit en de gezinsmaatregelen betaald zijn, blijven het toptarief van 49,5% en de AOW-bijdrage van gepensioneerden bestaan. Iedereen draagt tijdelijk bij; daarna gaat de belasting voor iedereen omlaag. Tweede lezing van de grondwetswijzigingen na verkiezingen.
 4. **Daarna:** één Kamer, hypotheekrenteaftrek volledig verdwenen, defensie op 3,5%, 3% van het bbp naar R&D, één publieke omroep, zware jeugdzorg naar het Rijk en waterschappen naar de provincies. Bestuurlijke veranderingen gaan eerst via een referendum.
 
 ---
