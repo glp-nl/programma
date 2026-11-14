@@ -16,6 +16,7 @@ Zonder oplossing voor stikstof en het volle stroomnet komen er geen woningen en 
 - **Voorbeeld Denemarken:** regering, boeren, industrie, vakbonden en natuurorganisaties sloten samen een akkoord. Vanaf 2030 betalen boeren [ruim 16 euro per ton CO₂-equivalent, oplopend naar ruim 40 euro in 2035, en 15% van de landbouwgrond wordt natuur](https://nos.nl/l/2544968). Ook de rechts-liberale boerenpartij Venstre steunt het.
 - **Wat wij overnemen:** een oplopende prijs op uitstoot van stikstof en broeikasgassen in de landbouw, lang van tevoren aangekondigd. De opbrengst gaat terug naar boeren die innoveren, omschakelen of vrijwillig stoppen. Geen gedwongen onteigening.
 - **Verhandelbare uitstootrechten per gebied**, zodat ruimte terechtkomt waar die het meest waard is: woningen, wegen, netten en bedrijven.
+- **Landbouwvrijstelling afbouwen.** Nu blijft de waardestijging van landbouwgrond bij verkoop onbelast, ook als die grond bouwgrond wordt. Dat kost 1,35 miljard per jaar, en volgens de evaluatie is de vrijstelling [doeltreffend noch doelmatig](https://edepot.wur.nl/653265). Wij bouwen haar gefaseerd af. Verkoop van grond voor natuur blijft vrijgesteld, zodat uitkoop voor natuur niet duurder wordt ([punt 6: Begroting en rekensom](../06-begroting-en-rekensom/README.md)).
 - **Juridisch houdbaar:** een oplossing werkt alleen met een [geborgd pakket dat de totale uitstoot echt verlaagt, anders strandt ze bij de rechter](https://www.nvde.nl/wp-content/uploads/2026/04/20260422-NVDE-Commissiedebat-Netcongestie-en-elektriciteitsnet.pdf).
 - **Stroomnet:** wij zetten de crisisaanpak door waarbij [uitbreiding van midden- en hoogspanningsstations vergunningvrij wordt](https://omgevingsweb.nl/nieuws/netcongestie-breekt-met-vergunningstelsel-kabinet-maakt-uitbreiding-hoogspanningsstations-grotendeels-vergunningvrij/). Daarnaast: lagere tarieven buiten de piek, ruimte voor private investeringen in opslag en netten, en kernenergie voor stabiele stroom.
 - **Eerlijk:** de Deense heffing ligt [ver onder het niveau voor de industrie](https://concito.dk/en/node/3719), en Nederland heeft veel meer vee per vierkante kilometer. Hier zal de prijs hoger en de krimp groter moeten zijn om hetzelfde te bereiken.
@@ -24,6 +25,7 @@ Zonder oplossing voor stikstof en het volle stroomnet komen er geen woningen en 
 
 Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
+- **Landbouwvrijstelling:** boerenorganisaties [waarschuwen tegen afschaffing](https://www.melkvee.nl/artikel/971990-onderzoekers-maken-gehakt-van-landbouwvrijstelling-en-pleiten-voor-afschaffing-instrument), omdat het de overdracht van boerenbedrijven en de grondmarkt raakt.
 - **Landbouw:** een prijs op uitstoot betekent minder vee. Boeren zullen dat als onteigening via de achterdeur ervaren, ook als het vrijwillig is.
 
 ---
