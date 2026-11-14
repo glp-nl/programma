@@ -1,6 +1,6 @@
 # Rekenhulp: wat betekent het voor jouw portemonnee?
 
-Een open rekenvoorbeeld dat per huishouden laat zien hoeveel er per jaar te besteden is: nu, na acht jaar GLU en in het eindbeeld. Iedereen kan de som nalopen en zijn eigen situatie invullen.
+Een open rekenvoorbeeld dat per huishouden laat zien hoeveel er per jaar te besteden is: nu, na acht jaar GLP en in het eindbeeld. Iedereen kan de som nalopen en zijn eigen situatie invullen.
 
 Dit is geen doorrekening door het CPB. Het rekent alleen de inkomstenbelasting en de toeslagen door, met de versimpelingen die hieronder staan. Gedragseffecten, zoals meer gaan werken, zitten er niet in.
 
@@ -25,7 +25,7 @@ Voorbeeldgetallen uit [punt 1](../punten/01-belasting/README.md):
 - een ouderkorting van 3.000 euro voor de minstverdienende werkende ouder met een kind onder de 12;
 - een kindbedrag van 1.500 euro per kind, 1.500 euro extra vanaf 12 jaar, en 4.500 euro extra voor alleenstaande ouders. Naar Deens voorbeeld daalt het boven 80.000 euro (het hoogste inkomen in het huishouden) met 5 cent per euro, tot minimaal 1.000 euro per kind.
 
-| Huishouden | Besteedbaar nu | GLU na 8 jaar | GLU eindbeeld |
+| Huishouden | Besteedbaar nu | GLP na 8 jaar | GLP eindbeeld |
 | --- | --- | --- | --- |
 | De starter (Sanne): verpleegkundige, fulltime, huurt; geen huurtoeslag | 34.874 | +1.254 per jaar (+104 per maand) | +2.934 per jaar (+244 per maand) |
 | Het gezin (Mark en Fatima): twee werkenden, kinderen van 6 en 9, hypotheek van circa 320.000 | 82.765 | +1.463 per jaar (+122 per maand) | +4.071 per jaar (+339 per maand) |
@@ -84,7 +84,7 @@ Algemene korting per volwassene (naast de werkkorting) waarbij het huishouden er
 - kindgebonden budget: 2.580 euro per kind plus leeftijdstoeslagen, afbouw 7,6% boven 29.736 of 39.141 euro ([AFAS](https://help.afas.nl/help/nl/se/Tax_Surtax_ChlBdg.htm));
 - kinderbijslag: 1.180, 1.433 of 1.686 euro per kind per jaar, blijft in alle varianten gelijk ([SVB-bedragen](https://rekenmachinepro.nl/blog/kinderbijslag-2026-complete-gids/)).
 
-**GLU:**
+**GLP:**
 
 - twee tarieven (37% en boven 80.000 euro 49,5%; in het eindbeeld 33% en 49,5% tot de begroting sluit) met een algemene korting per volwassene, een werkkorting en een ouderkorting, uitbetaald aan wie werkt, een uitkering heeft of AOW krijgt; het zorgdeel van de algemene korting (1.500 euro) wordt aan iedere volwassene uitbetaald, de hele korting aan een partner zonder inkomen met een minderjarig kind ([punt 1](../punten/01-belasting/README.md));
 - zorgtoeslag vervalt; het kindgebonden budget wordt een kindbedrag dat alleen boven 80.000 euro afbouwt, naar Deens voorbeeld ([punt 2](../punten/02-toeslagen/README.md));
@@ -101,7 +101,7 @@ Algemene korting per volwassene (naast de werkkorting) waarbij het huishouden er
 - heffingskortingen worden nu niet uitbetaald als de belasting op nul staat; in werkelijkheid krijgt een minstverdienende partner soms een deel;
 - de inkomensafhankelijke bijdrage Zvw blijft gelijk en zit er niet in;
 - huurtoeslag vul je zelf in; die blijft tijdens de overgang gelijk als woonbudget;
-- kinderopvang wordt onder de GLU rechtstreeks betaald; dat zit er niet in, omdat het per gezin sterk verschilt;
+- kinderopvang wordt onder het GLP rechtstreeks betaald; dat zit er niet in, omdat het per gezin sterk verschilt;
 - de werkbonus in jaar 1 en 2 zit er niet in, omdat die tijdelijk is;
 - box 2 en box 3, de basisbeurs, de energierekening en de CO₂-prijs zitten er niet in;
 - alle bedragen in prijzen van 2026.

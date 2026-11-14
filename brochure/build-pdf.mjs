@@ -1,11 +1,11 @@
-// Maakt assets/GLU-programma-op-hoofdlijnen.pdf van brochure.html (4 A4-pagina's).
+// Maakt assets/GLP-programma-op-hoofdlijnen.pdf van brochure.html (4 A4-pagina's).
 // Eenmalig: npm install && npx playwright install chromium
 import { chromium } from 'playwright';
 import { fileURLToPath } from 'url';
 import path from 'path';
 
 const dir = path.dirname(fileURLToPath(import.meta.url));
-const out = path.join(dir, '..', 'assets', 'GLU-programma-op-hoofdlijnen.pdf');
+const out = path.join(dir, '..', 'assets', 'GLP-programma-op-hoofdlijnen.pdf');
 
 const browser = await chromium.launch({ executablePath: process.env.CHROME || undefined, args: ['--allow-file-access-from-files'] });
 const page = await browser.newPage({ viewport: { width: 794, height: 1123 } });

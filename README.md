@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Groen-Liberale Unie. Groen. Liberaal. Eerlijk." width="100%">
+  <img src="assets/banner.svg" alt="Groen-Liberaal Platform. Groen. Liberaal. Eerlijk." width="100%">
 </p>
 
-**[Website](https://glu-nl.github.io/programma/)** · **[Alle punten](punten/README.md)** · **[Wat betekent dit voor jou?](voor-jou/README.md)** · **[Rekensom](punten/06-begroting-en-rekensom/README.md)** · **[Brochure (pdf)](assets/GLU-programma-op-hoofdlijnen.pdf)** · **[Meeschrijven](CONTRIBUTING.md)**
+**[Website](https://glu-nl.github.io/programma/)** · **[Alle punten](punten/README.md)** · **[Wat betekent dit voor jou?](voor-jou/README.md)** · **[Rekensom](punten/06-begroting-en-rekensom/README.md)** · **[Brochure (pdf)](assets/GLP-programma-op-hoofdlijnen.pdf)** · **[Meeschrijven](CONTRIBUTING.md)**
 
 # Nederland weer op koers
 
 Mensen weten zelf het beste wat goed is voor hun gezin, hun bedrijf en hun toekomst. De overheid doet minder, maar doet dat goed: veiligheid, rechtsstaat, infrastructuur, onderwijs en een vangnet voor wie het echt nodig heeft. Wij combineren economische vrijheid met zorg voor natuur en klimaat. Een gezond milieu is een voorwaarde voor welvaart, en prijsprikkels en innovatie werken beter dan verboden en subsidiecircussen.
 
-**De GLU is een groen-liberale denktank, geen partij. Voor nu en de volgende generatie.** Het programma is een open ideeënbank: iedereen kan meelezen en meeschrijven, en partijen mogen er vrij uit putten. Zo zijn ideeën het meest waard.
+**Het GLP is een denktank, geen partij: open source politiek, voor nu en de volgende generatie.** Het programma is een open ideeënbank: iedereen kan meelezen en meeschrijven, en partijen mogen er vrij uit putten. Zo zijn ideeën het meest waard.
 
 Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pull request verbeteringen voorstellen. Elk punt staat in een eigen map, dus wie iets wil aanpassen aan bijvoorbeeld zorg, opent gewoon de map `punten/14-zorg`.
 

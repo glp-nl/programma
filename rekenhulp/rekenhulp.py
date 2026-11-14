@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Rekenhulp GLU: wat betekent het programma voor een huishouden?
+"""Rekenhulp GLP: wat betekent het programma voor een huishouden?
 
 Vergelijkt het besteedbaar inkomen per jaar:
   - nu (regels 2026),
-  - GLU na acht jaar (37% en boven 80.000 euro 49,5%, hypotheekrenteaftrek voor driekwart afgebouwd),
-  - GLU eindbeeld (33% en boven 80.000 euro 49,5% tot de begroting sluit, aftrekposten volledig weg).
+  - GLP na acht jaar (37% en boven 80.000 euro 49,5%, hypotheekrenteaftrek voor driekwart afgebouwd),
+  - GLP eindbeeld (33% en boven 80.000 euro 49,5% tot de begroting sluit, aftrekposten volledig weg).
 
 Dit is geen doorrekening. Het is een open rekenvoorbeeld met versimpelingen,
 die allemaal in README.md staan. Alle parameters staan bovenaan, met bron.
@@ -41,10 +41,10 @@ NU = dict(
     kinderbijslag_0_5=1_180, kinderbijslag_6_11=1_433, kinderbijslag_12_17=1_686,
 )
 
-# GLU-varianten. Tarief en korting zijn de voorbeeldgetallen uit punt 1;
+# GLP-varianten. Tarief en korting zijn de voorbeeldgetallen uit punt 1;
 # de echte bedragen volgen uit een doorrekening.
 GLU_OVERGANG = dict(
-    naam="GLU na 8 jaar",
+    naam="GLP na 8 jaar",
     tarief=0.37,            # punt 1: start rond het huidige basistarief (36 tot 38%)
     korting=4_500,          # algemene korting per volwassene (vervangt ook de zorgtoeslag)
     zorgdeel=1_500,         # deel van de korting dat de zorgtoeslag vervangt (de helft van de huidige
@@ -75,7 +75,7 @@ GLU_OVERGANG = dict(
     btw_horeca_stijging=1.21 / 1.09 - 1,
     garantie=True,          # punt 2: overgangsgarantie, niemand netto minder dan in het oude stelsel
 )
-GLU_EIND = dict(GLU_OVERGANG, naam="GLU eindbeeld", tarief=0.33, toptarief=0.495, garantie=False,
+GLU_EIND = dict(GLU_OVERGANG, naam="GLP eindbeeld", tarief=0.33, toptarief=0.495, garantie=False,
                 hra_rest=0.0, mkb_rest=0.0)
 
 
@@ -218,9 +218,9 @@ def nu_huishouden(h: Huishouden):
 
 
 # ---------------------------------------------------------------------------
-# GLU-stelsel
+# GLP-stelsel
 # ---------------------------------------------------------------------------
-def glu_huishouden(h: Huishouden, G):
+def glp_huishouden(h: Huishouden, G):
     P = NU
     hra_basis = max(0, h.hypotheekrente - P["eigenwoningforfait"] * h.woz) if h.hypotheekrente else 0
     hra = hra_basis * G["hra_rest"]
@@ -312,8 +312,8 @@ VOORBEELDEN = [
 
 def bereken(h):
     nu = nu_huishouden(h)
-    a = glu_huishouden(h, GLU_OVERGANG)
-    b = glu_huishouden(h, GLU_EIND)
+    a = glp_huishouden(h, GLU_OVERGANG)
+    b = glp_huishouden(h, GLU_EIND)
     return nu, a, b
 
 
@@ -338,7 +338,7 @@ def tekst(h):
                   kindtegoed="Kindtegoed sport en cultuur", btw_extra="Extra btw horeca",
                   garantie="Overgangsgarantie",
                   netto="Besteedbaar per jaar")
-    print(f"  {'':34}{'Nu':>10}{'GLU 8 jr':>12}{'GLU eind':>12}")
+    print(f"  {'':34}{'Nu':>10}{'GLP 8 jr':>12}{'GLP eind':>12}")
     for r in rijen:
         print(f"  {labels[r]:34}{eur(nu[r]):>10}{eur(a[r]):>12}{eur(b[r]):>12}")
     print(f"  {'Verschil met nu, per jaar':34}{'':>10}{plus(a['netto']-nu['netto']):>12}{plus(b['netto']-nu['netto']):>12}")
@@ -346,7 +346,7 @@ def tekst(h):
 
 
 def markdown(hs):
-    print("| Huishouden | Besteedbaar nu | GLU na 8 jaar | GLU eindbeeld |")
+    print("| Huishouden | Besteedbaar nu | GLP na 8 jaar | GLP eindbeeld |")
     print("| --- | --- | --- | --- |")
     for h in hs:
         nu, a, b = bereken(h)
@@ -366,7 +366,7 @@ def kalibreer(hs):
             lo, hi = 0, 30_000
             for _ in range(60):
                 mid = (lo + hi) / 2
-                if glu_huishouden(h, dict(G, korting=mid))["netto"] < nu:
+                if glp_huishouden(h, dict(G, korting=mid))["netto"] < nu:
                     lo = mid
                 else:
                     hi = mid

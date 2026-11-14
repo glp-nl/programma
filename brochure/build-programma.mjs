@@ -1,4 +1,4 @@
-// Maakt assets/GLU-programma-volledig.pdf: het hele programma in de huisstijl.
+// Maakt assets/GLP-programma-volledig.pdf: het hele programma in de huisstijl.
 // Bron: README.md, _data/punten.yml, punten/*, voor-jou/ en achtergrond/bronnen.md.
 // Eenmalig: npm install. Chromium: npx playwright install chromium, of CHROME=/pad/naar/chrome.
 //
@@ -16,7 +16,7 @@ import path from 'path';
 const dir = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(dir, '..');
 const site = 'https://glu-nl.github.io/programma';
-const out = path.join(root, 'assets', 'GLU-programma-volledig.pdf');
+const out = path.join(root, 'assets', 'GLP-programma-volledig.pdf');
 const lees = (p) => readFileSync(path.join(root, p), 'utf8');
 const datum = new Date().toLocaleDateString('nl-NL', { month: 'long', year: 'numeric' });
 
@@ -76,7 +76,7 @@ a{color:var(--groen);text-decoration:none}
 p,li{text-wrap:pretty}
 .logo{display:flex;align-items:center;gap:12px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px}`;
 
-const logo = `<div class="logo"><svg width="46" height="30" viewBox="0 0 44 30" aria-hidden="true"><circle cx="15" cy="15" r="12" fill="none" stroke="#F2B33D" stroke-width="4"/><circle cx="29" cy="15" r="12" fill="none" stroke="#FFFFFF" stroke-width="4"/></svg>Groen-Liberale Unie</div>`;
+const logo = `<div class="logo"><svg width="46" height="30" viewBox="0 0 44 30" aria-hidden="true"><circle cx="15" cy="15" r="12" fill="none" stroke="#F2B33D" stroke-width="4"/><circle cx="29" cy="15" r="12" fill="none" stroke="#FFFFFF" stroke-width="4"/></svg>Groen-Liberaal Platform</div>`;
 
 // Groene pagina's: omslag, thema's en achterkant. Eén A4 tot de rand.
 const groenCss = `${fonts}
@@ -151,7 +151,7 @@ delen.push({ id: 'omslag', groen: true, html: groen(`
     <div class="klein">Concept, ${datum} · denktank, geen partij · naam is een werktitel · bedragen indicatief, niet doorgerekend door het CPB</div>
   </div>`, 'omslag') });
 delen.push({ id: 'intro', html: wit(`
-  <p class="eyebrow">Groen-liberale denktank</p>
+  <p class="eyebrow">Open source politiek</p>
   <h1 class="pagina-kop">Nederland weer op koers</h1>
   ${links(marked.parse(intro)).replace('<p>', '<p class="lead">')}
   ${links(marked.parse(sectie('Zo pakken we het aan')))}
@@ -221,13 +221,13 @@ unlinkSync(tijdelijk);
 if (inh.pdf.getPageCount() !== 1) console.warn('Let op: de inhoud is langer dan één pagina, de nummers kloppen dan niet.');
 
 const doc = await PDFDocument.create();
-doc.setTitle('Groen-Liberale Unie: het volledige programma');
-doc.setAuthor('Groen-Liberale Unie');
-doc.setCreator('Groen-Liberale Unie');
-doc.setProducer('Groen-Liberale Unie');
+doc.setTitle('Groen-Liberaal Platform: het volledige programma');
+doc.setAuthor('Groen-Liberaal Platform');
+doc.setCreator('Groen-Liberaal Platform');
+doc.setProducer('Groen-Liberaal Platform');
 const font = await doc.embedFont(StandardFonts.Helvetica);
 const grijs = rgb(0x4a / 255, 0x57 / 255, 0x52 / 255);
-const voet = `Groen-Liberale Unie · Het volledige programma · concept ${datum}`;
+const voet = `Groen-Liberaal Platform · Het volledige programma · concept ${datum}`;
 let nr = 0;
 for (const d of delen) {
   for (const p of await doc.copyPages(d.pdf, d.pdf.getPageIndices())) {
