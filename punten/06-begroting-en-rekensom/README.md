@@ -82,4 +82,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-← [Een kleinere overheid](../05-kleinere-overheid/README.md) · [Alle punten](../README.md) · [Bestuur door vakmensen](../07-bestuur/README.md) →
+[← Een kleinere overheid](../05-kleinere-overheid/README.md) · [Alle punten](../README.md) · [Bestuur door vakmensen →](../07-bestuur/README.md)

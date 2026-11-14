@@ -35,4 +35,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-← [Migratie](../09-migratie/README.md) · [Alle punten](../README.md) · [Groene landbouw, stikstof en stroomnet](../11-landbouw-stikstof-stroomnet/README.md) →
+[← Migratie](../09-migratie/README.md) · [Alle punten](../README.md) · [Groene landbouw, stikstof en stroomnet →](../11-landbouw-stikstof-stroomnet/README.md)

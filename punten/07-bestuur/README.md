@@ -28,4 +28,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-← [Begroting en rekensom](../06-begroting-en-rekensom/README.md) · [Alle punten](../README.md) · [Rechtsstaat en vrijheid](../08-rechtsstaat/README.md) →
+[← Begroting en rekensom](../06-begroting-en-rekensom/README.md) · [Alle punten](../README.md) · [Rechtsstaat en vrijheid →](../08-rechtsstaat/README.md)

@@ -25,4 +25,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-← [Techland van Europa](../12-techland/README.md) · [Alle punten](../README.md) · [Zorg die betaalbaar blijft](../14-zorg/README.md) →
+[← Techland van Europa](../12-techland/README.md) · [Alle punten](../README.md) · [Zorg die betaalbaar blijft →](../14-zorg/README.md)

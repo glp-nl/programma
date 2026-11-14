@@ -27,4 +27,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-← [Ouderenzorg](../15-ouderenzorg/README.md) · [Alle punten](../README.md) · [AOW en pensioen](../17-aow-en-pensioen/README.md) →
+[← Ouderenzorg](../15-ouderenzorg/README.md) · [Alle punten](../README.md) · [AOW en pensioen →](../17-aow-en-pensioen/README.md)

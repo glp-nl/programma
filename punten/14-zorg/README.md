@@ -26,4 +26,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-← [Wonen](../13-wonen/README.md) · [Alle punten](../README.md) · [Ouderenzorg](../15-ouderenzorg/README.md) →
+[← Wonen](../13-wonen/README.md) · [Alle punten](../README.md) · [Ouderenzorg →](../15-ouderenzorg/README.md)

@@ -24,4 +24,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-← [Werk en sociale zekerheid](../03-werk/README.md) · [Alle punten](../README.md) · [Een kleinere overheid](../05-kleinere-overheid/README.md) →
+[← Werk en sociale zekerheid](../03-werk/README.md) · [Alle punten](../README.md) · [Een kleinere overheid →](../05-kleinere-overheid/README.md)

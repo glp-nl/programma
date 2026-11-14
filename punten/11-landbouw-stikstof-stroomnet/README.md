@@ -28,4 +28,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-← [Groen op de liberale manier](../10-groen/README.md) · [Alle punten](../README.md) · [Techland van Europa](../12-techland/README.md) →
+[← Groen op de liberale manier](../10-groen/README.md) · [Alle punten](../README.md) · [Techland van Europa →](../12-techland/README.md)

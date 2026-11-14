@@ -29,4 +29,4 @@ Wij maken een einde aan het gedoogbeleid. Cannabis en paddenstoelen worden legaa
 
 ---
 
-← [Defensie en Europa](../18-defensie-en-europa/README.md) · [Alle punten](../README.md) · [Invoering in acht jaar](../20-invoering/README.md) →
+[← Defensie en Europa](../18-defensie-en-europa/README.md) · [Alle punten](../README.md) · [Invoering in acht jaar →](../20-invoering/README.md)

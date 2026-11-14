@@ -65,7 +65,8 @@ Alle spelregels staan in [CONTRIBUTING.md](CONTRIBUTING.md). Liever eerst overle
 ## Zo zit het project in elkaar
 
 ```
-README.md                 Deze voorpagina (ook de homepage van de website)
+README.md                 Deze voorpagina op GitHub
+index.html                Voorpagina van de website, met de themakaarten
 punten/
   README.md               Overzicht van alle punten
   01-belasting/README.md  Eén map per punt: in het kort, uitwerking, kritiek
@@ -74,7 +75,9 @@ punten/
 achtergrond/bronnen.md    Bronnen die op meerdere plekken terugkomen
 assets/                   Brochure (pdf), banner en opmaak van de website
 CONTRIBUTING.md           Spelregels voor meeschrijvers
-_layouts/, _config.yml    Instellingen van de website
+_data/punten.yml          Thema's en punten voor de kaarten op de website
+_layouts/, _includes/     Opmaak van de website
+_config.yml               Instellingen van de website
 .github/                  Sjablonen en de automatische publicatie
 ```
 

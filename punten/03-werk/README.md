@@ -27,4 +27,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-← [Toeslagen vervangen](../02-toeslagen/README.md) · [Alle punten](../README.md) · [Vermogen en winst](../04-vermogen-en-winst/README.md) →
+[← Toeslagen vervangen](../02-toeslagen/README.md) · [Alle punten](../README.md) · [Vermogen en winst →](../04-vermogen-en-winst/README.md)

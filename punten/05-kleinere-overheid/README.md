@@ -25,4 +25,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-← [Vermogen en winst](../04-vermogen-en-winst/README.md) · [Alle punten](../README.md) · [Begroting en rekensom](../06-begroting-en-rekensom/README.md) →
+[← Vermogen en winst](../04-vermogen-en-winst/README.md) · [Alle punten](../README.md) · [Begroting en rekensom →](../06-begroting-en-rekensom/README.md)

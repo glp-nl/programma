@@ -38,4 +38,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-[Alle punten](../README.md) · [Toeslagen vervangen](../02-toeslagen/README.md) →
+[Alle punten](../README.md) · [Toeslagen vervangen →](../02-toeslagen/README.md)

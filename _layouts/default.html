@@ -5,14 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
 <meta name="description" content="{{ site.description }}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 </head>
 <body>
 <header class="site-header">
-  <div class="wrap header-row">
+  <div class="wrap-wide header-row">
     <a class="brand" href="{{ '/' | relative_url }}">
       <svg width="40" height="28" viewBox="0 0 44 30" aria-hidden="true"><circle cx="15" cy="15" r="12" fill="none" stroke="#F2B33D" stroke-width="4"/><circle cx="29" cy="15" r="12" fill="none" stroke="#FFFFFF" stroke-width="4"/></svg>
-      <span>Groen-Liberale Unie</span>
+      <span>Groen-Liberale Unie<small>Groen. Liberaal. Eerlijk.</small></span>
     </a>
     <nav aria-label="Hoofdmenu">
       <a href="{{ '/' | relative_url }}">Programma</a>
@@ -22,13 +24,14 @@
       <a href="{{ '/assets/GLU-verkiezingsprogramma.pdf' | relative_url }}">Brochure (pdf)</a>
     </nav>
   </div>
-  <div class="wrap tagline">Groen. Liberaal. Eerlijk.</div>
 </header>
-<main class="wrap content">
+{% if page.full %}<main>
 {{ content }}
-</main>
+</main>{% else %}<main class="wrap content{% if page.path contains 'punten/' %} punt{% endif %}">
+{{ content }}
+</main>{% endif %}
 <footer class="site-footer">
-  <div class="wrap footer-row">
+  <div class="wrap-wide footer-row">
     <p>Concept. De partijnaam is een werktitel; bedragen zijn indicatief en nog niet doorgerekend door het CPB.</p>
     <p>
       {% if site.github.repository_url and page.path %}<a href="{{ site.github.repository_url }}/edit/{{ site.github.source.branch | default: 'main' }}/{{ page.path }}">Deze pagina verbeteren</a> · {% endif %}

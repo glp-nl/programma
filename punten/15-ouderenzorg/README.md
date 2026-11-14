@@ -19,4 +19,4 @@ De langdurige zorg groeit het hardst van alle uitgaven. Wij kiezen voor langer z
 
 ---
 
-← [Zorg die betaalbaar blijft](../14-zorg/README.md) · [Alle punten](../README.md) · [Onderwijs als fundament](../16-onderwijs/README.md) →
+[← Zorg die betaalbaar blijft](../14-zorg/README.md) · [Alle punten](../README.md) · [Onderwijs als fundament →](../16-onderwijs/README.md)

@@ -17,13 +17,13 @@ Elk voorstel moet passen bij alle drie:
 1. **Elke euro telt mee.** Kost of levert je voorstel geld op, pas dan ook de tabel in de rekensom aan ([punten/06-begroting-en-rekensom/README.md](punten/06-begroting-en-rekensom/README.md)). Een eigen schatting mag, maar schrijf er "eigen schatting" bij.
 2. **Feiten met een bron.** Elk cijfer en elk feit krijgt een link naar een betrouwbare bron, bij voorkeur de overheid, het CPB, het CBS, een planbureau of wetenschappelijk onderzoek.
 3. **Tegenargumenten horen erbij.** Bij een nieuw of groter voorstel zet je de sterkste kritiek onder "Kritiek en tegenargumenten" in de map van dat punt.
-4. **Kort en uitgewerkt samen.** Elk punt heeft een deel "In het kort" en een deel "Uitwerking". Verandert de koers, pas dan allebei aan. Verandert de kern van een punt, pas dan ook de zin in de tabel op de [voorpagina](README.md) en in het [overzicht](punten/README.md) aan.
+4. **Kort en uitgewerkt samen.** Elk punt heeft een deel "In het kort" en een deel "Uitwerking". Verandert de koers, pas dan allebei aan. Verandert de kern van een punt, pas dan ook de zin aan op de [voorpagina](README.md), in het [overzicht](punten/README.md) en in `_data/punten.yml` (de kaarten op de website).
 5. **Helder Nederlands.** Korte zinnen, gewone woorden. "In het kort" moet te lezen zijn voor iedereen; de uitwerking mag dieper gaan.
 6. **Juridisch houdbaar.** Een voorstel dat botst met de Grondwet, Europees recht of verdragen zeg je eerlijk, en je beschrijft de route om het te veranderen.
 
 ## Een nieuw punt toevoegen
 
-Maak een nieuwe map in `punten/` met het volgende nummer, bijvoorbeeld `punten/21-cultuur/README.md`, en gebruik dezelfde opbouw als de andere punten: In het kort, Uitwerking, Kritiek en tegenargumenten. Zet het punt ook in de tabel op de voorpagina en in het overzicht.
+Maak een nieuwe map in `punten/` met het volgende nummer, bijvoorbeeld `punten/21-cultuur/README.md`, en gebruik dezelfde opbouw als de andere punten: In het kort, Uitwerking, Kritiek en tegenargumenten. Zet het punt ook in de tabel op de voorpagina, in het overzicht en onder het juiste thema in `_data/punten.yml`.
 
 ## Zo doe je een voorstel
 

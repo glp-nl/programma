@@ -1,0 +1,93 @@
+---
+layout: default
+title: Nederland weer op koers
+full: true
+---
+{%- assign root = '/' | relative_url -%}
+<section class="hero">
+  <div class="wrap-wide hero-grid">
+    <div>
+      <p class="eyebrow">Verkiezingsprogramma · concept</p>
+      <h1>Nederland weer op koers</h1>
+      <p class="lead">Een overheid die niet meer uitgeeft dan er binnenkomt, werk dat loont, een schoon land en ruimte voor wie iets wil opbouwen. Geen wonderen, wel een duidelijke koers en een eerlijke rekening.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="#themas">Bekijk de thema's</a>
+        <a class="btn btn-ghost" href="{{ '/CONTRIBUTING.html' | relative_url }}">Schrijf mee</a>
+      </div>
+    </div>
+    <ul class="pillars" aria-label="Onze drie toetsstenen">
+      <li><strong>Groen</strong><span>Wie vervuilt, betaalt. Wie vergroent, verdient.</span></li>
+      <li><strong>Liberaal</strong><span>Meer vrijheid, minder regels, een kleinere overheid.</span></li>
+      <li><strong>Eerlijk</strong><span>We zeggen vooraf wat het kost en wie het betaalt.</span></li>
+    </ul>
+  </div>
+</section>
+
+<nav class="theme-bar" aria-label="Thema's">
+  <div class="wrap-wide theme-bar-row">
+    {%- for t in site.data.punten.thema %}
+    <a href="#{{ t.id }}" class="chip">{% include icoon.html id=t.id %}<span>{{ t.titel }}</span></a>
+    {%- endfor %}
+  </div>
+</nav>
+
+<section id="themas" class="section">
+  <div class="wrap-wide">
+    <h2 class="section-title">Het programma in 20 punten</h2>
+    <p class="section-lead">Kies een thema en klik door naar een punt voor de uitwerking, de cijfers en de kritiek.</p>
+
+    {%- for t in site.data.punten.thema %}
+    <div class="theme" id="{{ t.id }}">
+      <div class="theme-head">
+        <span class="theme-icon">{% include icoon.html id=t.id %}</span>
+        <div>
+          <h3>{{ t.titel }}</h3>
+          <p>{{ t.zin }}</p>
+        </div>
+      </div>
+      <div class="cards">
+        {%- for p in t.punten %}
+        <a class="card" href="{{ '/punten/' | append: p.map | append: '/' | relative_url }}">
+          <span class="num">{{ p.nr }}</span>
+          <h4>{{ p.titel }}</h4>
+          <p>{{ p.zin }}</p>
+          <span class="more">Lees verder <span aria-hidden="true">→</span></span>
+        </a>
+        {%- endfor %}
+      </div>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="wrap-wide">
+    <h2 class="section-title">Zo pakken we het aan</h2>
+    <ol class="steps">
+      <li><span class="step-n">Jaar 1–2</span><h4>Fundament</h4><p>Begroting op orde, kabinet van vakmensen, stroomnet en landbouwakkoord. Werkenden merken het meteen met een werkbonus.</p></li>
+      <li><span class="step-n">Jaar 3–4</span><h4>Nieuw stelsel</h4><p>Eén belastingtarief, toeslagen vervangen, nieuwe regels voor werk en migratie.</p></li>
+      <li><span class="step-n">Jaar 5–8</span><h4>Oogsten</h4><p>De begroting sluit en de belasting gaat stap voor stap omlaag.</p></li>
+    </ol>
+    <p class="center"><a class="link-arrow" href="{{ '/punten/20-invoering/' | relative_url }}">De hele invoering <span aria-hidden="true">→</span></a></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap-wide split">
+    <div class="panel">
+      <h2>Eerlijk over de rekening</h2>
+      <p>Andere partijen beloven alles. Wij zeggen vooraf wat elk plan kost, wie wat bijdraagt en hoe de begroting weer sluit. Elk punt bevat ook de sterkste tegenargumenten.</p>
+      <a class="btn btn-green" href="{{ '/punten/06-begroting-en-rekensom/' | relative_url }}">Bekijk de rekensom</a>
+    </div>
+    <div class="panel panel-dark">
+      <h2>Schrijf mee</h2>
+      <ol class="mini-steps">
+        <li>Kies een punt.</li>
+        <li>Klik op "Deze pagina verbeteren".</li>
+        <li>Toets: groen, liberaal en eerlijk.</li>
+        <li>Bespreek het met anderen.</li>
+      </ol>
+      <a class="btn btn-gold" href="{{ '/CONTRIBUTING.html' | relative_url }}">Zo werkt meeschrijven</a>
+    </div>
+  </div>
+</section>

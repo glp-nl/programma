@@ -18,4 +18,4 @@
 
 ---
 
-← [Bestuur door vakmensen](../07-bestuur/README.md) · [Alle punten](../README.md) · [Migratie](../09-migratie/README.md) →
+[← Bestuur door vakmensen](../07-bestuur/README.md) · [Alle punten](../README.md) · [Migratie →](../09-migratie/README.md)

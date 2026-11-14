@@ -26,4 +26,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-← [Onderwijs als fundament](../16-onderwijs/README.md) · [Alle punten](../README.md) · [Defensie en Europa](../18-defensie-en-europa/README.md) →
+[← Onderwijs als fundament](../16-onderwijs/README.md) · [Alle punten](../README.md) · [Defensie en Europa →](../18-defensie-en-europa/README.md)

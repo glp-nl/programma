@@ -1,0 +1,107 @@
+# Thema's en punten op de voorpagina van de website.
+# Pas je de titel of de zin van een punt aan, doe dat dan ook hier.
+thema:
+  - id: werk
+    titel: "Werk en geld"
+    zin: "Werken moet lonen en de belasting moet simpel."
+    punten:
+      - nr: 1
+        map: 01-belasting
+        titel: "Belasting: één tarief"
+        zin: "Eén tarief op inkomen met een vaste korting; minder belasting op werk, meer op vervuiling."
+      - nr: 2
+        map: 02-toeslagen
+        titel: "Toeslagen vervangen"
+        zin: "Toeslagen verdwijnen in acht jaar; één korting en rechtstreeks betaalde kinderopvang."
+      - nr: 3
+        map: 03-werk
+        titel: "Werk en sociale zekerheid"
+        zin: "Makkelijker aannemen, korte maar stevige WW en snel naar nieuw werk (Deens model)."
+      - nr: 4
+        map: 04-vermogen-en-winst
+        titel: "Vermogen en winst"
+        zin: "Winst in het bedrijf onbelast (Ests model); vermogen belast op echt rendement."
+  - id: overheid
+    titel: "Overheid en bestuur"
+    zin: "Een kleinere overheid die rekent en vakmensen aan het roer."
+    punten:
+      - nr: 5
+        map: 05-kleinere-overheid
+        titel: "Een kleinere overheid"
+        zin: "Minder ministeries, inhuur en subsidies; elke nieuwe regel vervalt na vijf jaar."
+      - nr: 6
+        map: 06-begroting-en-rekensom
+        titel: "Begroting en rekensom"
+        zin: "Nooit meer uitgeven dan er binnenkomt, vastgelegd in de wet. Hier staat de hele rekensom."
+      - nr: 7
+        map: 07-bestuur
+        titel: "Bestuur door vakmensen"
+        zin: "Ministers op kennis gekozen, de Kamer beslist; op termijn één Kamer."
+      - nr: 8
+        map: 08-rechtsstaat
+        titel: "Rechtsstaat en vrijheid"
+        zin: "Onafhankelijke rechters, privacy als grondrecht en menselijke maat."
+  - id: migratie
+    titel: "Migratie"
+    zin: "Bescherming voor wie vlucht. Blijven moet je verdienen."
+    punten:
+      - nr: 9
+        map: 09-migratie
+        titel: "Migratie"
+        zin: "Wie vlucht is welkom, blijven moet je verdienen, puntensysteem voor talent."
+  - id: groen
+    titel: "Groen"
+    zin: "Wie vervuilt, betaalt. Wie vergroent, verdient."
+    punten:
+      - nr: 10
+        map: 10-groen
+        titel: "Groen op de liberale manier"
+        zin: "Wie vervuilt, betaalt. Wie vergroent, verdient. Kernenergie naast wind en zon."
+      - nr: 11
+        map: 11-landbouw-stikstof-stroomnet
+        titel: "Groene landbouw, stikstof en stroomnet"
+        zin: "Boeren betaald voor natuur, Wageningen als motor, akkoord naar Deens voorbeeld."
+  - id: toekomst
+    titel: "Toekomst"
+    zin: "Techniek, wonen, zorg, onderwijs en een AOW die houdbaar is."
+    punten:
+      - nr: 12
+        map: 12-techland
+        titel: "Techland van Europa"
+        zin: "Meer onderzoek door bedrijven, snelle vergunningen en kapitaal voor groeiers."
+      - nr: 13
+        map: 13-wonen
+        titel: "Wonen"
+        zin: "Bouwen, bouwen, bouwen; de hypotheekrenteaftrek langzaam afbouwen."
+      - nr: 14
+        map: 14-zorg
+        titel: "Zorg die betaalbaar blijft"
+        zin: "Hulp bij de premie zonder toeslag, scherper basispakket, eigen risico niet omhoog."
+      - nr: 15
+        map: 15-ouderenzorg
+        titel: "Ouderenzorg"
+        zin: "Langer thuis wonen, met meer techniek en minder papierwerk."
+      - nr: 16
+        map: 16-onderwijs
+        titel: "Onderwijs als fundament"
+        zin: "Leraar weer een topberoep (Fins model); taal en rekenen eerst."
+      - nr: 17
+        map: 17-aow-en-pensioen
+        titel: "AOW en pensioen"
+        zin: "AOW-leeftijd volgt de levensverwachting; vaste regels in plaats van ruzie (Zweeds model)."
+  - id: veilig
+    titel: "Veiligheid"
+    zin: "Veilig in een onrustige wereld, hard tegen misdaad."
+    punten:
+      - nr: 18
+        map: 18-defensie-en-europa
+        titel: "Defensie en Europa"
+        zin: "NAVO-norm uit de begroting; vóór de Europese markt, tegen gezamenlijke schulden."
+      - nr: 19
+        map: 19-veiligheid-gemeenten-mobiliteit
+        titel: "Veiligheid, gemeenten en mobiliteit"
+        zin: "Misdaadgeld afpakken, cannabis legaal en gereguleerd, gemeenten meer eigen ruimte."
+      - nr: 20
+        map: 20-invoering
+        titel: "Invoering in acht jaar"
+        zin: "Eerst de begroting op orde, dan het nieuwe stelsel, daarna belasting omlaag."

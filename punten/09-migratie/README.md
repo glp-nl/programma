@@ -70,4 +70,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-← [Rechtsstaat en vrijheid](../08-rechtsstaat/README.md) · [Alle punten](../README.md) · [Groen op de liberale manier](../10-groen/README.md) →
+[← Rechtsstaat en vrijheid](../08-rechtsstaat/README.md) · [Alle punten](../README.md) · [Groen op de liberale manier →](../10-groen/README.md)
