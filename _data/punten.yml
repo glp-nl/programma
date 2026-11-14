@@ -78,8 +78,8 @@ thema:
         titel: "Dierenwelzijn"
         zin: "Heldere normen voor 2040, een eerlijk label in de winkel en snelle innovatie in de stal."
   - id: zorg
-    titel: "Zorg en jeugd"
-    zin: "Zorg die betaalbaar blijft, en hulp voor wie het echt nodig heeft."
+    titel: "Zorg en gezondheid"
+    zin: "Zorg die betaalbaar blijft, hulp voor wie het echt nodig heeft en een fit Nederland."
     punten:
       - nr: 14
         map: 14-zorg
@@ -93,6 +93,10 @@ thema:
         map: 22-jeugdzorg
         titel: "Jeugdzorg"
         zin: "Lichte hulp terug naar gezin, school en huisarts; zware zorg landelijk geregeld en goed betaald."
+      - nr: 30
+        map: 30-sport-en-gezond-leven
+        titel: "Sport en gezond leven"
+        zin: "Kinderen sporten bijna gratis, gezond leven wordt beloond voor elk inkomen, en een suikerheffing op frisdrank betaalt mee."
   - id: toekomst
     titel: "Toekomst"
     zin: "Techniek, wonen, onderwijs, cultuur en een pensioen dat houdbaar is."

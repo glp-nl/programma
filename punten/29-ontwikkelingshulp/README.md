@@ -33,4 +33,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-[← Caribisch Nederland](../28-caribisch-nederland/README.md) · [Alle punten](../README.md)
+[← Caribisch Nederland](../28-caribisch-nederland/README.md) · [Alle punten](../README.md) · [Sport en gezond leven →](../30-sport-en-gezond-leven/README.md)

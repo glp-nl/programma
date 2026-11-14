@@ -39,6 +39,7 @@ Wil je iets aanpassen? Open de map van dat punt en bewerk alleen dat bestand. Ko
 | 27 | [Dierenwelzijn](27-dierenwelzijn/README.md) | Heldere normen voor 2040, een eerlijk label in de winkel en snelle innovatie in de stal. |
 | 28 | [Caribisch Nederland](28-caribisch-nederland/README.md) | Gelijke basis voor iedere Nederlander, een klimaatplan voor Bonaire en ruimte voor een eigen economie. |
 | 29 | [Ontwikkelingshulp](29-ontwikkelingshulp/README.md) | Fors minder: alleen nog noodhulp en opvang in de regio, gekoppeld aan afspraken over terugkeer. |
+| 30 | [Sport en gezond leven](30-sport-en-gezond-leven/README.md) | Kinderen sporten bijna gratis, gezond leven wordt beloond voor elk inkomen, en een suikerheffing op frisdrank betaalt mee. |
 
 Bronnen die in meerdere punten terugkomen staan in [achtergrond/bronnen.md](../achtergrond/bronnen.md).
 

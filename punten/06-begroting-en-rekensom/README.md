@@ -51,9 +51,10 @@ De opgave is ruwweg 45 tot 50 miljard euro per jaar in 2035. Wij kiezen voor het
 | **Kosten: extra publiek geld voor onderzoek en ontwikkeling** | min 0 tot 1 | Alleen wat vrijkomt uit afgebouwde bedrijfssubsidies. Volledig 3% met publiek geld zou [11 extra over vier jaar](https://zoek.officielebekendmakingen.nl/blg-1207429.pdf) kosten; dat beloven we niet |
 | **Kosten: mantelzorg, politie en justitie** | min 1 tot 2 | Eigen schatting |
 | **Kosten: digitale overheid en Caribisch Nederland** | min 0,5 tot 1 | Eigen schatting ([punt 24](../24-digitaal-en-ai/README.md) en [punt 28](../28-caribisch-nederland/README.md)) |
+| **Kosten: sport en gezond leven, na de suikerheffing** | min 0,2 tot 0,8 | Eigen schatting ([punt 30](../30-sport-en-gezond-leven/README.md)) |
 | **Kosten: werkbonus in jaar 1 en 2** | min 1 tot 2, tijdelijk | Eigen keuze |
-| **Gedekt na acht jaar** | **17 tot 42** |  |
-| **Nog open na acht jaar** | **4 tot 32** |  |
+| **Gedekt na acht jaar** | **16 tot 42** |  |
+| **Nog open na acht jaar** | **4 tot 33** |  |
 
 Nog niet in de tabel: legalisering van cannabis en paddenstoelen levert naar schatting 0,5 tot 1 miljard per jaar op ([punt 19: Veiligheid, gemeenten en mobiliteit](../19-veiligheid-gemeenten-mobiliteit/README.md)).
 

@@ -12,7 +12,7 @@ Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pu
 
 > **Status: concept.** De partijnaam is een werktitel. Bedragen zijn indicatief en nog niet doorgerekend door het CPB.
 
-## Het programma in 29 punten
+## Het programma in 30 punten
 
 | # | Punt | In één zin |
 | --- | --- | --- |
@@ -45,6 +45,7 @@ Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pu
 | 27 | [Dierenwelzijn](punten/27-dierenwelzijn/README.md) | Heldere normen voor 2040, een eerlijk label in de winkel en snelle innovatie in de stal. |
 | 28 | [Caribisch Nederland](punten/28-caribisch-nederland/README.md) | Gelijke basis voor iedere Nederlander, een klimaatplan voor Bonaire en ruimte voor een eigen economie. |
 | 29 | [Ontwikkelingshulp](punten/29-ontwikkelingshulp/README.md) | Fors minder: alleen nog noodhulp en opvang in de regio, gekoppeld aan afspraken over terugkeer. |
+| 30 | [Sport en gezond leven](punten/30-sport-en-gezond-leven/README.md) | Kinderen sporten bijna gratis, gezond leven wordt beloond voor elk inkomen, en een suikerheffing op frisdrank betaalt mee. |
 
 ## Zo pakken we het aan
 
@@ -80,7 +81,7 @@ punten/
   README.md               Overzicht van alle punten
   01-belasting/README.md  Eén map per punt: in het kort, uitwerking, kritiek
   ...
-  29-ontwikkelingshulp/README.md
+  30-sport-en-gezond-leven/README.md
 achtergrond/bronnen.md    Bronnen die op meerdere plekken terugkomen
 assets/                   Brochure (pdf), banner en opmaak van de website
 brochure/                 Bron van de brochure en het script dat de pdf maakt
