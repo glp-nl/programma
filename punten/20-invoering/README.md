@@ -36,6 +36,15 @@ De volgorde bepaalt of dit programma slaagt: eerst de begroting en de uitvoering
 3. **Jaar 5 tot en met 8: het tekort fors kleiner.** In het gunstige geval sluit de begroting; in het middenscenario zijn daarvoor nog keuzes in de zorg nodig. Prijs op uitstoot in de landbouw gaat in. Huurtoeslag verder afgebouwd naarmate er woningen bijkomen. Winstbelasting op uitgekeerde winst, eerst voor het mkb. Zodra de begroting sluit: eerst leraren, onderzoek en mantelzorg, daarna de belasting stapsgewijs omlaag. Op lange termijn streven we naar 33% en 45%; tot de begroting sluit en de gezinsmaatregelen betaald zijn, blijven het toptarief van 49,5% en de AOW-bijdrage van gepensioneerden bestaan. Iedereen draagt tijdelijk bij; daarna gaat de belasting voor iedereen omlaag. Tweede lezing van de grondwetswijzigingen na verkiezingen.
 4. **Daarna:** één Kamer, hypotheekrenteaftrek volledig verdwenen, defensie op 3,5%, 3% van het bbp naar R&D, één publieke omroep, zware jeugdzorg naar het Rijk en waterschappen naar de provincies. Bestuurlijke veranderingen gaan eerst via een referendum.
 
+## Kritiek en tegenargumenten
+
+Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
+
+- **Acht jaar is lang:** dit plan vraagt twee kabinetsperiodes en een stabiele meerderheid. De tweede helft komt er misschien nooit, en dan blijven alleen de lastige maatregelen over.
+- **Eerst de pijn, later de beloning:** de bezuinigingen komen vooraan, de lagere belasting achteraan. Dat maakt het programma politiek kwetsbaar.
+- **Uitvoering:** Belastingdienst en Toeslagen moeten in een paar jaar een nieuw stelsel invoeren. Eerdere grote stelselwijzigingen liepen vertraging op of gingen mis.
+- **Vakkabinet:** ministers van buiten de politiek missen soms draagvlak in de Kamer, en critici vrezen dat politieke verantwoording vervaagt.
+
 ---
 
 [← Veiligheid, gemeenten en mobiliteit](../19-veiligheid-gemeenten-mobiliteit/README.md) · [Alle punten](../README.md) · [Armoede en schulden →](../21-armoede-en-schulden/README.md)

@@ -27,6 +27,15 @@ Wij maken een einde aan het gedoogbeleid. Cannabis en paddenstoelen worden legaa
 - **Paddenstoelen:** truffels zijn in Nederland al legaal te koop, paddo's sinds 2008 niet meer. Wij trekken dat gelijk onder dezelfde regels.
 - **Eerlijk:** het is geen wondermiddel voor de begroting. De accijns mag niet te hoog zijn, anders wint de illegale markt: in Canada is die [na zes jaar nog ongeveer 40% van het verbruik](https://cannabismarketcap.io/news/canadas-cannabis-market-shows-mixed-results-six-years-post-legalization). De politie waarschuwt dat [legale teelt elders tot illegale overproductie en smokkel naar Europa heeft geleid](https://app.1848.nl/static/pdf/3a/cc/3acc89a63b4561e7fe17062c6db96f46d75afeb7.pdf). Volledige legalisering schuurt met VN-verdragen en Europese afspraken; Duitsland koos daarom voor een beperkte variant zonder commerciële verkoop. En meer gebruik brengt gezondheidsrisico's mee, vooral voor jongeren.
 
+## Kritiek en tegenargumenten
+
+Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
+
+- **Cannabis legaliseren:** critici vrezen meer gebruik, vooral onder jongeren, en wijzen op de gezondheidsrisico's van sterke wiet. Legalisering botst bovendien met internationale drugsverdragen.
+- **Meer belastingruimte voor gemeenten:** lokale lasten gaan per gemeente verschillen. Gemeenten met minder inkomsten moeten hogere tarieven heffen voor dezelfde voorzieningen.
+- **Betalen naar gebruik:** een heffing per kilometer vraagt registratie van ritten, wat schuurt met privacy. Wie op het platteland woont en ver moet rijden, is er bang voor.
+- **Misdaadgeld afpakken:** dat vraagt veel capaciteit bij politie, OM en rechtspraak, en de opbrengst valt in de praktijk vaak lager uit dan verwacht.
+
 ---
 
 [← Defensie en Europa](../18-defensie-en-europa/README.md) · [Alle punten](../README.md) · [Invoering in acht jaar →](../20-invoering/README.md)
