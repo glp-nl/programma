@@ -1,11 +1,11 @@
 # 14. Zorg die betaalbaar blijft
 
-> Hulp bij de premie zonder toeslag, scherper basispakket, eigen risico niet omhoog.
+> Hulp bij de premie zonder toeslag, doelmatiger zorg, eigen risico niet omhoog.
 
 ## In het kort
 
 - Hulp bij de zorgpremie gaat rechtstreeks, zonder toeslag en zonder terugbetalen.
-- Een scherper basispakket: wat niet aantoonbaar werkt, gaat eruit. Het eigen risico gaat niet omhoog.
+- Doelmatiger zorg: dezelfde zorg tegen een betere prijs, zonder dat iemand zorg verliest. Het eigen risico gaat niet omhoog.
 - De zorguitgaven groeien niet harder dan de economie. Roken wordt duurder, samen met de buurlanden, zodat minder mensen ziek worden.
 
 ## Uitwerking
@@ -17,7 +17,7 @@ Wij willen zorg die betaalbaar blijft voor wie het nodig heeft, zonder toeslagen
 - **Een zorgbijdrage zonder maximum boven 150.000 euro.** Iedereen betaalt nu een inkomensafhankelijke bijdrage voor de zorg, maar die stopt bij [ongeveer 79.000 euro](https://www.ikwordzzper.nl/media/ny3dhdsn/belastingtarieven-2026-factsheet-iwzp.pdf). Wie meer dan 150.000 euro verdient, betaalt over het deel daarboven zelf 4,85% zorgbijdrage, hetzelfde percentage als zelfstandigen nu betalen. Het eigen risico blijft voor iedereen gelijk.
 - **Eigen risico begrenzen** op een percentage van het inkomen, zodat lage inkomens zonder toeslag niet onder hun zorgkosten bezwijken.
 - **Sport en gezond leven** staan in [punt 30](../30-sport-en-gezond-leven/README.md).
-- **Scherper basispakket en preventie:** wat doelmatig is, blijft verzekerd. Meer inzet op preventie en minder administratie.
+- **Doelmatiger zorg en preventie:** verpleeghuizen worden vergeleken op kosten en kwaliteit, tarieven krijgen duidelijke normen, zorgverzekeraars krijgen een sterkere positie bij de inkoop, en geneesmiddelen worden scherper geprijsd. Dat levert binnen acht jaar naar schatting 1 tot 1,5 miljard op, op basis van de [ombuigingslijst van Financiën](https://www.rijksfinancien.nl/sites/default/files/rapporten/ombuigingslijst/Ombuigingslijst-2025.pdf), zonder zorg te schrappen. Meer inzet op preventie en minder administratie.
 - **Meer concurrentie en transparantie** tussen aanbieders en verzekeraars.
 
 ## Kritiek en tegenargumenten

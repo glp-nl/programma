@@ -31,7 +31,7 @@ Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pu
 | 11 | [Groene landbouw, stikstof en stroomnet](punten/11-landbouw-stikstof-stroomnet/README.md) | Boeren betaald voor natuur, Wageningen als motor, akkoord naar Deens voorbeeld. |
 | 12 | [Techland van Europa](punten/12-techland/README.md) | Meer onderzoek door bedrijven, snelle vergunningen en kapitaal voor groeiers. |
 | 13 | [Wonen](punten/13-wonen/README.md) | Bouwen, bouwen, bouwen; de hypotheekrenteaftrek langzaam afbouwen. |
-| 14 | [Zorg die betaalbaar blijft](punten/14-zorg/README.md) | Hulp bij de premie zonder toeslag, scherper basispakket, eigen risico niet omhoog. |
+| 14 | [Zorg die betaalbaar blijft](punten/14-zorg/README.md) | Hulp bij de premie zonder toeslag, doelmatiger zorg, eigen risico niet omhoog. |
 | 15 | [Ouderenzorg](punten/15-ouderenzorg/README.md) | Langer thuis wonen, met meer techniek en minder papierwerk. |
 | 16 | [Onderwijs als fundament](punten/16-onderwijs/README.md) | Leraar weer een topberoep (Fins model); taal en rekenen eerst. |
 | 17 | [AOW](punten/17-aow-en-pensioen/README.md) | AOW-leeftijd volgt de levensverwachting; vaste regels in plaats van ruzie (Zweeds model). |

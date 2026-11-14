@@ -23,7 +23,7 @@ Wil je iets aanpassen? Open de map van dat punt en bewerk alleen dat bestand. Ko
 | 11 | [Groene landbouw, stikstof en stroomnet](11-landbouw-stikstof-stroomnet/README.md) | Boeren betaald voor natuur, Wageningen als motor, akkoord naar Deens voorbeeld. |
 | 12 | [Techland van Europa](12-techland/README.md) | Meer onderzoek door bedrijven, snelle vergunningen en kapitaal voor groeiers. |
 | 13 | [Wonen](13-wonen/README.md) | Bouwen, bouwen, bouwen; de hypotheekrenteaftrek langzaam afbouwen. |
-| 14 | [Zorg die betaalbaar blijft](14-zorg/README.md) | Hulp bij de premie zonder toeslag, scherper basispakket, eigen risico niet omhoog. |
+| 14 | [Zorg die betaalbaar blijft](14-zorg/README.md) | Hulp bij de premie zonder toeslag, doelmatiger zorg, eigen risico niet omhoog. |
 | 15 | [Ouderenzorg](15-ouderenzorg/README.md) | Langer thuis wonen, met meer techniek en minder papierwerk. |
 | 16 | [Onderwijs als fundament](16-onderwijs/README.md) | Leraar weer een topberoep (Fins model); taal en rekenen eerst. |
 | 17 | [AOW](17-aow-en-pensioen/README.md) | AOW-leeftijd volgt de levensverwachting; vaste regels in plaats van ruzie (Zweeds model). |
