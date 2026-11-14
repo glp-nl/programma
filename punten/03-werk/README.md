@@ -11,7 +11,7 @@
 Wij ruilen baanzekerheid in voor werkzekerheid: makkelijker aannemen en ontslaan, een korte maar stevige uitkering en snelle begeleiding naar nieuw werk.
 
 - **Voorbeeld Denemarken:** bedrijven kunnen daar [makkelijk ontslaan met een lage vergoeding, terwijl werklozen een hoge uitkering en actieve begeleiding en scholing krijgen](https://nos.nl/nieuwsuur/artikel/2157517-het-deense-model-snel-ontslagen-maar-ook-zo-weer-aan-het-werk). Volgens onderzoek [bleef de langdurige werkloosheid er laag, ook na de crisis, doordat mensen snel weer werk vinden](https://wol.iza.org/articles/the-danish-labor-market/v2/long).
-- **Wat wij overnemen:** soepeler ontslagrecht, een WW die korter duurt maar in de eerste maanden hoger is, en verplichte scholing of omscholing vanaf dag één.
+- **Wat wij overnemen:** soepeler ontslagrecht, een WW die maximaal 12 maanden duurt maar in de eerste maanden hoger is, en verplichte scholing of omscholing vanaf dag één.
 - **Loondoorbetaling bij ziekte korter** dan de huidige twee jaar, zodat kleine werkgevers weer vaste contracten durven te geven.
 - **Zelfstandigen:** vrij om te ondernemen, met één belastingregime ([punt 1: Belasting: twee tarieven](../01-belasting/README.md)) en een betaalbare basisverzekering tegen arbeidsongeschiktheid. Schijnzelfstandigheid aan de onderkant pakken we aan; wie zelf kiest en zijn tarief kan bepalen, laten we met rust.
 - **Meer uren werken loont:** de twee tarieven, de werkkorting en het einde van de toeslagen halen de straf op een extra werkdag weg.
