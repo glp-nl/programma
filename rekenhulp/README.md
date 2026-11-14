@@ -19,7 +19,7 @@ Alleen Python 3 nodig, geen extra pakketten.
 
 Voorbeeldgetallen uit [punt 1](../punten/01-belasting/README.md):
 
-- tarief 37% tot 80.000 euro en 49,5% daarboven na acht jaar; 33% en 45% in het eindbeeld;
+- tarief 37% tot 80.000 euro en 49,5% daarboven na acht jaar; in het eindbeeld 33%, en 49,5% boven 80.000 euro tot de begroting sluit;
 - een algemene korting van 4.500 euro per volwassene, waarvan 1.500 euro (het zorgdeel, ter vervanging van de zorgtoeslag) ook wordt uitbetaald aan een partner zonder inkomen, en de hele korting als er een minderjarig kind is;
 - een werkkorting van 30% van het arbeidsinkomen, tot maximaal 5.300 euro, zonder afbouw;
 - een ouderkorting van 3.000 euro voor de minstverdienende werkende ouder met een kind onder de 12;
@@ -33,8 +33,8 @@ Voorbeeldgetallen uit [punt 1](../punten/01-belasting/README.md):
 | De gepensioneerde (Wil): alleenstaand, AOW plus 15.000 pensioen, huis afbetaald | 34.178 | +500 per jaar (+42 per maand) | +1.937 per jaar (+161 per maand) |
 | De student (Lisa): bijbaan van 8.000 per jaar; basisbeurs buiten beschouwing | 9.548 | +2.326 per jaar (+194 per maand) | +2.646 per jaar (+220 per maand) |
 | Alleen AOW: alleenstaand, alleen AOW, huurt zonder huurtoeslag | 22.477 | +122 per jaar (+10 per maand) | +959 per jaar (+80 per maand) |
-| Hoger inkomen: alleenstaand, loondienst | 62.711 | +7.314 per jaar (+609 per maand) | +11.414 per jaar (+951 per maand) |
-| Hoog inkomen: alleenstaand, loondienst | 111.068 | +6.867 per jaar (+572 per maand) | +15.467 per jaar (+1.289 per maand) |
+| Hoger inkomen: alleenstaand, loondienst | 62.711 | +7.314 per jaar (+609 per maand) | +10.514 per jaar (+876 per maand) |
+| Hoog inkomen: alleenstaand, loondienst | 111.068 | +6.867 per jaar (+572 per maand) | +10.067 per jaar (+839 per maand) |
 | Alleenstaande ouder: werkt, 30.000 euro, kind van 5, huurt | 38.668 | +318 per jaar (+27 per maand) | +1.518 per jaar (+127 per maand) |
 | Eenverdiener: 50.000 euro, partner zonder inkomen, kinderen van 3 en 7 | 46.258 | +5.217 per jaar (+435 per maand) | +7.217 per jaar (+601 per maand) |
 | Zzp'er met laag inkomen: 30.000 euro winst, huurt | 31.056 | +0 per jaar (+0 per maand) | +58 per jaar (+5 per maand) |
@@ -42,12 +42,12 @@ Voorbeeldgetallen uit [punt 1](../punten/01-belasting/README.md):
 
 **Wat dit laat zien:**
 
-- in het eindbeeld gaat niemand erop achteruit. Voor zzp'ers met een kleine winst blijft de mkb-winstvrijstelling over de eerste 50.000 euro bestaan, zodat ook zij er niet op achteruitgaan;
+- in het eindbeeld gaat niemand met een laag of middeninkomen erop achteruit. Alleen zelfstandigen met een winst vanaf ongeveer 240.000 euro leveren iets in, tot ongeveer 2% van hun winst, omdat hun aftrekposten verdwijnen. Voor zzp'ers met een kleine winst blijft de mkb-winstvrijstelling over de eerste 50.000 euro bestaan, zodat ook zij er niet op achteruitgaan;
 - in de overgangsjaren zou een aantal huishoudens er zonder garantie tijdelijk iets op achteruitgaan, zoals de zzp'er met een kleine winst. De overgangsgarantie uit [punt 2](../punten/02-toeslagen/README.md) past het verschil bij; zij komen dan op nul uit en gaan er in het eindbeeld op vooruit;
 - werkenden met een laag of middeninkomen gaan er een paar procent op vooruit, zelfstandigen en studenten met een bijbaan meer;
 - gezinnen met een hypotheek gaan er iets op vooruit: de ouderkorting vangt de snellere afbouw van de hypotheekrenteaftrek op;
 - gepensioneerden houden ongeveer hetzelfde over: ze blijven vrij van AOW-premie en houden een kleinere ouderenkorting;
-- hogere inkomens gaan er naar verhouding wat meer op vooruit, tot ongeveer 10%. Het toptarief van 49,5% blijft in de eerste jaren bestaan, maar begint pas bij 80.000 euro en de werkkorting bouwt niet af. Boven 150.000 euro komt er een zorgbijdrage zonder maximum.
+- hogere inkomens gaan er naar verhouding wat meer op vooruit. Het toptarief van 49,5% blijft bestaan tot de begroting sluit, maar begint pas bij 80.000 euro en de werkkorting bouwt niet af. Boven 150.000 euro komt er een zorgbijdrage zonder maximum.
 
 Wat het stelsel de schatkist kost, kan deze rekenhulp niet zeggen. Daarvoor is een doorrekening over alle huishoudens nodig.
 
@@ -86,7 +86,7 @@ Algemene korting per volwassene (naast de werkkorting) waarbij het huishouden er
 
 **GLU:**
 
-- twee tarieven (37% en boven 80.000 euro 49,5%; in het eindbeeld 33% en 45%) met een algemene korting per volwassene, een werkkorting en een ouderkorting, uitbetaald aan wie werkt, een uitkering heeft of AOW krijgt; het zorgdeel van de algemene korting (1.500 euro) wordt aan iedere volwassene uitbetaald, de hele korting aan een partner zonder inkomen met een minderjarig kind ([punt 1](../punten/01-belasting/README.md));
+- twee tarieven (37% en boven 80.000 euro 49,5%; in het eindbeeld 33% en 49,5% tot de begroting sluit) met een algemene korting per volwassene, een werkkorting en een ouderkorting, uitbetaald aan wie werkt, een uitkering heeft of AOW krijgt; het zorgdeel van de algemene korting (1.500 euro) wordt aan iedere volwassene uitbetaald, de hele korting aan een partner zonder inkomen met een minderjarig kind ([punt 1](../punten/01-belasting/README.md));
 - zorgtoeslag vervalt; het kindgebonden budget wordt een kindbedrag dat alleen boven 80.000 euro afbouwt, naar Deens voorbeeld ([punt 2](../punten/02-toeslagen/README.md));
 - hypotheekrenteaftrek na acht jaar voor driekwart afgebouwd, daarna weg ([punt 13](../punten/13-wonen/README.md));
 - zelfstandigenaftrek weg; mkb-winstvrijstelling blijft volledig over de eerste 50.000 euro winst, daarboven na acht jaar half en daarna weg ([punt 6](../punten/06-begroting-en-rekensom/README.md));

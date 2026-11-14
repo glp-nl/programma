@@ -7,7 +7,7 @@
 - Twee tarieven, vier vaste kortingen, geen toeslagen en geen terugvorderingen.
 - Iedereen die werkt houdt meer over, want het geld komt uit een kleinere overheid en minder belastingvoordelen voor bedrijven, niet uit je portemonnee.
 - En wie meer gaat werken, gaat er altijd netto op vooruit.
-- Niemand gaat erop achteruit: tijdens de overgang krijgt wie lager uitkomt het verschil bijgepast ([punt 2](../02-toeslagen/README.md)).
+- Niemand met een laag of middeninkomen gaat erop achteruit: tijdens de overgang krijgt wie lager uitkomt het verschil bijgepast ([punt 2](../02-toeslagen/README.md)).
 
 ## Uitwerking
 
@@ -18,7 +18,7 @@
   - **Een ouderkorting** voor werkende ouders met een kind onder de 12. Die gaat naar de partner die het minst verdient, of naar de alleenstaande ouder. Ze vervangt de huidige combinatiekorting.
   - **Een bedrag per kind**, met een extra bedrag voor kinderen vanaf 12 en voor alleenstaande ouders, dat altijd wordt uitbetaald, ook als niemand in het gezin werkt. Dat vervangt het kindgebonden budget. Naar Deens voorbeeld wordt het bedrag lager voor wie het toptarief betaalt: boven 80.000 euro daalt het met 5 cent per verdiende euro, tot een vast minimum per kind. Zo komt het geld terecht waar het nodig is, zonder toeslag en zonder terugvordering, want het loopt via de belasting. [Denemarken doet hetzelfde](https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits). Economen noemen zo'n stelsel een [werkbaar alternatief voor het toeslagenstelsel](https://esb.nu/een-werkbaar-alternatief-voor-het-toeslagenstelsel/), waarbij werken meer oplevert.
 - **Waarom kortingen nodig zijn:** in een [overzicht van doorgerekende varianten](https://eerstekamer.nl/9370000/1/j9vvkfvj6b325az/vla1g5iy06pz/f=/vla1g6s1x6sh.pdf) werkt een budgetneutrale vlaktaks zonder compensatie aan de onderkant denivellerend. De korting voorkomt dat.
-- **Het tarief volgt uit de doorrekening.** Hoe hoger de kortingen, hoe hoger het tarief: in een [CPB-doorrekening van een stelsel met een ruime standaardtoelage](https://www.cpb.nl/sites/default/files/omnidownload/CPB-Notitie-feb2020-Doorrekening-stelselherziening-socialezekerheids-en-belastingstelsel-FvD.pdf) was een vlaktaks van 50% nodig. Wij kiezen sobere kortingen en starten indicatief met een basistarief van 37% en een toptarief van 49,5%. Het einddoel is 33% en 45%, te bereiken naarmate de uitgaven dalen ([punt 6: Begroting en rekensom](../06-begroting-en-rekensom/README.md)).
+- **Het tarief volgt uit de doorrekening.** Hoe hoger de kortingen, hoe hoger het tarief: in een [CPB-doorrekening van een stelsel met een ruime standaardtoelage](https://www.cpb.nl/sites/default/files/omnidownload/CPB-Notitie-feb2020-Doorrekening-stelselherziening-socialezekerheids-en-belastingstelsel-FvD.pdf) was een vlaktaks van 50% nodig. Wij kiezen sobere kortingen en starten indicatief met een basistarief van 37% en een toptarief van 49,5%. Het basistarief gaat naar 33% naarmate de uitgaven dalen. Het toptarief blijft 49,5% tot de begroting sluit; pas daarna kijken we of het omlaag kan, richting 45% ([punt 6: Begroting en rekensom](../06-begroting-en-rekensom/README.md)).
 - **Aftrekposten en losse heffingskortingen verdwijnen**, waaronder de hypotheekrenteaftrek ([punt 13: Wonen](../13-wonen/README.md)). Die verbreding van de grondslag betaalt het lagere tarief. Een aangifte past op één A4.
 - **Eén regime voor werknemers en zelfstandigen**, in stappen ingevoerd zodat ondernemers zich kunnen aanpassen.
 - **Arbeid goedkoper, vervuiling duurder.** De belasting verschuift van werk naar CO₂-uitstoot, grondstoffen en vervuiling.
@@ -41,8 +41,8 @@ Wat dit per huishouden betekent, kun je nalopen met de [rekenhulp](../../rekenhu
 
 Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
-- **Lasten verschuiven:** ook met kortingen verschuift een stelsel met minder schijven lasten. Hoeveel hangt af van de tarieven en de hoogte van de kortingen; de doorrekening moet laten zien wie wint en wie verliest. Het einddoel van 33% en 45% is alleen haalbaar als de uitgaven echt dalen.
-- **Vooral goed voor de top:** critici zeggen dat minder schijven vooral interessant is voor de hoogste inkomens. Daarom blijft het toptarief van 49,5% in de eerste jaren bestaan. Volgens de [rekenhulp](../../rekenhulp/README.md) gaan lage en middeninkomens er een paar procent op vooruit, en hogere inkomens wat meer, tot ongeveer 10%. Daar kiezen wij bewust voor: werken moet lonen, ook voor wie succesvol is.
+- **Lasten verschuiven:** ook met kortingen verschuift een stelsel met minder schijven lasten. Hoeveel hangt af van de tarieven en de hoogte van de kortingen; de doorrekening moet laten zien wie wint en wie verliest. Een basistarief van 33% is alleen haalbaar als de uitgaven echt dalen.
+- **Vooral goed voor de top:** critici zeggen dat minder schijven vooral interessant is voor de hoogste inkomens. Daarom blijft het toptarief van 49,5% bestaan tot de begroting sluit. Volgens de [rekenhulp](../../rekenhulp/README.md) gaan lage en middeninkomens er een paar procent op vooruit, en hogere inkomens wat meer. Alleen zelfstandigen met een winst vanaf ongeveer 240.000 euro leveren iets in, tot ongeveer 2% van hun winst, omdat hun aftrekposten verdwijnen. Daar kiezen wij bewust voor: werken moet lonen, ook voor wie succesvol is, en wie het breedst heeft, draagt bij aan een sociaal Nederland.
 ---
 
 [Alle punten](../README.md) · [Toeslagen vervangen →](../02-toeslagen/README.md)

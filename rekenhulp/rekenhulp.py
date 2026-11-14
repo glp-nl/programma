@@ -4,7 +4,7 @@
 Vergelijkt het besteedbaar inkomen per jaar:
   - nu (regels 2026),
   - GLU na acht jaar (37% en boven 80.000 euro 49,5%, hypotheekrenteaftrek voor driekwart afgebouwd),
-  - GLU eindbeeld (33% en boven 80.000 euro 45%, aftrekposten volledig weg).
+  - GLU eindbeeld (33% en boven 80.000 euro 49,5% tot de begroting sluit, aftrekposten volledig weg).
 
 Dit is geen doorrekening. Het is een open rekenvoorbeeld met versimpelingen,
 die allemaal in README.md staan. Alle parameters staan bovenaan, met bron.
@@ -53,7 +53,7 @@ GLU_OVERGANG = dict(
     werkkorting_pct=0.30,   # werkkorting: 30% van het arbeidsinkomen ...
     werkkorting_max=5_300,  # ... tot maximaal 5.300 euro (bereikt bij 17.667 euro)
     toptarief_grens=80_000, # tweede tarief boven 80.000 euro ...
-    toptarief=0.495,        # ... gelijk aan het huidige toptarief; in het eindbeeld 45%
+    toptarief=0.495,        # ... gelijk aan het huidige toptarief; blijft zo tot de begroting sluit
     ouderkorting=3_000,     # werkende ouder met kind onder 12 (minstverdienende partner of alleenstaande ouder); vervangt de combinatiekorting
     kindbedrag=1_500,       # vervangt het kindgebonden budget, altijd uitbetaald (Deens model)
     kindbedrag_12plus=1_500,# extra per kind van 12 tot 18
@@ -73,7 +73,7 @@ GLU_OVERGANG = dict(
     btw_horeca_stijging=1.21 / 1.09 - 1,
     garantie=True,          # punt 2: overgangsgarantie, niemand netto minder dan in het oude stelsel
 )
-GLU_EIND = dict(GLU_OVERGANG, naam="GLU eindbeeld", tarief=0.33, toptarief=0.45, garantie=False,
+GLU_EIND = dict(GLU_OVERGANG, naam="GLU eindbeeld", tarief=0.33, toptarief=0.495, garantie=False,
                 hra_rest=0.0, mkb_rest=0.0)
 
 
