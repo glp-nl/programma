@@ -12,7 +12,7 @@ Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pu
 
 > **Status: concept.** De partijnaam is een werktitel. Bedragen zijn indicatief en nog niet doorgerekend door het CPB.
 
-## Het programma in 30 punten
+## Het programma in 35 punten
 
 | # | Punt | In één zin |
 | --- | --- | --- |
@@ -46,8 +46,23 @@ Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pu
 | 28 | [Caribisch Nederland](punten/28-caribisch-nederland/README.md) | Gelijke basis voor iedere Nederlander, een klimaatplan voor Bonaire en ruimte voor een eigen economie. |
 | 29 | [Ontwikkelingshulp](punten/29-ontwikkelingshulp/README.md) | Fors minder: alleen nog noodhulp en opvang in de regio, gekoppeld aan afspraken over terugkeer. |
 | 30 | [Sport en gezond leven](punten/30-sport-en-gezond-leven/README.md) | Elk kind sport en maakt cultuur mee, bewegen is gratis voor elk inkomen, en een suikerheffing op frisdrank betaalt mee. |
+| 31 | [Buitenland](punten/31-buitenland/README.md) | Realistisch en Europees: Oekraïne steunen tot een rechtvaardige vrede, internationaal recht als maatstaf, en zakendoen met China zonder naïef te zijn. |
+| 32 | [Mbo, hoger onderwijs en studiefinanciering](punten/32-mbo-en-hoger-onderwijs/README.md) | Het mbo gelijkwaardig, een basisbeurs voor het mbo en voor studies waar Nederland mensen voor tekortkomt, en lenen voor de rest. |
+| 33 | [Justitie en gevangenissen](punten/33-justitie-en-gevangenissen/README.md) | Snel en zeker straffen: snelrecht, genoeg cellen, en gedetineerden die werken en meebetalen. |
+| 34 | [Democratie en referendum](punten/34-democratie/README.md) | Grote veranderingen leggen we voor aan de kiezer. Verder geen nieuwe bestuurslagen of ingewikkelde systemen. |
+| 35 | [Water en klimaatadaptatie](punten/35-water-en-klimaatadaptatie/README.md) | Water en bodem bepalen waar we bouwen, een sterk Deltaprogramma, en de waterschappen gaan op in de provincies. |
 
 ## Zo pakken we het aan
+
+Nederland is niet in één kabinetsperiode te repareren. Daarom kiezen we vijf prioriteiten voor de eerste vier jaar:
+
+1. Begroting op orde
+2. Werk moet lonen: één tarief, geen toeslagen
+3. Migratie: blijven moet je verdienen
+4. Groen en stroom: stroomnet, landbouwakkoord, CO₂-prijs
+5. Een kleinere overheid met vakmensen aan het roer
+
+De rest komt daarna, in een vaste volgorde. Grote veranderingen in het bestuur leggen we eerst voor aan de kiezer.
 
 1. **Jaar 1 en 2: fundament.** Begroting op orde, kabinet van vakmensen, stroomnet en landbouwakkoord. Werkenden merken het meteen met een tijdelijke werkbonus.
 2. **Jaar 3 en 4: nieuw stelsel.** Eén belastingtarief, toeslagen vervangen, nieuwe regels voor werk en migratie.
@@ -81,7 +96,7 @@ punten/
   README.md               Overzicht van alle punten
   01-belasting/README.md  Eén map per punt: in het kort, uitwerking, kritiek
   ...
-  30-sport-en-gezond-leven/README.md
+  35-water-en-klimaatadaptatie/README.md
 achtergrond/bronnen.md    Bronnen die op meerdere plekken terugkomen
 assets/                   Brochure (pdf), banner en opmaak van de website
 brochure/                 Bron van de brochure en het script dat de pdf maakt

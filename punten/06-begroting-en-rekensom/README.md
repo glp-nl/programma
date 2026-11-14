@@ -51,16 +51,19 @@ De opgave is ruwweg 45 tot 50 miljard euro per jaar in 2035. Wij kiezen voor het
 | **Kosten: extra publiek geld voor onderzoek en ontwikkeling** | min 0 tot 1 | Alleen wat vrijkomt uit afgebouwde bedrijfssubsidies. Volledig 3% met publiek geld zou [11 extra over vier jaar](https://zoek.officielebekendmakingen.nl/blg-1207429.pdf) kosten; dat beloven we niet |
 | **Kosten: mantelzorg, politie en justitie** | min 1 tot 2 | Eigen schatting |
 | **Kosten: digitale overheid en Caribisch Nederland** | min 0,5 tot 1 | Eigen schatting ([punt 24](../24-digitaal-en-ai/README.md) en [punt 28](../28-caribisch-nederland/README.md)) |
+| Basisbeurs alleen voor mbo en tekortstudies | 0,8 tot 1,2 | Eigen schatting ([punt 32](../32-mbo-en-hoger-onderwijs/README.md)) |
+| Waterschappen naar de provincies (daarna) | 0 tot 0,1 | Eigen schatting ([punt 35](../35-water-en-klimaatadaptatie/README.md)) |
+| **Kosten: gevangeniswezen en snelrecht** | min 0,3 tot 0,6 | Plus eenmalig circa 0,5 voor cellen; op basis van [DJI](https://www.hartvannederland.nl/112/crime/artikelen/gevangenissen-vol-code-zwart-daders-wachten-op-cel-of-komen-vrij) ([punt 33](../33-justitie-en-gevangenissen/README.md)) |
 | **Kosten: kindtegoed, sport en buurtsport, na de suikerheffing** | min 0,1 tot 0,6 | Eigen schatting ([punt 30](../30-sport-en-gezond-leven/README.md)) |
 | **Kosten: werkbonus in jaar 1 en 2** | min 1 tot 2, tijdelijk | Eigen keuze |
-| **Gedekt na acht jaar** | **17 tot 42** |  |
-| **Nog open na acht jaar** | **4 tot 32** |  |
+| **Gedekt na acht jaar** | **17 tot 43** |  |
+| **Nog open na acht jaar** | **3 tot 32** |  |
 
 Nog niet in de tabel: legalisering van cannabis en paddenstoelen levert naar schatting 0,5 tot 1 miljard per jaar op ([punt 19: Veiligheid, gemeenten en mobiliteit](../19-veiligheid-gemeenten-mobiliteit/README.md)).
 
 Sociale zekerheid en zorg zijn samen [ruim de helft van alle rijksuitgaven](https://www.rijksoverheid.nl/onderwerpen/verantwoordingsdag/rijksjaarverslag-inkomsten-en-uitgaven) (117 en 111 van de 447 miljard in 2025). Het gat sluit dus niet zonder daar te kiezen. Wat ons pakket oplevert, en wat er dan nog kan:
 
-1. **Wat dit betekent:** in het gunstige geval resteert na acht jaar nog ongeveer 4 miljard. Valt het tegen, dan blijft er ruim 30 miljard open. Dat gat wordt elk jaar kleiner, omdat de hypotheekrenteaftrek, de AOW-leeftijd en het gelijke tarief voor gepensioneerden steeds meer opleveren. Naar eigen schatting is de begroting dan rond 2040 sluitend.
+1. **Wat dit betekent:** in het gunstige geval resteert na acht jaar nog ongeveer 3 miljard. Valt het tegen, dan blijft er ruim 30 miljard open. Dat gat wordt elk jaar kleiner, omdat de hypotheekrenteaftrek, de AOW-leeftijd en het gelijke tarief voor gepensioneerden steeds meer opleveren. Naar eigen schatting is de begroting dan rond 2040 sluitend.
 2. **De btw:** boodschappen, cultuur en sport blijven laag belast. Horeca, logies en bloemen gaan naar 21%. Dat raakt vooral uitgaven waar mensen zelf voor kiezen.
 3. **Wat we bewust niet doen:** boodschappen duurder maken, het eigen risico in de zorg verhogen, btw heffen op zorg en onderwijs, of alleenstaande ouderen een lagere AOW geven. Dat levert veel op, maar raakt de mensen die het minst kunnen dragen.
 4. **Sneller kan:** één btw-tarief van 21% voor alles, ook voor boodschappen, levert ongeveer 4 miljard extra op. Daar kiezen wij niet voor.

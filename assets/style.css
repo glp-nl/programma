@@ -97,6 +97,13 @@ svg[aria-hidden] { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-l
 .more { font-weight: 700; color: var(--green); font-size: .92rem; }
 .card:hover .more { color: var(--gold-dark); }
 
+/* Prioriteiten */
+.prio { list-style: none; counter-reset: p; padding: 0; margin: 1.5rem 0 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: .75rem; }
+.prio li { counter-increment: p; position: relative; background: var(--green-dark); color: #FFF; border-radius: var(--radius); padding: 2.6rem 1.1rem 1.1rem; }
+.prio li::before { content: counter(p); position: absolute; top: .9rem; left: 1.1rem; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: var(--gold); color: var(--green-deep); font-weight: 800; font-size: .85rem; display: grid; place-items: center; }
+.prio strong { display: block; font-size: 1.05rem; margin-bottom: .2rem; }
+.prio span { color: #CFE3D8; font-size: .9rem; }
+
 /* Stappen */
 .steps { list-style: none; padding: 0; margin: 2rem 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; counter-reset: s; }
 .steps li { position: relative; background: #FFF; border-radius: var(--radius); padding: 1.5rem; border: 1px solid var(--line); }
@@ -153,6 +160,7 @@ svg[aria-hidden] { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-l
   .hero { padding: 3rem 0 3.5rem; }
   .hero-grid, .split { grid-template-columns: 1fr; gap: 2rem; }
   .steps { grid-template-columns: 1fr; }
+  .prio { grid-template-columns: 1fr 1fr; }
   .theme-bar { top: 0; position: relative; }
   .site-header { position: relative; }
   nav a { padding: .35rem .55rem; font-size: .9rem; }

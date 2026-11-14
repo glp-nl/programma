@@ -40,4 +40,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-[← Ontwikkelingshulp](../29-ontwikkelingshulp/README.md) · [Alle punten](../README.md)
+[← Ontwikkelingshulp](../29-ontwikkelingshulp/README.md) · [Alle punten](../README.md) · [Buitenland →](../31-buitenland/README.md)

@@ -40,6 +40,11 @@ Wil je iets aanpassen? Open de map van dat punt en bewerk alleen dat bestand. Ko
 | 28 | [Caribisch Nederland](28-caribisch-nederland/README.md) | Gelijke basis voor iedere Nederlander, een klimaatplan voor Bonaire en ruimte voor een eigen economie. |
 | 29 | [Ontwikkelingshulp](29-ontwikkelingshulp/README.md) | Fors minder: alleen nog noodhulp en opvang in de regio, gekoppeld aan afspraken over terugkeer. |
 | 30 | [Sport en gezond leven](30-sport-en-gezond-leven/README.md) | Elk kind sport en maakt cultuur mee, bewegen is gratis voor elk inkomen, en een suikerheffing op frisdrank betaalt mee. |
+| 31 | [Buitenland](31-buitenland/README.md) | Realistisch en Europees: Oekraïne steunen tot een rechtvaardige vrede, internationaal recht als maatstaf, en zakendoen met China zonder naïef te zijn. |
+| 32 | [Mbo, hoger onderwijs en studiefinanciering](32-mbo-en-hoger-onderwijs/README.md) | Het mbo gelijkwaardig, een basisbeurs voor het mbo en voor studies waar Nederland mensen voor tekortkomt, en lenen voor de rest. |
+| 33 | [Justitie en gevangenissen](33-justitie-en-gevangenissen/README.md) | Snel en zeker straffen: snelrecht, genoeg cellen, en gedetineerden die werken en meebetalen. |
+| 34 | [Democratie en referendum](34-democratie/README.md) | Grote veranderingen leggen we voor aan de kiezer. Verder geen nieuwe bestuurslagen of ingewikkelde systemen. |
+| 35 | [Water en klimaatadaptatie](35-water-en-klimaatadaptatie/README.md) | Water en bodem bepalen waar we bouwen, een sterk Deltaprogramma, en de waterschappen gaan op in de provincies. |
 
 Bronnen die in meerdere punten terugkomen staan in [achtergrond/bronnen.md](../achtergrond/bronnen.md).
 

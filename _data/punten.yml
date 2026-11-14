@@ -27,7 +27,7 @@ thema:
         zin: "Werk is de beste weg uit armoede; een kleine schuld blijft klein en de overheid jaagt niemand dieper de put in."
   - id: overheid
     titel: "Overheid en bestuur"
-    zin: "Een kleinere overheid die rekent, vakmensen aan het roer, digitaal waar het kan."
+    zin: "Een kleinere overheid die rekent, vakmensen aan het roer, en de kiezer beslist over grote veranderingen."
     punten:
       - nr: 5
         map: 05-kleinere-overheid
@@ -49,6 +49,10 @@ thema:
         map: 24-digitaal-en-ai
         titel: "Digitale overheid en AI"
         zin: "Een overheid die digitaal werkt zoals Estland, strenge regels als de overheid AI gebruikt, en ruimte voor innovatie."
+      - nr: 34
+        map: 34-democratie
+        titel: "Democratie en referendum"
+        zin: "Grote veranderingen leggen we voor aan de kiezer. Verder geen nieuwe bestuurslagen of ingewikkelde systemen."
   - id: migratie
     titel: "Migratie"
     zin: "Bescherming voor wie vlucht. Blijven moet je verdienen."
@@ -59,7 +63,7 @@ thema:
         zin: "Wie vlucht is welkom, blijven moet je verdienen, puntensysteem voor talent."
   - id: groen
     titel: "Groen"
-    zin: "Wie vervuilt, betaalt. Wie vergroent, verdient."
+    zin: "Wie vervuilt, betaalt. Wie vergroent, verdient. En droge voeten."
     punten:
       - nr: 10
         map: 10-groen
@@ -77,6 +81,10 @@ thema:
         map: 27-dierenwelzijn
         titel: "Dierenwelzijn"
         zin: "Heldere normen voor 2040, een eerlijk label in de winkel en snelle innovatie in de stal."
+      - nr: 35
+        map: 35-water-en-klimaatadaptatie
+        titel: "Water en klimaatadaptatie"
+        zin: "Water en bodem bepalen waar we bouwen, een sterk Deltaprogramma, en de waterschappen gaan op in de provincies."
   - id: zorg
     titel: "Zorg en gezondheid"
     zin: "Zorg die betaalbaar blijft, hulp voor wie het echt nodig heeft en een fit Nederland."
@@ -113,6 +121,10 @@ thema:
         map: 16-onderwijs
         titel: "Onderwijs als fundament"
         zin: "Leraar weer een topberoep (Fins model); taal en rekenen eerst."
+      - nr: 32
+        map: 32-mbo-en-hoger-onderwijs
+        titel: "Mbo, hoger onderwijs en studiefinanciering"
+        zin: "Het mbo gelijkwaardig, een basisbeurs voor het mbo en voor studies waar Nederland mensen voor tekortkomt, en lenen voor de rest."
       - nr: 23
         map: 23-cultuur-en-media
         titel: "Cultuur en media"
@@ -127,7 +139,7 @@ thema:
         zin: "De overgang naar het nieuwe stelsel afmaken zonder nieuwe draai, en daarna meer keuzevrijheid."
   - id: veilig
     titel: "Veiligheid"
-    zin: "Veilig in een onrustige wereld, hard tegen misdaad."
+    zin: "Veilig in een onrustige wereld, snel en zeker straffen."
     punten:
       - nr: 18
         map: 18-defensie-en-europa
@@ -137,14 +149,22 @@ thema:
         map: 19-veiligheid-gemeenten-mobiliteit
         titel: "Veiligheid, gemeenten en mobiliteit"
         zin: "Misdaadgeld afpakken, cannabis legaal en gereguleerd, gemeenten meer eigen ruimte."
+      - nr: 33
+        map: 33-justitie-en-gevangenissen
+        titel: "Justitie en gevangenissen"
+        zin: "Snel en zeker straffen: snelrecht, genoeg cellen, en gedetineerden die werken en meebetalen."
       - nr: 20
         map: 20-invoering
         titel: "Invoering in acht jaar"
-        zin: "Eerst de begroting op orde, dan het nieuwe stelsel, daarna belasting omlaag."
+        zin: "We kunnen niet alles in één keer repareren. Eerst vijf prioriteiten, dan het nieuwe stelsel, daarna de belasting omlaag."
   - id: wereld
     titel: "Koninkrijk en wereld"
-    zin: "Eén Koninkrijk, en helpen waar het acuut nodig is."
+    zin: "Eén Koninkrijk, realistisch en Europees in de wereld."
     punten:
+      - nr: 31
+        map: 31-buitenland
+        titel: "Buitenland"
+        zin: "Realistisch en Europees: Oekraïne steunen tot een rechtvaardige vrede, internationaal recht als maatstaf, en zakendoen met China zonder naïef te zijn."
       - nr: 28
         map: 28-caribisch-nederland
         titel: "Caribisch Nederland"

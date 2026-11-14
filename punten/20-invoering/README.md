@@ -1,8 +1,11 @@
 # 20. Invoering in acht jaar
 
-> Eerst de begroting op orde, dan het nieuwe stelsel, daarna belasting omlaag.
+> We kunnen niet alles in één keer repareren. Eerst vijf prioriteiten, dan het nieuwe stelsel, daarna de belasting omlaag.
 
 ## In het kort
+
+- Nederland is niet in één kabinetsperiode te repareren; dat vraagt tijd en een vaste volgorde.
+- Eerst vijf prioriteiten: begroting op orde, werk moet lonen, migratie, groen en stroom, en een kleinere overheid.
 
 1. **Jaar 1 en 2:** begroting op orde, kabinet van vakmensen, stroomnet en landbouwakkoord. Werkenden merken het meteen: een tijdelijke werkbonus en geen kleine terugvorderingen van toeslagen meer.
 2. **Jaar 3 en 4:** nieuw belastingstelsel, laag btw-tarief alleen voor boodschappen, cultuur en sport, toeslagen vervangen, nieuwe regels voor werk en migratie.
@@ -10,12 +13,28 @@
 
 ## Uitwerking
 
+### Prioriteiten: eerst dit, dan de rest
+
+Nederland is niet in één kabinetsperiode te repareren. Wat in jaren is scheefgegroeid, vraagt tijd. Daarom zeggen we vooraf wat we eerst doen, en wat daarna komt.
+
+**Eerst dit, in de eerste kabinetsperiode:**
+
+1. **Begroting op orde.** Een begrotingswet met een uitgavenplafond en een groeinorm voor de zorg ([punt 6](../06-begroting-en-rekensom/README.md)).
+2. **Werk moet lonen.** Eén tarief met de uitkeerbare korting; de toeslagen worden vervangen ([punt 1](../01-belasting/README.md) en [punt 2](../02-toeslagen/README.md)).
+3. **Migratie.** Tijdelijke bescherming, de route van vijf jaar, een puntensysteem en strengere gezinsmigratie, binnen het huidige recht ([punt 9](../09-migratie/README.md)).
+4. **Groen en stroom.** Het stroomnet uitbreiden, een landbouwakkoord met Wageningen, en de CO₂-prijs vastleggen ([punt 10](../10-groen/README.md) en [punt 11](../11-landbouw-stikstof-stroomnet/README.md)).
+5. **Kleinere overheid.** Een kabinet van vakmensen, minder ministeries en alle subsidies doorgelicht ([punt 5](../05-kleinere-overheid/README.md) en [punt 7](../07-bestuur/README.md)).
+
+**Daarna, in een tweede kabinetsperiode of later:** één Kamer, een uitzonderingspositie in de EU, de hypotheekrenteaftrek volledig weg, één tarief voor werkenden en gepensioneerden, één publieke omroep, de zware jeugdzorg naar het Rijk, de waterschappen naar de provincies, en defensie naar 3,5%. Grote veranderingen in het bestuur leggen we eerst voor aan de kiezer ([punt 34](../34-democratie/README.md)).
+
+### De volgorde in acht jaar
+
 De volgorde bepaalt of dit programma slaagt: eerst de begroting en de uitvoering op orde, dan de grote stelselwijziging, dan de belasting omlaag.
 
 1. **Jaar 1 en 2: fundament.** Vakkabinet met hoofdlijnenakkoord. Begrotingswet met uitgavenplafond en groeinorm voor de zorg. Vacaturestop bij de kernministeries en doorlichting van alle subsidies. CPB-doorrekening van het nieuwe belastingstelsel. Crisisaanpak stroomnet en een landbouwakkoord naar Deens voorbeeld. Start van de afbouw van de hypotheekrenteaftrek voor nieuwe leningen. Eerste lezing van de grondwetswijzigingen.
 2. **Jaar 3 en 4: stelselwijziging.** Invoering van het ene tarief met de uitkeerbare korting. Zorgtoeslag en kindgebonden budget gaan erin op. Kinderopvang rechtstreeks betaald. Nieuw ontslagrecht en kortere, hogere WW. Puntensysteem voor arbeidsmigratie. Selectieve lerarenopleiding van start. Defensie op 2,8% van het bbp in 2030.
 3. **Jaar 5 tot en met 8: oogsten.** Begroting in het gunstige geval bijna sluitend, anders rond 2040. Prijs op uitstoot in de landbouw gaat in. Huurtoeslag verder afgebouwd naarmate er woningen bijkomen. Winstbelasting op uitgekeerde winst, eerst voor het mkb. Tarief stapsgewijs omlaag richting 33%. Tweede lezing van de grondwetswijzigingen na verkiezingen.
-4. **Daarna:** één Kamer, hypotheekrenteaftrek volledig verdwenen, defensie op 3,5%, 3% van het bbp naar R&D en één tarief voor werkenden en gepensioneerden.
+4. **Daarna:** één Kamer, hypotheekrenteaftrek volledig verdwenen, defensie op 3,5%, 3% van het bbp naar R&D, één tarief voor werkenden en gepensioneerden, één publieke omroep, zware jeugdzorg naar het Rijk en waterschappen naar de provincies. Bestuurlijke veranderingen gaan eerst via een referendum.
 
 ---
 
