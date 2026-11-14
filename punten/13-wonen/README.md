@@ -15,12 +15,14 @@ Wij bouwen de hypotheekrenteaftrek (HRA) en het eigenwoningforfait gefaseerd af 
 - **Afbouw:** in een ESB-simulatie wordt de aftrek [vanaf 2027 met circa 2,5 procentpunt per jaar afgebouwd](https://esb.nu/wp-content/uploads/2025/12/490-493_Boelhouwer.pdf), samen met het eigenwoningforfait. Wij bouwen sneller af: na acht jaar is driekwart van de aftrek weg, de rest volgt daarna. Gezinnen met jonge kinderen krijgen daarvoor in de plaats een ouderkorting ([punt 1](../01-belasting/README.md)).
 - **Compensatie:** een afschaffing voor nieuwe leningen levert [circa €10 miljard op](https://esb.nu/hogere-belasting-op-woningen-kan-ongelijkheid-in-vermogen-verminderen/). Dat geld gaat eerst naar het tekort en pas daarna naar een lager tarief ([punt 6: Begroting en rekensom](../06-begroting-en-rekensom/README.md)). Huiseigenaren leveren dus eerst in en krijgen later terug. Dat is gunstig voor de meeste lage en middeninkomens, maar niet elke eigenaar wordt volledig gecompenseerd.
 - **Effect op prijzen:** de [huizenprijzen stijgen dan minder snel](https://www.taxence.nl/?p=158029) (1,6% per jaar in plaats van 2,7%) zonder grote marktverstoring.
+- **Startersvrijstelling gerichter.** Starters onder de 35 betalen geen overdrachtsbelasting. Volgens de evaluatie werkt dat: starters staan [sterker tegenover beleggers](https://www.taxlive.nl/nl/documenten/vn-vandaag/invoeren-startersvrijstelling-overdrachtsbelasting-al-dan-niet-prijsopdrijvend/). Maar de grens stijgt hard, van 555.000 euro in 2026 naar [615.000 in 2027](https://www.hypotheker.nl/actueel/nieuwsberichten/2026/prinsjesdag-2026-wat-verandert-er-voor-huizenkopers-in-2027/). Wij leggen de grens gelijk met die van de Nationale Hypotheek Garantie, in 2026 [470.000 euro](https://www.wijzeringeldzaken.nl/actueel/veranderingen-in-2026-op-het-gebied-van-wonen/dit-verandert-er-in-2026-op-het-gebied-van-wonen.pdf). Zo blijft de vrijstelling voor starters met een gewone woning, en betaalt niet de schatkist mee aan dure woningen.
 - **Woningbouw:** snellere vergunningen, minder bouwregels en meer bouwgrond zijn het echte antwoord op de woningnood.
 
 ## Kritiek en tegenargumenten
 
 Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
+- **Startersvrijstelling:** een lagere grens maakt een duurdere eerste woning in de grote steden lastiger, waar 470.000 euro vaak niet genoeg is.
 - **HRA:** afbouw drukt de woningwaarde en raakt recente kopers met een hoge hypotheek het hardst.
 
 ---
