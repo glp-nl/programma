@@ -16,7 +16,7 @@ Veiligheid is de eerste kerntaak. Wij halen de NAVO-norm en betalen die uit de b
 - **Europees inkopen, Nederlands verdienen:** gezamenlijke aanschaf met bondgenoten voor lagere prijzen, en een defensie-industrie die aansluit op onze techsector ([punt 12: Techland van Europa](../12-techland/README.md)).
 - **Europa:** vóór de interne markt, vrijhandel en een Europese kapitaalmarkt waar groeibedrijven geld kunnen ophalen. Tegen gezamenlijke schulden en tegen Brusselse regels die nationaal beter kunnen.
 - **Oekraïne:** steun houden we vol; de veiligheid van Europa wordt daar bepaald.
-- **Ontwikkelingshulp** richten we op handel, opvang in de regio en afspraken over terugkeer ([punt 9: Migratie](../09-migratie/README.md)).
+- **Ontwikkelingshulp** gaat naar 0,2% en richt zich op noodhulp, opvang in de regio en afspraken over terugkeer ([punt 29: Ontwikkelingshulp](../29-ontwikkelingshulp/README.md)).
 
 ---
 

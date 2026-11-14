@@ -19,4 +19,4 @@ De volgorde bepaalt of dit programma slaagt: eerst de begroting en de uitvoering
 
 ---
 
-[← Veiligheid, gemeenten en mobiliteit](../19-veiligheid-gemeenten-mobiliteit/README.md) · [Alle punten](../README.md)
+[← Veiligheid, gemeenten en mobiliteit](../19-veiligheid-gemeenten-mobiliteit/README.md) · [Alle punten](../README.md) · [Armoede en schulden →](../21-armoede-en-schulden/README.md)

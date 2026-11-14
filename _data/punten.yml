@@ -3,7 +3,7 @@
 thema:
   - id: werk
     titel: "Werk en geld"
-    zin: "Werken moet lonen en de belasting moet simpel."
+    zin: "Werken moet lonen, de belasting simpel en niemand dieper de put in."
     punten:
       - nr: 1
         map: 01-belasting
@@ -21,9 +21,13 @@ thema:
         map: 04-vermogen-en-winst
         titel: "Vermogen en winst"
         zin: "Winst in het bedrijf onbelast (Ests model); vermogen belast op echt rendement."
+      - nr: 21
+        map: 21-armoede-en-schulden
+        titel: "Armoede en schulden"
+        zin: "Werk is de beste weg uit armoede; een kleine schuld blijft klein en de overheid jaagt niemand dieper de put in."
   - id: overheid
     titel: "Overheid en bestuur"
-    zin: "Een kleinere overheid die rekent en vakmensen aan het roer."
+    zin: "Een kleinere overheid die rekent, vakmensen aan het roer, digitaal waar het kan."
     punten:
       - nr: 5
         map: 05-kleinere-overheid
@@ -41,6 +45,10 @@ thema:
         map: 08-rechtsstaat
         titel: "Rechtsstaat en vrijheid"
         zin: "Onafhankelijke rechters, privacy als grondrecht en menselijke maat."
+      - nr: 24
+        map: 24-digitaal-en-ai
+        titel: "Digitale overheid en AI"
+        zin: "Een overheid die digitaal werkt zoals Estland, strenge regels als de overheid AI gebruikt, en ruimte voor innovatie."
   - id: migratie
     titel: "Migratie"
     zin: "Bescherming voor wie vlucht. Blijven moet je verdienen."
@@ -61,9 +69,33 @@ thema:
         map: 11-landbouw-stikstof-stroomnet
         titel: "Groene landbouw, stikstof en stroomnet"
         zin: "Boeren betaald voor natuur, Wageningen als motor, akkoord naar Deens voorbeeld."
+      - nr: 26
+        map: 26-energierekening
+        titel: "Energierekening"
+        zin: "De vervuiler betaalt, het huishouden houdt over: minder belasting op stroom, de CO₂-opbrengst terug naar mensen."
+      - nr: 27
+        map: 27-dierenwelzijn
+        titel: "Dierenwelzijn"
+        zin: "Heldere normen voor 2040, een eerlijk label in de winkel en snelle innovatie in de stal."
+  - id: zorg
+    titel: "Zorg en jeugd"
+    zin: "Zorg die betaalbaar blijft, en hulp voor wie het echt nodig heeft."
+    punten:
+      - nr: 14
+        map: 14-zorg
+        titel: "Zorg die betaalbaar blijft"
+        zin: "Hulp bij de premie zonder toeslag, scherper basispakket, eigen risico niet omhoog."
+      - nr: 15
+        map: 15-ouderenzorg
+        titel: "Ouderenzorg"
+        zin: "Langer thuis wonen, met meer techniek en minder papierwerk."
+      - nr: 22
+        map: 22-jeugdzorg
+        titel: "Jeugdzorg"
+        zin: "Lichte hulp terug naar gezin, school en huisarts; zware zorg landelijk geregeld en goed betaald."
   - id: toekomst
     titel: "Toekomst"
-    zin: "Techniek, wonen, zorg, onderwijs en een AOW die houdbaar is."
+    zin: "Techniek, wonen, onderwijs, cultuur en een pensioen dat houdbaar is."
     punten:
       - nr: 12
         map: 12-techland
@@ -73,22 +105,22 @@ thema:
         map: 13-wonen
         titel: "Wonen"
         zin: "Bouwen, bouwen, bouwen; de hypotheekrenteaftrek langzaam afbouwen."
-      - nr: 14
-        map: 14-zorg
-        titel: "Zorg die betaalbaar blijft"
-        zin: "Hulp bij de premie zonder toeslag, scherper basispakket, eigen risico niet omhoog."
-      - nr: 15
-        map: 15-ouderenzorg
-        titel: "Ouderenzorg"
-        zin: "Langer thuis wonen, met meer techniek en minder papierwerk."
       - nr: 16
         map: 16-onderwijs
         titel: "Onderwijs als fundament"
         zin: "Leraar weer een topberoep (Fins model); taal en rekenen eerst."
+      - nr: 23
+        map: 23-cultuur-en-media
+        titel: "Cultuur en media"
+        zin: "Wie geeft aan cultuur, wordt beloond; het Rijk zorgt voor erfgoed en de top, en één sterke publieke omroep."
       - nr: 17
         map: 17-aow-en-pensioen
         titel: "AOW en pensioen"
         zin: "AOW-leeftijd volgt de levensverwachting; vaste regels in plaats van ruzie (Zweeds model)."
+      - nr: 25
+        map: 25-pensioen
+        titel: "Pensioen"
+        zin: "De overgang naar het nieuwe stelsel afmaken zonder nieuwe draai, en daarna meer keuzevrijheid."
   - id: veilig
     titel: "Veiligheid"
     zin: "Veilig in een onrustige wereld, hard tegen misdaad."
@@ -105,3 +137,15 @@ thema:
         map: 20-invoering
         titel: "Invoering in acht jaar"
         zin: "Eerst de begroting op orde, dan het nieuwe stelsel, daarna belasting omlaag."
+  - id: wereld
+    titel: "Koninkrijk en wereld"
+    zin: "Eén Koninkrijk, en helpen waar het acuut nodig is."
+    punten:
+      - nr: 28
+        map: 28-caribisch-nederland
+        titel: "Caribisch Nederland"
+        zin: "Gelijke basis voor iedere Nederlander, een klimaatplan voor Bonaire en ruimte voor een eigen economie."
+      - nr: 29
+        map: 29-ontwikkelingshulp
+        titel: "Ontwikkelingshulp"
+        zin: "Fors minder: alleen nog noodhulp en opvang in de regio, gekoppeld aan afspraken over terugkeer."

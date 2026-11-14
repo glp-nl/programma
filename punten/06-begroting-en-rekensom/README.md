@@ -43,20 +43,23 @@ De opgave is ruwweg 45 tot 50 miljard euro per jaar in 2035. Wij kiezen voor het
 | Gelijk tarief voor gepensioneerden | circa 2, oplopend naar 4 tot 5 | Volledig ingevoerd [structureel 4](https://vbngb.eu/2021/03/26/commissie-draagkracht-over-fiscalisering-aow/) tot [5,4](https://www.eerstekamer.nl/behandeling/20240412/nota_naar_aanleiding_van_het/document3/f=/vmccjqkbvaye.pdf); gespreid over twintig jaar |
 | Arbeidsongeschiktheid: strengere toegang, meer herstel | 1 tot 3 | De WIA-uitgaven [stijgen met 4,2 tot 2040](https://zoek.officielebekendmakingen.nl/ah-tk-20252026-1667.odt). Eigen schatting |
 | Tabaksaccijns verder omhoog, samen met buurlanden | 0 | Hogere accijns levert [volgens het kabinet geen extra opbrengst meer op](https://zoek.officielebekendmakingen.nl/ah-1258625.pdf); dit is gezondheidsbeleid |
-| Ontwikkelingshulp herinrichten | 0 tot 1 | Budget is [circa 3,5](https://www.taxlive.nl/nl/documenten/nieuws/heinen-hogere-navo-norm-kan-over-tien-jaar-25-miljard-kosten/) |
+| Ontwikkelingshulp naar 0,2%, alleen noodhulp | 1 tot 2 | Nu [0,55%, dalend naar 0,45%](https://zoek.officielebekendmakingen.nl/kst-1239049.pdf). Eigen schatting ([punt 29](../29-ontwikkelingshulp/README.md)) |
+| Jeugdzorg: lichte hulp terug naar gezin en school, zware zorg naar het Rijk | 0,5 tot 1 | De Hervormingsagenda rekende op [ruim 1](https://zoek.officielebekendmakingen.nl/kst-36800-XVI-73.odt). Eigen schatting ([punt 22](../22-jeugdzorg/README.md)) |
+| Cultuur en omroep: kleiner, met giftenaftrek en matchfunding | 0 tot 0,3 | Eigen schatting ([punt 23](../23-cultuur-en-media/README.md)) |
 | Toeslagen en CO₂-prijs landbouw | 0 | Gaan volledig terug naar burgers en boeren |
 | **Kosten: leraren beter betaald, minder lesuren** | min 1 tot 3 | Eigen schatting; deels betaald uit minder overhead bij schoolbesturen en ministerie |
 | **Kosten: extra publiek geld voor onderzoek en ontwikkeling** | min 0 tot 1 | Alleen wat vrijkomt uit afgebouwde bedrijfssubsidies. Volledig 3% met publiek geld zou [11 extra over vier jaar](https://zoek.officielebekendmakingen.nl/blg-1207429.pdf) kosten; dat beloven we niet |
 | **Kosten: mantelzorg, politie en justitie** | min 1 tot 2 | Eigen schatting |
+| **Kosten: digitale overheid en Caribisch Nederland** | min 0,5 tot 1 | Eigen schatting ([punt 24](../24-digitaal-en-ai/README.md) en [punt 28](../28-caribisch-nederland/README.md)) |
 | **Kosten: werkbonus in jaar 1 en 2** | min 1 tot 2, tijdelijk | Eigen keuze |
-| **Gedekt na acht jaar** | **17 tot 41** |  |
-| **Nog open na acht jaar** | **5 tot 32** |  |
+| **Gedekt na acht jaar** | **18 tot 43** |  |
+| **Nog open na acht jaar** | **3 tot 31** |  |
 
 Nog niet in de tabel: legalisering van cannabis en paddenstoelen levert naar schatting 0,5 tot 1 miljard per jaar op ([punt 19: Veiligheid, gemeenten en mobiliteit](../19-veiligheid-gemeenten-mobiliteit/README.md)).
 
 Sociale zekerheid en zorg zijn samen [ruim de helft van alle rijksuitgaven](https://www.rijksoverheid.nl/onderwerpen/verantwoordingsdag/rijksjaarverslag-inkomsten-en-uitgaven) (117 en 111 van de 447 miljard in 2025). Het gat sluit dus niet zonder daar te kiezen. Wat ons pakket oplevert, en wat er dan nog kan:
 
-1. **Wat dit betekent:** in het gunstige geval resteert na acht jaar nog ongeveer 5 miljard. Valt het tegen, dan blijft er ruim 30 miljard open. Dat gat wordt elk jaar kleiner, omdat de hypotheekrenteaftrek, de AOW-leeftijd en het gelijke tarief voor gepensioneerden steeds meer opleveren. Naar eigen schatting is de begroting dan rond 2040 sluitend.
+1. **Wat dit betekent:** in het gunstige geval resteert na acht jaar nog ongeveer 3 miljard. Valt het tegen, dan blijft er ruim 30 miljard open. Dat gat wordt elk jaar kleiner, omdat de hypotheekrenteaftrek, de AOW-leeftijd en het gelijke tarief voor gepensioneerden steeds meer opleveren. Naar eigen schatting is de begroting dan rond 2040 sluitend.
 2. **De btw:** boodschappen blijven laag belast. Horeca, cultuur, sport, logies en bloemen gaan naar 21%. Dat raakt vooral uitgaven waar mensen zelf voor kiezen.
 3. **Wat we bewust niet doen:** boodschappen duurder maken, het eigen risico in de zorg verhogen, btw heffen op zorg en onderwijs, of alleenstaande ouderen een lagere AOW geven. Dat levert veel op, maar raakt de mensen die het minst kunnen dragen.
 4. **Sneller kan:** één btw-tarief van 21% voor alles, ook voor boodschappen, levert ongeveer 4 miljard extra op. Daar kiezen wij niet voor.

@@ -12,7 +12,7 @@ Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pu
 
 > **Status: concept.** De partijnaam is een werktitel. Bedragen zijn indicatief en nog niet doorgerekend door het CPB.
 
-## Het programma in 20 punten
+## Het programma in 29 punten
 
 | # | Punt | In één zin |
 | --- | --- | --- |
@@ -36,6 +36,15 @@ Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pu
 | 18 | [Defensie en Europa](punten/18-defensie-en-europa/README.md) | NAVO-norm uit de begroting; vóór de Europese markt, tegen gezamenlijke schulden. |
 | 19 | [Veiligheid, gemeenten en mobiliteit](punten/19-veiligheid-gemeenten-mobiliteit/README.md) | Misdaadgeld afpakken, cannabis legaal en gereguleerd, gemeenten meer eigen ruimte. |
 | 20 | [Invoering in acht jaar](punten/20-invoering/README.md) | Eerst de begroting op orde, dan het nieuwe stelsel, daarna belasting omlaag. |
+| 21 | [Armoede en schulden](punten/21-armoede-en-schulden/README.md) | Werk is de beste weg uit armoede; een kleine schuld blijft klein en de overheid jaagt niemand dieper de put in. |
+| 22 | [Jeugdzorg](punten/22-jeugdzorg/README.md) | Lichte hulp terug naar gezin, school en huisarts; zware zorg landelijk geregeld en goed betaald. |
+| 23 | [Cultuur en media](punten/23-cultuur-en-media/README.md) | Wie geeft aan cultuur, wordt beloond; het Rijk zorgt voor erfgoed en de top, en één sterke publieke omroep. |
+| 24 | [Digitale overheid en AI](punten/24-digitaal-en-ai/README.md) | Een overheid die digitaal werkt zoals Estland, strenge regels als de overheid AI gebruikt, en ruimte voor innovatie. |
+| 25 | [Pensioen](punten/25-pensioen/README.md) | De overgang naar het nieuwe stelsel afmaken zonder nieuwe draai, en daarna meer keuzevrijheid. |
+| 26 | [Energierekening](punten/26-energierekening/README.md) | De vervuiler betaalt, het huishouden houdt over: minder belasting op stroom, de CO₂-opbrengst terug naar mensen. |
+| 27 | [Dierenwelzijn](punten/27-dierenwelzijn/README.md) | Heldere normen voor 2040, een eerlijk label in de winkel en snelle innovatie in de stal. |
+| 28 | [Caribisch Nederland](punten/28-caribisch-nederland/README.md) | Gelijke basis voor iedere Nederlander, een klimaatplan voor Bonaire en ruimte voor een eigen economie. |
+| 29 | [Ontwikkelingshulp](punten/29-ontwikkelingshulp/README.md) | Fors minder: alleen nog noodhulp en opvang in de regio, gekoppeld aan afspraken over terugkeer. |
 
 ## Zo pakken we het aan
 
@@ -71,7 +80,7 @@ punten/
   README.md               Overzicht van alle punten
   01-belasting/README.md  Eén map per punt: in het kort, uitwerking, kritiek
   ...
-  20-invoering/README.md
+  29-ontwikkelingshulp/README.md
 achtergrond/bronnen.md    Bronnen die op meerdere plekken terugkomen
 assets/                   Brochure (pdf), banner en opmaak van de website
 brochure/                 Bron van de brochure en het script dat de pdf maakt
