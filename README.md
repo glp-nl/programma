@@ -20,7 +20,7 @@ Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pu
 | 2 | [Toeslagen vervangen](punten/02-toeslagen/README.md) | Toeslagen verdwijnen in acht jaar; één korting en rechtstreeks betaalde kinderopvang. |
 | 3 | [Werk en sociale zekerheid](punten/03-werk/README.md) | Makkelijker aannemen, korte maar stevige WW en snel naar nieuw werk (Deens model). |
 | 4 | [Vermogen en winst](punten/04-vermogen-en-winst/README.md) | Winst in het bedrijf onbelast (Ests model); vermogen belast op echt rendement. |
-| 5 | [Een kleinere overheid](punten/05-kleinere-overheid/README.md) | Minder ministeries, inhuur en subsidies; elke nieuwe regel vervalt na vijf jaar. |
+| 5 | [Een kleinere overheid](punten/05-kleinere-overheid/README.md) | Minder ministeries, inhuur en subsidies; regels moeten zich bewijzen, anders stoppen ze. |
 | 6 | [Begroting en rekensom](punten/06-begroting-en-rekensom/README.md) | Nooit meer uitgeven dan er binnenkomt, vastgelegd in de wet. Hier staat de hele rekensom. |
 | 7 | [Bestuur door vakmensen](punten/07-bestuur/README.md) | Ministers op kennis gekozen, de Kamer beslist; op termijn één Kamer. |
 | 8 | [Rechtsstaat en vrijheid](punten/08-rechtsstaat/README.md) | Onafhankelijke rechters, privacy als grondrecht en menselijke maat. |

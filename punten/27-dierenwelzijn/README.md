@@ -16,6 +16,7 @@ De wet schrijft voor dat de veehouderij in 2040 dierwaardig is. Maar in het ontw
 
 - **Heldere normen.** Binnen twee jaar zijn alle normen voor 2040 concreet en meetbaar, per diersoort. Wie nu investeert, weet dat die stal in 2040 nog voldoet.
 - **Eén verplicht label.** Vlees, zuivel en eieren krijgen een verplicht welzijnslabel, net als het energielabel. Dat geldt ook voor import, zodat Nederlandse boeren niet worden weggeconcurreerd door goedkoop buitenlands vlees met minder welzijn.
+- **Bewijzen of stoppen.** Het label moet aantoonbaar leiden tot een groter aandeel producten met meer dierenwelzijn in de winkel. Na vier jaar volgt een onafhankelijke evaluatie; werkt het niet, dan vervalt de plicht na vijf jaar ([punt 5: Een kleinere overheid](../05-kleinere-overheid/README.md)).
 - **Innovatiefonds.** Een deel van de opbrengst van de CO₂-prijs in de landbouw gaat naar een fonds voor stalinnovatie: emissiearme én diervriendelijke stallen, samen met [Wageningen](../11-landbouw-stikstof-stroomnet/README.md).
 - **Digitaal meten.** Sensoren en camera's meten gezondheid en gedrag van dieren continu. Wie aantoonbaar goed scoort, krijgt minder controles en minder papierwerk; de NVWA richt zich op wie achterblijft.
 - **Koplopers belonen.** Boeren die sneller dan 2040 dierwaardig produceren, krijgen voorrang bij vergunningen en betalen minder voor uitstoot.
