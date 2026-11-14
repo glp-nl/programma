@@ -20,30 +20,30 @@ Alleen Python 3 nodig, geen extra pakketten.
 Voorbeeldgetallen uit [punt 1](../punten/01-belasting/README.md):
 
 - tarief 37% tot 80.000 euro en 49,5% daarboven na acht jaar; 33% en 45% in het eindbeeld;
-- een algemene korting van 4.500 euro per volwassene, waarvan 1.500 euro (het zorgdeel, ter vervanging van de zorgtoeslag) ook wordt uitbetaald aan een partner zonder inkomen;
+- een algemene korting van 4.500 euro per volwassene, waarvan 1.500 euro (het zorgdeel, ter vervanging van de zorgtoeslag) ook wordt uitbetaald aan een partner zonder inkomen, en de hele korting als er een minderjarig kind is;
 - een werkkorting van 30% van het arbeidsinkomen, tot maximaal 5.300 euro, zonder afbouw;
 - een ouderkorting van 3.000 euro voor de minstverdienende werkende ouder met een kind onder de 12;
-- een kindbedrag van 1.000 euro per kind, 700 euro extra vanaf 12 jaar, en 3.500 euro extra voor alleenstaande ouders.
+- een kindbedrag van 1.500 euro per kind, 1.500 euro extra vanaf 12 jaar, en 4.500 euro extra voor alleenstaande ouders. Naar Deens voorbeeld daalt het boven 80.000 euro (het hoogste inkomen in het huishouden) met 5 cent per euro, tot minimaal 1.000 euro per kind.
 
 | Huishouden | Besteedbaar nu | GLU na 8 jaar | GLU eindbeeld |
 | --- | --- | --- | --- |
 | De starter (Sanne): verpleegkundige, fulltime, huurt; geen huurtoeslag | 34.874 | +1.254 per jaar (+104 per maand) | +2.934 per jaar (+244 per maand) |
-| Het gezin (Mark en Fatima): twee werkenden, kinderen van 6 en 9, hypotheek van circa 320.000 | 82.765 | +463 per jaar (+39 per maand) | +3.071 per jaar (+256 per maand) |
+| Het gezin (Mark en Fatima): twee werkenden, kinderen van 6 en 9, hypotheek van circa 320.000 | 82.765 | +1.463 per jaar (+122 per maand) | +4.071 per jaar (+339 per maand) |
 | De zzp'er (Daan): ICT-consultant, eenmanszaak, huurt | 61.041 | +5.316 per jaar (+443 per maand) | +7.640 per jaar (+637 per maand) |
 | De gepensioneerde (Wil): alleenstaand, AOW plus 15.000 pensioen, huis afbetaald | 34.178 | +500 per jaar (+42 per maand) | +1.937 per jaar (+161 per maand) |
 | De student (Lisa): bijbaan van 8.000 per jaar; basisbeurs buiten beschouwing | 9.548 | +2.326 per jaar (+194 per maand) | +2.646 per jaar (+220 per maand) |
 | Alleen AOW: alleenstaand, alleen AOW, huurt zonder huurtoeslag | 22.477 | +122 per jaar (+10 per maand) | +959 per jaar (+80 per maand) |
 | Hoger inkomen: alleenstaand, loondienst | 62.711 | +7.314 per jaar (+609 per maand) | +11.414 per jaar (+951 per maand) |
 | Hoog inkomen: alleenstaand, loondienst | 111.068 | +6.867 per jaar (+572 per maand) | +15.467 per jaar (+1.289 per maand) |
-| Alleenstaande ouder: werkt, 30.000 euro, kind van 5, huurt | 38.668 | +0 per jaar (+0 per maand) | +18 per jaar (+2 per maand) |
-| Eenverdiener: 50.000 euro, partner zonder inkomen, kinderen van 3 en 7 | 46.258 | +1.217 per jaar (+101 per maand) | +3.217 per jaar (+268 per maand) |
+| Alleenstaande ouder: werkt, 30.000 euro, kind van 5, huurt | 38.668 | +318 per jaar (+27 per maand) | +1.518 per jaar (+127 per maand) |
+| Eenverdiener: 50.000 euro, partner zonder inkomen, kinderen van 3 en 7 | 46.258 | +5.217 per jaar (+435 per maand) | +7.217 per jaar (+601 per maand) |
 | Zzp'er met laag inkomen: 30.000 euro winst, huurt | 31.056 | +0 per jaar (+0 per maand) | +58 per jaar (+5 per maand) |
 | Laag inkomen: alleenstaand, parttime, huurtoeslag 200 per maand | 27.211 | +76 per jaar (+6 per maand) | +1.036 per jaar (+86 per maand) |
 
 **Wat dit laat zien:**
 
 - in het eindbeeld gaat niemand erop achteruit. Voor zzp'ers met een kleine winst blijft de mkb-winstvrijstelling over de eerste 50.000 euro bestaan, zodat ook zij er niet op achteruitgaan;
-- in de overgangsjaren zou een aantal huishoudens er zonder garantie tijdelijk iets op achteruitgaan, zoals de alleenstaande ouder en de zzp'er met een kleine winst. De overgangsgarantie uit [punt 2](../punten/02-toeslagen/README.md) past het verschil bij; zij komen dan op nul uit en gaan er in het eindbeeld op vooruit;
+- in de overgangsjaren zou een aantal huishoudens er zonder garantie tijdelijk iets op achteruitgaan, zoals de zzp'er met een kleine winst. De overgangsgarantie uit [punt 2](../punten/02-toeslagen/README.md) past het verschil bij; zij komen dan op nul uit en gaan er in het eindbeeld op vooruit;
 - werkenden met een laag of middeninkomen gaan er een paar procent op vooruit, zelfstandigen en studenten met een bijbaan meer;
 - gezinnen met een hypotheek gaan er iets op vooruit: de ouderkorting vangt de snellere afbouw van de hypotheekrenteaftrek op;
 - gepensioneerden houden ongeveer hetzelfde over: ze blijven vrij van AOW-premie en houden een kleinere ouderenkorting;
@@ -59,15 +59,15 @@ Eerdere versies: met één tarief en één korting van 6.000 euro gingen middeni
 Algemene korting per volwassene (naast de werkkorting) waarbij het huishouden er niet op achteruitgaat
                                            na 8 jaar       eindbeeld
   De starter (Sanne)                           3.246           1.566
-  Het gezin (Mark en Fatima)                   4.269           2.964
+  Het gezin (Mark en Fatima)                   3.769           2.464
   De zzp'er (Daan)                                 0               0
   De gepensioneerde (Wil)                      4.000           2.563
   De student (Lisa)                            2.174           1.854
   Alleen AOW                                   4.378           3.541
   Hoger inkomen                                    0               0
   Hoog inkomen                                     0               0
-  Alleenstaande ouder                          5.682           4.482
-  Eenverdiener                                 4.783           2.783
+  Alleenstaande ouder                          4.182           2.982
+  Eenverdiener                                 1.891             891
   Zzp'er met laag inkomen                      5.490           4.442
   Laag inkomen                                 4.424           3.464
 ```
@@ -86,8 +86,8 @@ Algemene korting per volwassene (naast de werkkorting) waarbij het huishouden er
 
 **GLU:**
 
-- twee tarieven (37% en boven 80.000 euro 49,5%; in het eindbeeld 33% en 45%) met een algemene korting per volwassene, een werkkorting en een ouderkorting, uitbetaald aan wie werkt, een uitkering heeft of AOW krijgt; het zorgdeel van de algemene korting (1.500 euro) wordt aan iedere volwassene uitbetaald ([punt 1](../punten/01-belasting/README.md));
-- zorgtoeslag vervalt; het kindgebonden budget wordt een vast kindbedrag ([punt 2](../punten/02-toeslagen/README.md));
+- twee tarieven (37% en boven 80.000 euro 49,5%; in het eindbeeld 33% en 45%) met een algemene korting per volwassene, een werkkorting en een ouderkorting, uitbetaald aan wie werkt, een uitkering heeft of AOW krijgt; het zorgdeel van de algemene korting (1.500 euro) wordt aan iedere volwassene uitbetaald, de hele korting aan een partner zonder inkomen met een minderjarig kind ([punt 1](../punten/01-belasting/README.md));
+- zorgtoeslag vervalt; het kindgebonden budget wordt een kindbedrag dat alleen boven 80.000 euro afbouwt, naar Deens voorbeeld ([punt 2](../punten/02-toeslagen/README.md));
 - hypotheekrenteaftrek na acht jaar voor driekwart afgebouwd, daarna weg ([punt 13](../punten/13-wonen/README.md));
 - zelfstandigenaftrek weg; mkb-winstvrijstelling blijft volledig over de eerste 50.000 euro winst, daarboven na acht jaar half en daarna weg ([punt 6](../punten/06-begroting-en-rekensom/README.md));
 - gepensioneerden: geen AOW-premie over het inkomen tot de premiegrens, net als nu, plus een kleinere ouderenkorting van 1.200 euro (aanname) ([punt 17](../punten/17-aow-en-pensioen/README.md));

@@ -20,7 +20,7 @@ Eerlijk vooraf: de bedragen zijn nog niet doorgerekend door het CPB. Wat hier st
 *Mark (38) en Fatima (36) werken allebei, hebben twee kinderen van 6 en 9 en een koophuis met hypotheek.*
 
 - **Wat ze als eerste merken:** de werkbonus voor allebei, en geen terugvorderingen achteraf.
-- **Wat ze winnen:** kinderopvang wordt rechtstreeks aan de opvang betaald, zonder toeslag en zonder gedoe. Het bedrag per kind zit in de korting en wordt altijd uitbetaald. Elk kind krijgt een kindtegoed van 150 euro per jaar voor sport, zwemles of muziekles ([punt 30: Sport en gezond leven](../punten/30-sport-en-gezond-leven/README.md)).
+- **Wat ze winnen:** kinderopvang wordt rechtstreeks aan de opvang betaald, zonder toeslag en zonder gedoe. Het kindbedrag wordt altijd uitbetaald. Elk kind krijgt een kindtegoed van 150 euro per jaar voor sport, zwemles of muziekles ([punt 30: Sport en gezond leven](../punten/30-sport-en-gezond-leven/README.md)).
 - **Wat ze inleveren:** de hypotheekrenteaftrek wordt afgebouwd, na acht jaar voor driekwart. De opbrengst gaat eerst naar het tekort en pas later terug via een lager tarief ([punt 13: Wonen](../punten/13-wonen/README.md)).
 - **Eerlijk:** voor een gezin met een grote, recente hypotheek weegt de afbouw van de aftrek het zwaarst. De huidige combinatiekorting wordt een ouderkorting voor de partner die het minst verdient, en de kinderopvang wordt rechtstreeks betaald. Per saldo houdt zo'n gezin in de eerste jaren iets meer over, en daarna meer.
 

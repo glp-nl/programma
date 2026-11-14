@@ -55,9 +55,12 @@ GLU_OVERGANG = dict(
     toptarief_grens=80_000, # tweede tarief boven 80.000 euro ...
     toptarief=0.495,        # ... gelijk aan het huidige toptarief; in het eindbeeld 45%
     ouderkorting=3_000,     # werkende ouder met kind onder 12 (minstverdienende partner of alleenstaande ouder); vervangt de combinatiekorting
-    kindbedrag=1_000,       # aanname: vervangt het kindgebonden budget, altijd uitbetaald
-    kindbedrag_12plus=700,  # extra per kind van 12 tot 18, zoals nu in het kindgebonden budget
-    alo_bedrag=3_500,       # extra voor alleenstaande ouders, zoals de huidige alleenstaande-ouderkop
+    kindbedrag=1_500,       # vervangt het kindgebonden budget, altijd uitbetaald (Deens model)
+    kindbedrag_12plus=1_500,# extra per kind van 12 tot 18
+    alo_bedrag=4_500,       # extra voor alleenstaande ouders
+    kind_afbouw_grens=80_000,  # Deens model: boven de grens van het toptarief ...
+    kind_afbouw=0.05,          # ... daalt het kindbedrag met 5 cent per euro van het hoogste inkomen ...
+    kind_vloer=1_000,          # ... tot een vast minimum per kind
     aow_premie_gat=0.179,   # AOW'ers betalen geen AOW-premie: 17,9 procentpunt minder ...
     premiegrens=38_883,     # ... over het inkomen tot de premiegrens, net als nu
     ouderenkorting=1_200,   # aanname: kleinere ouderenkorting blijft, zodat AOW'ers er niet op achteruitgaan
@@ -245,13 +248,19 @@ def glu_huishouden(h: Huishouden, G):
         ouder = G["ouderenkorting"] if p.aow_leeftijd else 0
         t = b - G["korting"] - werk - ouder
         if t < 0 and not heeft_recht_op_uitbetaling:
-            t = max(t, -G["zorgdeel"])   # partner zonder inkomen: alleen het zorgdeel uitbetaald
+            # partner zonder inkomen: alleen het zorgdeel uitbetaald, de hele korting
+            # als er een minderjarig kind is (zorg voor kinderen thuis)
+            jonge_kinderen = any(k < 18 for k in h.kinderen)
+            t = max(t, -(G["korting"] if jonge_kinderen else G["zorgdeel"]))
         bruto += p.loon + p.winst + p.aow + p.pensioen
         belasting += t
     kids = [k for k in h.kinderen if k < 18]
     kindbedrag = G["kindbedrag"] * len(kids) + G["kindbedrag_12plus"] * len([k for k in kids if k >= 12])
     if kids and len(h.personen) == 1:
         kindbedrag += G["alo_bedrag"]
+    hoogste = max(p.loon + p.winst + p.pensioen + p.aow for p in h.personen)
+    kindbedrag = max(G["kind_vloer"] * len(kids),
+                     kindbedrag - G["kind_afbouw"] * max(0, hoogste - G["kind_afbouw_grens"]))
     kb = kinderbijslag(h.kinderen)
     kindtegoed = 150 * len([k for k in kids if k >= 4])
     btw = h.horeca_uitgaven * G["btw_horeca_stijging"]
