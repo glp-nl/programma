@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" alt="Groen-Liberale Unie. Groen. Liberaal. Eerlijk." width="100%">
 </p>
 
-**[Website](https://glu-2028.github.io/programma/)** · **[Alle punten](punten/README.md)** · **[Wat betekent dit voor jou?](voor-jou/README.md)** · **[Rekensom](punten/06-begroting-en-rekensom/README.md)** · **[Brochure (pdf)](assets/GLU-verkiezingsprogramma.pdf)** · **[Meeschrijven](CONTRIBUTING.md)**
+**[Website](https://glu-nl.github.io/programma/)** · **[Alle punten](punten/README.md)** · **[Wat betekent dit voor jou?](voor-jou/README.md)** · **[Rekensom](punten/06-begroting-en-rekensom/README.md)** · **[Brochure (pdf)](assets/GLU-verkiezingsprogramma.pdf)** · **[Meeschrijven](CONTRIBUTING.md)**
 
 # Nederland weer op koers
 
@@ -92,7 +92,7 @@ Het verhaal is simpel: eerst de rekening betalen, dan investeren, dan de belasti
 3. **Toets het.** Groen, liberaal en eerlijk. Kost het geld, dan pas je ook de rekensom aan. Elk feit krijgt een bron.
 4. **Bespreek het.** Iedereen kan reageren; de redactie voegt het samen na twee goedkeuringen.
 
-Alle spelregels staan in [CONTRIBUTING.md](CONTRIBUTING.md). Liever eerst overleggen? [Open een issue](https://github.com/GLU-2028/programma/issues/new/choose).
+Alle spelregels staan in [CONTRIBUTING.md](CONTRIBUTING.md). Liever eerst overleggen? [Open een issue](https://github.com/GLU-NL/programma/issues/new/choose).
 
 ## Zo zit het project in elkaar
 
@@ -116,9 +116,9 @@ _config.yml               Instellingen van de website
 .github/                  Sjablonen en de automatische publicatie
 ```
 
-De website [glu-2028.github.io/programma](https://glu-2028.github.io/programma/) wordt bij elke wijziging op `main` automatisch opnieuw gebouwd.
+De website [glu-nl.github.io/programma](https://glu-nl.github.io/programma/) wordt bij elke wijziging op `main` automatisch opnieuw gebouwd.
 
 ## Licentie
 
-- **Tekst** (programma, punten, brochure): [Creative Commons Naamsvermelding 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl). Vrij te hergebruiken, met bronvermelding. Zie [LICENSE](https://github.com/GLU-2028/programma/blob/main/LICENSE).
-- **Code van de website:** MIT. Zie [LICENSE-CODE](https://github.com/GLU-2028/programma/blob/main/LICENSE-CODE).
+- **Tekst** (programma, punten, brochure): [Creative Commons Naamsvermelding 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl). Vrij te hergebruiken, met bronvermelding. Zie [LICENSE](https://github.com/GLU-NL/programma/blob/main/LICENSE).
+- **Code van de website:** MIT. Zie [LICENSE-CODE](https://github.com/GLU-NL/programma/blob/main/LICENSE-CODE).

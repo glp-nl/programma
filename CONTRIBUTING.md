@@ -1,3 +1,6 @@
+---
+---
+
 # Meeschrijven aan het programma
 
 Iedereen mag meeschrijven aan het programma van de Groen-Liberale Unie, een groen-liberale denktank (geen partij). Elk punt van het programma staat in een eigen map onder [`punten/`](punten/README.md), met één bestand: `README.md`. Wil je iets aan de zorg veranderen, dan pas je alleen `punten/14-zorg/README.md` aan. Een voorstel doe je met een pull request: een voorgestelde wijziging in de tekst die anderen kunnen lezen, bespreken en goedkeuren. Een redactie beslist uiteindelijk wat erin komt.
