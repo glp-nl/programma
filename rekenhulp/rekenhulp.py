@@ -43,7 +43,7 @@ NU = dict(
 
 # GLP-varianten. Tarief en korting zijn de voorbeeldgetallen uit punt 1;
 # de echte bedragen volgen uit een doorrekening.
-GLU_OVERGANG = dict(
+GLP_OVERGANG = dict(
     naam="GLP na 8 jaar",
     tarief=0.37,            # punt 1: start rond het huidige basistarief (36 tot 38%)
     korting=4_500,          # algemene korting per volwassene (vervangt ook de zorgtoeslag)
@@ -75,7 +75,7 @@ GLU_OVERGANG = dict(
     btw_horeca_stijging=1.21 / 1.09 - 1,
     garantie=True,          # punt 2: overgangsgarantie, niemand netto minder dan in het oude stelsel
 )
-GLU_EIND = dict(GLU_OVERGANG, naam="GLP eindbeeld", tarief=0.33, toptarief=0.495, garantie=False,
+GLP_EIND = dict(GLP_OVERGANG, naam="GLP eindbeeld", tarief=0.33, toptarief=0.495, garantie=False,
                 hra_rest=0.0, mkb_rest=0.0)
 
 
@@ -312,8 +312,8 @@ VOORBEELDEN = [
 
 def bereken(h):
     nu = nu_huishouden(h)
-    a = glp_huishouden(h, GLU_OVERGANG)
-    b = glp_huishouden(h, GLU_EIND)
+    a = glp_huishouden(h, GLP_OVERGANG)
+    b = glp_huishouden(h, GLP_EIND)
     return nu, a, b
 
 
@@ -362,7 +362,7 @@ def kalibreer(hs):
     for h in hs:
         nu = nu_huishouden(h)["netto"]
         uit = []
-        for G in (dict(GLU_OVERGANG, garantie=False), GLU_EIND):
+        for G in (dict(GLP_OVERGANG, garantie=False), GLP_EIND):
             lo, hi = 0, 30_000
             for _ in range(60):
                 mid = (lo + hi) / 2
