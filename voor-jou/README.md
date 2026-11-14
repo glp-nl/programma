@@ -11,7 +11,7 @@ Eerlijk vooraf: de bedragen zijn nog niet doorgerekend door het CPB. Wat hier st
 *Sanne (26) werkt fulltime als verpleegkundige en huurt een appartement.*
 
 - **Wat ze als eerste merkt:** een werkbonus in jaar 1 en 2, en geen kleine terugvorderingen van toeslagen meer.
-- **Wat ze wint:** een eenvoudige belasting met een algemene korting en een werkkorting, waardoor ze iets minder belasting betaalt dan nu; elk extra uur werken levert netto meer op, want ze verliest geen toeslag. Er worden meer woningen gebouwd ([punt 13: Wonen](../punten/13-wonen/README.md)). Het eigen risico gaat niet omhoog.
+- **Wat ze wint:** een eenvoudige belasting met een algemene korting en een werkkorting, waardoor ze ongeveer evenveel belasting betaalt als nu; elk extra uur werken levert netto meer op, want ze verliest geen toeslag. Er worden meer woningen gebouwd ([punt 13: Wonen](../punten/13-wonen/README.md)). Het eigen risico gaat niet omhoog.
 - **Wat ze inlevert:** de AOW-leeftijd stijgt één op één mee met de levensverwachting, dus ze werkt later langer door ([punt 17: AOW](../punten/17-aow-en-pensioen/README.md)). Uit eten gaat naar 21% btw.
 - **Eerlijk:** de huurtoeslag verdwijnt het langzaamst, in het tempo waarin er woningen bijkomen. Tot die tijd kan iemand met een lage huur en veel huurtoeslag er tijdelijk iets op achteruitgaan.
 
@@ -22,15 +22,15 @@ Eerlijk vooraf: de bedragen zijn nog niet doorgerekend door het CPB. Wat hier st
 - **Wat ze als eerste merken:** de werkbonus voor allebei, en geen terugvorderingen achteraf.
 - **Wat ze winnen:** kinderopvang wordt rechtstreeks aan de opvang betaald, zonder toeslag en zonder gedoe. Het kindbedrag wordt altijd uitbetaald. Elk kind krijgt een kindtegoed van 150 euro per jaar voor sport, zwemles of muziekles ([punt 30: Sport en gezond leven](../punten/30-sport-en-gezond-leven/README.md)).
 - **Wat ze inleveren:** de hypotheekrenteaftrek wordt afgebouwd, na acht jaar voor driekwart. De opbrengst gaat eerst naar het tekort en pas later terug via een lager tarief ([punt 13: Wonen](../punten/13-wonen/README.md)).
-- **Eerlijk:** voor een gezin met een grote, recente hypotheek weegt de afbouw van de aftrek het zwaarst. De huidige combinatiekorting wordt een ouderkorting voor de partner die het minst verdient, en de kinderopvang wordt rechtstreeks betaald. Per saldo houdt zo'n gezin in de eerste jaren iets meer over, en daarna meer.
+- **Eerlijk:** voor een gezin met een grote, recente hypotheek weegt de afbouw van de aftrek het zwaarst. De huidige combinatiekorting wordt een ouderkorting voor de partner die het minst verdient, en de kinderopvang wordt rechtstreeks betaald. Door de kortingen en het kindbedrag houdt zo'n gezin ongeveer evenveel over. Met een hypotheek als die van Mark en Fatima kost de afbouw van de aftrek na acht jaar ongeveer 3.000 euro per jaar.
 
 ## De zzp'er
 
 *Daan (41) is zelfstandig ICT-consultant.*
 
 - **Wat hij als eerste merkt:** een eenvoudiger aangifte, die op één A4 past.
-- **Wat hij wint:** twee tarieven in plaats van drie schijven, minder regels, en de vrijheid om vrijwillig mee te doen met het pensioenfonds van zijn sector ([punt 25: Pensioen](../punten/25-pensioen/README.md)). Werkt hij met een bv, dan wordt winst die in het bedrijf blijft niet belast ([punt 4: Vermogen en winst](../punten/04-vermogen-en-winst/README.md)).
-- **Wat hij inlevert:** aftrekposten verdwijnen, ook de zelfstandigenaftrek. De mkb-winstvrijstelling blijft over de eerste 50.000 euro winst bestaan; daarboven verdwijnt hij stap voor stap. Die is al [flink afgebouwd naar 1.200 euro in 2026](https://www.mkbservicedesk.nl/nieuws/ondernemersnieuws/prinsjesdag-2026-dit-zijn-de-belangrijkste-plannen-voor-ondernemers) en wordt door de overheid zelf als [negatief beoordeeld](https://zoek.officielebekendmakingen.nl/blg-1264164.pdf). Daar staat het lagere tarief tegenover ([punt 1: Belasting: twee tarieven](../punten/01-belasting/README.md)).
+- **Wat hij wint:** een eenvoudiger stelsel, minder regels en de vrijheid om vrijwillig mee te doen met het pensioenfonds van zijn sector ([punt 25: Pensioen](../punten/25-pensioen/README.md)). Werkt hij met een bv, dan wordt winst die in het bedrijf blijft niet belast ([punt 4: Vermogen en winst](../punten/04-vermogen-en-winst/README.md)).
+- **Wat hij inlevert:** aftrekposten verdwijnen, ook de zelfstandigenaftrek. De mkb-winstvrijstelling blijft over de eerste 50.000 euro winst bestaan; daarboven verdwijnt hij stap voor stap. Die is al [flink afgebouwd naar 1.200 euro in 2026](https://www.mkbservicedesk.nl/nieuws/ondernemersnieuws/prinsjesdag-2026-dit-zijn-de-belangrijkste-plannen-voor-ondernemers) en wordt door de overheid zelf als [negatief beoordeeld](https://zoek.officielebekendmakingen.nl/blg-1264164.pdf). Daar staat de werkkorting tegenover ([punt 1: Belasting: eenvoudig en zonder toeslagen](../punten/01-belasting/README.md)).
 - **Eerlijk:** of Daan erop vooruitgaat, hangt af van zijn inkomen en hoeveel hij nu aftrekt. Dat moet de doorrekening laten zien.
 
 ## De gepensioneerde
@@ -40,7 +40,7 @@ Eerlijk vooraf: de bedragen zijn nog niet doorgerekend door het CPB. Wat hier st
 - **Wat hij als eerste merkt:** niets in de portemonnee. De btw op boodschappen gaat niet omhoog en het eigen risico ook niet.
 - **Wat hij wint:** zekerheid, want de AOW daalt nooit. Ouderenzorg wordt zo ingericht dat hij langer thuis kan wonen ([punt 15: Ouderenzorg](../punten/15-ouderenzorg/README.md)).
 - **Wat hij inlevert:** de AOW stijgt minder hard als het geld tekortschiet ([punt 17: AOW](../punten/17-aow-en-pensioen/README.md)). De zorgtoeslag gaat op in de algemene korting. Uit eten en hotels worden duurder.
-- **Eerlijk:** Wil betaalt een kleine AOW-bijdrage over zijn inkomen boven 25.000 euro, en krijgt een kleinere ouderenkorting naast de algemene korting. Per saldo houdt Wil ongeveer hetzelfde over, met een kleine plus op termijn. Ook wie alleen AOW heeft, gaat er niet op achteruit.
+- **Eerlijk:** Wil betaalt een kleine AOW-bijdrage over zijn inkomen boven 25.000 euro en krijgt een kleinere ouderenkorting naast de algemene korting. Per saldo houdt Wil ongeveer 1.000 euro per jaar minder over, tot de begroting sluit. Wie alleen AOW heeft, levert ongeveer 100 euro per jaar in.
 
 ## De boer
 

@@ -10,7 +10,7 @@ Wil je iets aanpassen? Open de map van dat punt en bewerk alleen dat bestand. Ko
 
 | # | Punt | In één zin |
 | --- | --- | --- |
-| 1 | [Belasting: twee tarieven](01-belasting/README.md) | Twee tarieven op inkomen met vaste kortingen; minder belasting op werk, meer op vervuiling. |
+| 1 | [Belasting: eenvoudig en zonder toeslagen](01-belasting/README.md) | De drie tarieven van nu, twee kortingen en een kindbedrag; geen toeslagen, geen aftrekposten en geen terugvorderingen. |
 | 2 | [Toeslagen vervangen](02-toeslagen/README.md) | Toeslagen verdwijnen in acht jaar; vaste kortingen, een kindbedrag en rechtstreeks betaalde kinderopvang. |
 | 3 | [Werk en sociale zekerheid](03-werk/README.md) | Makkelijker aannemen, korte maar stevige WW en snel naar nieuw werk (Deens model). |
 | 4 | [Vermogen en winst](04-vermogen-en-winst/README.md) | Winst in het bedrijf onbelast (Ests model); vermogen belast op echt rendement. |

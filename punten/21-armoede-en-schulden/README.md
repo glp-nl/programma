@@ -15,7 +15,7 @@ Volgens het CBS leefde [3,1% van de mensen en 2,8% van de kinderen in armoede in
 
 **Onze lijn: werk moet lonen, en de overheid mag zelf geen oorzaak van schulden zijn.**
 
-- **Vaste kortingen, geen terugvorderingen.** De algemene korting, de werkkorting en het kindbedrag uit [punt 1: Belasting: twee tarieven](../01-belasting/README.md) vervangt de toeslagen. Een groot deel van de schulden bij de overheid ontstaat nu door terugvorderingen van toeslagen; die verdwijnen.
+- **Vaste kortingen, geen terugvorderingen.** De algemene korting, de werkkorting en het kindbedrag uit [punt 1: Belasting: eenvoudig en zonder toeslagen](../01-belasting/README.md) vervangt de toeslagen. Een groot deel van de schulden bij de overheid ontstaat nu door terugvorderingen van toeslagen; die verdwijnen.
 - **Meer uren werken loont altijd.** Omdat je geen toeslag meer verliest, houd je van elke extra euro meer over. Dat pakt de grootste oorzaak van armoede onder werkenden aan.
 - **De overheid als één schuldeiser.** Belastingdienst, CJIB, UWV, SVB en gemeente innen via één loket, met één betalingsregeling. Op een gemiste betaling volgt eerst een gesprek, geen verhoging.
 - **Beslagvrije voet is heilig.** Wat je nodig hebt om van te leven, wordt nooit geïnd. Ook niet door de overheid.
