@@ -73,7 +73,7 @@ De rest komt daarna, in een vaste volgorde. Grote veranderingen in het bestuur l
 
 1. **Jaar 1 en 2: fundament.** Begroting op orde, kabinet van vakmensen, stroomnet en landbouwakkoord. Werkenden merken het meteen met een tijdelijke werkbonus.
 2. **Jaar 3 en 4: nieuw stelsel.** Twee belastingtarieven, toeslagen vervangen, nieuwe regels voor werk en migratie.
-3. **Jaar 5 tot 8: oogsten.** Het tekort is bijna weg. In het gunstige geval sluit de begroting al binnen acht jaar, anders rond het tiende jaar. Daarna gaat de belasting stap voor stap omlaag.
+3. **Jaar 5 tot 8: oogsten.** Het tekort daalt fors. In het gunstige geval is het na acht jaar bijna weg; voor een sluitende begroting zijn nog keuzes in de zorg nodig. Daarna gaat de belasting stap voor stap omlaag.
 
 Meer in [punt 20: Invoering](punten/20-invoering/README.md).
 
