@@ -236,7 +236,13 @@ def glp_huishouden(h: Huishouden, G):
             winst -= vrij
         inkomen = p.loon + winst + p.aow + p.pensioen - (hra if i == idx else 0)
         ink = max(0, inkomen)
-        b = ink * G["tarief"] + max(0, ink - G["toptarief_grens"]) * (G["toptarief"] - G["tarief"])
+        if G.get("tarief_laag") is not None:
+            # drie schijven: een laag eerste tarief tot grens_laag, dan tarief, boven toptarief_grens het toptarief
+            gl = G["grens_laag"]
+            b = (min(ink, gl) * G["tarief_laag"] + max(0, min(ink, G["toptarief_grens"]) - gl) * G["tarief"]
+                 + max(0, ink - G["toptarief_grens"]) * G["toptarief"])
+        else:
+            b = ink * G["tarief"] + max(0, ink - G["toptarief_grens"]) * (G["toptarief"] - G["tarief"])
         if p.aow_leeftijd:
             b -= min(ink, G["premiegrens"]) * G["aow_premie_gat"]
             b += G["aow_bijdrage"] * max(0, min(ink, G["premiegrens"]) - G["aow_bijdrage_vrij"])
@@ -245,14 +251,20 @@ def glp_huishouden(h: Huishouden, G):
         heeft_recht_op_uitbetaling = (p.loon + p.winst + p.aow) > 0 or p.pensioen > 0
         arbeid = p.loon + p.winst
         werk = min(G["werkkorting_max"], G["werkkorting_pct"] * arbeid)
+        if G.get("werkkorting_afbouw"):
+            # optioneel: werkkorting bouwt af boven een inkomensgrens, zoals de huidige arbeidskorting
+            werk = max(0, werk - G["werkkorting_afbouw"] * max(0, arbeid - G["werkkorting_afbouw_vanaf"]))
         jongste = min(h.kinderen) if h.kinderen else None
         if jongste is not None and jongste < 12 and arbeid > 0 and i == ouder_idx:
             werk += G["ouderkorting"]
         ouder = G["ouderenkorting"] if p.aow_leeftijd else 0
         # algemene korting, optioneel afbouwend boven een middeninkomen (standaard uit)
-        alg = max(G.get("zorgdeel", 0), G["korting"] - G.get("korting_afbouw", 0) * max(0, ink - G.get("korting_afbouw_vanaf", 0))) \
+        alg = max(G.get("korting_afbouw_vloer", G.get("zorgdeel", 0)), G["korting"] - G.get("korting_afbouw", 0) * max(0, ink - G.get("korting_afbouw_vanaf", 0))) \
             if G.get("korting_afbouw") else G["korting"]
         t = b - alg - werk - ouder
+        if G.get("uitbetaling_max") is not None and t < 0:
+            # optioneel: hoeveel van de kortingen boven de verschuldigde belasting wordt uitbetaald
+            t = max(t, -G["uitbetaling_max"])
         if t < 0 and not heeft_recht_op_uitbetaling:
             # partner zonder inkomen: alleen het zorgdeel uitbetaald, de hele korting
             # als er een minderjarig kind is (zorg voor kinderen thuis)
