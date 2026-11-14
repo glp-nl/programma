@@ -48,3 +48,9 @@ nav a:hover { color: var(--gold); }
   .content h1 { font-size: 1.8rem; }
   .content h2 { font-size: 1.3rem; }
 }
+
+/* Afbeeldingen en de samenvattingszin per punt */
+.content img { max-width: 100%; height: auto; border-radius: 12px; }
+.content blockquote { margin: 0 0 1.5rem; padding: .9rem 1.2rem; background: var(--green-light, #E6F2EC); border-left: 5px solid var(--gold, #F2B33D); border-radius: 0 10px 10px 0; color: var(--ink, #13201A); font-size: 1.08rem; }
+.content blockquote p { margin: 0; }
+.content hr { border: 0; border-top: 1px solid var(--line, #C9D6CF); margin: 2.5rem 0 1rem; }

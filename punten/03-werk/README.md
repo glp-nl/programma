@@ -1,0 +1,30 @@
+# 3. Werk en sociale zekerheid
+
+> Makkelijker aannemen, korte maar stevige WW en snel naar nieuw werk (Deens model).
+
+## In het kort
+
+- Makkelijker aannemen en ontslaan, een korte maar stevige WW en direct hulp naar nieuw werk (Deens model). Wie arbeidsongeschikt raakt, krijgt eerst hulp bij herstel; de toegang tot een uitkering wordt strenger.
+
+## Uitwerking
+
+Wij ruilen baanzekerheid in voor werkzekerheid: makkelijker aannemen en ontslaan, een korte maar stevige uitkering en snelle begeleiding naar nieuw werk.
+
+- **Voorbeeld Denemarken:** bedrijven kunnen daar [makkelijk ontslaan met een lage vergoeding, terwijl werklozen een hoge uitkering en actieve begeleiding en scholing krijgen](https://nos.nl/nieuwsuur/artikel/2157517-het-deense-model-snel-ontslagen-maar-ook-zo-weer-aan-het-werk). Volgens onderzoek [bleef de langdurige werkloosheid er laag, ook na de crisis, doordat mensen snel weer werk vinden](https://wol.iza.org/articles/the-danish-labor-market/v2/long).
+- **Wat wij overnemen:** soepeler ontslagrecht, een WW die korter duurt maar in de eerste maanden hoger is, en verplichte scholing of omscholing vanaf dag één.
+- **Loondoorbetaling bij ziekte korter** dan de huidige twee jaar, zodat kleine werkgevers weer vaste contracten durven te geven.
+- **Zelfstandigen:** vrij om te ondernemen, met één belastingregime ([punt 1: Belasting: één tarief](../01-belasting/README.md)) en een betaalbare basisverzekering tegen arbeidsongeschiktheid. Schijnzelfstandigheid aan de onderkant pakken we aan; wie zelf kiest en zijn tarief kan bepalen, laten we met rust.
+- **Meer uren werken loont:** het vlakke tarief en het einde van de toeslagen halen de straf op een extra werkdag weg.
+- **Eerlijk:** het Deense model is [een van de duurste van de OESO](https://nos.nl/nieuwsuur/artikel/2157517-het-deense-model-snel-ontslagen-maar-ook-zo-weer-aan-het-werk). Activering kost geld en verdient zich alleen terug als mensen echt sneller aan het werk komen.
+
+* **Arbeidsongeschiktheid: eerst herstel, dan uitkering.** De WIA-uitgaven [lopen tussen 2025 en 2040 met circa 4,2 miljard op](https://zoek.officielebekendmakingen.nl/ah-tk-20252026-1667.odt). Naar Deens voorbeeld krijgt wie ziek wordt eerst hulp bij herstel en ander passend werk. De toegang tot een langdurige uitkering wordt strenger; wie echt niet kan werken, houdt een fatsoenlijk vangnet. Eerlijk: dit raakt chronisch zieken, en het werkt alleen als de keuringen en begeleiding bij het UWV op orde zijn.
+
+## Kritiek en tegenargumenten
+
+Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
+
+- **Deens arbeidsmodel:** soepeler ontslag zonder goede begeleiding levert vooral onzekerheid op. Vakbonden zullen zich verzetten, en het model is duur.
+
+---
+
+← [Toeslagen vervangen](../02-toeslagen/README.md) · [Alle punten](../README.md) · [Vermogen en winst](../04-vermogen-en-winst/README.md) →

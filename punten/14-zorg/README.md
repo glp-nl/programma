@@ -1,0 +1,29 @@
+# 14. Zorg die betaalbaar blijft
+
+> Hulp bij de premie zonder toeslag, scherper basispakket, eigen risico niet omhoog.
+
+## In het kort
+
+- Hulp bij de zorgpremie gaat rechtstreeks, zonder toeslag en zonder terugbetalen.
+- Een scherper basispakket: wat niet aantoonbaar werkt, gaat eruit. Het eigen risico gaat niet omhoog.
+- De zorguitgaven groeien niet harder dan de economie. Roken wordt duurder, samen met de buurlanden, zodat minder mensen ziek worden.
+
+## Uitwerking
+
+Wij willen zorg die betaalbaar blijft voor wie het nodig heeft, zonder toeslagenstelsel.
+
+- **Startpunt:** de basisverzekering kost in 2026 gemiddeld [€159,30 per maand, met een eigen risico van €385](https://www.keuze.nl/zorgverzekering/basisverzekering). De premie stijgt vooral door [vergrijzing en hogere lonen voor zorgpersoneel](https://www.zorgwijzer.nl/faq/veranderingen-in-de-zorg).
+- **Toeslag vervalt, hulp blijft:** wie de premie niet kan betalen, krijgt hulp rechtstreeks via de verzekeraar, zonder jaarlijkse herberekening. Zie ook [punt 2: Toeslagen vervangen](../02-toeslagen/README.md).
+- **Eigen risico begrenzen** op een percentage van het inkomen, zodat lage inkomens zonder toeslag niet onder hun zorgkosten bezwijken.
+- **Scherper basispakket en preventie:** wat doelmatig is, blijft verzekerd. Meer inzet op preventie en minder administratie.
+- **Meer concurrentie en transparantie** tussen aanbieders en verzekeraars.
+
+## Kritiek en tegenargumenten
+
+Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
+
+- **Zorg:** zonder zorgtoeslag nemen de kosten voor lage inkomens toe, tenzij de vervangende hulp goed werkt.
+
+---
+
+← [Wonen](../13-wonen/README.md) · [Alle punten](../README.md) · [Ouderenzorg](../15-ouderenzorg/README.md) →

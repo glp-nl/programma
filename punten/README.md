@@ -1,0 +1,36 @@
+# Alle punten
+
+Elk punt van het programma heeft een eigen map met één bestand (`README.md`). Daarin staan altijd:
+
+1. **In het kort:** de hoofdlijn, zoals die ook in de brochure staat.
+2. **Uitwerking:** de onderbouwing, met cijfers, buitenlandse voorbeelden en bronnen.
+3. **Kritiek en tegenargumenten:** wat critici zeggen.
+
+Wil je iets aanpassen? Open de map van dat punt en bewerk alleen dat bestand. Kost of levert je voorstel geld op, pas dan ook [de rekensom](06-begroting-en-rekensom/README.md) aan.
+
+| # | Punt | In één zin |
+| --- | --- | --- |
+| 1 | [Belasting: één tarief](01-belasting/README.md) | Eén tarief op inkomen met een vaste korting; minder belasting op werk, meer op vervuiling. |
+| 2 | [Toeslagen vervangen](02-toeslagen/README.md) | Toeslagen verdwijnen in acht jaar; één korting en rechtstreeks betaalde kinderopvang. |
+| 3 | [Werk en sociale zekerheid](03-werk/README.md) | Makkelijker aannemen, korte maar stevige WW en snel naar nieuw werk (Deens model). |
+| 4 | [Vermogen en winst](04-vermogen-en-winst/README.md) | Winst in het bedrijf onbelast (Ests model); vermogen belast op echt rendement. |
+| 5 | [Een kleinere overheid](05-kleinere-overheid/README.md) | Minder ministeries, inhuur en subsidies; elke nieuwe regel vervalt na vijf jaar. |
+| 6 | [Begroting en rekensom](06-begroting-en-rekensom/README.md) | Nooit meer uitgeven dan er binnenkomt, vastgelegd in de wet. Hier staat de hele rekensom. |
+| 7 | [Bestuur door vakmensen](07-bestuur/README.md) | Ministers op kennis gekozen, de Kamer beslist; op termijn één Kamer. |
+| 8 | [Rechtsstaat en vrijheid](08-rechtsstaat/README.md) | Onafhankelijke rechters, privacy als grondrecht en menselijke maat. |
+| 9 | [Migratie](09-migratie/README.md) | Wie vlucht is welkom, blijven moet je verdienen, puntensysteem voor talent. |
+| 10 | [Groen op de liberale manier](10-groen/README.md) | Wie vervuilt, betaalt. Wie vergroent, verdient. Kernenergie naast wind en zon. |
+| 11 | [Groene landbouw, stikstof en stroomnet](11-landbouw-stikstof-stroomnet/README.md) | Boeren betaald voor natuur, Wageningen als motor, akkoord naar Deens voorbeeld. |
+| 12 | [Techland van Europa](12-techland/README.md) | Meer onderzoek door bedrijven, snelle vergunningen en kapitaal voor groeiers. |
+| 13 | [Wonen](13-wonen/README.md) | Bouwen, bouwen, bouwen; de hypotheekrenteaftrek langzaam afbouwen. |
+| 14 | [Zorg die betaalbaar blijft](14-zorg/README.md) | Hulp bij de premie zonder toeslag, scherper basispakket, eigen risico niet omhoog. |
+| 15 | [Ouderenzorg](15-ouderenzorg/README.md) | Langer thuis wonen, met meer techniek en minder papierwerk. |
+| 16 | [Onderwijs als fundament](16-onderwijs/README.md) | Leraar weer een topberoep (Fins model); taal en rekenen eerst. |
+| 17 | [AOW en pensioen](17-aow-en-pensioen/README.md) | AOW-leeftijd volgt de levensverwachting; vaste regels in plaats van ruzie (Zweeds model). |
+| 18 | [Defensie en Europa](18-defensie-en-europa/README.md) | NAVO-norm uit de begroting; vóór de Europese markt, tegen gezamenlijke schulden. |
+| 19 | [Veiligheid, gemeenten en mobiliteit](19-veiligheid-gemeenten-mobiliteit/README.md) | Misdaadgeld afpakken, cannabis legaal en gereguleerd, gemeenten meer eigen ruimte. |
+| 20 | [Invoering in acht jaar](20-invoering/README.md) | Eerst de begroting op orde, dan het nieuwe stelsel, daarna belasting omlaag. |
+
+Bronnen die in meerdere punten terugkomen staan in [achtergrond/bronnen.md](../achtergrond/bronnen.md).
+
+[← Terug naar de voorpagina](../README.md)

@@ -1,0 +1,73 @@
+# 9. Migratie
+
+> Wie vlucht is welkom, blijven moet je verdienen, puntensysteem voor talent.
+
+## In het kort
+
+- Wie vlucht voor oorlog of vervolging is altijd welkom.
+- Aanvragen uit veilige landen wijzen we af. Wie iets toevoegt met werk of kennis, komt via een puntensysteem.
+- Bescherming is tijdelijk. Vast verblijf verdien je in vijf jaar: werken, belasting betalen, de taal spreken.
+- Wie niet kan werken door ziekte of leeftijd, doet naar vermogen mee.
+- Is het land van herkomst weer veilig, dan volgt herbeoordeling. Wie aantoonbaar op schema ligt, mag de vijf jaar afmaken.
+- Een ernstig misdrijf betekent intrekking van de vergunning en uitzetting.
+- Gezinsmigratie en huwelijksmigratie beperken we zo ver als het recht toelaat.
+- Einddoel: een eigen uitzonderingspositie in de EU, zoals Denemarken.
+
+## Uitwerking
+
+In 2025 kwamen circa 309 duizend migranten naar Nederland en bedroeg het migratiesaldo ruim 93 duizend personen. Dat legt druk op woningen, zorg en onderwijs. Wij kiezen voor beheersing en selectie.
+
+**Onze lijn: wie vlucht voor oorlog is welkom, wie blijft moet dat verdienen.**
+
+- **Oorlog en vervolging: altijd plek.** Wie vlucht voor oorlog of vervolging krijgt bescherming. Daar staat geen maximum op.
+- **Veilige landen: afwijzen.** Aanvragen uit veilige landen worden in een versnelde procedure afgewezen. Wie iets toevoegt met werk of kennis, kan vanuit het eigen land een aanvraag doen via het puntensysteem. Asiel is geen route voor arbeidsmigratie.
+- **Bescherming is tijdelijk.** Een asielvergunning is tijdelijk en wordt steeds opnieuw beoordeeld. Dat sluit aan op de huidige wet: de [vergunning geldt drie jaar en asielvergunningen voor onbepaalde tijd worden niet meer verleend](https://www.njb.nl/wetgeving/wetsvoorstellen/asielnoodmaatregelenwet/).
+- **Is het land weer veilig, dan volgt herbeoordeling.** Bij elke verlenging toetst de IND of bescherming nog nodig is. Zo niet, dan eindigt de vergunning en volgt terugkeer, tenzij iemand intussen zelf een vast verblijf heeft verdiend. Wie bij de herbeoordeling kan aantonen dat hij op schema ligt (werk of opleiding, belasting betaald, taal op niveau, geen ernstig misdrijf), mag zijn vijf jaar afmaken. Inzet wordt zo beloond, ook als het land van herkomst tussentijds veilig wordt.
+- **Vast verblijf moet je verdienen.** Nu kan iemand [na vijf jaar een permanente status aanvragen, met eisen aan inkomen, openbare orde en inburgering](https://www.njb.nl/wetgeving/wetsvoorstellen/asielnoodmaatregelenwet/). Wij scherpen dat aan: vijf jaar gewerkt en belasting betaald, de taal op goed niveau en geen strafblad. Wie aantoonbaar niet kan werken door ziekte, handicap of leeftijd, verdient het op een andere manier: door de taal te leren en naar vermogen mee te doen, bijvoorbeeld met vrijwilligerswerk of mantelzorg. Een onafhankelijke arts stelt vast of iemand echt niet kan werken, zodat de uitzondering geen achterdeur wordt. Wie dat haalt, hoort erbij en houdt zijn status, ook als het land van herkomst later veilig wordt. Nederland biedt veiligheid en een goed bestaan; daar mag een inspanning tegenover staan. De vijf jaar zijn geen wachttijd maar een afspraak: de eisen liggen vanaf dag één vast, werken mag direct, en wie ze haalt weet zeker dat hij mag blijven. Onzeker is dus alleen wat je zelf niet doet.
+- **Ernstig misdrijf betekent einde verblijf.** Bij een veroordeling voor een ernstig misdrijf trekken we de tijdelijke vergunning in en volgt uitzetting. Dat past binnen het EU-recht, dat bij een vluchteling uitgaat van een ["bijzonder ernstig misdrijf", en wie bij terugkeer gevaar loopt mag ook na intrekking niet worden uitgezet](https://zoek.officielebekendmakingen.nl/dossier/kst-19637-2643.pdf). Het beleid is volgens het kabinet al [maximaal aangescherpt binnen het geldende EU-recht](https://www.eerstekamer.nl/eu/overig/20260609/beslisnota_bij_kamerbrief_2/document). Wij houden die grens aan en zorgen dat ze consequent wordt toegepast. Lichte vergrijpen leiden niet tot intrekking, maar tellen wel mee bij de vraag of iemand vast verblijf verdient.
+- **Verdragen aanpassen waar nodig.** Nederland sluit zich aan bij de [negen landen die op initiatief van Denemarken en Italië een nieuw gesprek willen over de uitleg van het EVRM, met ruimere uitzettingsbevoegdheden](https://www.clingendael.org/pub/2026/grenzen-verleggen/annex-debat-over-ontwikkelingen-evrm). In Brussel zetten we in op aanpassing van de Europese asielregels, zodat wie een ernstig misdrijf pleegt ook daadwerkelijk kan worden uitgezet.
+- **Streefcijfer voor het hele migratiesaldo**, jaarlijks vastgesteld door de Kamer en afgestemd op woningbouw, zorg en onderwijs. We sturen op arbeids- en studiemigratie, waar Nederland zelf over gaat. Laagbetaalde arbeidsmigratie remmen we via de werkgever, die de echte kosten van huisvesting betaalt.
+- **Integratie is een plicht** vanaf dag één: taal leren en werken, ook tijdens de procedure.
+
+**Gezinsmigratie: zo beperkt als het recht toelaat**
+
+Wij willen gezinsmigratie van buiten de EU terugbrengen tot het minimum. Een volledig verbod kan niet zolang Nederland gebonden is aan de Europese gezinsherenigingsrichtlijn en het recht op gezinsleven uit het EVRM. De regels gelden voor iedereen gelijk, ongeacht het land van herkomst.
+
+- **Nareis bij asiel:** alleen het kerngezin, dus echtgenoot en minderjarige kinderen. Dat is sinds dit jaar al wet, net als de [wachttijd van twee jaar, de inkomenseis en de huisvestingseis voor subsidiair beschermden](https://www.njb.nl/wetgeving/staatsbladen/invoering-tweestatusstelsel/). Wij handhaven dat strikt.
+- **Geen nareis zonder eigen inkomen en woning**, overal waar de richtlijn dat toelaat. Voor erkende vluchtelingen die binnen drie maanden nareis aanvragen [mag dat nu niet](https://zoek.officielebekendmakingen.nl/blg-1198620.pdf); dat willen we in Brussel veranderen.
+- **Gezin verdient mee:** nareizigers volgen dezelfde route van vijf jaar werk, taal en geen ernstig misdrijf. Hun verblijf hangt af van dat van de hoofdaanvrager.
+- **Huwelijksmigratie fors beperken.** Wie een partner van buiten de EU wil laten overkomen, moet die zelf kunnen onderhouden. Eisen: een hogere leeftijdsgrens voor beide partners naar Deens voorbeeld (daar [24 jaar](https://www.dailysabah.com/turkey/2019/07/11/eu-court-rules-against-denmark-in-turkish-couples-reunification-case/amp)), een stevige inkomenseis, een taalexamen vóór aankomst en de eerste vijf jaar geen recht op uitkeringen. De Europese richtlijn staat nu een leeftijdsgrens tot 21 jaar toe; hoger kan pas met een opt-out.
+- **Gedwongen huwelijken en huwelijken met minderjarigen** worden niet erkend en leveren nooit een verblijfsrecht op.
+- **Eerlijk:** de grens ligt bij de rechter in Straatsburg. Die oordeelde dat Denemarken te ver ging met [drie jaar wachten op gezinshereniging](https://www.boom.nl/media/42/m_p_23.02_geertsema.pdf), terwijl twee jaar in Zweden wel mocht. Ook met een opt-out is "nooit" dus niet haalbaar. De regels raken bovendien Nederlanders die met iemand van buiten de EU trouwen; voor een liberale partij is dat een inperking van eigen keuzevrijheid die we alleen rechtvaardigen met de eis dat je je gezin zelf onderhoudt. Critici wijzen erop dat gezinnen gescheiden houden de integratie van wie al hier is juist kan vertragen.
+
+* **Uitzondering voor wie hier komt werken:** wie via het puntensysteem een werkvergunning krijgt, mag partner en kinderen meenemen. Hij onderhoudt ze zelf, en de partner mag direct werken. Het gezin volgt dezelfde route van vijf jaar. Zo blijft Nederland aantrekkelijk voor het talent dat het techland nodig heeft ([punt 12: Techland van Europa](../12-techland/README.md)), zonder dat de strenge regels voor huwelijksmigratie worden uitgehold.
+
+**Einddoel: een eigen uitzonderingspositie, net als Denemarken**
+
+- **Wat we willen:** een opt-out op het Europese asiel- en migratiebeleid, zodat Nederland zelf bepaalt wanneer een vergunning wordt ingetrokken en wie vast verblijf krijgt. De bescherming van oorlogsvluchtelingen blijft overeind.
+- **Hoe dat werkt:** een opt-out kan alleen bij een wijziging van het EU-verdrag, en [daarvoor is unanimiteit van alle lidstaten nodig](https://www.vrt.be/vrtnws/nl/2024/09/18/nederland-asiel-migratie-europese-commissie/). Nederland vroeg er in 2024 al om; de Commissie antwoordde dat [een verdragswijziging niet aan de orde is en de regels blijven gelden](https://nos.nl/l/2537599).
+- **Onze aanpak verschilt op drie punten.** Wij maken de opt-out een harde eis bij de eerstvolgende verdragswijziging, bijvoorbeeld bij uitbreiding van de EU, waar Nederland een veto heeft. Wij zoeken bondgenoten onder de [negen landen die al ruimte willen](https://www.clingendael.org/pub/2026/grenzen-verleggen/annex-debat-over-ontwikkelingen-evrm), zodat het geen Nederlands soloverzoek is. En tot die tijd voeren wij de Europese regels gewoon uit en benutten we alle ruimte die er is.
+- **Eerlijk:** een opt-out haalt alleen het EU-recht weg. Het EVRM en het verbod om mensen terug te sturen naar gevaar blijven gelden; ook Denemarken is daaraan gebonden. Andere lidstaten noemden het Nederlandse verzoek eerder [een slecht plan](https://nos.nl/l/2540315). Reken op tien jaar of langer, en op een prijs die Nederland elders in de onderhandelingen betaalt.
+
+**Wat nu al kan en wat niet**
+
+| Maatregel | Kan nu | Vraagt wijziging van EU-recht of verdrag |
+| --- | --- | --- |
+| Altijd plek voor oorlogsvluchtelingen | Ja |  |
+| Versnelde afwijzing uit veilige landen | Ja |  |
+| Tijdelijke vergunning, herbeoordeling bij verlenging | Ja |  |
+| Vast verblijf pas na vijf jaar werk, taal en geen strafblad | Grotendeels | Strengere eisen dan de EU-status toelaat |
+| Intrekken bij een (bijzonder) ernstig misdrijf | Ja | Nee |
+| Uitzetten naar een land waar gevaar dreigt | Nee | Ja, en dit is het moeilijkst te veranderen |
+
+- **Eerlijk:** Zolang de opt-out er niet is, geldt: Denemarken kan strenger zijn [dankzij een uitzonderingspositie binnen de EU](https://www.universiteitleiden.nl/in-de-media/2025/12/denemarken-als-gidsland-voor-migratiebeleid-een-model-met-beperkingen); Nederland heeft die niet. Het opzeggen van het Vluchtelingenverdrag helpt volgens een eerdere kabinetsreactie weinig, omdat [de beperkingen vooral uit het EVRM en het EU-recht komen](https://zoek.officielebekendmakingen.nl/kst-35300-VI-BF.odt). De weg loopt dus via Brussel en Straatsburg, en die kost jaren. Critici waarschuwen bovendien dat het verbod op terugsturen naar gevaar de kern van de bescherming is.
+
+## Kritiek en tegenargumenten
+
+Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
+
+- **Migratie:** een deel van het beleid (uitzetten bij gevaar in het herkomstland, een hogere leeftijdsgrens voor partners, de opt-out) hangt af van Europese regels en kost jaren. Critici vinden vijf jaar onzekerheid en strenge gezinsregels slecht voor de integratie; voorstanders vinden dat blijven een inspanning mag vragen. Werkgevers wijzen bovendien op arbeidstekorten en vergrijzing.
+
+---
+
+← [Rechtsstaat en vrijheid](../08-rechtsstaat/README.md) · [Alle punten](../README.md) · [Groen op de liberale manier](../10-groen/README.md) →

@@ -1,46 +1,86 @@
-# Groen-Liberale Unie (GLU): open verkiezingsprogramma
+<p align="center">
+  <img src="assets/banner.svg" alt="Groen-Liberale Unie. Groen. Liberaal. Eerlijk." width="100%">
+</p>
 
-**Groen. Liberaal. Eerlijk.**
+**[Website](https://glu-2028.github.io/programma/)** · **[Alle punten](punten/README.md)** · **[Rekensom](punten/06-begroting-en-rekensom/README.md)** · **[Brochure (pdf)](assets/GLU-verkiezingsprogramma.pdf)** · **[Meeschrijven](CONTRIBUTING.md)**
 
-Dit is het verkiezingsprogramma van de Groen-Liberale Unie, als open project. Iedereen kan het lezen, hergebruiken en via pull requests voorstellen doen om het te verbeteren.
+# Nederland weer op koers
 
-> **Status: concept.** De partijnaam is een werktitel. De bedragen zijn indicatief en nog niet doorgerekend door het CPB.
+Mensen weten zelf het beste wat goed is voor hun gezin, hun bedrijf en hun toekomst. De overheid doet minder, maar doet dat goed: veiligheid, rechtsstaat, infrastructuur, onderwijs en een vangnet voor wie het echt nodig heeft. Wij combineren economische vrijheid met zorg voor natuur en klimaat. Een gezond milieu is een voorwaarde voor welvaart, en prijsprikkels en innovatie werken beter dan verboden en subsidiecircussen.
 
-## Lezen
+Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pull request verbeteringen voorstellen. Elk punt staat in een eigen map, dus wie iets wil aanpassen aan bijvoorbeeld zorg, opent gewoon de map `punten/14-zorg`.
 
-- **Hoofdlijnen:** [index.md](index.md)
-- **Toelichting, cijfers en bronnen:** [toelichting/](toelichting/index.md), met de rekensom in [hoofdstuk 10](toelichting/10-overheidsfinancien.md)
-- **Brochure (pdf, 4 pagina's):** [assets/GLU-verkiezingsprogramma.pdf](assets/GLU-verkiezingsprogramma.pdf)
+> **Status: concept.** De partijnaam is een werktitel. Bedragen zijn indicatief en nog niet doorgerekend door het CPB.
 
-De website wordt automatisch gebouwd met GitHub Pages zodra er iets op de hoofdbranch verandert.
+## Het programma in 20 punten
+
+| # | Punt | In één zin |
+| --- | --- | --- |
+| 1 | [Belasting: één tarief](punten/01-belasting/README.md) | Eén tarief op inkomen met een vaste korting; minder belasting op werk, meer op vervuiling. |
+| 2 | [Toeslagen vervangen](punten/02-toeslagen/README.md) | Toeslagen verdwijnen in acht jaar; één korting en rechtstreeks betaalde kinderopvang. |
+| 3 | [Werk en sociale zekerheid](punten/03-werk/README.md) | Makkelijker aannemen, korte maar stevige WW en snel naar nieuw werk (Deens model). |
+| 4 | [Vermogen en winst](punten/04-vermogen-en-winst/README.md) | Winst in het bedrijf onbelast (Ests model); vermogen belast op echt rendement. |
+| 5 | [Een kleinere overheid](punten/05-kleinere-overheid/README.md) | Minder ministeries, inhuur en subsidies; elke nieuwe regel vervalt na vijf jaar. |
+| 6 | [Begroting en rekensom](punten/06-begroting-en-rekensom/README.md) | Nooit meer uitgeven dan er binnenkomt, vastgelegd in de wet. Hier staat de hele rekensom. |
+| 7 | [Bestuur door vakmensen](punten/07-bestuur/README.md) | Ministers op kennis gekozen, de Kamer beslist; op termijn één Kamer. |
+| 8 | [Rechtsstaat en vrijheid](punten/08-rechtsstaat/README.md) | Onafhankelijke rechters, privacy als grondrecht en menselijke maat. |
+| 9 | [Migratie](punten/09-migratie/README.md) | Wie vlucht is welkom, blijven moet je verdienen, puntensysteem voor talent. |
+| 10 | [Groen op de liberale manier](punten/10-groen/README.md) | Wie vervuilt, betaalt. Wie vergroent, verdient. Kernenergie naast wind en zon. |
+| 11 | [Groene landbouw, stikstof en stroomnet](punten/11-landbouw-stikstof-stroomnet/README.md) | Boeren betaald voor natuur, Wageningen als motor, akkoord naar Deens voorbeeld. |
+| 12 | [Techland van Europa](punten/12-techland/README.md) | Meer onderzoek door bedrijven, snelle vergunningen en kapitaal voor groeiers. |
+| 13 | [Wonen](punten/13-wonen/README.md) | Bouwen, bouwen, bouwen; de hypotheekrenteaftrek langzaam afbouwen. |
+| 14 | [Zorg die betaalbaar blijft](punten/14-zorg/README.md) | Hulp bij de premie zonder toeslag, scherper basispakket, eigen risico niet omhoog. |
+| 15 | [Ouderenzorg](punten/15-ouderenzorg/README.md) | Langer thuis wonen, met meer techniek en minder papierwerk. |
+| 16 | [Onderwijs als fundament](punten/16-onderwijs/README.md) | Leraar weer een topberoep (Fins model); taal en rekenen eerst. |
+| 17 | [AOW en pensioen](punten/17-aow-en-pensioen/README.md) | AOW-leeftijd volgt de levensverwachting; vaste regels in plaats van ruzie (Zweeds model). |
+| 18 | [Defensie en Europa](punten/18-defensie-en-europa/README.md) | NAVO-norm uit de begroting; vóór de Europese markt, tegen gezamenlijke schulden. |
+| 19 | [Veiligheid, gemeenten en mobiliteit](punten/19-veiligheid-gemeenten-mobiliteit/README.md) | Misdaadgeld afpakken, cannabis legaal en gereguleerd, gemeenten meer eigen ruimte. |
+| 20 | [Invoering in acht jaar](punten/20-invoering/README.md) | Eerst de begroting op orde, dan het nieuwe stelsel, daarna belasting omlaag. |
+
+## Zo pakken we het aan
+
+1. **Jaar 1 en 2: fundament.** Begroting op orde, kabinet van vakmensen, stroomnet en landbouwakkoord. Werkenden merken het meteen met een tijdelijke werkbonus.
+2. **Jaar 3 en 4: nieuw stelsel.** Eén belastingtarief, toeslagen vervangen, nieuwe regels voor werk en migratie.
+3. **Jaar 5 tot 8: oogsten.** De begroting sluit en de belasting gaat stap voor stap omlaag.
+
+Meer in [punt 20: Invoering](punten/20-invoering/README.md).
+
+## Eerlijk over de rekening
+
+Een simpel belastingstelsel waarin werken loont, een overheid die niet meer uitgeeft dan er binnenkomt en zich beperkt tot haar kerntaken, en een land dat investeert in onderwijs, techniek en een schone leefomgeving. Niet alles kan tegelijk en niet iedereen gaat er direct op vooruit. Wij beloven daarom een volgorde en een eerlijke rekening, geen wonderen.
+
+Wie wat bijdraagt en hoe het tekort dicht gaat, staat zwart op wit in [de rekensom](punten/06-begroting-en-rekensom/README.md). Bij elk punt staan ook de sterkste tegenargumenten. Eén kanttekening geldt voor het hele programma:
+
+- **Buitenlandse voorbeelden:** wat in Denemarken, Zweden of Estland werkt, werkt hier niet vanzelf. Die landen zijn kleiner, hebben andere instituties en meer onderling vertrouwen.
 
 ## Meeschrijven
 
-Lees eerst [CONTRIBUTING.md](CONTRIBUTING.md). In het kort:
+1. **Kies een punt.** Open de map in [`punten/`](punten/README.md). Elk punt is één bestand: `README.md`.
+2. **Pas het aan.** Klik op het potloodje rechtsboven, of op "Deze pagina verbeteren" onderaan de website. GitHub maakt dan zelf een pull request voor je.
+3. **Toets het.** Groen, liberaal en eerlijk. Kost het geld, dan pas je ook de rekensom aan. Elk feit krijgt een bron.
+4. **Bespreek het.** Iedereen kan reageren; de redactie voegt het samen na twee goedkeuringen.
 
-1. Elk voorstel moet groen, liberaal en eerlijk zijn.
-2. Kost of levert het geld op, dan pas je ook de rekensom aan.
-3. Elk feit krijgt een bron, en de sterkste tegenargumenten staan erbij.
-4. De redactie beslist na bespreking.
+Alle spelregels staan in [CONTRIBUTING.md](CONTRIBUTING.md). Liever eerst overleggen? [Open een issue](https://github.com/GLU-2028/programma/issues/new/choose).
 
-## Opbouw van het project
+## Zo zit het project in elkaar
 
 ```
-index.md                  Hoofdlijnen (homepage van de website)
-toelichting/              22 hoofdstukken, kanttekeningen en bronnen
-meeschrijven.md           Uitleg voor nieuwe meeschrijvers (op de website)
-assets/                   Brochure (pdf) en opmaak van de website
+README.md                 Deze voorpagina (ook de homepage van de website)
+punten/
+  README.md               Overzicht van alle punten
+  01-belasting/README.md  Eén map per punt: in het kort, uitwerking, kritiek
+  ...
+  20-invoering/README.md
+achtergrond/bronnen.md    Bronnen die op meerdere plekken terugkomen
+assets/                   Brochure (pdf), banner en opmaak van de website
+CONTRIBUTING.md           Spelregels voor meeschrijvers
 _layouts/, _config.yml    Instellingen van de website
-.github/                  Sjablonen voor voorstellen en de publicatie naar GitHub Pages
+.github/                  Sjablonen en de automatische publicatie
 ```
 
-## Website aanzetten
-
-1. Zet dit project op GitHub.
-2. Ga naar **Settings › Pages** en kies bij **Source** voor **GitHub Actions**.
-3. Bij de volgende wijziging op `main` staat de website online op `https://<organisatie>.github.io/<project>/`.
+De website [glu-2028.github.io/programma](https://glu-2028.github.io/programma/) wordt bij elke wijziging op `main` automatisch opnieuw gebouwd.
 
 ## Licentie
 
-- **Tekst** (programma, toelichting, brochure): [Creative Commons Naamsvermelding 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl). Zie [LICENSE](LICENSE).
-- **Broncode van de website:** MIT. Zie [LICENSE-CODE](LICENSE-CODE).
+- **Tekst** (programma, punten, brochure): [Creative Commons Naamsvermelding 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl). Vrij te hergebruiken, met bronvermelding. Zie [LICENSE](https://github.com/GLU-2028/programma/blob/main/LICENSE).
+- **Code van de website:** MIT. Zie [LICENSE-CODE](https://github.com/GLU-2028/programma/blob/main/LICENSE-CODE).

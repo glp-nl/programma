@@ -4,9 +4,19 @@ lang: nl
 markdown: kramdown
 kramdown:
   auto_ids: true
+plugins:
+  - jekyll-readme-index
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-titles-from-headings
+  - jekyll-default-layout
+relative_links:
+  enabled: true
+  collections: false
+titles_from_headings:
+  enabled: true
+  strip_title: false
 exclude:
-  - README.md
-  - CONTRIBUTING.md
   - LICENSE
   - LICENSE-CODE
   - .github
