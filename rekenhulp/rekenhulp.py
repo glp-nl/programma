@@ -3,8 +3,8 @@
 
 Vergelijkt het besteedbaar inkomen per jaar:
   - nu (regels 2026),
-  - GLP na acht jaar (37% en boven 80.000 euro 49,5%, hypotheekrenteaftrek voor driekwart afgebouwd),
-  - GLP eindbeeld (33% en boven 80.000 euro 49,5% tot de begroting sluit, aftrekposten volledig weg).
+  - GLP na acht jaar (drie schijven zoals nu, twee afbouwende kortingen, hypotheekrenteaftrek voor driekwart afgebouwd),
+  - GLP eindbeeld (zelfde tarieven, aftrekposten volledig weg; lagere tarieven pas als het tekort onder 1% zit).
 
 Dit is geen doorrekening. Het is een open rekenvoorbeeld met versimpelingen,
 die allemaal in README.md staan. Alle parameters staan bovenaan, met bron.
@@ -45,22 +45,32 @@ NU = dict(
 # de echte bedragen volgen uit een doorrekening.
 GLP_OVERGANG = dict(
     naam="GLP na 8 jaar",
-    tarief=0.37,            # punt 1: start rond het huidige basistarief (36 tot 38%)
-    korting=4_500,          # algemene korting per volwassene (vervangt ook de zorgtoeslag)
+    # Werkhypothese november 2026 (punt 1): drie schijven zoals nu, twee kortingen die afbouwen,
+    # geen toeslagen en geen aftrekposten. Doorgerekend met landelijk.py: circa 3,8 miljard.
+    tarief_laag=0.3575,     # eerste schijf, zoals nu ...
+    grens_laag=38_883,      # ... tot 38.883 euro
+    tarief=0.3756,          # tweede schijf, zoals nu
+    korting=4_000,          # algemene korting per volwassene (vervangt ook de zorgtoeslag) ...
+    korting_afbouw=0.08,    # ... bouwt vanaf 30.000 euro met 8% af ...
+    korting_afbouw_vanaf=30_000,
+    korting_afbouw_vloer=0, # ... tot nul, zoals de huidige algemene heffingskorting
     zorgdeel=1_500,         # deel van de korting dat de zorgtoeslag vervangt (de helft van de huidige
                             #     maximale zorgtoeslag voor partners); wordt altijd uitbetaald, ook
                             #     aan een partner zonder inkomen
     werkkorting_pct=0.30,   # werkkorting: 30% van het arbeidsinkomen ...
-    werkkorting_max=5_300,  # ... tot maximaal 5.300 euro (bereikt bij 17.667 euro)
-    toptarief_grens=80_000, # tweede tarief boven 80.000 euro ...
+    werkkorting_max=5_000,  # ... tot maximaal 5.000 euro ...
+    werkkorting_afbouw=0.06,       # ... en bouwt vanaf 45.000 euro met 6% af, zoals de arbeidskorting
+    werkkorting_afbouw_vanaf=45_000,
+    toptarief_grens=80_000, # derde schijf boven 80.000 euro ...
     toptarief=0.495,        # ... gelijk aan het huidige toptarief; blijft zo tot de begroting sluit
-    ouderkorting=3_000,     # werkende ouder met kind onder 12 (minstverdienende partner of alleenstaande ouder); vervangt de combinatiekorting
+    ouderkorting=2_500,     # werkende ouder met kind onder 12 (minstverdienende partner of alleenstaande ouder); vervangt de combinatiekorting
     kindbedrag=1_500,       # vervangt het kindgebonden budget, altijd uitbetaald (Deens model)
     kindbedrag_12plus=1_500,# extra per kind van 12 tot 18
     alo_bedrag=4_500,       # extra voor alleenstaande ouders
-    kind_afbouw_grens=80_000,  # Deens model: boven de grens van het toptarief ...
-    kind_afbouw=0.05,          # ... daalt het kindbedrag met 5 cent per euro van het hoogste inkomen ...
-    kind_vloer=1_000,          # ... tot een vast minimum per kind
+    kind_afbouw_grens=45_000,  # boven 45.000 euro (hoogste inkomen in het huishouden) ...
+    kind_afbouw=0.06,          # ... daalt het kindbedrag met 6 cent per euro ...
+    kind_vloer=0,              # ... tot nul, zoals het kindgebonden budget nu
+    korting_partner_kind=3_000,  # partner zonder inkomen met een minderjarig kind: 3.000 euro uitbetaald
     aow_premie_gat=0.179,   # AOW'ers betalen geen AOW-premie: 17,9 procentpunt minder ...
     premiegrens=38_883,     # ... over het inkomen tot de premiegrens, net als nu
     aow_bijdrage=0.10,      # tijdelijke AOW-bijdrage van gepensioneerden (tot de begroting sluit): 10% ...
@@ -75,8 +85,9 @@ GLP_OVERGANG = dict(
     btw_horeca_stijging=1.21 / 1.09 - 1,
     garantie=True,          # punt 2: overgangsgarantie, niemand netto minder dan in het oude stelsel
 )
-GLP_EIND = dict(GLP_OVERGANG, naam="GLP eindbeeld", tarief=0.33, toptarief=0.495, garantie=False,
-                hra_rest=0.0, mkb_rest=0.0)
+# Eindbeeld: alle aftrekposten weg. Lagere tarieven en twee schijven komen pas als het tekort onder
+# de 1% zit; die zitten hier bewust niet in, omdat ze afhangen van de ruimte op dat moment.
+GLP_EIND = dict(GLP_OVERGANG, naam="GLP eindbeeld", garantie=False, hra_rest=0.0, mkb_rest=0.0)
 
 
 @dataclass
@@ -269,7 +280,7 @@ def glp_huishouden(h: Huishouden, G):
             # partner zonder inkomen: alleen het zorgdeel uitbetaald, de hele korting
             # als er een minderjarig kind is (zorg voor kinderen thuis)
             jonge_kinderen = any(k < 18 for k in h.kinderen)
-            t = max(t, -(G["korting"] if jonge_kinderen else G["zorgdeel"]))
+            t = max(t, -(G.get("korting_partner_kind", G["korting"]) if jonge_kinderen else G["zorgdeel"]))
         bruto += p.loon + p.winst + p.aow + p.pensioen
         belasting += t
     kids = [k for k in h.kinderen if k < 18]

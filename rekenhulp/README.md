@@ -9,7 +9,8 @@ Dit is geen doorrekening door het CPB. Het rekent alleen de inkomstenbelasting e
 ```
 python3 rekenhulp.py                   # de voorbeeldhuishoudens
 python3 rekenhulp.py --json mijn.json  # je eigen huishouden, zie voorbeeld.json
-python3 rekenhulp.py --kalibreer       # welke korting is nodig zodat niemand erop achteruitgaat?
+python3 rekenhulp.py --kalibreer       # welke korting zou nodig zijn zodat niemand erop achteruitgaat?
+python3 landelijk.py                   # wat kost het stelsel voor heel Nederland?
 python3 rekenhulp.py --markdown        # uitkomst als tabel
 ```
 
@@ -17,60 +18,70 @@ Alleen Python 3 nodig, geen extra pakketten.
 
 ## Uitkomst (stand november 2026)
 
-Voorbeeldgetallen uit [punt 1](../punten/01-belasting/README.md):
+De werkhypothese uit [punt 1](../punten/01-belasting/README.md):
 
-- tarief 37% tot 80.000 euro en 49,5% daarboven na acht jaar; in het eindbeeld 33%, en 49,5% boven 80.000 euro tot de begroting sluit;
-- een algemene korting van 4.500 euro per volwassene, waarvan 1.500 euro (het zorgdeel, ter vervanging van de zorgtoeslag) ook wordt uitbetaald aan een partner zonder inkomen, en de hele korting als er een minderjarig kind is;
-- een werkkorting van 30% van het arbeidsinkomen, tot maximaal 5.300 euro, zonder afbouw;
-- een ouderkorting van 3.000 euro voor de minstverdienende werkende ouder met een kind onder de 12;
-- een kindbedrag van 1.500 euro per kind, 1.500 euro extra vanaf 12 jaar, en 4.500 euro extra voor alleenstaande ouders. Naar Deens voorbeeld daalt het boven 80.000 euro (het hoogste inkomen in het huishouden) met 5 cent per euro, tot minimaal 1.000 euro per kind.
+- de drie tarieven van nu: 35,75% tot 38.883 euro, 37,56% tot 80.000 euro en 49,5% daarboven;
+- een algemene korting van 4.000 euro per volwassene, die vanaf 30.000 euro met 8% afbouwt tot nul. Een partner zonder inkomen krijgt 1.500 euro uitbetaald (het zorgdeel, ter vervanging van de zorgtoeslag) of 3.000 euro als er een minderjarig kind is;
+- een werkkorting van 30% van het arbeidsinkomen, tot maximaal 5.000 euro, die vanaf 45.000 euro met 6% afbouwt;
+- een ouderkorting van 2.500 euro voor de minstverdienende werkende ouder met een kind onder de 12;
+- een kindbedrag van 1.500 euro per kind, 1.500 euro extra vanaf 12 jaar en 4.500 euro extra voor alleenstaande ouders. Vanaf 45.000 euro (het hoogste inkomen in het huishouden) daalt het met 6 cent per euro, tot nul.
 
 | Huishouden | Besteedbaar nu | GLP na 8 jaar | GLP eindbeeld |
 | --- | --- | --- | --- |
-| De starter (Sanne): verpleegkundige, fulltime, huurt; geen huurtoeslag | 34.874 | +1.254 per jaar (+104 per maand) | +2.934 per jaar (+244 per maand) |
-| Het gezin (Mark en Fatima): twee werkenden, kinderen van 6 en 9, hypotheek van circa 320.000 | 82.765 | +1.463 per jaar (+122 per maand) | +4.071 per jaar (+339 per maand) |
-| De zzp'er (Daan): ICT-consultant, eenmanszaak, huurt | 61.041 | +5.316 per jaar (+443 per maand) | +7.640 per jaar (+637 per maand) |
-| De gepensioneerde (Wil): alleenstaand, AOW plus 15.000 pensioen, huis afbetaald | 34.178 | +0 per jaar (+0 per maand) | +844 per jaar (+70 per maand) |
-| De student (Lisa): bijbaan van 8.000 per jaar; basisbeurs buiten beschouwing | 9.548 | +2.326 per jaar (+194 per maand) | +2.646 per jaar (+220 per maand) |
-| Alleen AOW: alleenstaand, alleen AOW, huurt zonder huurtoeslag | 22.477 | +122 per jaar (+10 per maand) | +959 per jaar (+80 per maand) |
-| Hoger inkomen: alleenstaand, loondienst | 62.711 | +7.314 per jaar (+609 per maand) | +10.514 per jaar (+876 per maand) |
-| Hoog inkomen: alleenstaand, loondienst | 111.068 | +6.867 per jaar (+572 per maand) | +10.067 per jaar (+839 per maand) |
-| Alleenstaande ouder: werkt, 30.000 euro, kind van 5, huurt | 38.668 | +318 per jaar (+27 per maand) | +1.518 per jaar (+127 per maand) |
-| Eenverdiener: 50.000 euro, partner zonder inkomen, kinderen van 3 en 7 | 46.258 | +5.217 per jaar (+435 per maand) | +7.217 per jaar (+601 per maand) |
-| Zzp'er met laag inkomen: 30.000 euro winst, huurt | 31.056 | +0 per jaar (+0 per maand) | +58 per jaar (+5 per maand) |
-| Laag inkomen: alleenstaand, parttime, huurtoeslag 200 per maand | 27.211 | +76 per jaar (+6 per maand) | +1.036 per jaar (+86 per maand) |
+| De starter (Sanne): verpleegkundige, fulltime, huurt; geen huurtoeslag | 34.874 | +0 per jaar (+0 per maand) | −37 per jaar (−3 per maand) |
+| Het gezin (Mark en Fatima): twee werkenden, kinderen van 6 en 9, hypotheek van circa 320.000 | 82.765 | +0 per jaar (+0 per maand) | −4.073 per jaar (−339 per maand) |
+| De zzp'er (Daan): ICT-consultant, eenmanszaak, huurt | 61.041 | +0 per jaar (+0 per maand) | −2.335 per jaar (−195 per maand) |
+| De gepensioneerde (Wil): alleenstaand, AOW plus 15.000 pensioen, huis afbetaald | 34.178 | +0 per jaar (+0 per maand) | −1.118 per jaar (−93 per maand) |
+| De student (Lisa): bijbaan van 8.000 per jaar; basisbeurs buiten beschouwing | 9.548 | +1.926 per jaar (+160 per maand) | +1.926 per jaar (+160 per maand) |
+| Alleen AOW: alleenstaand, alleen AOW, huurt zonder huurtoeslag | 22.477 | +0 per jaar (+0 per maand) | −117 per jaar (−10 per maand) |
+| Hoger inkomen: alleenstaand, loondienst | 62.711 | +0 per jaar (+0 per maand) | −530 per jaar (−44 per maand) |
+| Hoog inkomen: alleenstaand, loondienst | 111.068 | +0 per jaar (+0 per maand) | −2.677 per jaar (−223 per maand) |
+| Alleenstaande ouder: werkt, 30.000 euro, kind van 5, huurt | 38.668 | +0 per jaar (+0 per maand) | −607 per jaar (−51 per maand) |
+| Eenverdiener: 50.000 euro, partner zonder inkomen, kinderen van 3 en 7 | 46.258 | +1.141 per jaar (+95 per maand) | +1.141 per jaar (+95 per maand) |
+| Zzp'er met laag inkomen: 30.000 euro winst, huurt | 31.056 | +0 per jaar (+0 per maand) | −1.463 per jaar (−122 per maand) |
+| Laag inkomen: alleenstaand, parttime, huurtoeslag 200 per maand | 27.211 | +0 per jaar (+0 per maand) | −424 per jaar (−35 per maand) |
+
+"Na 8 jaar" is inclusief de overgangsgarantie, die het verschil bijpast. In het eindbeeld is die garantie weg en zijn ook de hypotheekrenteaftrek en de mkb-winstvrijstelling boven 50.000 euro helemaal verdwenen. De btw op horeca zit in beide kolommen.
 
 **Wat dit laat zien:**
 
-- in het eindbeeld gaat niemand met een laag of middeninkomen erop achteruit. Alleen zelfstandigen met een winst vanaf ongeveer 240.000 euro leveren iets in, tot ongeveer 2% van hun winst, omdat hun aftrekposten verdwijnen. Voor zzp'ers met een kleine winst blijft de mkb-winstvrijstelling over de eerste 50.000 euro bestaan, zodat ook zij er niet op achteruitgaan;
-- in de overgangsjaren zou een aantal huishoudens er zonder garantie tijdelijk iets op achteruitgaan, zoals de zzp'er met een kleine winst en de gepensioneerde met een aanvullend pensioen. De overgangsgarantie uit [punt 2](../punten/02-toeslagen/README.md) past het verschil bij; zij komen dan op nul uit en gaan er in het eindbeeld op vooruit;
-- werkenden met een laag of middeninkomen gaan er een paar procent op vooruit, zelfstandigen en studenten met een bijbaan meer;
-- gezinnen met een hypotheek gaan er iets op vooruit: de ouderkorting vangt de snellere afbouw van de hypotheekrenteaftrek op;
-- gepensioneerden gaan er iets op vooruit: ze blijven grotendeels vrij van AOW-premie, betalen een AOW-bijdrage van 10% over hun inkomen tussen 25.000 euro en de premiegrens, en houden een kleinere ouderenkorting;
-- hogere inkomens gaan er naar verhouding wat meer op vooruit. Het toptarief van 49,5% blijft bestaan tot de begroting sluit, maar begint pas bij 80.000 euro en de werkkorting bouwt niet af. Boven 150.000 euro komt er een zorgbijdrage zonder maximum.
+- werkende paren en gezinnen met kinderen gaan er vaak op vooruit, studenten met een bijbaan ook;
+- alleenstaanden, zzp'ers, gepensioneerden en mensen met een uitkering leveren een paar honderd tot ruim 1.000 euro per jaar in;
+- woningbezitters leveren daarnaast de hypotheekrenteaftrek in, zoals het gezin van Mark en Fatima;
+- de belasting op een extra verdiende euro komt nergens boven die van nu: maximaal ongeveer 55%, tegen 56% nu.
 
-Wat het stelsel de schatkist kost, kan deze rekenhulp niet zeggen. Daarvoor is een doorrekening over alle huishoudens nodig.
-
-Eerdere versies: met één tarief en één korting van 6.000 euro gingen middeninkomens er tot ruim 200 euro per maand op achteruit. Met één tarief en een afbouwende werkkorting ontstonden zones waarin je over een extra euro meer betaalde dan erboven. Daarom zijn het nu twee tarieven en kortingen die niet afbouwen.
+Een overzicht per huishoudtype en inkomen staat in [punt 1](../punten/01-belasting/README.md).
 
 **Welke algemene korting zou nodig zijn zodat niemand erop achteruitgaat?**
 
 ```
 Algemene korting per volwassene (naast de werkkorting) waarbij het huishouden er niet op achteruitgaat
                                            na 8 jaar       eindbeeld
-  De starter (Sanne)                           3.246           1.566
-  Het gezin (Mark en Fatima)                   3.769           2.464
-  De zzp'er (Daan)                                 0               0
-  De gepensioneerde (Wil)                      5.093           3.656
-  De student (Lisa)                            2.174           1.854
-  Alleen AOW                                   4.378           3.541
-  Hoger inkomen                                    0               0
-  Hoog inkomen                                     0               0
-  Alleenstaande ouder                          4.182           2.982
-  Eenverdiener                                 1.891             891
-  Zzp'er met laag inkomen                      5.490           4.442
-  Laag inkomen                                 4.424           3.464
+  De starter (Sanne)                           4.037           4.037
+  Het gezin (Mark en Fatima)                   5.500           6.037
+  De zzp'er (Daan)                             5.322           6.335
+  De gepensioneerde (Wil)                      5.118           5.118
+  De student (Lisa)                            2.074           2.074
+  Alleen AOW                                   4.117           4.117
+  Hoger inkomen                                6.130           6.130
+  Hoog inkomen                                16.277          16.277
+  Alleenstaande ouder                          4.607           4.607
+  Eenverdiener                                 2.930           2.930
+  Zzp'er met laag inkomen                      5.463           5.463
+  Laag inkomen                                 4.424           4.424
 ```
+
+Dat is voor de meeste huishoudens meer dan de 4.000 euro van de werkhypothese. Een stelsel zonder toeslagen waarin niemand erop achteruitgaat, kwam in eerdere doorrekeningen met dit model uit op 24 tot 30 miljard per jaar. Dat geld is er niet.
+
+## Wat kost het voor heel Nederland?
+
+```
+python3 landelijk.py
+```
+
+Het landelijke model rekent het stelsel door voor alle huishoudens, gewogen met CBS-tabel [83932NED](https://opendata.cbs.nl/ODataApi/odata/83932NED) (besteedbaar inkomen naar huishoudtype en inkomensklasse, 2025). Per cel zoekt het het bruto inkomen waarbij de rekenhulp het besteedbaar inkomen van het CBS geeft. Daarna telt het het verschil op. Uitkomst: het stelsel kost ongeveer 3,8 miljard per jaar.
+
+Het is een ruw model. De box 1-opbrengst is geijkt op circa 138 miljard. De zorgtoeslag komt uit op 4,9 miljard tegen 6,5 in werkelijkheid, dus het model mist nog lage inkomens. Gedragseffecten zitten er niet in. Verbeteringen zijn welkom.
 
 ## Wat er wel en niet in zit
 
@@ -86,13 +97,13 @@ Algemene korting per volwassene (naast de werkkorting) waarbij het huishouden er
 
 **GLP:**
 
-- twee tarieven (37% en boven 80.000 euro 49,5%; in het eindbeeld 33% en 49,5% tot de begroting sluit) met een algemene korting per volwassene, een werkkorting en een ouderkorting, uitbetaald aan wie werkt, een uitkering heeft of AOW krijgt; het zorgdeel van de algemene korting (1.500 euro) wordt aan iedere volwassene uitbetaald, de hele korting aan een partner zonder inkomen met een minderjarig kind ([punt 1](../punten/01-belasting/README.md));
-- zorgtoeslag vervalt; het kindgebonden budget wordt een kindbedrag dat alleen boven 80.000 euro afbouwt, naar Deens voorbeeld ([punt 2](../punten/02-toeslagen/README.md));
+- de drie tarieven van nu met een algemene korting per volwassene, een werkkorting en een ouderkorting, uitbetaald aan wie werkt, een uitkering heeft of AOW krijgt; een partner zonder inkomen krijgt het zorgdeel (1.500 euro) uitbetaald, of 3.000 euro met een minderjarig kind ([punt 1](../punten/01-belasting/README.md));
+- zorgtoeslag vervalt; het kindgebonden budget wordt een kindbedrag dat boven 45.000 euro afbouwt ([punt 2](../punten/02-toeslagen/README.md));
 - hypotheekrenteaftrek na acht jaar voor driekwart afgebouwd, daarna weg ([punt 13](../punten/13-wonen/README.md));
 - zelfstandigenaftrek weg; mkb-winstvrijstelling blijft volledig over de eerste 50.000 euro winst, daarboven na acht jaar half en daarna weg ([punt 6](../punten/06-begroting-en-rekensom/README.md));
 - gepensioneerden: geen AOW-premie over het inkomen tot de premiegrens, net als nu, maar wel een tijdelijke AOW-bijdrage van 10% over het inkomen tussen 25.000 euro en de premiegrens, tot de begroting sluit; plus een kleinere ouderenkorting van 1.200 euro (aanname) ([punt 17](../punten/17-aow-en-pensioen/README.md));
 - boven 150.000 euro een zorgbijdrage van 4,85% zonder maximum ([punt 14](../punten/14-zorg/README.md));
-- overgangsgarantie na acht jaar: wie lager uitkomt dan nu, krijgt het verschil; in het eindbeeld vervalt die;
+- overgangsgarantie: wie lager uitkomt dan nu, krijgt het verschil; in het eindbeeld vervalt die;
 - kindtegoed van 150 euro per kind van 4 tot 18 ([punt 30](../punten/30-sport-en-gezond-leven/README.md));
 - btw op horeca, logies en bloemen van 9% naar 21%.
 
