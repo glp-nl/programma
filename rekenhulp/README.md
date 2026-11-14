@@ -30,7 +30,7 @@ Voorbeeldgetallen uit [punt 1](../punten/01-belasting/README.md):
 | De starter (Sanne): verpleegkundige, fulltime, huurt; geen huurtoeslag | 34.874 | +1.254 per jaar (+104 per maand) | +2.934 per jaar (+244 per maand) |
 | Het gezin (Mark en Fatima): twee werkenden, kinderen van 6 en 9, hypotheek van circa 320.000 | 82.765 | +1.463 per jaar (+122 per maand) | +4.071 per jaar (+339 per maand) |
 | De zzp'er (Daan): ICT-consultant, eenmanszaak, huurt | 61.041 | +5.316 per jaar (+443 per maand) | +7.640 per jaar (+637 per maand) |
-| De gepensioneerde (Wil): alleenstaand, AOW plus 15.000 pensioen, huis afbetaald | 34.178 | +500 per jaar (+42 per maand) | +1.937 per jaar (+161 per maand) |
+| De gepensioneerde (Wil): alleenstaand, AOW plus 15.000 pensioen, huis afbetaald | 34.178 | +0 per jaar (+0 per maand) | +844 per jaar (+70 per maand) |
 | De student (Lisa): bijbaan van 8.000 per jaar; basisbeurs buiten beschouwing | 9.548 | +2.326 per jaar (+194 per maand) | +2.646 per jaar (+220 per maand) |
 | Alleen AOW: alleenstaand, alleen AOW, huurt zonder huurtoeslag | 22.477 | +122 per jaar (+10 per maand) | +959 per jaar (+80 per maand) |
 | Hoger inkomen: alleenstaand, loondienst | 62.711 | +7.314 per jaar (+609 per maand) | +10.514 per jaar (+876 per maand) |
@@ -43,10 +43,10 @@ Voorbeeldgetallen uit [punt 1](../punten/01-belasting/README.md):
 **Wat dit laat zien:**
 
 - in het eindbeeld gaat niemand met een laag of middeninkomen erop achteruit. Alleen zelfstandigen met een winst vanaf ongeveer 240.000 euro leveren iets in, tot ongeveer 2% van hun winst, omdat hun aftrekposten verdwijnen. Voor zzp'ers met een kleine winst blijft de mkb-winstvrijstelling over de eerste 50.000 euro bestaan, zodat ook zij er niet op achteruitgaan;
-- in de overgangsjaren zou een aantal huishoudens er zonder garantie tijdelijk iets op achteruitgaan, zoals de zzp'er met een kleine winst. De overgangsgarantie uit [punt 2](../punten/02-toeslagen/README.md) past het verschil bij; zij komen dan op nul uit en gaan er in het eindbeeld op vooruit;
+- in de overgangsjaren zou een aantal huishoudens er zonder garantie tijdelijk iets op achteruitgaan, zoals de zzp'er met een kleine winst en de gepensioneerde met een aanvullend pensioen. De overgangsgarantie uit [punt 2](../punten/02-toeslagen/README.md) past het verschil bij; zij komen dan op nul uit en gaan er in het eindbeeld op vooruit;
 - werkenden met een laag of middeninkomen gaan er een paar procent op vooruit, zelfstandigen en studenten met een bijbaan meer;
 - gezinnen met een hypotheek gaan er iets op vooruit: de ouderkorting vangt de snellere afbouw van de hypotheekrenteaftrek op;
-- gepensioneerden houden ongeveer hetzelfde over: ze blijven vrij van AOW-premie en houden een kleinere ouderenkorting;
+- gepensioneerden gaan er iets op vooruit: ze blijven grotendeels vrij van AOW-premie, betalen een AOW-bijdrage van 10% over hun inkomen tussen 25.000 euro en de premiegrens, en houden een kleinere ouderenkorting;
 - hogere inkomens gaan er naar verhouding wat meer op vooruit. Het toptarief van 49,5% blijft bestaan tot de begroting sluit, maar begint pas bij 80.000 euro en de werkkorting bouwt niet af. Boven 150.000 euro komt er een zorgbijdrage zonder maximum.
 
 Wat het stelsel de schatkist kost, kan deze rekenhulp niet zeggen. Daarvoor is een doorrekening over alle huishoudens nodig.
@@ -61,7 +61,7 @@ Algemene korting per volwassene (naast de werkkorting) waarbij het huishouden er
   De starter (Sanne)                           3.246           1.566
   Het gezin (Mark en Fatima)                   3.769           2.464
   De zzp'er (Daan)                                 0               0
-  De gepensioneerde (Wil)                      4.000           2.563
+  De gepensioneerde (Wil)                      5.093           3.656
   De student (Lisa)                            2.174           1.854
   Alleen AOW                                   4.378           3.541
   Hoger inkomen                                    0               0
@@ -90,7 +90,7 @@ Algemene korting per volwassene (naast de werkkorting) waarbij het huishouden er
 - zorgtoeslag vervalt; het kindgebonden budget wordt een kindbedrag dat alleen boven 80.000 euro afbouwt, naar Deens voorbeeld ([punt 2](../punten/02-toeslagen/README.md));
 - hypotheekrenteaftrek na acht jaar voor driekwart afgebouwd, daarna weg ([punt 13](../punten/13-wonen/README.md));
 - zelfstandigenaftrek weg; mkb-winstvrijstelling blijft volledig over de eerste 50.000 euro winst, daarboven na acht jaar half en daarna weg ([punt 6](../punten/06-begroting-en-rekensom/README.md));
-- gepensioneerden: geen AOW-premie over het inkomen tot de premiegrens, net als nu, plus een kleinere ouderenkorting van 1.200 euro (aanname) ([punt 17](../punten/17-aow-en-pensioen/README.md));
+- gepensioneerden: geen AOW-premie over het inkomen tot de premiegrens, net als nu, maar wel een AOW-bijdrage van 10% over het inkomen tussen 25.000 euro en de premiegrens; plus een kleinere ouderenkorting van 1.200 euro (aanname) ([punt 17](../punten/17-aow-en-pensioen/README.md));
 - boven 150.000 euro een zorgbijdrage van 4,85% zonder maximum ([punt 14](../punten/14-zorg/README.md));
 - overgangsgarantie na acht jaar: wie lager uitkomt dan nu, krijgt het verschil; in het eindbeeld vervalt die;
 - kindtegoed van 150 euro per kind van 4 tot 18 ([punt 30](../punten/30-sport-en-gezond-leven/README.md));

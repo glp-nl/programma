@@ -63,6 +63,8 @@ GLU_OVERGANG = dict(
     kind_vloer=1_000,          # ... tot een vast minimum per kind
     aow_premie_gat=0.179,   # AOW'ers betalen geen AOW-premie: 17,9 procentpunt minder ...
     premiegrens=38_883,     # ... over het inkomen tot de premiegrens, net als nu
+    aow_bijdrage=0.10,      # AOW-bijdrage van gepensioneerden: 10% ...
+    aow_bijdrage_vrij=25_000,  # ... over het inkomen tussen 25.000 euro en de premiegrens
     ouderenkorting=1_200,   # aanname: kleinere ouderenkorting blijft, zodat AOW'ers er niet op achteruitgaan
     zorgbijdrage_grens=150_000,  # boven 150.000 euro: zorgbijdrage zonder maximum
     zorgbijdrage_pct=0.0485,     # zelfde percentage als de huidige bijdrage voor zelfstandigen
@@ -237,6 +239,7 @@ def glu_huishouden(h: Huishouden, G):
         b = ink * G["tarief"] + max(0, ink - G["toptarief_grens"]) * (G["toptarief"] - G["tarief"])
         if p.aow_leeftijd:
             b -= min(ink, G["premiegrens"]) * G["aow_premie_gat"]
+            b += G["aow_bijdrage"] * max(0, min(ink, G["premiegrens"]) - G["aow_bijdrage_vrij"])
         # extra bijdrage hoge inkomens via de zorg, niet via het tarief
         b += max(0, p.loon + p.winst + p.pensioen + p.aow - G["zorgbijdrage_grens"]) * G["zorgbijdrage_pct"]
         heeft_recht_op_uitbetaling = (p.loon + p.winst + p.aow) > 0 or p.pensioen > 0

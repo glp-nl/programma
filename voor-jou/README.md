@@ -40,7 +40,7 @@ Eerlijk vooraf: de bedragen zijn nog niet doorgerekend door het CPB. Wat hier st
 - **Wat hij als eerste merkt:** niets in de portemonnee. De btw op boodschappen gaat niet omhoog en het eigen risico ook niet.
 - **Wat hij wint:** zekerheid, want de AOW daalt nooit. Ouderenzorg wordt zo ingericht dat hij langer thuis kan wonen ([punt 15: Ouderenzorg](../punten/15-ouderenzorg/README.md)).
 - **Wat hij inlevert:** de AOW stijgt minder hard als het geld tekortschiet ([punt 17: AOW en pensioen](../punten/17-aow-en-pensioen/README.md)). De zorgtoeslag gaat op in de algemene korting. Uit eten en hotels worden duurder.
-- **Eerlijk:** gepensioneerden blijven vrij van AOW-premie en krijgen een kleinere ouderenkorting naast de algemene korting. Per saldo houdt Wil ongeveer hetzelfde over, met een kleine plus op termijn. Ook wie alleen AOW heeft, gaat er niet op achteruit.
+- **Eerlijk:** Wil betaalt een kleine AOW-bijdrage over zijn inkomen boven 25.000 euro, en krijgt een kleinere ouderenkorting naast de algemene korting. Per saldo houdt Wil ongeveer hetzelfde over, met een kleine plus op termijn. Ook wie alleen AOW heeft, gaat er niet op achteruit.
 
 ## De boer
 
