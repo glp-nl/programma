@@ -74,6 +74,7 @@ punten/
   20-invoering/README.md
 achtergrond/bronnen.md    Bronnen die op meerdere plekken terugkomen
 assets/                   Brochure (pdf), banner en opmaak van de website
+brochure/                 Bron van de brochure en het script dat de pdf maakt
 CONTRIBUTING.md           Spelregels voor meeschrijvers
 _data/punten.yml          Thema's en punten voor de kaarten op de website
 _layouts/, _includes/     Opmaak van de website

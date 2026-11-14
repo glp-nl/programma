@@ -17,6 +17,12 @@ titles_from_headings:
   enabled: true
   strip_title: false
 exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - brochure
+  - .vscode
   - LICENSE
   - LICENSE-CODE
   - .github
