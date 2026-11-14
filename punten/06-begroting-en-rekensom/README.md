@@ -45,16 +45,16 @@ De opgave is ruwweg 45 tot 50 miljard euro per jaar in 2035. Wij kiezen voor het
 | Tabaksaccijns verder omhoog, samen met buurlanden | 0 | Hogere accijns levert [volgens het kabinet geen extra opbrengst meer op](https://zoek.officielebekendmakingen.nl/ah-1258625.pdf); dit is gezondheidsbeleid |
 | Ontwikkelingshulp naar 0,2%, alleen noodhulp | 1 tot 2 | Nu [0,55%, dalend naar 0,45%](https://zoek.officielebekendmakingen.nl/kst-1239049.pdf). Eigen schatting ([punt 29](../29-ontwikkelingshulp/README.md)) |
 | Jeugdzorg: lichte hulp terug naar gezin en school, zware zorg naar het Rijk | 0,5 tot 1 | De Hervormingsagenda rekende op [ruim 1](https://zoek.officielebekendmakingen.nl/kst-36800-XVI-73.odt). Eigen schatting ([punt 22](../22-jeugdzorg/README.md)) |
-| Cultuur en omroep: minder vaste subsidie, kleinere omroep, met giftenaftrek, matchfunding en cultuurtegoed | 0,2 tot 0,5 | Eigen schatting ([punt 23](../23-cultuur-en-media/README.md)) |
+| Cultuur en omroep: minder vaste subsidie, kleinere omroep, ruimere giftenaftrek voor cultuur | 0,2 tot 0,5 | Eigen schatting ([punt 23](../23-cultuur-en-media/README.md)) |
 | Toeslagen en CO₂-prijs landbouw | 0 | Gaan volledig terug naar burgers en boeren |
 | **Kosten: leraren beter betaald, minder lesuren** | min 1 tot 3 | Eigen schatting; deels betaald uit minder overhead bij schoolbesturen en ministerie |
 | **Kosten: extra publiek geld voor onderzoek en ontwikkeling** | min 0 tot 1 | Alleen wat vrijkomt uit afgebouwde bedrijfssubsidies. Volledig 3% met publiek geld zou [11 extra over vier jaar](https://zoek.officielebekendmakingen.nl/blg-1207429.pdf) kosten; dat beloven we niet |
 | **Kosten: mantelzorg, politie en justitie** | min 1 tot 2 | Eigen schatting |
 | **Kosten: digitale overheid en Caribisch Nederland** | min 0,5 tot 1 | Eigen schatting ([punt 24](../24-digitaal-en-ai/README.md) en [punt 28](../28-caribisch-nederland/README.md)) |
-| **Kosten: sport en gezond leven, na de suikerheffing** | min 0,2 tot 0,8 | Eigen schatting ([punt 30](../30-sport-en-gezond-leven/README.md)) |
+| **Kosten: kindtegoed, sport en buurtsport, na de suikerheffing** | min 0,1 tot 0,6 | Eigen schatting ([punt 30](../30-sport-en-gezond-leven/README.md)) |
 | **Kosten: werkbonus in jaar 1 en 2** | min 1 tot 2, tijdelijk | Eigen keuze |
-| **Gedekt na acht jaar** | **16 tot 42** |  |
-| **Nog open na acht jaar** | **4 tot 33** |  |
+| **Gedekt na acht jaar** | **17 tot 42** |  |
+| **Nog open na acht jaar** | **4 tot 32** |  |
 
 Nog niet in de tabel: legalisering van cannabis en paddenstoelen levert naar schatting 0,5 tot 1 miljard per jaar op ([punt 19: Veiligheid, gemeenten en mobiliteit](../19-veiligheid-gemeenten-mobiliteit/README.md)).
 

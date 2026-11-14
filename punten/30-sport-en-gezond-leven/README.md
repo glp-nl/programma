@@ -1,11 +1,11 @@
 # 30. Sport en gezond leven
 
-> Kinderen sporten bijna gratis, gezond leven wordt beloond voor elk inkomen, en een suikerheffing op frisdrank betaalt mee.
+> Elk kind sport en maakt cultuur mee, bewegen is gratis voor elk inkomen, en een suikerheffing op frisdrank betaalt mee.
 
 ## In het kort
 
-- Elk kind onder de 18 krijgt een sporttegoed van 150 euro per jaar, en op school wordt elke dag bewogen.
-- Een gezonde leefstijl wordt beloond, ook als je weinig verdient: wie meedoet aan een gratis beweeg- of stopprogramma, krijgt een gezondheidsbonus van 100 euro van het eigen risico terug.
+- Eén kindtegoed: elk kind van 4 tot 18 krijgt 150 euro per jaar voor sport, zwemles, muziekles of cultuur. Op school wordt elke dag bewogen.
+- Bewegen is gratis voor elk inkomen: buurtsport, open sportvelden en leefstijlprogramma's via de huisarts zonder eigen risico.
 - Werkgevers mogen een sportabonnement belastingvrij vergoeden; zorgverzekeraars mogen korting geven aan wie beweegt, ook met gratis wandelen en fietsen.
 - Frisdrank wordt belast naar suikergehalte: hoe meer suiker, hoe hoger de heffing. De suikervrije variant wordt niet duurder.
 - Sport en sportbeoefening houden het lage btw-tarief.
@@ -16,18 +16,18 @@ Ongeveer de helft van de volwassenen heeft overgewicht, en [ernstig overgewicht 
 
 **Onze lijn: gezond leven makkelijk en goedkoop maken, beginnen bij kinderen, en ingrijpen waar de markt de burger tegenwerkt.**
 
-- **Sporttegoed voor kinderen.** Elk kind van 4 tot 18 jaar krijgt 150 euro per jaar om te besteden bij een sportvereniging, zwemles of dansschool. Het geld volgt het kind, net als het [cultuurtegoed](../23-cultuur-en-media/README.md). De vereniging declareert, ouders hoeven niets aan te vragen.
+- **Eén kindtegoed voor sport en cultuur.** Elk kind van 4 tot 18 jaar krijgt 150 euro per jaar om te besteden bij een sportvereniging, zwemles, dansschool, muziekschool, theater of museum. Het geld volgt het kind. De vereniging of instelling declareert, ouders hoeven niets aan te vragen. Dit is de enige nieuwe regeling in dit punt; zie ook [punt 23: Cultuur en media](../23-cultuur-en-media/README.md).
 - **Elke dag bewegen op school.** Basisscholen geven meer gymles door een vakleerkracht, en schoolpleinen en sportvelden blijven na schooltijd open voor de buurt ([punt 16: Onderwijs als fundament](../16-onderwijs/README.md)).
 - **Werkgever betaalt sport onbelast.** Een werkgever mag een sportabonnement of sportlessen belastingvrij vergoeden, net zoals nu al kan met de fiets van de zaak. Gezonde werknemers zijn minder ziek, dus de werkgever heeft er zelf baat bij.
-- **Gezondheidsbonus voor iedereen.** Wie een gratis leefstijlprogramma afmaakt, zoals een beweegprogramma via de huisarts of een programma om te stoppen met roken, krijgt 100 euro van zijn eigen risico terug. Dat helpt juist mensen met een laag inkomen, die het eigen risico het zwaarst voelen en vaker overgewicht hebben. Er is geen abonnement of sportschool voor nodig.
+- **Leefstijlprogramma's gratis.** Een beweegprogramma via de huisarts of een programma om te stoppen met roken valt buiten het eigen risico. Dat houden we zo en huisartsen verwijzen er vaker naar. Het helpt juist mensen met een laag inkomen, die vaker overgewicht hebben; er is geen abonnement of sportschool voor nodig.
 - **Gratis bewegen in de buurt.** Gemeenten zetten buurtsportcoaches in en houden schoolpleinen, trapveldjes en sportvelden open. Zo kost bewegen niets, ook niet voor wie geen geld heeft voor een club.
-- **Beweegkorting bij de zorgverzekeraar.** Verzekeraars mogen een premiekorting geven aan wie aantoonbaar beweegt. Gratis activiteiten tellen ook mee: wandelen, fietsen naar het werk of meedoen met buurtsport, bijgehouden met een eenvoudige app of via de buurtsportcoach. Zo is de korting niet alleen voor wie een sportschool kan betalen. Meedoen is vrijwillig; wie niet meedoet, betaalt niet meer dan nu.
+- **Vrijheid voor de zorgverzekeraar.** Geen overheidsregeling, wel ruimte: verzekeraars mogen een premiekorting geven aan wie aantoonbaar beweegt. Gratis activiteiten tellen ook mee: wandelen, fietsen naar het werk of meedoen met buurtsport, bijgehouden met een eenvoudige app of via de buurtsportcoach. Zo is de korting niet alleen voor wie een sportschool kan betalen. Meedoen is vrijwillig; wie niet meedoet, betaalt niet meer dan nu.
 - **Suikerheffing op frisdrank.** De huidige verbruiksbelasting op frisdrank, die [ongeveer 700 miljoen per jaar](https://www.rabobank.nl/kennis/d011514263-voorgestelde-suikertaks-raakt-een-op-de-vijf-supermarktproducten) oplevert, wordt een heffing naar suikergehalte, naar Brits voorbeeld. Suikervrije dranken en water blijven buiten de heffing; hoe meer suiker, hoe hoger het tarief. Frisdrank levert [23% van de vrije suikers die we binnenkrijgen, vooral bij jongeren](https://zoek.officielebekendmakingen.nl/kst-1254438.pdf).
 - **Waarom ingrijpen hier liberaal is.** Fabrikanten bepalen hoeveel suiker er in een product zit, en de consument ziet dat nauwelijks. Een heffing naar suikergehalte zet fabrikanten aan om minder suiker toe te voegen. In het Verenigd Koninkrijk, waar een conservatieve regering de heffing invoerde, [daalde de hoeveelheid gekochte suiker en was er 12% minder ziekenhuisopnames voor het trekken van rotte tanden bij kinderen](https://www.phc.ox.ac.uk/publication/2453582). Wie de suikervrije variant kiest, betaalt niets extra.
 - **Geen suikertaks op eten.** Een heffing op alle voedingsmiddelen met veel suiker, zoals [het huidige kabinet voorbereidt](https://www.rabobank.nl/kennis/d011514263-voorgestelde-suikertaks-raakt-een-op-de-vijf-supermarktproducten), maakt een groot deel van de boodschappen duurder. Dat doen wij niet: boodschappen worden niet duurder.
 - **Sport blijft laag belast.** Sportbeoefening houdt het lage btw-tarief van 9% ([punt 1: Belasting: één tarief](../01-belasting/README.md)).
 
-**Wat het kost:** het sporttegoed kost 0,4 tot 0,5 miljard, de belastingvrije sportvergoeding 0,1 tot 0,3 miljard en de gezondheidsbonus met buurtsport 0,1 tot 0,2 miljard per jaar. De suikerheffing levert 0,2 tot 0,4 miljard meer op dan de huidige frisdrankbelasting. Per saldo kost dit punt 0,2 tot 0,8 miljard per jaar (eigen schatting). Op termijn besparen minder overgewicht en minder chronische ziekte geld in de zorg; dat hebben we niet meegeteld.
+**Wat het kost:** het kindtegoed kost 0,4 tot 0,5 miljard, de belastingvrije sportvergoeding 0,1 tot 0,3 miljard en buurtsport 0,05 tot 0,1 miljard per jaar. De suikerheffing levert 0,2 tot 0,4 miljard meer op dan de huidige frisdrankbelasting. Per saldo kost dit punt 0,1 tot 0,6 miljard per jaar (eigen schatting). Op termijn besparen minder overgewicht en minder chronische ziekte geld in de zorg; dat hebben we niet meegeteld.
 
 ## Kritiek en tegenargumenten
 
@@ -35,8 +35,8 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 - **Betutteling:** een suikerheffing is een belasting op een keuze van mensen. Voor een liberale partij is dat een uitzondering, die we alleen verdedigen omdat het de fabrikant aanzet tot minder suiker en de suikervrije keuze niets kost.
 - **Effect op gewicht:** het Britse onderzoek vond een [daling van obesitas bij meisjes van 10 en 11 jaar, maar niet bij jongens en jongere kinderen](https://www.foodingredientsfirst.com/news/sugar-tax-may-have-prevented-5000-cases-of-obesity-in-young-girls-flags-new-research.html). De frisdrankindustrie betwijfelt of het effect blijvend is.
-- **Sporttegoed:** kinderen die al sporten, krijgen het ook. Critici zien liever een regeling alleen voor gezinnen met weinig geld; wij kiezen voor eenvoud zonder inkomenstoets.
-- **Beweegkorting en bonus:** wie door ziekte of handicap niet kan sporten, profiteert minder. Programma's moeten daarom ook aangepast bewegen en begeleiding aanbieden. Critici vrezen ook dat het bijhouden van beweging via een app de privacy raakt; de gegevens blijven bij de deelnemer en de verzekeraar ziet alleen of iemand meedoet.
+- **Kindtegoed:** kinderen die al sporten, krijgen het ook. Critici zien liever een regeling alleen voor gezinnen met weinig geld; wij kiezen voor eenvoud zonder inkomenstoets.
+- **Beweegkorting:** wie door ziekte of handicap niet kan sporten, profiteert minder. Programma's moeten daarom ook aangepast bewegen en begeleiding aanbieden. Critici vrezen ook dat het bijhouden van beweging via een app de privacy raakt; de gegevens blijven bij de deelnemer en de verzekeraar ziet alleen of iemand meedoet.
 
 ---
 
