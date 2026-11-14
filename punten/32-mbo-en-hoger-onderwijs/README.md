@@ -21,7 +21,7 @@ De basisbeurs in het hoger onderwijs is [per september 2023 teruggekomen](https:
 - **De beloofde tegemoetkoming blijft.** Wat studenten van het oude leenstelsel is toegezegd, betalen we gewoon uit. Een belofte is een belofte.
 - **Nederlands in de bachelor.** Engelstalige bacheloropleidingen alleen waar de arbeidsmarkt of de wetenschap daar echt om vraagt. Dat beperkt ook de druk op studentenhuisvesting.
 
-**Wat het levert:** naar eigen schatting 0,8 tot 1,2 miljard per jaar, als na de overgang ongeveer een derde van de hbo- en wo-studenten de basisbeurs houdt.
+**Wat het levert:** de basisbeurs in het hoger onderwijs kost [ongeveer 1 miljard per jaar](https://www.tweedekamer.nl/kamerstukken/plenaire_verslagen/kamer_in_het_kort/wet-herinvoering-basisbeurs-hoger-onderwijs). Houdt na de overgang ongeveer een derde van de studenten hem, dan levert dit 0,5 tot 0,7 miljard per jaar op (eigen rekensom).
 
 ## Kritiek en tegenargumenten
 

@@ -30,7 +30,7 @@ Eerlijk vooraf: de bedragen zijn nog niet doorgerekend door het CPB. Wat hier st
 
 - **Wat hij als eerste merkt:** een eenvoudiger aangifte, die op één A4 past.
 - **Wat hij wint:** één tarief, minder regels, en de vrijheid om vrijwillig mee te doen met het pensioenfonds van zijn sector ([punt 25: Pensioen](../punten/25-pensioen/README.md)). Werkt hij met een bv, dan wordt winst die in het bedrijf blijft niet belast ([punt 4: Vermogen en winst](../punten/04-vermogen-en-winst/README.md)).
-- **Wat hij inlevert:** aftrekposten verdwijnen, ook die voor zelfstandigen. Daar staat het lagere tarief tegenover ([punt 1: Belasting: één tarief](../punten/01-belasting/README.md)).
+- **Wat hij inlevert:** aftrekposten verdwijnen, ook de zelfstandigenaftrek. Die is al [flink afgebouwd naar 1.200 euro in 2026](https://www.mkbservicedesk.nl/nieuws/ondernemersnieuws/prinsjesdag-2026-dit-zijn-de-belangrijkste-plannen-voor-ondernemers) en wordt door de overheid zelf als [negatief beoordeeld](https://zoek.officielebekendmakingen.nl/blg-1264164.pdf). Daar staat het lagere tarief tegenover ([punt 1: Belasting: één tarief](../punten/01-belasting/README.md)).
 - **Eerlijk:** of Daan erop vooruitgaat, hangt af van zijn inkomen en hoeveel hij nu aftrekt. Dat moet de doorrekening laten zien.
 
 ## De gepensioneerde
