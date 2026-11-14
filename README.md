@@ -37,7 +37,7 @@ Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pu
 | 17 | [AOW en pensioen](punten/17-aow-en-pensioen/README.md) | AOW-leeftijd volgt de levensverwachting; vaste regels in plaats van ruzie (Zweeds model). |
 | 18 | [Defensie en Europa](punten/18-defensie-en-europa/README.md) | NAVO-norm uit de begroting; vóór de Europese markt, tegen gezamenlijke schulden. |
 | 19 | [Veiligheid, gemeenten en mobiliteit](punten/19-veiligheid-gemeenten-mobiliteit/README.md) | Misdaadgeld afpakken, cannabis legaal en gereguleerd, gemeenten meer eigen ruimte. |
-| 20 | [Invoering in acht jaar](punten/20-invoering/README.md) | Eerst de begroting op orde, dan het nieuwe stelsel, daarna belasting omlaag. |
+| 20 | [Invoering in acht jaar](punten/20-invoering/README.md) | We kunnen niet alles in één keer repareren. Eerst vijf prioriteiten, dan het nieuwe stelsel, daarna de belasting omlaag. |
 | 21 | [Armoede en schulden](punten/21-armoede-en-schulden/README.md) | Werk is de beste weg uit armoede; een kleine schuld blijft klein en de overheid jaagt niemand dieper de put in. |
 | 22 | [Jeugdzorg](punten/22-jeugdzorg/README.md) | Lichte hulp terug naar gezin, school en huisarts; zware zorg landelijk geregeld en goed betaald. |
 | 23 | [Cultuur en media](punten/23-cultuur-en-media/README.md) | Geld volgt de bezoeker: lage btw op kaartjes, een kindtegoed voor sport en cultuur, minder vaste subsidie en één sterke publieke omroep. |
@@ -73,7 +73,7 @@ De rest komt daarna, in een vaste volgorde. Grote veranderingen in het bestuur l
 
 1. **Jaar 1 en 2: fundament.** Begroting op orde, kabinet van vakmensen, stroomnet en landbouwakkoord. Werkenden merken het meteen met een tijdelijke werkbonus.
 2. **Jaar 3 en 4: nieuw stelsel.** Twee belastingtarieven, toeslagen vervangen, nieuwe regels voor werk en migratie.
-3. **Jaar 5 tot 8: oogsten.** De begroting sluit en de belasting gaat stap voor stap omlaag.
+3. **Jaar 5 tot 8: oogsten.** Het tekort is bijna weg. In het gunstige geval sluit de begroting al binnen acht jaar, anders rond het tiende jaar. Daarna gaat de belasting stap voor stap omlaag.
 
 Meer in [punt 20: Invoering](punten/20-invoering/README.md).
 
