@@ -1,0 +1,5 @@
+# Wie wijzigingen moet goedkeuren.
+# Vervang de regel hieronder door het team van de redactie, bijvoorbeeld:
+# *  @<organisatie>/redactie
+# Zet daarna in Settings › Branches een regel voor 'main' met
+# "Require review from Code Owners" en minstens twee goedkeuringen.

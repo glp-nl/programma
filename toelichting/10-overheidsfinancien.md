@@ -1,0 +1,70 @@
+---
+layout: default
+title: "10. Gezonde overheidsfinanciën en een kleinere overheid"
+---
+
+# 10. Gezonde overheidsfinanciën en een kleinere overheid
+
+De overheid geeft nooit meer uit dan er binnenkomt: een structureel begrotingsevenwicht, vastgelegd in de wet.
+
+- **Regel:** over de economische cyclus sluit de begroting. In een recessie mag het tekort tijdelijk oplopen, in goede jaren lossen we af. Verder afwijken mag alleen bij een crisis of oorlog, met een tweederdemeerderheid in de Kamer en een aflosplan. Het CPB rekent alle grote voorstellen door.
+- **Startpunt:** het tekort is voor 2026 geraamd op [2,9% van het bbp](https://www.rijksoverheid.nl/themas/overheid-en-democratie/prinsjesdag/ontwikkeling-overheidsfinancien), bij uitgaven van €486 miljard. Dat is ruwweg €30 miljard per jaar te veel. De schuld blijft [onder de 50% van het bbp](https://www.rijksfinancien.nl/voorjaarsnota/2026).
+- **Eerst het tekort, dan de belasting.** Besparingen gaan eerst naar het dichten van het gat. Pas als de begroting structureel sluit, gaat elke extra euro naar een lager tarief.
+- **Waar het geld echt zit:** het saldo staat onder druk van [defensie, zorg en sociale zekerheid door de vergrijzing](https://www.rijksfinancien.nl/index%2Ephp/voorjaarsnota/2026). Krimp van het ambtenarenapparaat levert enkele miljarden op, geen tientallen. Daarom begrenzen we ook de groei van de zorguitgaven (hoofdstuk 12) en blijft de AOW-leeftijd meestijgen met de levensverwachting.
+- **Bezuinigen waar het kan:** de rijksoverheid is [in vier jaar met bijna 30.000 ambtenaren gegroeid tot 160.016 fte](https://www.binnenlandsbestuur.nl/carriere/aantal-rijksambtenaren-stijgt-externe-inhuur-licht-gedaald). De [externe inhuur is 13,1%, boven de norm van 10%](https://www.rijksoverheid.nl/actueel/nieuws/2026/05/20/rijksoverheid-wordt-efficienter-en-effectiever---minder-externe-inhuur-stijging-aantal-ambtenaren-vlakt-af). De huidige taakstelling is [ongeveer €1 miljard structureel](https://eerstekamer.nl/9370000/1/j4nvi0xeni9vr2l_j9vvkyblr2b3ny8/vmrglo8yr2xn/f=/vmrflnyh4jzd.pdf). Wij gaan verder:
+  - kernministeries, beleidsafdelingen, communicatie en overhead krimpen via natuurlijk verloop en een vacaturestop;
+  - uitvoerende diensten (Belastingdienst, IND, politie, rechtspraak) worden ontzien en gedigitaliseerd;
+  - externe inhuur terug naar maximaal 10%, met vaste dienst voor schaarse IT-kennis;
+  - subsidies en zelfstandige bestuursorganen krijgen een vervaldatum van vijf jaar en vervallen tenzij ze hun nut bewijzen; fossiele subsidies verdwijnen;
+  - geen nieuwe taak zonder dat een oude vervalt.
+- **Investeren mag, mits gedekt:** defensie, onderwijs en R&D krijgen voorrang binnen het uitgavenplafond, niet erbovenop.
+- **Let op:** over de hele linie korten is gevaarlijk. [Hoogleraar Allers waarschuwt dat zomaar stoppen met externen averechts kan werken](https://nos.nl/l/2522841). Daarom snijden we gericht in beleid en overhead, niet in uitvoering.
+
+**De rekensom in grote lijnen**
+
+De opgave is ruwweg 45 tot 50 miljard euro per jaar in 2035. Wij kiezen voor het eerlijke pakket: de rekening uitsmeren over acht jaar, de opbrengst van de hypotheekrenteaftrek eerst naar het tekort, het lage btw-tarief alleen nog voor boodschappen, en hervormingen in AOW en arbeidsongeschiktheid. Het eigen risico in de zorg gaat niet omhoog en boodschappen worden niet duurder. Ook de uitgaven die we beloven (leraren, onderzoek, mantelzorg, politie) staan in de tabel. Per saldo dekt dit pakket na acht jaar 17 tot 41 miljard. Alle bedragen zijn ordes van grootte en geen doorrekening.
+
+| Post | Miljard euro per jaar, na acht jaar | Onderbouwing |
+| --- | --- | --- |
+| **Opgave: tekort wegwerken** | circa 30 | [2,9% van het bbp](https://www.rijksoverheid.nl/themas/overheid-en-democratie/prinsjesdag/ontwikkeling-overheidsfinancien) |
+| **Opgave: NAVO-norm in 2035** | 16 tot 19 | [Kabinetsraming](https://nos.nl/l/2571023); tot 2030 is de stap kleiner, want dan geldt [2,8%](https://zoek.officielebekendmakingen.nl/kst-1253220.pdf) |
+| Btw: laag tarief alleen nog voor boodschappen, de rest naar 21% | 4 tot 6 | Het hele verlaagde tarief kostte [13,4 in 2023](https://zoek.officielebekendmakingen.nl/blg-1086482.pdf); voedsel blijft laag belast. Eigen schatting, voedselaandeel niet nagezocht |
+| Kleinere rijksdienst en minder externe inhuur | 2 tot 3 | Bestaande taakstelling is [circa 1](https://eerstekamer.nl/9370000/1/j4nvi0xeni9vr2l_j9vvkyblr2b3ny8/vmrglo8yr2xn/f=/vmrflnyh4jzd.pdf); externe inhuur kost [3,2 in totaal](https://www.binnenlandsbestuur.nl/carriere/aantal-rijksambtenaren-stijgt-externe-inhuur-licht-gedaald). Eigen schatting |
+| Subsidies doorlichten en laten vervallen | 1 tot 3 | Eigen schatting, nog te onderbouwen |
+| Fossiele regelingen afbouwen | 3 tot 6 | Totaal [29,6](https://www.iisd.org/system/files/2026-11/fossil-fuel-subsidies-inventory-nl-2026.pdf), maar [ongeveer de helft ligt vast in internationale afspraken](https://www.taxence.nl/?p=139429). Eigen schatting |
+| Groeinorm zorg | 5 tot 10 | Zorguitgaven groeien [reëel 3,1% per jaar](https://www.cpb.nl/sites/default/files/omnidownload/CPB-Publicatie-Middellangetermijnraming-zorg-2027-2033.pdf) op [ruim 110 miljard](https://zoek.officielebekendmakingen.nl/kst-37020-XVI-2.html). Eigen rekensom |
+| Scherper basispakket (eigen risico blijft gelijk) | 1 tot 2 | Eigen schatting |
+| Hypotheekrenteaftrek: opbrengst eerst naar het tekort | circa 5, oplopend naar 10 | Volledige afbouw is [circa 10](https://esb.nu/hogere-belasting-op-woningen-kan-ongelijkheid-in-vermogen-verminderen/); na acht jaar is ongeveer de helft binnen. Eigen rekensom |
+| AOW-leeftijd één op één met de levensverwachting | 1 tot 3, oplopend naar 2,8 | [Structureel 2,8](https://www.ewmagazine.nl/economie/news/2025/07/aow-uitgaven-stijgen-door-vergrijzing-maatregelen-1490793/) |
+| Gelijk tarief voor gepensioneerden | circa 2, oplopend naar 4 tot 5 | Volledig ingevoerd [structureel 4](https://vbngb.eu/2021/03/26/commissie-draagkracht-over-fiscalisering-aow/) tot [5,4](https://www.eerstekamer.nl/behandeling/20240412/nota_naar_aanleiding_van_het/document3/f=/vmccjqkbvaye.pdf); gespreid over twintig jaar |
+| Arbeidsongeschiktheid: strengere toegang, meer herstel | 1 tot 3 | De WIA-uitgaven [stijgen met 4,2 tot 2040](https://zoek.officielebekendmakingen.nl/ah-tk-20252026-1667.odt). Eigen schatting |
+| Tabaksaccijns verder omhoog, samen met buurlanden | 0 | Hogere accijns levert [volgens het kabinet geen extra opbrengst meer op](https://zoek.officielebekendmakingen.nl/ah-1258625.pdf); dit is gezondheidsbeleid |
+| Ontwikkelingshulp herinrichten | 0 tot 1 | Budget is [circa 3,5](https://www.taxlive.nl/nl/documenten/nieuws/heinen-hogere-navo-norm-kan-over-tien-jaar-25-miljard-kosten/) |
+| Toeslagen en CO₂-prijs landbouw | 0 | Gaan volledig terug naar burgers en boeren |
+| **Kosten: leraren beter betaald, minder lesuren** | min 1 tot 3 | Eigen schatting; deels betaald uit minder overhead bij schoolbesturen en ministerie |
+| **Kosten: extra publiek geld voor onderzoek en ontwikkeling** | min 0 tot 1 | Alleen wat vrijkomt uit afgebouwde bedrijfssubsidies. Volledig 3% met publiek geld zou [11 extra over vier jaar](https://zoek.officielebekendmakingen.nl/blg-1207429.pdf) kosten; dat beloven we niet |
+| **Kosten: mantelzorg, politie en justitie** | min 1 tot 2 | Eigen schatting |
+| **Kosten: werkbonus in jaar 1 en 2** | min 1 tot 2, tijdelijk | Eigen keuze |
+| **Gedekt na acht jaar** | **17 tot 41** |  |
+| **Nog open na acht jaar** | **5 tot 32** |  |
+
+Nog niet in de tabel: legalisering van cannabis en paddenstoelen levert naar schatting 0,5 tot 1 miljard per jaar op (hoofdstuk 20).
+
+Sociale zekerheid en zorg zijn samen [ruim de helft van alle rijksuitgaven](https://www.rijksoverheid.nl/onderwerpen/verantwoordingsdag/rijksjaarverslag-inkomsten-en-uitgaven) (117 en 111 van de 447 miljard in 2025). Het gat sluit dus niet zonder daar te kiezen. Wat ons pakket oplevert, en wat er dan nog kan:
+
+1. **Wat dit betekent:** in het gunstige geval resteert na acht jaar nog ongeveer 5 miljard. Valt het tegen, dan blijft er ruim 30 miljard open. Dat gat wordt elk jaar kleiner, omdat de hypotheekrenteaftrek, de AOW-leeftijd en het gelijke tarief voor gepensioneerden steeds meer opleveren. Naar eigen schatting is de begroting dan rond 2040 sluitend.
+2. **De btw:** boodschappen blijven laag belast. Horeca, cultuur, sport, logies en bloemen gaan naar 21%. Dat raakt vooral uitgaven waar mensen zelf voor kiezen.
+3. **Wat we bewust niet doen:** boodschappen duurder maken, het eigen risico in de zorg verhogen, btw heffen op zorg en onderwijs, of alleenstaande ouderen een lagere AOW geven. Dat levert veel op, maar raakt de mensen die het minst kunnen dragen.
+4. **Sneller kan:** één btw-tarief van 21% voor alles, ook voor boodschappen, levert ongeveer 4 miljard extra op. Daar kiezen wij niet voor.
+5. **De belastingverlaging naar 33% wacht** tot de begroting sluit. Dat is de prijs van de regel dat we niet meer uitgeven dan er binnenkomt.
+
+Economische groei door de hervormingen boeken we niet in. Die kan meevallen, maar een eerlijke begroting rekent zich niet rijk.
+
+**Direct voelbaar in jaar 1 en 2**
+
+De grote belastingverlaging komt pas als de begroting sluit. Om te laten zien waar het naartoe gaat, krijgen werkenden meteen een eerste stap. Die is tijdelijk, klein en gedekt uit de eerste besparingen op subsidies en de rijksdienst.
+
+- **Werkbonus:** een vast bedrag aan extra belastingkorting voor iedereen die werkt, de eerste twee jaar. Bij de invoering van het nieuwe stelsel gaat die op in het ene tarief met de uitkeerbare korting.
+- **Einde aan kleine terugvorderingen:** wie een toeslag te veel kreeg door een klein verschil in inkomen, hoeft dat niet meer terug te betalen. Dat haalt meteen de grootste ergernis uit het oude stelsel.
+- **Meer werken loont direct:** wie meer uren gaat werken, verliest in de overgangsjaren geen toeslag over die extra uren.
+- **Eerlijk:** dit kost 1 tot 2 miljard per jaar (eigen schatting) en maakt het gat tijdelijk groter. Het is een investering in draagvlak, geen gratis geld.

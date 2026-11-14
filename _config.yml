@@ -1,0 +1,12 @@
+title: Groen-Liberale Unie (GLU)
+description: Groen, liberaal, eerlijk. Een open verkiezingsprogramma waar iedereen aan kan meeschrijven.
+lang: nl
+markdown: kramdown
+kramdown:
+  auto_ids: true
+exclude:
+  - README.md
+  - CONTRIBUTING.md
+  - LICENSE
+  - LICENSE-CODE
+  - .github
