@@ -95,7 +95,7 @@ Sociale zekerheid en zorg zijn samen [ruim de helft van alle rijksuitgaven](http
 3. **De btw:** boodschappen, cultuur en sport blijven laag belast. Horeca, logies en bloemen gaan naar 21%. Dat raakt vooral uitgaven waar mensen zelf voor kiezen.
 4. **Wat we bewust niet doen:** de btw op boodschappen verhogen, het eigen risico in de zorg verhogen, btw heffen op zorg en onderwijs, of alleenstaande ouderen een lagere AOW geven. Dat levert veel op, maar raakt de mensen die het minst kunnen dragen.
 5. **Sneller kan:** één btw-tarief van 21% voor alles, ook voor boodschappen, levert ongeveer 4 miljard extra op. Daar kiezen wij niet voor.
-6. **De belastingverlaging wacht** tot de begroting sluit. De volgorde: eerst de begroting op orde, dan de gezinsmaatregelen (het zorgdeel, de korting voor een ouder thuis en het kindbedrag), en pas daarna de belasting omlaag. Op lange termijn streven we naar 33% en 45%; tot de begroting sluit en de gezinsmaatregelen betaald zijn, blijft het toptarief 49,5%. Dat is de prijs van het pad naar een sluitende begroting.
+6. **De belastingverlaging wacht** tot de begroting sluit. De volgorde: eerst de begroting op orde, dan de gezinsmaatregelen (het zorgdeel, de korting voor een ouder thuis en het kindbedrag), en pas daarna de belasting omlaag. Op lange termijn streven we naar 33% en 45%; tot de begroting sluit en de gezinsmaatregelen betaald zijn, blijft het toptarief 49,5%. Naar verwachting is dat rond het tiende jaar, eerder als het meevalt. Dat is de prijs van het pad naar een sluitende begroting.
 
 Economische groei door de hervormingen boeken we niet in. Die kan meevallen, maar een eerlijke begroting rekent zich niet rijk.
 
