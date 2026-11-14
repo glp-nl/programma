@@ -1,4 +1,4 @@
-# 17. AOW en pensioen
+# 17. AOW
 
 > AOW-leeftijd volgt de levensverwachting; vaste regels in plaats van ruzie (Zweeds model).
 

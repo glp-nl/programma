@@ -21,8 +21,7 @@
 
 Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
-- **Kleinere overheid:** krimp kan de uitvoering raken (zie de problemen bij UWV, Belastingdienst en IND). Bezuinigingen op zorg en sociale zekerheid zijn politiek het moeilijkst, maar daar zit het meeste geld.
-- **Krimp van de overheid:** forse inkrimping kan de uitvoering raken (denk aan Belastingdienst, IND, rechtspraak). Het is lastig te bepalen wat beleid is en wat uitvoering.
+- **Krimp van de overheid:** forse inkrimping kan de uitvoering raken (zie de problemen bij UWV, Belastingdienst, IND en rechtspraak), en het is lastig te bepalen wat beleid is en wat uitvoering. Bezuinigingen op zorg en sociale zekerheid zijn politiek het moeilijkst, maar daar zit het meeste geld.
 
 ---
 

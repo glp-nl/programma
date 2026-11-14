@@ -12,7 +12,7 @@ Eerlijk vooraf: de bedragen zijn nog niet doorgerekend door het CPB. Wat hier st
 
 - **Wat ze als eerste merkt:** een werkbonus in jaar 1 en 2, en geen kleine terugvorderingen van toeslagen meer.
 - **Wat ze wint:** een eenvoudige belasting met een algemene korting en een werkkorting, waardoor ze iets minder belasting betaalt dan nu; elk extra uur werken levert netto meer op, want ze verliest geen toeslag. Er worden meer woningen gebouwd ([punt 13: Wonen](../punten/13-wonen/README.md)). Het eigen risico gaat niet omhoog.
-- **Wat ze inlevert:** de AOW-leeftijd stijgt één op één mee met de levensverwachting, dus ze werkt later langer door ([punt 17: AOW en pensioen](../punten/17-aow-en-pensioen/README.md)). Uit eten gaat naar 21% btw.
+- **Wat ze inlevert:** de AOW-leeftijd stijgt één op één mee met de levensverwachting, dus ze werkt later langer door ([punt 17: AOW](../punten/17-aow-en-pensioen/README.md)). Uit eten gaat naar 21% btw.
 - **Eerlijk:** de huurtoeslag verdwijnt het langzaamst, in het tempo waarin er woningen bijkomen. Tot die tijd kan iemand met een lage huur en veel huurtoeslag er tijdelijk iets op achteruitgaan.
 
 ## Het gezin
@@ -39,7 +39,7 @@ Eerlijk vooraf: de bedragen zijn nog niet doorgerekend door het CPB. Wat hier st
 
 - **Wat hij als eerste merkt:** niets in de portemonnee. De btw op boodschappen gaat niet omhoog en het eigen risico ook niet.
 - **Wat hij wint:** zekerheid, want de AOW daalt nooit. Ouderenzorg wordt zo ingericht dat hij langer thuis kan wonen ([punt 15: Ouderenzorg](../punten/15-ouderenzorg/README.md)).
-- **Wat hij inlevert:** de AOW stijgt minder hard als het geld tekortschiet ([punt 17: AOW en pensioen](../punten/17-aow-en-pensioen/README.md)). De zorgtoeslag gaat op in de algemene korting. Uit eten en hotels worden duurder.
+- **Wat hij inlevert:** de AOW stijgt minder hard als het geld tekortschiet ([punt 17: AOW](../punten/17-aow-en-pensioen/README.md)). De zorgtoeslag gaat op in de algemene korting. Uit eten en hotels worden duurder.
 - **Eerlijk:** Wil betaalt een kleine AOW-bijdrage over zijn inkomen boven 25.000 euro, en krijgt een kleinere ouderenkorting naast de algemene korting. Per saldo houdt Wil ongeveer hetzelfde over, met een kleine plus op termijn. Ook wie alleen AOW heeft, gaat er niet op achteruit.
 
 ## De boer

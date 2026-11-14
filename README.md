@@ -34,7 +34,7 @@ Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pu
 | 14 | [Zorg die betaalbaar blijft](punten/14-zorg/README.md) | Hulp bij de premie zonder toeslag, scherper basispakket, eigen risico niet omhoog. |
 | 15 | [Ouderenzorg](punten/15-ouderenzorg/README.md) | Langer thuis wonen, met meer techniek en minder papierwerk. |
 | 16 | [Onderwijs als fundament](punten/16-onderwijs/README.md) | Leraar weer een topberoep (Fins model); taal en rekenen eerst. |
-| 17 | [AOW en pensioen](punten/17-aow-en-pensioen/README.md) | AOW-leeftijd volgt de levensverwachting; vaste regels in plaats van ruzie (Zweeds model). |
+| 17 | [AOW](punten/17-aow-en-pensioen/README.md) | AOW-leeftijd volgt de levensverwachting; vaste regels in plaats van ruzie (Zweeds model). |
 | 18 | [Defensie en Europa](punten/18-defensie-en-europa/README.md) | NAVO-norm uit de begroting; vóór de Europese markt, tegen gezamenlijke schulden. |
 | 19 | [Veiligheid, gemeenten en mobiliteit](punten/19-veiligheid-gemeenten-mobiliteit/README.md) | Misdaadgeld afpakken, cannabis legaal en gereguleerd, gemeenten meer eigen ruimte. |
 | 20 | [Invoering in acht jaar](punten/20-invoering/README.md) | We kunnen niet alles in één keer repareren. Eerst vijf prioriteiten, dan het nieuwe stelsel, daarna de belasting omlaag. |

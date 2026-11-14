@@ -23,8 +23,8 @@ Onderwijs is het fundament van onze welvaart. Wij willen leraren met status en v
 
 Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
-- **Onderwijs en techland:** ook Finland ziet zijn PISA-scores dalen, en het 3%-doel voor R&D is al jaren moeilijk te halen.
+- **Onderwijs:** ook Finland ziet zijn PISA-scores dalen. Het Finse model is geen garantie.
 
 ---
 
-[← Ouderenzorg](../15-ouderenzorg/README.md) · [Alle punten](../README.md) · [AOW en pensioen →](../17-aow-en-pensioen/README.md)
+[← Ouderenzorg](../15-ouderenzorg/README.md) · [Alle punten](../README.md) · [AOW →](../17-aow-en-pensioen/README.md)

@@ -53,6 +53,10 @@ thema:
         map: 34-democratie
         titel: "Democratie en referendum"
         zin: "Grote veranderingen leggen we voor aan de kiezer. Verder geen nieuwe bestuurslagen of ingewikkelde systemen."
+      - nr: 20
+        map: 20-invoering
+        titel: "Invoering in acht jaar"
+        zin: "We kunnen niet alles in één keer repareren. Eerst vijf prioriteiten, dan het nieuwe stelsel, daarna de belasting omlaag."
   - id: migratie
     titel: "Migratie"
     zin: "Bescherming voor wie vlucht. Blijven moet je verdienen."
@@ -131,7 +135,7 @@ thema:
         zin: "Geld volgt de bezoeker: lage btw op kaartjes, een kindtegoed voor sport en cultuur, minder vaste subsidie en één sterke publieke omroep."
       - nr: 17
         map: 17-aow-en-pensioen
-        titel: "AOW en pensioen"
+        titel: "AOW"
         zin: "AOW-leeftijd volgt de levensverwachting; vaste regels in plaats van ruzie (Zweeds model)."
       - nr: 25
         map: 25-pensioen
@@ -153,10 +157,6 @@ thema:
         map: 33-justitie-en-gevangenissen
         titel: "Justitie en gevangenissen"
         zin: "Snel en zeker straffen: snelrecht, genoeg cellen, en gedetineerden die werken en meebetalen."
-      - nr: 20
-        map: 20-invoering
-        titel: "Invoering in acht jaar"
-        zin: "We kunnen niet alles in één keer repareren. Eerst vijf prioriteiten, dan het nieuwe stelsel, daarna de belasting omlaag."
   - id: wereld
     titel: "Koninkrijk en wereld"
     zin: "Eén Koninkrijk, realistisch in de wereld, samen in Europa waar het moet."

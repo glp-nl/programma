@@ -20,4 +20,4 @@ Veiligheid is de eerste kerntaak. Wij halen de NAVO-norm en betalen die uit de b
 
 ---
 
-[← AOW en pensioen](../17-aow-en-pensioen/README.md) · [Alle punten](../README.md) · [Veiligheid, gemeenten en mobiliteit →](../19-veiligheid-gemeenten-mobiliteit/README.md)
+[← AOW](../17-aow-en-pensioen/README.md) · [Alle punten](../README.md) · [Veiligheid, gemeenten en mobiliteit →](../19-veiligheid-gemeenten-mobiliteit/README.md)

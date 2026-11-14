@@ -25,7 +25,7 @@ We willen binnen de EU het land zijn waar technologiebedrijven het snelst groeie
 
 Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
-- **Onderwijs en techland:** ook Finland ziet zijn PISA-scores dalen, en het 3%-doel voor R&D is al jaren moeilijk te halen.
+- **Techland:** het 3%-doel voor R&D is al jaren moeilijk te halen.
 
 ---
 

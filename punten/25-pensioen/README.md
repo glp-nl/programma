@@ -18,7 +18,7 @@ Het nieuwe pensioenstelsel is volop in gang: [42 fondsen zijn al overgestapt](ht
 - **Daarna keuzevrijheid.** Vanaf 2030 mag je je pensioenpot meenemen naar een andere aanbieder, als je de premie en beleggingen elders beter vindt. De verplichte deelname via de werkgever blijft, maar de uitvoerder kies je zelf.
 - **Zzp'ers welkom.** Zelfstandigen mogen vrijwillig meedoen met het pensioenfonds van hun sector, met dezelfde fiscale voordelen.
 - **Duidelijk overzicht.** Eén begrijpelijk overzicht van je pensioen en AOW, met wat je kunt verwachten in een goed en een slecht scenario.
-- **Samenhang:** de AOW volgt vaste regels ([punt 17: AOW en pensioen](../17-aow-en-pensioen/README.md)).
+- **Samenhang:** de AOW volgt vaste regels ([punt 17: AOW](../17-aow-en-pensioen/README.md)).
 
 **Wat het kost:** niets voor de schatkist (eigen schatting).
 

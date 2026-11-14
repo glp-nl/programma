@@ -26,7 +26,7 @@ Wil je iets aanpassen? Open de map van dat punt en bewerk alleen dat bestand. Ko
 | 14 | [Zorg die betaalbaar blijft](14-zorg/README.md) | Hulp bij de premie zonder toeslag, scherper basispakket, eigen risico niet omhoog. |
 | 15 | [Ouderenzorg](15-ouderenzorg/README.md) | Langer thuis wonen, met meer techniek en minder papierwerk. |
 | 16 | [Onderwijs als fundament](16-onderwijs/README.md) | Leraar weer een topberoep (Fins model); taal en rekenen eerst. |
-| 17 | [AOW en pensioen](17-aow-en-pensioen/README.md) | AOW-leeftijd volgt de levensverwachting; vaste regels in plaats van ruzie (Zweeds model). |
+| 17 | [AOW](17-aow-en-pensioen/README.md) | AOW-leeftijd volgt de levensverwachting; vaste regels in plaats van ruzie (Zweeds model). |
 | 18 | [Defensie en Europa](18-defensie-en-europa/README.md) | NAVO-norm uit de begroting; vóór de Europese markt, tegen gezamenlijke schulden. |
 | 19 | [Veiligheid, gemeenten en mobiliteit](19-veiligheid-gemeenten-mobiliteit/README.md) | Misdaadgeld afpakken, cannabis legaal en gereguleerd, gemeenten meer eigen ruimte. |
 | 20 | [Invoering in acht jaar](20-invoering/README.md) | We kunnen niet alles in één keer repareren. Eerst vijf prioriteiten, dan het nieuwe stelsel, daarna de belasting omlaag. |
