@@ -6,6 +6,8 @@
 
 # Nederland weer op koers
 
+*"De toekomst is aan wie gelooft in de schoonheid van zijn dromen."*
+
 Mensen weten zelf het beste wat goed is voor hun gezin, hun bedrijf en hun toekomst. De overheid doet minder, maar doet dat goed: veiligheid, rechtsstaat, infrastructuur, onderwijs en een vangnet voor wie het echt nodig heeft. Wij combineren economische vrijheid met zorg voor natuur en klimaat. Een gezond milieu is een voorwaarde voor welvaart, en prijsprikkels en innovatie werken beter dan verboden en subsidiecircussen.
 
 **De GLU is een groen-liberale denktank, geen partij. Voor nu en de volgende generatie.** Het programma is een open ideeënbank: iedereen kan meelezen en meeschrijven, en partijen mogen er vrij uit putten. Zo zijn ideeën het meest waard.
