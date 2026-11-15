@@ -1,0 +1,71 @@
+# Dossier: Vermogen
+
+> Een eerlijke box 3: belasting over wat je echt ontvangt, en spaarders en kleine beleggers die vermogen opbouwen, ontzien. Werkversie.
+
+## Wat er nu staat
+
+De Tweede Kamer nam in februari 2026 de [Wet werkelijk rendement box 3](https://www.taxence.nl/nieuws/kamer-steunt-nieuwe-box-3-stelsel-maar-is-wel-kritisch/) aan, die vanaf 2028 moet gelden. Aandelen, obligaties en crypto worden daarin elk jaar belast over de waardestijging, ook als je niets verkoopt. Vastgoed en aandelen in startups worden pas bij verkoop belast. Verliezen tellen alleen mee tegen winst in latere jaren.
+
+Daarmee betaalt wie een paar jaar spaart in een indexfonds belasting over geld dat hij niet heeft. In een goed beursjaar moet hij misschien verkopen om de belasting te betalen. [Punt 4](../punten/04-vermogen-en-winst/README.md) kiest daarom voor iets anders.
+
+## Werkversie
+
+1. **Wat je ontvangt, wordt elk jaar belast:** rente, dividend en huur. Ook dividend dat een fonds herbelegt in plaats van uitkeert, zoals bij een accumulerende ETF, telt als ontvangen. Het fonds of de broker geeft het bedrag door aan de Belastingdienst, zoals banken nu al gegevens voor box 3 doorgeven. Wat zo al belast is, telt op bij de aankoopprijs, zodat je er bij verkoop niet nog eens over betaalt. Geeft een fonds het dividend niet door, dan geldt een klein vast bedrag per jaar naar Duits voorbeeld (de *Vorabpauschale*), nooit hoger dan de werkelijke stijging. Zo kies je een fonds om het fonds, niet om de belasting.
+2. **Waardestijging pas bij verkoop,** voor alles: aandelen, fondsen, crypto en vastgoed. Eén systeem, geen uitzonderingen.
+3. **Een vrijstelling van 1.800 euro rendement per persoon per jaar.** Bij 2% rente is dat ongeveer 90.000 euro spaargeld. De meeste spaarders betalen niets.
+4. **Eén tarief van 36%**, voor iedereen, ook voor grote vermogens. Geen aparte routes.
+5. **Verliezen tellen mee,** tegen winst in latere en eerdere jaren, zonder drempel.
+6. **Afrekenen bij overlijden of vertrek naar het buitenland,** zodat uitstel geen afstel wordt.
+7. **Boven 1 miljoen euro elk jaar.** Wie meer dan 1 miljoen euro in box 3 heeft, betaalt over het deel boven die grens elk jaar belasting over de waardestijging, ook zonder verkoop. Alleen dat deel: bij 3 miljoen euro is twee derde van de waardestijging jaarlijks belast, de rest pas bij verkoop. Zo is er geen klif bij de grens. Voor bezit zonder dagkoers, zoals vastgoed en aandelen in niet-beursgenoteerde bedrijven, mag de belasting met rente worden uitgesteld tot verkoop. Niemand hoeft te verkopen om te betalen, maar uitstel levert ook geen voordeel op. De grens geldt per persoon.
+8. **Het eigen huis blijft buiten box 3.**
+
+## Wat het betekent
+
+Belasting per persoon per jaar, met dezelfde vrijstelling van 1.800 euro en hetzelfde tarief van 36% in beide kolommen. Rendement van een indexfonds: 8% per jaar, ongeveer wat aandelenbeurzen historisch gemiddeld opleverden, waarvan 1,5% dividend en 6,5% koersstijging. Het rendement verschilt sterk per jaar.
+
+| Situatie | Wet van 2028 | Dit plan, elk jaar | Dit plan, bij verkoop |
+| --- | --- | --- | --- |
+| Spaarder, 50.000 euro op de bank tegen 2% | 0 | 0 | niet van toepassing |
+| Startende belegger, 30.000 euro in een indexfonds | 216 | 0 | 36% over de koerswinst |
+| Belegger, 150.000 euro in een indexfonds | 3.672 | 162 | 36% over de koerswinst |
+| Dezelfde belegger, slecht jaar met −20% koers | 0, verlies schuift door | 162 | koersverlies telt mee bij verkoop |
+| 60.000 euro op de bank en 100.000 euro in een fonds | 2.664 | 324 | 36% over de koerswinst |
+| Belegger, 1,2 miljoen euro in een indexfonds | 33.912 | 10.512 | 36% over de rest van de koerswinst |
+| Belegger, 3 miljoen euro in een indexfonds | 85.752 | 62.352 | 36% over de rest van de koerswinst |
+
+De voorbeelden gelden voor een uitkerend en een accumulerend fonds hetzelfde. Bij 1,5% dividend valt een portefeuille tot ongeveer 120.000 euro binnen de vrijstelling.
+
+Over de jaren heen betaalt een belegger ongeveer evenveel. Het verschil is wanneer: in dit plan pas als het geld er is. Een starter die tien jaar 30.000 euro laat staan, betaalt bij verkoop ongeveer 9.500 euro over ruim 26.000 euro koerswinst, en tussendoor niets.
+
+**Waarom de grens.** Zonder grens profiteren vooral grote vermogens van belasting bij verkoop. Wie veel heeft, hoeft nooit te verkopen: hij leent met zijn beleggingen als onderpand en de belasting wacht tientallen jaren. Dat uitstel is in feite een renteloze lening van de staat. Wie meer dan 1 miljoen euro heeft, kan de jaarlijkse belasting betalen zonder te verkopen. Zo blijven spaarders en starters volledig ontzien, en betaalt een groot vermogen elk jaar mee, net als wie werkt. Eerlijk is een kernwaarde.
+
+## Te overwegen: een opbouwrekening
+
+In het Verenigd Koninkrijk en Zweden kunnen mensen op een vaste rekening sparen en beleggen met een eenvoudige of geen belasting. Een Nederlandse versie zou kunnen: tot een vast bedrag per jaar inleggen, tot een maximum per persoon, zonder belasting over het rendement. Dat helpt vooral wie klein begint.
+
+Eerlijk: dit is een nieuwe regeling, en het programma houdt het bewust bij zo weinig mogelijk regelingen. Met een ruime vrijstelling en belasting pas bij verkoop is hij misschien niet nodig. Daarom staat hij hier als vraag, niet als voorstel.
+
+## Wat het kost
+
+- **Uitstel van de wet:** het kabinet raamt dat uitstel [ongeveer 2,4 miljard per jaar](https://www.taxence.nl/nieuws/kamer-steunt-nieuwe-box-3-stelsel-maar-is-wel-kritisch/) kost. Tot de Belastingdienst belasting bij verkoop kan uitvoeren, blijft het huidige overbruggingsstelsel, met de mogelijkheid om aan te tonen dat je minder rendement had.
+- **Daarna komt de opbrengst later binnen,** omdat er pas bij verkoop wordt afgerekend.
+- In de [rekensom](../punten/06-begroting-en-rekensom/README.md) staat dit als kostenpost van 0,5 tot 2,5 miljard in jaar acht (eigen schatting).
+
+## Open vragen
+
+- Hoeveel jaar heeft de Belastingdienst nodig voor belasting bij verkoop, en wat kost de overgang precies?
+- Hoe stel je de aankoopprijs vast van bezit dat mensen al jaren hebben?
+- Hoeveel kost de vrijstelling van 1.800 euro tegenover de 1.000 euro waar het kabinet nu van uitgaat?
+- Een opbouwrekening: wel of niet, en tot welk bedrag?
+- Kunnen buitenlandse fondsen, zoals Ierse ETF's, het herbelegde dividend per belegger doorgeven, of wordt de Duitse terugval de regel?
+- Is 1 miljoen euro de goede grens? En hoe voorkom je dat mensen vermogen over familieleden verdelen om onder de grens te blijven?
+- Hoe sluit dit aan op box 2 en het Estse model voor ondernemers ([punt 4](../punten/04-vermogen-en-winst/README.md))?
+
+## Klaar als
+
+- Het plan is doorgerekend en de kostenpost in de rekensom is vervangen door een raming.
+- De Belastingdienst heeft aangegeven wanneer het uitvoerbaar is.
+
+---
+
+[← Dossiers](README.md)

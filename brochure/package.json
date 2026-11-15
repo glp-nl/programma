@@ -5,7 +5,8 @@
   "scripts": {
     "pdf": "node build-pdf.mjs",
     "programma": "node build-programma.mjs",
-    "kern": "node build-kern.mjs"
+    "kern": "node build-kern.mjs",
+    "dossiers": "node build-dossiers.mjs"
   },
   "dependencies": {
     "@fontsource/inter": "^5.0.0",
