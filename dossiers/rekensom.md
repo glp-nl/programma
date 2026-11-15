@@ -10,15 +10,17 @@ De tabel in [punt 6](../punten/06-begroting-en-rekensom/README.md) geeft per maa
 
 Sinds november 2026 is het doel geen nul tekort meer, maar een schuld die nooit boven de 50% van het bbp komt, met een structureel tekort van hooguit 1% en in goede jaren een overschot voor aflossing en een reserve ([punt 6](../punten/06-begroting-en-rekensom/README.md)).
 
-Zo loopt de schuld volgens een eenvoudige eigen rekensom. Startpunt 43,7% van het bbp, groei in euro's 3,3% per jaar, en het tekort daalt in acht jaar gelijkmatig van 2,9% naar het eindpunt van het scenario. Daarna 1%, behalve in het tegenvallende scenario.
+Zo loopt de schuld volgens het [schuldpad in de rekenhulp](../rekenhulp/README.md#schuldpad). Startpunt is de schuld van 2025 volgens het CBS, 44,7% van het bbp. Het tekort daalt van 2,9% in 2026 gelijkmatig naar het eindpunt van het scenario in 2033. De groei in euro's is 3,4% per jaar, naar de aannames van het ministerie van Financiën.
 
-| Scenario | Tekort na acht jaar | Schuld jaar 4 | Schuld jaar 8 | Schuld jaar 12 | Hoogste punt |
-| --- | --- | --- | --- | --- | --- |
-| Gunstig | 0,8% | 46,9% | 45,7% | 43,9% | 47% in jaar 5 |
-| Midden | 1,4% | 47,6% | 48,2% | 46,1% | 48% in jaar 6 en 7 |
-| Tegenvallend | 3,0% | 49,6% | 54,9% | 59,6% | boven 50% vanaf jaar 5 |
+| Scenario | Tekort in 2033 | Hoogste schuld | Boven 50%? |
+| --- | --- | --- | --- |
+| Gunstig | 0,8% | 48,4% in 2030 | Nee |
+| Midden | 1,4% | 49,5% in 2031 | Nee, maar de marge is een half procent |
+| Tegenvallend | 3,0% | stijgt door | Vanaf 2029 |
 
-In het tegenvallende scenario grijpt de schuldenrem in, dus zo ver komt het niet; de tabel laat zien hoe snel dat moment komt. Rentestijgingen, eenmalige uitgaven en de echte groei per jaar zitten er niet in. Dat moet een econoom nalopen.
+**Gevoeligheid in het middenscenario.** Bij een procentpunt minder groei komt de schuld op 53%. Bij een procentpunt hogere rente op nieuwe leningen zijn de rentelasten in 2033 ongeveer 24 in plaats van 19,5 miljard; dat verschil moet extra worden bezuinigd om het pad te halen.
+
+**Wat dit betekent.** De grens van 50% past in het middenscenario net. Bij elke tegenvaller grijpt de schuldenrem in, en moet het tekort de eerste jaren sneller omlaag dan het pad nu zegt. Rente, groei en eenmalige uitgaven moet een econoom nalopen.
 
 ## Wat ontbreekt
 

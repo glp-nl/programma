@@ -14,6 +14,7 @@ python3 landelijk.py                   # wat kost het stelsel voor heel Nederlan
 python3 rekenhulp.py --markdown        # uitkomst als tabel
 python3 rekenhulp.py --marginaal       # marginale druk, nu en GLP
 python3 rekenhulp.py --koopkracht      # koopkracht met huur, hypotheek en btw apart
+python3 schuldpad.py                   # hoe loopt de staatsschuld?
 ```
 
 Alleen Python 3 nodig, geen extra pakketten.
@@ -91,6 +92,26 @@ python3 rekenhulp.py --marginaal
 | Eenverdiener, kinderen 3 en 7 | 36% (5%) | 44% (54%) | 46% (63%) | 56% (63%) | 56% (72%) | 56% (58%) | 56% (58%) | 56% (64%) | 60% (64%) | 60% (56%) | 50% (56%) |
 
 Tussen 30.000 en 45.000 euro is de druk lager dan nu. Daarboven is hij soms hoger: vanaf 45.000 euro bouwen de werkkorting en het kindbedrag tegelijk af, en tot ongeveer 80.000 euro ook de algemene korting. De hoogste druk is 60%, tussen 80.000 en 120.000 euro voor ouders. Die piek is tijdelijk: hij hangt samen met het toptarief van 49,5%, dat blijft tot het structurele tekort onder de 1% zit. Onder de 25.000 euro is de druk hoger dan nu, omdat de werkkorting daar al vol is. Huur, hypotheek en eigen bijdragen in de zorg zitten er niet in.
+
+## Schuldpad
+
+Hoe loopt de staatsschuld als het tekort het pad uit [punt 6](../punten/06-begroting-en-rekensom/README.md) volgt?
+
+```
+python3 schuldpad.py
+```
+
+Het script haalt de schuld van het laatste jaar op bij het CBS, via de open [API van tabel 85968NED](https://opendata.cbs.nl/ODataApi/OData/85968NED). Zonder internet gebruikt het de cijfers van 2025. De rekenregel: de schuld van volgend jaar is de schuld van dit jaar, gedeeld door de groei van de economie in euro's, plus het tekort van volgend jaar.
+
+Aannames, bovenaan in het script aan te passen:
+
+- groei 1,1% en inflatie 2,3% per jaar, de aannames van het [ministerie van Financiën](https://zoek.officielebekendmakingen.nl/blg-1229616.pdf);
+- tekort 2,9% in 2026, dalend in acht jaar naar het eindpunt van het scenario: 0,8%, 1,4% of 3,0%;
+- gemiddelde rente op de schuld 2%, rente op nieuwe leningen 3%, en elk jaar wordt 10% van de schuld opnieuw geleend. Dit zijn eigen aannames die een econoom moet nalopen.
+
+Het tekortpad is inclusief rente. Een hogere rente verandert dus niet het schuldpad, maar wel hoeveel er bezuinigd moet worden om het pad te halen. Het script laat dat apart zien, net als het effect van lagere groei.
+
+Uitkomst: in het middenscenario stijgt de schuld tot 49,5% rond 2031 en daalt daarna. Bij een procentpunt minder groei komt hij op 53%.
 
 ## Wat kost het voor heel Nederland?
 
