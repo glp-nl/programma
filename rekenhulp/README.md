@@ -12,6 +12,8 @@ python3 rekenhulp.py --json mijn.json  # je eigen huishouden, zie voorbeeld.json
 python3 rekenhulp.py --kalibreer       # welke korting zou nodig zijn zodat niemand erop achteruitgaat?
 python3 landelijk.py                   # wat kost het stelsel voor heel Nederland?
 python3 rekenhulp.py --markdown        # uitkomst als tabel
+python3 rekenhulp.py --marginaal       # marginale druk, nu en GLP
+python3 rekenhulp.py --koopkracht      # koopkracht met huur, hypotheek en btw apart
 ```
 
 Alleen Python 3 nodig, geen extra pakketten.
@@ -24,12 +26,12 @@ De werkhypothese uit [punt 1](../punten/01-belasting/README.md):
 - een algemene korting van 4.000 euro per volwassene, die vanaf 30.000 euro met 8% afbouwt tot nul. Een partner zonder inkomen krijgt 1.500 euro uitbetaald (het zorgdeel, ter vervanging van de zorgtoeslag) of 3.000 euro als er een minderjarig kind is;
 - een werkkorting van 30% van het arbeidsinkomen, tot maximaal 5.000 euro, die vanaf 45.000 euro met 6% afbouwt;
 - een ouderkorting van 2.500 euro voor de minstverdienende werkende ouder met een kind onder de 12;
-- een kindbedrag van 1.500 euro per kind, 1.500 euro extra vanaf 12 jaar en 4.500 euro extra voor alleenstaande ouders. Vanaf 45.000 euro (het hoogste inkomen in het huishouden) daalt het met 6 cent per euro, tot nul.
+- een kindbedrag van 1.500 euro per kind, 1.500 euro extra vanaf 12 jaar en 4.500 euro extra voor alleenstaande ouders. Vanaf 45.000 euro (het hoogste inkomen in het huishouden) daalt het met 4 cent per euro, tot nul.
 
 | Huishouden | Besteedbaar nu | GLP na 8 jaar | GLP eindbeeld |
-| --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | De starter (Sanne): verpleegkundige, fulltime, huurt; geen huurtoeslag | 34.874 | +0 per jaar (+0 per maand) | −37 per jaar (−3 per maand) |
-| Het gezin (Mark en Fatima): twee werkenden, kinderen van 6 en 9, hypotheek van circa 320.000 | 82.765 | +0 per jaar (+0 per maand) | −4.073 per jaar (−339 per maand) |
+| Het gezin (Mark en Fatima): twee werkenden, kinderen van 6 en 9, hypotheek van circa 320.000 | 82.765 | −2.800 per jaar (−233 per maand) | −3.873 per jaar (−323 per maand) |
 | De zzp'er (Daan): ICT-consultant, eenmanszaak, huurt | 61.041 | +0 per jaar (+0 per maand) | −2.335 per jaar (−195 per maand) |
 | De gepensioneerde (Wil): alleenstaand, AOW plus 15.000 pensioen, huis afbetaald | 34.178 | +0 per jaar (+0 per maand) | −1.118 per jaar (−93 per maand) |
 | De student (Lisa): bijbaan van 8.000 per jaar; basisbeurs buiten beschouwing | 9.548 | +1.926 per jaar (+160 per maand) | +1.926 per jaar (+160 per maand) |
@@ -37,18 +39,18 @@ De werkhypothese uit [punt 1](../punten/01-belasting/README.md):
 | Hoger inkomen: alleenstaand, loondienst | 62.711 | +0 per jaar (+0 per maand) | −530 per jaar (−44 per maand) |
 | Hoog inkomen: alleenstaand, loondienst | 111.068 | +0 per jaar (+0 per maand) | −2.677 per jaar (−223 per maand) |
 | Alleenstaande ouder: werkt, 30.000 euro, kind van 5, huurt | 38.668 | +0 per jaar (+0 per maand) | −607 per jaar (−51 per maand) |
-| Eenverdiener: 50.000 euro, partner zonder inkomen, kinderen van 3 en 7 | 46.258 | +1.141 per jaar (+95 per maand) | +1.141 per jaar (+95 per maand) |
+| Eenverdiener: 50.000 euro, partner zonder inkomen, kinderen van 3 en 7 | 46.258 | +1.241 per jaar (+103 per maand) | +1.241 per jaar (+103 per maand) |
 | Zzp'er met laag inkomen: 30.000 euro winst, huurt | 31.056 | +0 per jaar (+0 per maand) | −1.463 per jaar (−122 per maand) |
 | Laag inkomen: alleenstaand, parttime, huurtoeslag 200 per maand | 27.211 | +0 per jaar (+0 per maand) | −424 per jaar (−35 per maand) |
 
-"Na 8 jaar" is inclusief de overgangsgarantie, die het verschil bijpast. In het eindbeeld is die garantie weg en zijn ook de hypotheekrenteaftrek en de mkb-winstvrijstelling boven 50.000 euro helemaal verdwenen. De btw op horeca zit in beide kolommen.
+"Na 8 jaar" is inclusief de overgangsgarantie, die het verschil bijpast. De garantie geldt alleen voor het nieuwe stelsel, niet voor de afbouw van de hypotheekrenteaftrek; daarom gaat het gezin met een hypotheek er na acht jaar wel op achteruit. In het eindbeeld is die garantie weg en zijn ook de hypotheekrenteaftrek en de mkb-winstvrijstelling boven 50.000 euro helemaal verdwenen. De btw op horeca zit in beide kolommen.
 
 **Wat dit laat zien:**
 
 - werkende paren en gezinnen met kinderen gaan er vaak op vooruit, studenten met een bijbaan ook;
 - alleenstaanden, zzp'ers, gepensioneerden en mensen met een uitkering leveren een paar honderd tot ruim 1.000 euro per jaar in;
 - woningbezitters leveren daarnaast de hypotheekrenteaftrek in, zoals het gezin van Mark en Fatima;
-- de belasting op een extra verdiende euro komt nergens boven die van nu: maximaal ongeveer 55%, tegen 56% nu.
+- de druk op een extra verdiende euro is tussen 30.000 en 45.000 euro lager dan nu, en daarboven soms hoger; zie de marginale druk hieronder.
 
 Een overzicht per huishoudtype en inkomen staat in [punt 1](../punten/01-belasting/README.md).
 
@@ -58,7 +60,7 @@ Een overzicht per huishoudtype en inkomen staat in [punt 1](../punten/01-belasti
 Algemene korting per volwassene (naast de werkkorting) waarbij het huishouden er niet op achteruitgaat
                                            na 8 jaar       eindbeeld
   De starter (Sanne)                           4.037           4.037
-  Het gezin (Mark en Fatima)                   5.500           6.037
+  Het gezin (Mark en Fatima)                   5.400           5.937
   De zzp'er (Daan)                             5.322           6.335
   De gepensioneerde (Wil)                      5.118           5.118
   De student (Lisa)                            2.074           2.074
@@ -66,12 +68,29 @@ Algemene korting per volwassene (naast de werkkorting) waarbij het huishouden er
   Hoger inkomen                                6.130           6.130
   Hoog inkomen                                16.277          16.277
   Alleenstaande ouder                          4.607           4.607
-  Eenverdiener                                 2.930           2.930
+  Eenverdiener                                 2.880           2.880
   Zzp'er met laag inkomen                      5.463           5.463
   Laag inkomen                                 4.424           4.424
 ```
 
 Dat is voor de meeste huishoudens meer dan de 4.000 euro van de werkhypothese. Een stelsel zonder toeslagen waarin niemand erop achteruitgaat, kwam in eerdere doorrekeningen met dit model uit op 24 tot 30 miljard per jaar. Dat geld is er niet.
+
+## Marginale druk
+
+Hoeveel lever je in van 100 euro extra loon? Belasting en de afbouw van kortingen of toeslagen samen. GLP eindbeeld, tussen haakjes nu.
+
+```
+python3 rekenhulp.py --marginaal
+```
+
+| Huishouden | 20.000 | 30.000 | 40.000 | 45.000 | 50.000 | 60.000 | 70.000 | 79.000 | 90.000 | 110.000 | 130.000 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Alleenstaand | 36% (5%) | 44% (54%) | 46% (56%) | 52% (42%) | 52% (50%) | 52% (50%) | 52% (50%) | 52% (56%) | 55% (56%) | 55% (56%) | 50% (56%) |
+| Alleenstaande ouder, kind 5 | 36% (0%) | 44% (21%) | 46% (63%) | 56% (50%) | 56% (58%) | 56% (58%) | 56% (58%) | 56% (64%) | 60% (64%) | 60% (56%) | 53% (56%) |
+| Kostwinner, partner 20.000, kinderen 3 en 7 | 36% (26%) | 44% (62%) | 46% (50%) | 56% (50%) | 56% (58%) | 56% (58%) | 56% (58%) | 56% (64%) | 60% (56%) | 60% (56%) | 50% (56%) |
+| Eenverdiener, kinderen 3 en 7 | 36% (5%) | 44% (54%) | 46% (63%) | 56% (63%) | 56% (72%) | 56% (58%) | 56% (58%) | 56% (64%) | 60% (64%) | 60% (56%) | 50% (56%) |
+
+Tussen 30.000 en 45.000 euro is de druk lager dan nu. Daarboven is hij soms hoger: vanaf 45.000 euro bouwen de werkkorting en het kindbedrag tegelijk af, en tot ongeveer 80.000 euro ook de algemene korting. De hoogste druk is 60%, tussen 80.000 en 120.000 euro voor ouders. Die piek is tijdelijk: hij hangt samen met het toptarief van 49,5%, dat blijft tot de begroting sluit. Onder de 25.000 euro is de druk hoger dan nu, omdat de werkkorting daar al vol is. Huur, hypotheek en eigen bijdragen in de zorg zitten er niet in.
 
 ## Wat kost het voor heel Nederland?
 
@@ -79,7 +98,7 @@ Dat is voor de meeste huishoudens meer dan de 4.000 euro van de werkhypothese. E
 python3 landelijk.py
 ```
 
-Het landelijke model rekent het stelsel door voor alle huishoudens, gewogen met CBS-tabel [83932NED](https://opendata.cbs.nl/ODataApi/odata/83932NED) (besteedbaar inkomen naar huishoudtype en inkomensklasse, 2025). Per cel zoekt het het bruto inkomen waarbij de rekenhulp het besteedbaar inkomen van het CBS geeft. Daarna telt het het verschil op. Uitkomst: het stelsel kost ongeveer 3,8 miljard per jaar.
+Het landelijke model rekent het stelsel door voor alle huishoudens, gewogen met CBS-tabel [83932NED](https://opendata.cbs.nl/ODataApi/odata/83932NED) (besteedbaar inkomen naar huishoudtype en inkomensklasse, 2025). Per cel zoekt het het bruto inkomen waarbij de rekenhulp het besteedbaar inkomen van het CBS geeft. Daarna telt het het verschil op. Uitkomst: het stelsel kost ongeveer 4,0 miljard per jaar.
 
 Het is een ruw model. De box 1-opbrengst is geijkt op circa 138 miljard. De zorgtoeslag komt uit op 4,9 miljard tegen 6,5 in werkelijkheid, dus het model mist nog lage inkomens. Gedragseffecten zitten er niet in. Verbeteringen zijn welkom.
 
@@ -103,7 +122,7 @@ Het is een ruw model. De box 1-opbrengst is geijkt op circa 138 miljard. De zorg
 - zelfstandigenaftrek weg; mkb-winstvrijstelling blijft volledig over de eerste 50.000 euro winst, daarboven na acht jaar half en daarna weg ([punt 6](../punten/06-begroting-en-rekensom/README.md));
 - gepensioneerden: geen AOW-premie over het inkomen tot de premiegrens, net als nu, maar wel een tijdelijke AOW-bijdrage van 10% over het inkomen tussen 25.000 euro en de premiegrens, tot de begroting sluit; plus een kleinere ouderenkorting van 1.200 euro (aanname) ([punt 17](../punten/17-aow-en-pensioen/README.md));
 - boven 150.000 euro een zorgbijdrage van 4,85% zonder maximum ([punt 14](../punten/14-zorg/README.md));
-- overgangsgarantie: wie lager uitkomt dan nu, krijgt het verschil; in het eindbeeld vervalt die;
+- overgangsgarantie: wie door het nieuwe stelsel lager uitkomt dan nu, krijgt het verschil; vergeleken bij dezelfde, al afgebouwde hypotheekrenteaftrek; in het eindbeeld vervalt die;
 - kindtegoed van 150 euro per kind van 4 tot 18 ([punt 30](../punten/30-sport-en-gezond-leven/README.md));
 - btw op horeca, logies en bloemen van 9% naar 21%.
 

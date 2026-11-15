@@ -16,7 +16,7 @@ Gebruik:
 """
 import argparse
 import json
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from typing import List, Optional
 
 # ---------------------------------------------------------------------------
@@ -68,7 +68,7 @@ GLP_OVERGANG = dict(
     kindbedrag_12plus=1_500,# extra per kind van 12 tot 18
     alo_bedrag=4_500,       # extra voor alleenstaande ouders
     kind_afbouw_grens=45_000,  # boven 45.000 euro (hoogste inkomen in het huishouden) ...
-    kind_afbouw=0.06,          # ... daalt het kindbedrag met 6 cent per euro ...
+    kind_afbouw=0.04,          # ... daalt het kindbedrag met 4 cent per euro (was 6; lagere piek voor gezinnen, nog in discussie) ...
     kind_vloer=0,              # ... tot nul, zoals het kindgebonden budget nu
     korting_partner_kind=3_000,  # partner zonder inkomen met een minderjarig kind: 3.000 euro uitbetaald
     aow_premie_gat=0.179,   # AOW'ers betalen geen AOW-premie: 17,9 procentpunt minder ...
@@ -296,7 +296,12 @@ def glp_huishouden(h: Huishouden, G):
     netto = bruto - belasting + kindbedrag + kb + h.huurtoeslag + kindtegoed - btw
     garantie = 0.0
     if G.get("garantie"):
-        oud = nu_huishouden(h)["netto"]
+        # De garantie geldt voor het nieuwe stelsel, niet voor de afbouw van de hypotheekrenteaftrek
+        # (punt 2 en 13). Vergelijk daarom met het oude stelsel bij dezelfde, al afgebouwde aftrek.
+        oud_h = h
+        if hra_basis:
+            oud_h = replace(h, hypotheekrente=P["eigenwoningforfait"] * h.woz + hra_basis * G["hra_rest"])
+        oud = nu_huishouden(oud_h)["netto"]
         garantie = max(0.0, oud - netto)
         netto += garantie
     return dict(bruto=bruto, belasting=belasting, zorgtoeslag=0, kgb=kindbedrag, garantie=garantie,
@@ -406,15 +411,89 @@ def laad_json(pad):
     return [Huishouden(personen=personen, **d)]
 
 
+def koopkracht():
+    """Koopkracht na acht jaar, opgesplitst in het nieuwe stelsel, de afbouw van de hypotheekrenteaftrek
+    en de hogere btw op horeca. Zonder overgangsgarantie, want die loopt af."""
+    G = dict(GLP_OVERGANG, garantie=False)
+    P = Persoon
+    hs = [
+        Huishouden("Alleenstaand, huurt, huurtoeslag", [P(loon=24_000)], huurtoeslag=2_400, horeca_uitgaven=300),
+        Huishouden("Alleenstaand, huurt", [P(loon=40_000)], horeca_uitgaven=800),
+        Huishouden("Alleenstaand, koopt (hypotheek 250.000)", [P(loon=55_000)],
+                   hypotheekrente=10_000, woz=300_000, horeca_uitgaven=1_200),
+        Huishouden("Gezin, huurt, twee werkenden, kinderen 6 en 9", [P(loon=30_000), P(loon=15_000)],
+                   kinderen=[6, 9], horeca_uitgaven=700),
+        Huishouden("Gezin, koopt (hypotheek 360.000), kinderen 6 en 9", [P(loon=53_000), P(loon=27_000)],
+                   kinderen=[6, 9], hypotheekrente=14_400, woz=450_000, horeca_uitgaven=1_600),
+        Huishouden("Eenverdiener, koopt (hypotheek 250.000), kinderen 3 en 7", [P(loon=60_000), P()],
+                   kinderen=[3, 7], hypotheekrente=10_000, woz=320_000, horeca_uitgaven=900),
+        Huishouden("Alleenstaande ouder, huurt, kind 5", [P(loon=32_000)], kinderen=[5], horeca_uitgaven=400),
+        Huishouden("Zzp'er, huurt", [P(winst=45_000, urencriterium=True)], horeca_uitgaven=900),
+        Huishouden("AOW met pensioen, huis afbetaald", [P(aow=20_929, pensioen=15_000, aow_leeftijd=True)],
+                   horeca_uitgaven=800),
+    ]
+
+    def e(x):
+        v = int(round(x, -1))
+        return ("+" if v > 0 else "−" if v < 0 else "") + f"{abs(v):,}".replace(",", ".")
+
+    print("| Huishouden | Besteedbaar nu | Nieuw stelsel | Hypotheekrenteaftrek | Btw horeca | Samen | Samen in % |")
+    print("| --- | --- | --- | --- | --- | --- | --- |")
+    for h in hs:
+        nu = nu_huishouden(h)["netto"]
+        stelsel = glp_huishouden(replace(h, horeca_uitgaven=0), dict(G, hra_rest=1.0))["netto"] - nu
+        met_hra = glp_huishouden(replace(h, horeca_uitgaven=0), G)["netto"] - nu
+        totaal = glp_huishouden(h, G)["netto"] - nu
+        pct = f"{totaal / nu:+.1%}".replace(".", ",").replace("-", "−")
+        print(f"| {h.naam} | {e(nu).lstrip('+')} | {e(stelsel)} | {e(met_hra - stelsel)} | {e(totaal - met_hra)} "
+              f"| {e(totaal)} | {pct} |")
+    print("\nNa acht jaar, zonder overgangsgarantie. Huurtoeslag blijft als woonbudget; zorgpremie en huur gelijk.")
+
+
+def marginaal():
+    """Marginale druk: welk deel van 100 euro extra loon je kwijtraakt aan belasting en lagere
+    kortingen of toeslagen. GLP eindbeeld, zonder overgangsgarantie en zonder aftrekposten."""
+    typen = {
+        "Alleenstaand": lambda x: Huishouden("", [Persoon(loon=x)]),
+        "Alleenstaande ouder, kind 5": lambda x: Huishouden("", [Persoon(loon=x)], kinderen=[5]),
+        "Kostwinner, partner 20.000, kinderen 3 en 7": lambda x: Huishouden(
+            "", [Persoon(loon=x), Persoon(loon=20_000)], kinderen=[3, 7]),
+        "Eenverdiener, kinderen 3 en 7": lambda x: Huishouden("", [Persoon(loon=x), Persoon()], kinderen=[3, 7]),
+    }
+
+    def druk(maak, x, f):
+        return 1 - (f(maak(x + 100)) - f(maak(x))) / 100
+
+    inkomens = [20_000, 30_000, 40_000, 45_000, 50_000, 60_000, 70_000, 79_000, 90_000, 110_000, 130_000]
+    print("| Huishouden | " + " | ".join(f"{x:,}".replace(",", ".") for x in inkomens) + " |")
+    print("| --- |" + " --- |" * len(inkomens))
+    for naam, maak in typen.items():
+        cellen = []
+        for x in inkomens:
+            nu = druk(maak, x, lambda h: nu_huishouden(h)["netto"])
+            glp = druk(maak, x, lambda h: glp_huishouden(h, GLP_EIND)["netto"])
+            cellen.append(f"{glp:.0%} ({nu:.0%})")
+        print(f"| {naam} | " + " | ".join(cellen) + " |")
+    print("\nGLP eindbeeld, tussen haakjes nu. Bruto loon van de (hoogst verdienende) werkende.")
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--json", help="eigen huishouden als JSON-bestand")
     ap.add_argument("--markdown", action="store_true")
     ap.add_argument("--kalibreer", action="store_true",
                     help="toon per huishouden de korting waarbij het er niet op achteruitgaat")
+    ap.add_argument("--koopkracht", action="store_true",
+                    help="koopkracht na acht jaar, met huur, hypotheek en btw apart")
+    ap.add_argument("--marginaal", action="store_true",
+                    help="toon de marginale druk (wat je inlevert van 100 euro extra loon), nu en GLP")
     args = ap.parse_args()
     hs = laad_json(args.json) if args.json else VOORBEELDEN
-    if args.kalibreer:
+    if args.koopkracht:
+        koopkracht()
+    elif args.marginaal:
+        marginaal()
+    elif args.kalibreer:
         kalibreer(hs)
     elif args.markdown:
         markdown(hs)
