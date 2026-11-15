@@ -41,6 +41,20 @@ Over de jaren heen betaalt een belegger ongeveer evenveel. Het verschil is wanne
 
 **Wie het raakt.** Volgens het CBS hadden [452.000 huishoudens begin 2024 een vermogen van 1 miljoen euro of meer](https://www.accountant.nl/nieuws/2025/10/nederland-telt-weer-meer-miljonairs/). Dat is inclusief het eigen huis, en ongeveer 40% van dat vermogen zit in een eigen bedrijf, dus in box 2. Hoeveel mensen meer dan 1 miljoen euro in box 3 hebben, is niet openbaar, maar het zijn er veel minder. Eerlijk: de allergrootste vermogens zitten in box 2. Bij huishoudens met meer dan 10 miljoen euro is dat twee derde. Daar doet deze grens niets; dat hoort bij de aansluiting van box 2 op het Estse model ([punt 4](../punten/04-vermogen-en-winst/README.md)).
 
+## Beleggen via een bv
+
+De grootste vermogens zitten in box 2, vaak in een holding die belegt. Met het Estse model zou winst die in de bv blijft helemaal onbelast zijn, ook als de bv alleen belegt. Dan betaalt een holding nooit meer belasting zolang ze niets uitkeert. Daarom:
+
+1. **Het Estse model alleen voor echte ondernemingen.** Winst die wordt geïnvesteerd in het bedrijf blijft onbelast.
+2. **Beleggen in een bv telt als beleggen privé.** Beleggingen en verhuurd vastgoed in een bv die niet bij de onderneming horen, vallen onder de regels hierboven: rente, dividend en huur elk jaar, waardestijging bij verkoop, en boven 1 miljoen euro elk jaar. Zo maakt de vorm niet uit.
+3. **Een buffer mag.** Geld voor slechte tijden of een geplande investering blijft onder het Estse model, tot een vaste grens. Alleen wat daarboven belegd wordt, telt als belegging.
+4. **Overgang van vijf jaar** voor bestaande holdings.
+5. **Geen dubbele belasting.** Wat al als belegging is belast, wordt bij uitkering niet nog eens belast in box 2.
+
+Dit is liberaal omdat de belasting de vorm niet meer stuurt: wie zich een holding kan permitteren, betaalt niet minder dan wie privé belegt. Het voegt geen belasting toe voor ondernemers die in hun bedrijf investeren.
+
+Een jaarlijkse belasting over de waarde van grote aandelenbelangen in eigen bedrijven doen we niet. Die raakt ondernemers met een waardevol bedrijf maar zonder geld, die dan moeten verkopen of lenen om te betalen.
+
 ## Eigen geld, eigen huis: de opbouwrekening voor starters
 
 Een algemene opbouwrekening, zoals de ISA in het Verenigd Koninkrijk, helpt vooral wie geld over heeft. Daarom alleen een gerichte versie, voor jongeren die sparen voor een eerste huis ([punt 13](../punten/13-wonen/README.md)), naar het voorbeeld van de [Canadese First Home Savings Account](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html).
@@ -74,6 +88,8 @@ Eerlijk: dit is naast het kindtegoed en de werkbonus de derde nieuwe regeling in
 - Kunnen buitenlandse fondsen, zoals Ierse ETF's, het herbelegde dividend per belegger doorgeven, of wordt de Duitse terugval de regel?
 - Hoeveel mensen en hoeveel vermogen zitten boven 1 miljoen euro in box 3? Dat kan het CBS of de Belastingdienst leveren.
 - Is 1 miljoen euro de goede grens? En hoe voorkom je dat mensen vermogen over familieleden verdelen om onder de grens te blijven?
+- Hoe groot mag de buffer in een bv zijn: een jaaromzet, een vast bedrag of iets anders? Dat is een vraag voor een fiscalist.
+- Wanneer is verhuurd vastgoed in een bv een onderneming, en wanneer een belegging?
 - Hoe sluit dit aan op box 2 en het Estse model voor ondernemers ([punt 4](../punten/04-vermogen-en-winst/README.md))?
 
 ## Klaar als

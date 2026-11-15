@@ -5,6 +5,7 @@
 ## In het kort
 
 - Winst die in het bedrijf blijft, wordt niet belast (Ests model). Vermogen wordt belast op echt behaald rendement: rente, dividend en huur elk jaar, waardestijging pas als je verkoopt.
+- Beleggen via een bv wordt belast als beleggen privé, zodat de holding geen belastingroute meer is.
 - Geen belasting over winst op papier. De nieuwe box 3-wet van 2028 voeren we daarom niet in. Alleen boven 1 miljoen euro wordt de waardestijging elk jaar belast, zodat grote vermogens niet eindeloos uitstellen.
 
 ## Uitwerking
@@ -13,6 +14,7 @@ Inkomen is inkomen: werk, winst en vermogen worden ongeveer gelijk belast, en ge
 
 - **Winstbelasting alleen op uitgekeerde winst.** In Estland geldt [22% vennootschapsbelasting uitsluitend over uitgekeerde winst; wat opnieuw wordt geïnvesteerd blijft onbelast](https://complexdiscovery.com/estonias-dozen-twelve-years-at-no-1-in-the-2025-international-tax-competitiveness-index/). Het land staat daarmee [al dertien jaar bovenaan de belastingranglijst van de Tax Foundation](https://complexdiscovery.com/?p=69248), en Letland nam het model over. Voor een techland is dit de sterkste prikkel om te investeren.
 - **Groen zonder subsidie.** Winst die een ondernemer in het bedrijf houdt om te investeren, bijvoorbeeld in schone technologie, energieopslag of een zuiniger stal, blijft onbelast. Samen met de prijs op uitstoot ([punt 10: Groen](../10-groen/README.md)) maakt dat verduurzamen lonend, zonder subsidieloket.
+- **Alleen echte ondernemingen.** Het Estse model geldt voor winst die in het bedrijf wordt geïnvesteerd: in mensen, machines, onderzoek en een redelijke buffer. Beleggingen en verhuurd vastgoed in een bv die niet bij de onderneming horen, vallen onder dezelfde regels als privé ([dossier Vermogen](../../dossiers/vermogen.md)). Anders zou een holding die alleen belegt nooit meer belasting betalen. Zo betaalt een spaarder met 200.000 euro in een indexfonds hetzelfde als een directeur met hetzelfde fonds in zijn bv. Overgang van vijf jaar, en wat al zo is belast, wordt bij uitkering niet nog eens belast.
 - **Geen sluiproutes.** Het tarief op uitgekeerde winst en dividend sluit aan op de tarieven op werk, zodat het niet loont om loon als winst te verpakken. Privé-uitgaven via de bv en leningen aan de aandeelhouder tellen als uitgekeerde winst en worden direct belast, zoals in Estland.
 - **Vermogen: belasting op wat je echt ontvangt.** Rente, dividend en huur worden elk jaar belast, ook dividend dat een fonds herbelegt. Waardestijging van aandelen, vastgoed of crypto pas als je verkoopt. Zo betaal je belasting als het geld er is, net als bij het Estse model voor bedrijven. Eén tarief van 36%, ongeveer gelijk aan het tarief op werk in de eerste schijven.
 - **Een ruime vrijstelling:** de eerste 1.800 euro rendement per persoon per jaar is vrij, zoals het [oorspronkelijke wetsvoorstel](https://www.ey.com/content/dam/ey-unified-site/ey-com/nl-nl/technical/tax/documents/ey-2025-21-eyfn-tax-alert-wetsvoorstel-wet-werkelijke-rendement-box-3.pdf). Bij 2% rente is dat ongeveer 90.000 euro spaargeld.
@@ -30,6 +32,7 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 - **Winst en vermogen:** critici zien in het Estse model een voordeel voor aandeelhouders. De opbrengst komt later binnen en belasting op werkelijk rendement is lastig uit te voeren, vooral bij vastgoed, aandelen in niet-beursgenoteerde bedrijven en andere bezittingen zonder dagkoers.
 - **Belasting bij verkoop:** mensen kunnen verkopen uitstellen om belasting te ontlopen, en de opbrengst komt later binnen. Met de grens van 1 miljoen euro zijn er toch weer twee systemen, en kunnen mensen vermogen over familieleden verdelen om eronder te blijven. Wachten op de Belastingdienst kost jaren en geld, terwijl de wet van 2028 er al ligt.
+- **Onderneming of belegging:** het onderscheid is in de praktijk lastig. Hoe groot mag de buffer zijn, en wanneer is verhuurd vastgoed een onderneming? Holdings die nu beleggen, gaan er fors op achteruit.
 - **Uitstel zonder einde:** winst kan jaren in een bv blijven om belasting uit te stellen. Hoe de winstbelasting aansluit op box 2 en box 3, en wat dat betekent voor eenmanszaak, bv en holding, is nog niet uitgewerkt.
 
 ---
