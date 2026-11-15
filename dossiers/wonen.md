@@ -6,12 +6,29 @@
 
 Snellere vergunningen, minder regels, meer grond, 100.000 woningen per jaar waarvan twee derde betaalbaar, en de hypotheekrenteaftrek in vaste stappen afgebouwd ([punt 13](../punten/13-wonen/README.md)). Water en bodem bepalen waar we bouwen ([punt 35](../punten/35-water-en-klimaatadaptatie/README.md)). Stikstof en het stroomnet remmen de bouw ([punt 11](../punten/11-landbouw-stikstof-stroomnet/README.md)).
 
+## Werkversie: aantallen en rollen
+
+**Aantallen.** Het Rijk en de provincies hebben [woondeals](https://www.rijksoverheid.nl/onderwerpen/volkshuisvesting/nieuwe-woningen) gesloten voor [991.200 woningen van 2022 tot en met 2030](https://zoek.officielebekendmakingen.nl/kst-32847-1187.pdf), per provincie en per regio uitgewerkt. Wij beginnen niet opnieuw, maar nemen die afspraken over als ondergrens. Daarbovenop geldt ons doel: 100.000 woningen per jaar, waarvan twee derde betaalbaar.
+
+**Rollen**
+
+| Wie | Wat |
+| --- | --- |
+| Rijk | Stelt het landelijke doel en het geld vast, regelt procedures en de grondwet, en grijpt in als een provincie achterblijft |
+| Provincie | Verdeelt het doel over regio's en gemeenten, wijst locaties aan, en grijpt in als een gemeente achterblijft |
+| Gemeente | Geeft vergunningen binnen vaste termijnen, maakt plannen en zorgt voor de grond |
+
+**Wie grijpt in.** Haalt een gemeente twee jaar achter elkaar minder dan 80% van haar afspraak, dan mag de provincie het bestemmingsplan zelf maken. Haalt een provincie het niet, dan mag het Rijk dat doen. Zo ligt per stap vast wie verantwoordelijk is.
+
+**Grond.** De landbouwvrijstelling verdwijnt ([punt 11](../punten/11-landbouw-stikstof-stroomnet/README.md)). Wie landbouwgrond als bouwgrond verkoopt, betaalt dus belasting over de waardestijging. Gemeenten kunnen een deel van die stijging gebruiken voor wegen, groen en betaalbare woningen in dezelfde wijk.
+
+**Procedures.** Eén bezwaarronde, en bij woningbouwprojecten beslist de rechter binnen zes maanden.
+
 ## Wat ontbreekt
 
 | Onderwerp | Vraag |
 | --- | --- |
-| Aantallen | Hoeveel woningen per regio, en wie is verantwoordelijk als een regio achterblijft? |
-| Rollen | Wat doet het Rijk, wat de provincie, wat de gemeente? |
+| Aantallen | Kloppen de woondeals nog na de herijking van 2025, en hoeveel daarvan is betaalbaar? |
 | Grond | Hoe komt bouwgrond beschikbaar, en wie krijgt de waardestijging als landbouwgrond bouwgrond wordt? |
 | Procedures | Hoeveel bezwaarrondes, en binnen welke termijn beslist de rechter? |
 | Capaciteit | Zijn er genoeg bouwvakkers, materialen en aansluitingen op net en riool? |

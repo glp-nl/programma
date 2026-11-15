@@ -39,6 +39,8 @@ Over de jaren heen betaalt een belegger ongeveer evenveel. Het verschil is wanne
 
 **Waarom de grens.** Zonder grens profiteren vooral grote vermogens van belasting bij verkoop. Wie veel heeft, hoeft nooit te verkopen: hij leent met zijn beleggingen als onderpand en de belasting wacht tientallen jaren. Dat uitstel is in feite een renteloze lening van de staat. Wie meer dan 1 miljoen euro heeft, kan de jaarlijkse belasting betalen zonder te verkopen. Zo blijven spaarders en starters volledig ontzien, en betaalt een groot vermogen elk jaar mee, net als wie werkt. Eerlijk is een kernwaarde.
 
+**Wie het raakt.** Volgens het CBS hadden [452.000 huishoudens begin 2024 een vermogen van 1 miljoen euro of meer](https://www.accountant.nl/nieuws/2025/10/nederland-telt-weer-meer-miljonairs/). Dat is inclusief het eigen huis, en ongeveer 40% van dat vermogen zit in een eigen bedrijf, dus in box 2. Hoeveel mensen meer dan 1 miljoen euro in box 3 hebben, is niet openbaar, maar het zijn er veel minder. Eerlijk: de allergrootste vermogens zitten in box 2. Bij huishoudens met meer dan 10 miljoen euro is dat twee derde. Daar doet deze grens niets; dat hoort bij de aansluiting van box 2 op het Estse model ([punt 4](../punten/04-vermogen-en-winst/README.md)).
+
 ## Eigen geld, eigen huis: de opbouwrekening voor starters
 
 Een algemene opbouwrekening, zoals de ISA in het Verenigd Koninkrijk, helpt vooral wie geld over heeft. Daarom alleen een gerichte versie, voor jongeren die sparen voor een eerste huis ([punt 13](../punten/13-wonen/README.md)), naar het voorbeeld van de [Canadese First Home Savings Account](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html).
@@ -70,6 +72,7 @@ Eerlijk: dit is naast het kindtegoed en de werkbonus de derde nieuwe regeling in
 - Hoeveel kost de vrijstelling van 1.800 euro tegenover de 1.000 euro waar het kabinet nu van uitgaat?
 - Wat kost de opbouwrekening voor starters, en zijn 5.000 euro per jaar en 10% van de NHG-grens de goede grenzen?
 - Kunnen buitenlandse fondsen, zoals Ierse ETF's, het herbelegde dividend per belegger doorgeven, of wordt de Duitse terugval de regel?
+- Hoeveel mensen en hoeveel vermogen zitten boven 1 miljoen euro in box 3? Dat kan het CBS of de Belastingdienst leveren.
 - Is 1 miljoen euro de goede grens? En hoe voorkom je dat mensen vermogen over familieleden verdelen om onder de grens te blijven?
 - Hoe sluit dit aan op box 2 en het Estse model voor ondernemers ([punt 4](../punten/04-vermogen-en-winst/README.md))?
 
