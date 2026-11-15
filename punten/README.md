@@ -21,7 +21,7 @@ Wil je iets aanpassen? Open de map van dat punt en bewerk alleen dat bestand. Ko
 | 9 | [Migratie](09-migratie/README.md) | Wie vlucht is welkom, blijven moet je verdienen, puntensysteem voor talent. |
 | 10 | [Groen op de liberale manier](10-groen/README.md) | Wie vervuilt, betaalt. Wie vergroent, verdient. Kernenergie naast wind en zon. |
 | 11 | [Groene landbouw, stikstof en stroomnet](11-landbouw-stikstof-stroomnet/README.md) | Boeren betaald voor natuur, Wageningen als motor, akkoord naar Deens voorbeeld. |
-| 12 | [Techland van Europa](12-techland/README.md) | Meer onderzoek door bedrijven, snelle vergunningen en kapitaal voor groeiers. |
+| 12 | [Techland: Nederland toonaangevend in innovatie](12-techland/README.md) | Bouwen op onze wereldspelers, groeigeld voor wie wil opschalen, en een overheid die durft. |
 | 13 | [Wonen](13-wonen/README.md) | Bouwen, bouwen, bouwen; de hypotheekrenteaftrek langzaam afbouwen. |
 | 14 | [Zorg die betaalbaar blijft](14-zorg/README.md) | Hulp bij de premie zonder toeslag, doelmatiger zorg, eigen risico niet omhoog. |
 | 15 | [Ouderenzorg](15-ouderenzorg/README.md) | Langer thuis wonen, met meer techniek en minder papierwerk. |
@@ -46,6 +46,7 @@ Wil je iets aanpassen? Open de map van dat punt en bewerk alleen dat bestand. Ko
 | 34 | [Democratie en referendum](34-democratie/README.md) | Grote veranderingen leggen we voor aan de kiezer. Verder geen nieuwe bestuurslagen of ingewikkelde systemen. |
 | 35 | [Water en klimaatadaptatie](35-water-en-klimaatadaptatie/README.md) | Water en bodem bepalen waar we bouwen, een sterk Deltaprogramma, en de waterschappen gaan op in de provincies. |
 | 36 | [Europa: samen waar het moet, zelf waar het kan](36-europa/README.md) | Samenwerken waar Europa sterker maakt, zelf beslissen over al het andere. Geen gezamenlijke schulden en geen Europese belastingen. |
+| 37 | [Mobiliteit: betalen naar gebruik](37-mobiliteit/README.md) | Wie meer rijdt, vliegt of vervuilt, betaalt meer. Wie schoon of weinig reist, houdt over. De trein wordt de ruggengraat. |
 
 Bronnen die in meerdere punten terugkomen staan in [achtergrond/bronnen.md](../achtergrond/bronnen.md).
 

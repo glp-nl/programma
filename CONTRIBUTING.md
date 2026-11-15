@@ -12,7 +12,7 @@ Alles wat je hier schrijft is openbaar: je voorstel, je reacties en je gebruiker
 Elk voorstel moet passen bij alle drie:
 
 - **Groen:** het maakt Nederland niet vuiler, en liefst schoner.
-- **Liberaal:** het geeft mensen en bedrijven meer vrijheid en verantwoordelijkheid, en de overheid niet meer taken zonder dat er een vervalt. Wil je dat de overheid ingrijpt, beantwoord dan de zes vragen uit [punt 5](punten/05-kleinere-overheid/README.md).
+- **Liberaal:** het geeft mensen en bedrijven meer vrijheid en verantwoordelijkheid, en de overheid niet meer taken zonder dat er een vervalt. Wil je dat de overheid ingrijpt, beantwoord dan de zeven vragen uit [punt 5](punten/05-kleinere-overheid/README.md).
 - **Eerlijk:** het zegt wat het kost, wie het betaalt en wat de tegenargumenten zijn.
 
 ## De spelregels
@@ -56,7 +56,7 @@ Het programma wordt beheerd zoals open-source software: voorstellen, bespreking,
 
 Zolang er geen leden zijn, beslist de redactie over koerswijzigingen. Komen er leden, dan stemmen zij over koerswijzigingen; hoe precies, leggen we dan hier vast.
 
-**Tegenstrijdige voorstellen** legt de redactie naast elkaar in één issue. Ze kiest met de drie toetsstenen en de zes vragen uit punt 5, en schrijft op waarom. Een afgewezen voorstel blijft zichtbaar, met de reden.
+**Tegenstrijdige voorstellen** legt de redactie naast elkaar in één issue. Ze kiest met de drie toetsstenen en de zeven vragen uit punt 5, en schrijft op waarom. Een afgewezen voorstel blijft zichtbaar, met de reden.
 
 **Samenhang.** Een voorstel komt pas in het programma als het past bij de rest: de rekensom klopt nog, de kernzinnen op de voorpagina, in het overzicht en in de kaarten zijn gelijk, en de voorbeelden in [Wat betekent dit voor jou?](voor-jou/README.md) kloppen nog. Wat te groot is voor een punt, komt in een [dossier](dossiers/README.md).
 

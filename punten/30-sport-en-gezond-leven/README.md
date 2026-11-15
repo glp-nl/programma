@@ -9,6 +9,7 @@
 - Werkgevers mogen een sportabonnement belastingvrij vergoeden; zorgverzekeraars mogen korting geven aan wie beweegt, ook met gratis wandelen en fietsen.
 - Frisdrank wordt belast naar suikergehalte: hoe meer suiker, hoe hoger de heffing. De suikervrije variant wordt niet duurder. Eerlijk: frisdrank met veel suiker wordt wel duurder, maar die keuze heb je zelf in de hand.
 - Sport en sportbeoefening houden het lage btw-tarief.
+- Opgroeien zonder verslavende schermen: geen telefoon in de klas, een Europese minimumleeftijd van 15 jaar voor sociale media, en ouders die zelf blijven beslissen.
 - Het kindtegoed en de suikerheffing moeten zich binnen vijf jaar bewijzen, anders stoppen ze.
 
 ## Uitwerking
@@ -29,6 +30,13 @@ Ongeveer de helft van de volwassenen heeft overgewicht, en [ernstig overgewicht 
 - **Bewijzen of stoppen.** Het kindtegoed en de suikerheffing hebben een meetbaar doel en een einddatum ([punt 5: Een kleinere overheid](../05-kleinere-overheid/README.md)). Het kindtegoed moet zorgen dat meer kinderen lid worden van een sport- of cultuurclub, vooral in gezinnen met weinig geld. De suikerheffing moet zorgen dat het suikergehalte van frisdrank en de hoeveelheid gekochte suiker aantoonbaar dalen. Na vier jaar volgt een onafhankelijke evaluatie; is het doel niet gehaald, dan stoppen ze na vijf jaar.
 - **Sport blijft laag belast.** Sportbeoefening houdt het lage btw-tarief van 9% ([punt 1: Belasting: eenvoudig en zonder toeslagen](../01-belasting/README.md)).
 
+**Opgroeien zonder verslavende schermen**
+
+- **Geen telefoon in de klas** wordt de norm. De evaluatie van de huidige afspraak laat [positieve effecten zien op concentratie en de sfeer in de klas](https://www.vo-raad.nl/nieuws/kabinet-presenteert-brede-aanpak-voor-online-veiligheid-van-kinderen).
+- **Een Europese minimumleeftijd van 15 jaar voor sociale media,** met een leeftijdscontrole die de privacy beschermt. Dat [sluit aan bij het regeerakkoord](https://www.ivir.nl/nl/?p=30703).
+- **Verslavende functies,** zoals eindeloos scrollen en automatisch doorspelen, gaan voor minderjarigen via Europese regels aan banden.
+- **De liberale grens:** de overheid verbiedt geen telefoons thuis. Het platform moet veilig zijn, en de ouder blijft beslissen.
+
 **Wat het kost:** het kindtegoed kost 0,4 tot 0,5 miljard, de belastingvrije sportvergoeding 0,1 tot 0,3 miljard en buurtsport 0,05 tot 0,1 miljard per jaar. De suikerheffing levert 0,2 tot 0,4 miljard meer op dan de huidige frisdrankbelasting. Per saldo kost dit punt 0,1 tot 0,6 miljard per jaar (eigen schatting). Op termijn besparen minder overgewicht en minder chronische ziekte geld in de zorg; dat hebben we niet meegeteld.
 
 ## Kritiek en tegenargumenten
@@ -39,6 +47,8 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 - **Effect op gewicht:** het Britse onderzoek vond een [daling van obesitas bij meisjes van 10 en 11 jaar, maar niet bij jongens en jongere kinderen](https://www.foodingredientsfirst.com/news/sugar-tax-may-have-prevented-5000-cases-of-obesity-in-young-girls-flags-new-research.html). De frisdrankindustrie betwijfelt of het effect blijvend is.
 - **Kindtegoed:** kinderen die al sporten, krijgen het ook. Critici zien liever een regeling alleen voor gezinnen met weinig geld; wij kiezen voor eenvoud zonder inkomenstoets.
 - **Beweegkorting:** wie door ziekte of handicap niet kan sporten, profiteert minder. Programma's moeten daarom ook aangepast bewegen en begeleiding aanbieden. Critici vrezen ook dat het bijhouden van beweging via een app de privacy raakt; de gegevens blijven bij de deelnemer en de verzekeraar ziet alleen of iemand meedoet.
+- **Handhaving sociale media:** in Australië, waar een verbod geldt, [gebruikt een meerderheid van de 14- en 15-jarigen nog steeds sociale media](https://www.bright.nl/nieuws/2103158/nederland-kan-verbod-op-sociale-media-invoeren-maar-controle-blijft-lastig.html).
+- **Kinderrechten:** organisaties als Terre des Hommes vinden dat jongeren uitsluiten van sociale media niet de oplossing is.
 
 ---
 

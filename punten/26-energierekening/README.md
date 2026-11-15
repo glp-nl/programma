@@ -27,8 +27,9 @@ De netbeheerkosten stijgen hard: een huishouden betaalt [in 2027 gemiddeld 141 e
   Wie veel vervuilt, betaalt meer dan hij terugkrijgt, en heeft dus een reden om te isoleren of over te stappen.
 - **Ook wie geen eigen energiecontract heeft, krijgt zijn deel.** Wie op een kamer woont of huurt met energie in de huur inbegrepen, krijgt de korting niet zelf. De verhuurder moet hem dan verplicht doorgeven aan de bewoner, zichtbaar op de afrekening.
 - **Ook de verhuurder krijgt een prikkel.** Een huurder in een slecht geïsoleerd huis kan zelf weinig doen. Daarom weegt het energielabel zwaarder mee in de maximale huur: een slecht label betekent een lagere huur, isoleren levert de verhuurder dus iets op.
-- **Slim netgebruik.** Dynamische tarieven worden de standaard keuze, maar een vast contract blijft altijd mogelijk, en wie laadt of verwarmt buiten de piek, betaalt minder netkosten. Dat bespaart dure netuitbreiding ([punt 11: Groene landbouw, stikstof en stroomnet](../11-landbouw-stikstof-stroomnet/README.md)).
+- **Slim netgebruik.** Dynamische tarieven worden de standaard keuze, maar een vast contract blijft altijd mogelijk, en wie laadt of verwarmt buiten de piek, betaalt minder netkosten. Dat geldt ook voor het laden van een elektrische auto ([punt 37](../37-mobiliteit/README.md)). Dat bespaart dure netuitbreiding ([punt 11: Groene landbouw, stikstof en stroomnet](../11-landbouw-stikstof-stroomnet/README.md)).
 - **Isoleren zonder subsidie.** Een lening met lage rente die aan het huis vastzit en die je afbetaalt uit de lagere energierekening. Verkoop je het huis, dan gaat de lening mee.
+- **Leveringszekerheid:** het Groningenveld blijft dicht; een deel van de putten blijft achter de hand als noodvoorraad voor een acute crisis, niet om de rekening te verlagen ([punt 11](../11-landbouw-stikstof-stroomnet/README.md)).
 - **Geen extra heffing op gas** bovenop de CO₂-prijs.
 
 **Wat het kost:** per saldo niets. De CO₂-opbrengst van huishoudens gaat één keer terug, verdeeld over de hogere korting en de lagere stroombelasting. Samen nooit meer dan wat de CO₂-prijs bij huishoudens ophaalt (eigen schatting).

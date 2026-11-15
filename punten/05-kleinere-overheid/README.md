@@ -6,13 +6,13 @@
 
 - Minder ministeries, beleidsambtenaren, externe inhuur en subsidies. Uitvoering, zoals politie en Belastingdienst, ontzien we.
 - Regels moeten zich bewijzen, anders stoppen ze: elke nieuwe regel, heffing en subsidie heeft een meetbaar doel en vervalt na vijf jaar, tenzij het nut is bewezen.
-- Voordat de overheid ingrijpt, beantwoordt ze zes vragen. Vrijheid is het uitgangspunt; ingrijpen moet je uitleggen.
+- Voordat de overheid ingrijpt, beantwoordt ze zeven vragen. Vrijheid is het uitgangspunt; ingrijpen moet je uitleggen.
 
 ## Uitwerking
 
 **Wanneer grijpt de overheid in?**
 
-Vrijheid is het uitgangspunt. Wie wil dat de overheid ingrijpt, moet dat uitleggen, niet wie dat niet wil. Elk voorstel in dit programma, en elk voorstel van meeschrijvers, moet daarom vooraf zes vragen beantwoorden:
+Vrijheid is het uitgangspunt. Wie wil dat de overheid ingrijpt, moet dat uitleggen, niet wie dat niet wil. Elk voorstel in dit programma, en elk voorstel van meeschrijvers, moet daarom vooraf zeven vragen beantwoorden:
 
 1. **Is er aantoonbare schade voor anderen,** nu of voor de volgende generatie? Schade aan jezelf is meestal je eigen keuze.
 2. **Lost het zich niet vanzelf op?** Kunnen mensen, bedrijven of de samenleving het zelf regelen, dan doet de overheid niets.
@@ -20,6 +20,7 @@ Vrijheid is het uitgangspunt. Wie wil dat de overheid ingrijpt, moet dat uitlegg
 4. **Is een regel toch nodig, dan de lichtste die werkt.** Eerst informatie, dan een prijs, pas daarna een gebod of verbod.
 5. **Staat de inbreuk in verhouding** tot de schade die je voorkomt?
 6. **Is er een meetbaar doel en een einddatum?** Na vier jaar volgt de toets van hieronder: werkt het, is het nodig, en kan het eenvoudiger?
+7. **Is het uit te voeren en te handhaven?** Wie voert het uit, wie controleert, en wat gebeurt er als het niet lukt? Zonder antwoord komt een voorstel er niet in.
 
 Zo pakken onze eigen voorstellen uit:
 
@@ -37,11 +38,12 @@ Waar het kader schuurt, zeggen we dat, zoals bij de gezinsmigratie.
 - **Terug naar kerntaken.** Wat de markt of de samenleving beter kan, gaat uit overheidshanden.
 - **Het aantal ministeries, zelfstandige bestuursorganen en adviesraden gaat fors omlaag** door fusie of opheffing.
 - **Het aantal ambtenaren groeit niet meer** en krimpt via natuurlijk verloop.
-- **Regels moeten zich bewijzen, anders stoppen ze.** Elke nieuwe regel, heffing of subsidie krijgt bij invoering drie dingen mee: een meetbaar doel, een manier om dat te meten, en een einddatum na vijf jaar. Na vier jaar beoordeelt een onafhankelijke partij, zoals een planbureau of de Algemene Rekenkamer, of het doel is gehaald. Is dat niet zo, dan vervalt de regel vanzelf. Verlengen kan alleen met een nieuw besluit van de Kamer. De toets heeft drie vragen: werkt de regel, is hij nodig, en is er een eenvoudiger alternatief? Grondrechten en rechtsbescherming vallen er niet onder; die hoeven zich niet elke vijf jaar opnieuw te bewijzen. Regels die Europese verplichtingen uitvoeren, volgen de Europese termijn. Is een evaluatie niet op tijd klaar, dan loopt de regel hooguit één jaar door. Dat geldt ook voor onze eigen voorstellen: de suikerheffing, het kindtegoed, het welzijnslabel en de extra AI-regels voor de overheid ([punt 30](../30-sport-en-gezond-leven/README.md), [punt 27](../27-dierenwelzijn/README.md) en [punt 24](../24-digitaal-en-ai/README.md)).
+- **Regels moeten zich bewijzen, anders stoppen ze.** Elke nieuwe regel, heffing of subsidie krijgt bij invoering drie dingen mee: een meetbaar doel, een manier om dat te meten, en een einddatum na vijf jaar. Na vier jaar beoordeelt een onafhankelijke partij, zoals een planbureau of de Algemene Rekenkamer, of het doel is gehaald. Is dat niet zo, dan vervalt de regel vanzelf. Verlengen kan alleen met een nieuw besluit van de Kamer. De toets heeft drie vragen: werkt de regel, is hij nodig, en is er een eenvoudiger alternatief? Grondrechten en rechtsbescherming vallen er niet onder; die hoeven zich niet elke vijf jaar opnieuw te bewijzen. Regels die Europese verplichtingen uitvoeren, volgen de Europese termijn. Is een evaluatie niet op tijd klaar, dan loopt de regel hooguit één jaar door. Dat geldt ook voor onze eigen voorstellen, zoals nieuwe snelfietsroutes ([punt 37](../37-mobiliteit/README.md)): de suikerheffing, het kindtegoed, het welzijnslabel en de extra AI-regels voor de overheid ([punt 30](../30-sport-en-gezond-leven/README.md), [punt 27](../27-dierenwelzijn/README.md) en [punt 24](../24-digitaal-en-ai/README.md)).
 - **Subsidies worden doorgelicht en grotendeels geschrapt**, vooral voor bedrijven en voor fossiele energie.
 - **Een strikte uitgavenregel en een bindende schuldenremgrens** zodat toekomstige generaties niet de rekening krijgen ([punt 6](../06-begroting-en-rekensom/README.md)).
 - **Minder werk, niet minder mensen voor hetzelfde werk.** De overheid wordt niet kleiner door minder mensen hetzelfde werk te laten doen, maar door minder onnodig werk te maken.
 - **Eerst bouwen, dan krimpen.** Een nieuw belastingstelsel, een nieuwe migratieaanpak en één schuldeiser vragen tijdelijk juist extra mensen en kennis. Een uitvoeringsdienst krimpt pas als het nieuwe proces werkt. Per dienst leggen we vast welke processen verdwijnen, welke eenvoudiger worden en wanneer de personeelsomvang omlaag mag ([dossier Uitvoering](../../dossiers/uitvoering.md)).
+- **Handhaven zonder een leger aan controleurs.** Bij veel plannen is de eerste vraag: hoe controleer je dat? Ons antwoord volgt een vast patroon. Liever een prijs dan een verbod, want een prijs loopt via systemen die er al zijn. Handhaven bij een paar grote partijen, zoals platforms, fabrikanten, banken en netbeheerders, in plaats van bij miljoenen burgers. Bestaande systemen gebruiken, zoals de gegevens die banken al aan de Belastingdienst geven en de kilometerstand bij de RDW. En eerlijk zeggen waar handhaving moeilijk blijft. Per plan uitgewerkt in het [dossier Uitvoering](../../dossiers/uitvoering.md).
 - **Eerst eenvoud, dan techniek.** Een kleinere overheid werkt alleen als de regels eerst simpeler worden. Daarom verdwijnen toeslagen en aftrekposten ([punt 1](../01-belasting/README.md) en [punt 2](../02-toeslagen/README.md)). Wat overblijft, voert de overheid digitaal uit: één loket, één identiteit en geen informatie vragen die de overheid al heeft. Routinewerk bij de Belastingdienst, de IND en RVO, zoals dossiers voorbereiden, documenten controleren en oude regels doorlichten voor hun vervaldatum, doet software onder toezicht van een ambtenaar. Waar het kan, zetten we AI meteen in, binnen een vast kader: ondersteunend werk zoals samenvatten en vertalen direct, het voorbereiden van dossiers na een toets vooraf, en adviezen die meetellen in een besluit pas als de regels eenvoudiger zijn. AI werkt het best op een eenvoudig systeem. Zo kan de uitvoering met minder mensen, en krijgt de ambtenaar tijd voor maatwerk. Per dienst uitgewerkt in het [dossier Uitvoering](../../dossiers/uitvoering.md). Besluiten over mensen neemt altijd een mens ([punt 24: Digitale overheid en AI](../24-digitaal-en-ai/README.md)).
 
 ## Kritiek en tegenargumenten

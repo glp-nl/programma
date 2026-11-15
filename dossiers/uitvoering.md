@@ -67,6 +67,28 @@ AI maakt de uitvoering sneller waar het werk nu vastloopt. Het doet het voorbere
 
 **Eerlijk.** De toeslagenaffaire liet zien wat er misgaat als een systeem over mensen beslist zonder toezicht. Een fout in een automatisch voorbereid dossier kan doorwerken in een besluit. En de overheid wordt afhankelijk van leveranciers; daarom open standaarden en een Europese cloud waar het kan ([punt 24](../punten/24-digitaal-en-ai/README.md)).
 
+## Handhaving per plan
+
+Bij veel plannen is de eerste vraag: hoe controleer je dat? Het vaste patroon ([punt 5](../punten/05-kleinere-overheid/README.md)): liever een prijs dan een verbod, handhaven bij een paar grote partijen in plaats van bij miljoenen burgers, bestaande systemen gebruiken, en eerlijk zeggen waar het moeilijk blijft.
+
+| Plan | De vraag | Ons antwoord | Waar het moeilijk blijft |
+| --- | --- | --- | --- |
+| Kilometerprijs ([punt 37](../punten/37-mobiliteit/README.md)) | Hoe weet je hoeveel iemand rijdt zonder ritten te volgen? | De kilometerstand, die de RDW al registreert, of een meting in de auto zelf. Knoeien met de teller is al strafbaar | Een grote invoering; daarom eerst vrachtwagens |
+| Box 3 bij verkoop ([punt 4](../punten/04-vermogen-en-winst/README.md)) | Hoe ken je aankoop, verkoop en dividend? | Banken en brokers geven het door aan de Belastingdienst, zoals ze nu al saldi doorgeven | De aankoopprijs van bezit dat mensen al jaren hebben, en fondsen in het buitenland |
+| Beleggen via een bv ([punt 4](../punten/04-vermogen-en-winst/README.md)) | Wat is onderneming, wat is belegging? | Een vaste toets in de wet, in de aangifte voor de vennootschapsbelasting | Grensgevallen, zoals verhuurd vastgoed |
+| Minimumleeftijd sociale media ([punt 30](../punten/30-sport-en-gezond-leven/README.md)) | Hoe controleer je leeftijd? | De platforms zijn verantwoordelijk, onder Europese regels met boetes, met een leeftijdscontrole die de privacy beschermt | Jongeren omzeilen het; in Australië gebruikt een meerderheid het nog |
+| Geen telefoon in de klas | Wie controleert? | De school, in het eigen reglement | Niets: thuis beslist de ouder |
+| Prijs op uitstoot en stikstof per bedrijf ([punt 11](../punten/11-landbouw-stikstof-stroomnet/README.md)) | Meten bij duizenden boeren? | Meetsystemen van Wageningen, een jaarlijkse opgave via RVO zoals nu bij mest, en steekproeven door de NVWA | Meten per bedrijf is nog in ontwikkeling |
+| Welzijnslabel, ook voor import ([punt 27](../punten/27-dierenwelzijn/README.md)) | Hoe controleer je een boerderij in het buitenland? | Erkende certificeerders, en afspraken in de EU | Europese handelsregels |
+| Discriminatie op werk ([punt 8](../punten/08-rechtsstaat/README.md)) | Hoeveel controleurs? | Steekproeven door de Arbeidsinspectie, gericht op sectoren met signalen | Toezicht op werkgevers blijft beperkt |
+| Buitenlandse financiering ([punt 8](../punten/08-rechtsstaat/README.md)) | Duizenden organisaties volgen? | Alleen organisaties met een concreet risico, met toetsing door de rechter | Waar ligt de grens van concreet risico? |
+| Werkgevers van arbeidsmigranten ([punt 9](../punten/09-migratie/README.md)) | Misbruik voorkomen? | Een openbaar register, controle door IND en Arbeidsinspectie, en een tijdelijk verbod op aannemen | Capaciteit bij de Arbeidsinspectie |
+| Cannabis ([punt 19](../punten/19-veiligheid-gemeenten-mobiliteit/README.md)) | De illegale markt? | Vergunde telers, een gevolgd product van teler tot winkel, en een accijns die niet te hoog is | In Canada is de illegale markt na zes jaar nog ongeveer 40% |
+| Suikerheffing ([punt 30](../punten/30-sport-en-gezond-leven/README.md)) | Bij wie? | Bij de fabrikant, via de bestaande verbruiksbelasting op frisdrank | Weinig |
+| Norm voor Schiphol ([punt 37](../punten/37-mobiliteit/README.md)) | Wie meet? | De Inspectie Leefomgeving en Transport, met meetpunten zoals nu | De norm moet hard zijn en dalen |
+| Stroomcapaciteit teruggeven ([punt 11](../punten/11-landbouw-stikstof-stroomnet/README.md)) | Hoe weet je dat het niet wordt gebruikt? | De netbeheerder ziet het verbruik in de meterdata | Bedrijven met groeiplannen |
+| Eigen bijdragen in de zorg ([punt 15](../punten/15-ouderenzorg/README.md)) | Hoe ken je het inkomen? | De Belastingdienst levert het, zoals nu al bij de eigen bijdrage voor langdurige zorg | Weinig |
+
 ## De spelregel
 
 Nooit twee grote veranderingen tegelijk bij dezelfde dienst. Een dienst krimpt pas als het nieuwe proces werkt, en elke grote verandering krijgt eerst een uitvoeringstoets van de dienst zelf.

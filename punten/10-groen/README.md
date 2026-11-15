@@ -22,7 +22,7 @@
 - **Investeren loont zonder subsidie:** wie winst in het bedrijf houdt om schoner te produceren, betaalt daar geen winstbelasting over ([punt 4: Vermogen en winst](../04-vermogen-en-winst/README.md)). Met de prijs op uitstoot erbij wordt de schone keuze ook de goedkope keuze, voor boer en ondernemer.
 - **Natuur en water:** natuurherstel via duidelijke eigendomsrechten en boeren die betaald worden voor natuurbeheer, schoon water en bodemherstel. Nieuwe woonwijken zijn energiezuinig en natuurinclusief.
 - **Circulaire economie:** producentenverantwoordelijkheid en heffingen op afval en grondstoffen.
-- **Schone technologie als exportproduct:** Nederland wordt in Europa het land van cleantech en voedselinnovatie ([punt 12: Techland van Europa](../12-techland/README.md)).
+- **Schone technologie als exportproduct:** Nederland wordt in Europa het land van cleantech en voedselinnovatie ([punt 12: Techland](../12-techland/README.md)).
 
 **Meetbare doelen.** Groen zonder getal is geen beleid. Volgens het PBL is de [kans dat Nederland het wettelijke doel van 55% minder uitstoot in 2030 haalt kleiner dan 5%](https://www.pbl.nl/publicaties/klimaat-en-energieverkenning-2025); er is [13 tot 22 megaton extra reductie nodig](https://www.pbl.nl/node/9824) om het met redelijke zekerheid te halen. Wij kiezen voor:
 

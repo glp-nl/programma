@@ -89,6 +89,10 @@ thema:
         map: 35-water-en-klimaatadaptatie
         titel: "Water en klimaatadaptatie"
         zin: "Water en bodem bepalen waar we bouwen, een sterk Deltaprogramma, en de waterschappen gaan op in de provincies."
+      - nr: 37
+        map: 37-mobiliteit
+        titel: "Mobiliteit: betalen naar gebruik"
+        zin: "Wie meer rijdt, vliegt of vervuilt, betaalt meer. Wie schoon of weinig reist, houdt over. De trein wordt de ruggengraat."
   - id: zorg
     titel: "Zorg en gezondheid"
     zin: "Zorg die betaalbaar blijft, hulp voor wie het echt nodig heeft en een fit Nederland."
@@ -115,8 +119,8 @@ thema:
     punten:
       - nr: 12
         map: 12-techland
-        titel: "Techland van Europa"
-        zin: "Meer onderzoek door bedrijven, snelle vergunningen en kapitaal voor groeiers."
+        titel: "Techland: Nederland toonaangevend in innovatie"
+        zin: "Bouwen op onze wereldspelers, groeigeld voor wie wil opschalen, en een overheid die durft."
       - nr: 13
         map: 13-wonen
         titel: "Wonen"

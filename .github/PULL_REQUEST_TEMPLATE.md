@@ -13,7 +13,7 @@
 ## Checklist
 
 - [ ] Past bij alle drie de toetsstenen: groen, liberaal en eerlijk.
-- [ ] Grijpt de overheid in? Dan beantwoordt het voorstel de zes vragen uit [punt 5](https://glu-nl.github.io/programma/punten/05-kleinere-overheid/), met een meetbaar doel en een einddatum.
+- [ ] Grijpt de overheid in? Dan beantwoordt het voorstel de zeven vragen uit [punt 5](https://glu-nl.github.io/programma/punten/05-kleinere-overheid/), met een meetbaar doel en een einddatum.
 - [ ] Kost of levert het geld op? Dan heb ik de rekensom aangepast (`punten/06-begroting-en-rekensom/README.md`), of het heeft geen financiële gevolgen.
 - [ ] Elk nieuw cijfer of feit heeft een bron, of is gemarkeerd als "eigen schatting".
 - [ ] De sterkste tegenargumenten staan erbij.

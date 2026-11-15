@@ -41,7 +41,7 @@ Wij willen gezinsmigratie van buiten de EU terugbrengen tot het minimum. Een vol
 - **Gedwongen huwelijken en huwelijken met minderjarigen** worden niet erkend en leveren nooit een verblijfsrecht op.
 - **Eerlijk:** de grens ligt bij de rechter in Straatsburg. Die oordeelde dat Denemarken te ver ging met [drie jaar wachten op gezinshereniging](https://www.boom.nl/media/42/m_p_23.02_geertsema.pdf), terwijl twee jaar in Zweden wel mocht. Ook met een opt-out is "nooit" dus niet haalbaar. De regels raken bovendien Nederlanders die met iemand van buiten de EU trouwen; voor een liberale partij is dat een inperking van eigen keuzevrijheid die we alleen rechtvaardigen met de eis dat je je gezin zelf onderhoudt. Critici wijzen erop dat gezinnen gescheiden houden de integratie van wie al hier is juist kan vertragen.
 
-* **Uitzondering voor wie hier komt werken:** wie via het puntensysteem een werkvergunning krijgt, mag partner en kinderen meenemen. Hij onderhoudt ze zelf, en de partner mag direct werken. Het gezin volgt dezelfde route van vijf jaar. Zo blijft Nederland aantrekkelijk voor het talent dat het techland nodig heeft ([punt 12: Techland van Europa](../12-techland/README.md)), zonder dat de strenge regels voor huwelijksmigratie worden uitgehold.
+* **Uitzondering voor wie hier komt werken:** wie via het puntensysteem een werkvergunning krijgt, mag partner en kinderen meenemen. Hij onderhoudt ze zelf, en de partner mag direct werken. Het gezin volgt dezelfde route van vijf jaar. Zo blijft Nederland aantrekkelijk voor het talent dat het techland nodig heeft ([punt 12: Techland](../12-techland/README.md)), zonder dat de strenge regels voor huwelijksmigratie worden uitgehold.
 
 **Eerst: het strengste beleid binnen de huidige regels**
 

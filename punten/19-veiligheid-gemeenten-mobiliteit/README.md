@@ -13,7 +13,7 @@
 - **Georganiseerde misdaad:** strenge controle in havens en op luchthavens, crimineel vermogen sneller afpakken en meer capaciteit bij recherche, Openbaar Ministerie en rechtspraak.
 - **Rechtspraak op tijd:** uitvoerende diensten in de keten worden ontzien bij de krimp van de overheid ([punt 6: Begroting en rekensom](../06-begroting-en-rekensom/README.md)).
 - **Gemeenten:** wie een taak krijgt, krijgt het geld erbij. Gemeenten krijgen meer eigen belastingruimte in ruil voor een lagere rijksbelasting, zodat kiezers lokaal kunnen afrekenen op uitgaven.
-- **Mobiliteit:** eerst onderhoud van wegen, spoor en bruggen, dan nieuwe aanleg. Op termijn betalen naar gebruik in plaats van belasting op bezit, zonder dat de automobilist per saldo meer betaalt.
+- **Mobiliteit:** eerst onderhoud van wegen, spoor en bruggen, dan nieuwe aanleg. Op termijn betalen naar gebruik in plaats van belasting op bezit, zonder dat de automobilist per saldo meer betaalt. Uitgewerkt in [punt 37: Mobiliteit](../37-mobiliteit/README.md).
 - **Landelijk gebied:** bereikbaarheid en voorzieningen blijven op peil; minder regels voor wie er wil bouwen of ondernemen.
 
 **Softdrugs: legaliseren, reguleren en belasten**

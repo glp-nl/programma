@@ -16,6 +16,9 @@ Nederland verdient zijn geld met handel en heeft Europa nodig voor zijn veilighe
 
 - **De interne markt en vrijhandel.** Daar verdient Nederland als exportland het meest aan ([punt 18: Defensie en Europa](../18-defensie-en-europa/README.md)).
 - **De CO₂-prijs.** Klimaat los je niet per land op. Eén Europese prijs op uitstoot voorkomt dat bedrijven en uitstoot naar het buurland verhuizen ([punt 10: Groen](../10-groen/README.md)). Dit is een bewuste uitzondering op "zelf waar het kan".
+- **Een Europese terreurlijst die werkt.** Afdelingen van bewegingen die terreur steunen, komen op de EU-terreurlijst, zodat hun geldstromen worden afgesneden ([punt 8](../08-rechtsstaat/README.md)).
+- **Energie.** Samen gas inkopen en opslaan voor de winter, zodat lidstaten elkaar niet overbieden ([punt 11](../11-landbouw-stikstof-stroomnet/README.md)).
+- **Internationale treinen.** Vrije toegang voor vervoerders naar Londen, Berlijn en Parijs, en op termijn een Europese prijs op vliegen ([punt 37](../37-mobiliteit/README.md)).
 - **Defensie en de buitengrenzen.** Gezamenlijk materieel inkopen is goedkoper, en een grens die stopt bij Italië of Griekenland is ook onze grens.
 
 **Zelf, omdat het kan**
@@ -45,4 +48,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-[← Water en klimaatadaptatie](../35-water-en-klimaatadaptatie/README.md) · [Alle punten](../README.md)
+[← Water en klimaatadaptatie](../35-water-en-klimaatadaptatie/README.md) · [Alle punten](../README.md) · [Mobiliteit →](../37-mobiliteit/README.md)

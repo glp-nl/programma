@@ -16,7 +16,7 @@ Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pu
 
 > **Status: concept.** De naam is een werktitel. Bedragen zijn indicatief en nog niet doorgerekend door het CPB.
 
-## Het programma in 36 punten
+## Het programma in 37 punten
 
 | # | Punt | In één zin |
 | --- | --- | --- |
@@ -31,7 +31,7 @@ Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pu
 | 9 | [Migratie](punten/09-migratie/README.md) | Wie vlucht is welkom, blijven moet je verdienen, puntensysteem voor talent. |
 | 10 | [Groen op de liberale manier](punten/10-groen/README.md) | Wie vervuilt, betaalt. Wie vergroent, verdient. Kernenergie naast wind en zon. |
 | 11 | [Groene landbouw, stikstof en stroomnet](punten/11-landbouw-stikstof-stroomnet/README.md) | Boeren betaald voor natuur, Wageningen als motor, akkoord naar Deens voorbeeld. |
-| 12 | [Techland van Europa](punten/12-techland/README.md) | Meer onderzoek door bedrijven, snelle vergunningen en kapitaal voor groeiers. |
+| 12 | [Techland: Nederland toonaangevend in innovatie](punten/12-techland/README.md) | Bouwen op onze wereldspelers, groeigeld voor wie wil opschalen, en een overheid die durft. |
 | 13 | [Wonen](punten/13-wonen/README.md) | Bouwen, bouwen, bouwen; de hypotheekrenteaftrek langzaam afbouwen. |
 | 14 | [Zorg die betaalbaar blijft](punten/14-zorg/README.md) | Hulp bij de premie zonder toeslag, doelmatiger zorg, eigen risico niet omhoog. |
 | 15 | [Ouderenzorg](punten/15-ouderenzorg/README.md) | Langer thuis wonen, met meer techniek en minder papierwerk. |
@@ -56,6 +56,7 @@ Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pu
 | 34 | [Democratie en referendum](punten/34-democratie/README.md) | Grote veranderingen leggen we voor aan de kiezer. Verder geen nieuwe bestuurslagen of ingewikkelde systemen. |
 | 35 | [Water en klimaatadaptatie](punten/35-water-en-klimaatadaptatie/README.md) | Water en bodem bepalen waar we bouwen, een sterk Deltaprogramma, en de waterschappen gaan op in de provincies. |
 | 36 | [Europa: samen waar het moet, zelf waar het kan](punten/36-europa/README.md) | Samenwerken waar Europa sterker maakt, zelf beslissen over al het andere. Geen gezamenlijke schulden en geen Europese belastingen. |
+| 37 | [Mobiliteit: betalen naar gebruik](punten/37-mobiliteit/README.md) | Wie meer rijdt, vliegt of vervuilt, betaalt meer. Wie schoon of weinig reist, houdt over. De trein wordt de ruggengraat. |
 
 ## Wat betekent dit voor jou?
 
