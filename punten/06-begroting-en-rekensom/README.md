@@ -41,9 +41,20 @@ Het doel is een schuld die daalt en onder de 50% van het bbp blijft, met een str
 
 **De rekensom in grote lijnen**
 
-De opgave is ruwweg 36 tot 39 miljard euro per jaar in 2035: het tekort terug naar hooguit 1%, plus de NAVO-norm. Wij kiezen voor het eerlijke pakket. De rekening wordt uitgesmeerd over acht jaar en de hypotheekrenteaftrek is na acht jaar voor driekwart afgebouwd; die opbrengst gaat eerst naar het tekort. Het lage btw-tarief geldt alleen nog voor boodschappen, cultuur en sport. Er komen hervormingen in AOW en arbeidsongeschiktheid. Groene subsidies maken plaats voor de CO₂-prijs en slecht beoordeelde fiscale regelingen verdwijnen. Het eigen risico in de zorg gaat niet omhoog en de btw op boodschappen ook niet.
+De opgave is ruwweg 36 tot 39 miljard euro per jaar in 2035: het tekort terug naar hooguit 1%, plus de NAVO-norm. Wij kiezen voor het eerlijke pakket. De rekening wordt uitgesmeerd over acht jaar. Nieuwe hypotheken krijgen geen hypotheekrenteaftrek meer en op bestaande bouwt hij vanaf jaar 3 af; die opbrengst gaat eerst naar het tekort. Het lage btw-tarief geldt alleen nog voor boodschappen, cultuur en sport. Er komen hervormingen in AOW en arbeidsongeschiktheid. Groene subsidies maken plaats voor de CO₂-prijs en slecht beoordeelde fiscale regelingen verdwijnen. Het eigen risico in de zorg gaat niet omhoog en de btw op boodschappen ook niet.
 
 Wat we beloven staat ook in de tabel. Politie, justitie en defensie gaan direct door. Leraren, onderzoek en mantelzorg volgen zodra het structurele tekort onder de 1% zit. Alle bedragen zijn ordes van grootte en geen doorrekening.
+
+**Waar het geld vandaan komt.** Ruim de helft is geen bezuiniging, maar het schrappen van belastingvoordelen. Op voorzieningen voor burgers gaat ongeveer 8 miljard, verspreid over acht jaar: ongeveer 2% van de 447 miljard die het Rijk elk jaar uitgeeft. De helft van de opgave is de NAVO-norm, die Nederland met zijn bondgenoten heeft afgesproken.
+
+| Soort | Midden, miljard per jaar | Deel |
+| --- | --- | --- |
+| Belastingvoordelen schrappen: hypotheekrenteaftrek, fossiele regelingen, lage btw op horeca, regelingen voor bedrijven, landbouwvrijstelling | circa 24 | 56% |
+| De overheid zelf: kleinere rijksdienst, subsidies op nulbasis, groene subsidies inruilen voor de CO₂-prijs | circa 9 | 22% |
+| Voorzieningen: zorg naar draagkracht en doelmatiger, AOW-leeftijd, WW, jeugdzorg, basisbeurs | circa 8 | 19% |
+| Ontwikkelingshulp | circa 1,5 | 3% |
+
+Alle posten, ook wat het programma kost, staan in de tabel hieronder.
 
 | Post | Miljard euro per jaar, na acht jaar | Onderbouwing |
 | --- | --- | --- |
