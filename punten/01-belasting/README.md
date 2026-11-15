@@ -1,6 +1,6 @@
 # 1. Belasting: eenvoudig en zonder toeslagen
 
-> De drie tarieven van nu, twee kortingen en een kindbedrag. Geen toeslagen, geen aftrekposten en geen terugvorderingen.
+> de drie tarieven van nu, drie kortingen en een kindbedrag. Geen toeslagen, geen aftrekposten en geen terugvorderingen.
 
 ## In het kort
 
@@ -12,7 +12,7 @@
 ## Uitwerking
 
 - **De drie tarieven van nu blijven:** 35,75% tot 38.883 euro, 37,56% tot ongeveer 80.000 euro en 49,5% daarboven. Een eerdere versie van dit programma beloofde twee lagere tarieven. Dat bleek na doorrekenen ongeveer 30 miljard per jaar te kosten. Dat geld is er niet. Twee schijven en lagere tarieven blijven het doel, maar pas als het structurele tekort onder de 1% zit en de schuld daalt ([punt 6: Begroting en rekensom](../06-begroting-en-rekensom/README.md)).
-- **Twee kortingen in plaats van zes heffingskortingen en de zorgtoeslag.**
+- **Drie kortingen in plaats van zes heffingskortingen en de zorgtoeslag.**
   - **Een algemene korting** van ongeveer 4.000 euro per volwassene. Die vervangt ook de zorgtoeslag. Ze bouwt vanaf 30.000 euro langzaam af, zoals de huidige algemene heffingskorting. Wie werkt, een uitkering heeft of AOW krijgt en weinig belasting betaalt, krijgt het verschil maandelijks uitgekeerd. Een partner zonder inkomen krijgt het deel voor de zorgpremie uitbetaald, ongeveer 1.500 euro, zodat iedereen de zorgpremie kan betalen ([punt 14: Zorg](../14-zorg/README.md)). Zorgt die partner thuis voor een minderjarig kind, dan is dat 3.000 euro.
   - **Een werkkorting** voor iedereen die werkt, in loondienst of als zelfstandige: 30% van het arbeidsinkomen, tot maximaal ongeveer 5.000 euro. Vanaf 45.000 euro bouwt ze langzaam af, zoals de arbeidskorting nu.
   - **Een ouderkorting** van ongeveer 2.500 euro voor werkende ouders met een kind onder de 12. Die gaat naar de partner die het minst verdient, of naar de alleenstaande ouder. Ze vervangt de combinatiekorting.

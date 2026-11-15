@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" alt="Groen-Liberaal Platform. Groen. Liberaal. Eerlijk." width="100%">
 </p>
 
-**[Website](https://glu-nl.github.io/programma/)** · **[Waar we voor staan](kern/README.md)** · **[Alle punten](punten/README.md)** · **[Wat betekent dit voor jou?](voor-jou/README.md)** · **[Rekensom](punten/06-begroting-en-rekensom/README.md)** · **[Dossiers](dossiers/README.md)** · **[Brochure (pdf)](assets/GLP-programma-op-hoofdlijnen.pdf)**  · **[Waar we voor staan (pdf)](assets/GLP-waar-we-voor-staan.pdf)** · **[Meeschrijven](CONTRIBUTING.md)**
+**[Website](https://glu-nl.github.io/programma/)** · **[Waar we voor staan](kern/README.md)** · **[Alle punten](punten/README.md)** · **[Wat betekent dit voor jou?](voor-jou/README.md)** · **[Rekensom](punten/06-begroting-en-rekensom/README.md)** · **[Dossiers](dossiers/README.md)** · **[Downloads (pdf)](downloads/README.md)** · **[Meeschrijven](CONTRIBUTING.md)**
 
 # Nederland weer op koers
 
@@ -20,7 +20,7 @@ Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pu
 
 | # | Punt | In één zin |
 | --- | --- | --- |
-| 1 | [Belasting: eenvoudig en zonder toeslagen](punten/01-belasting/README.md) | De drie tarieven van nu, twee kortingen en een kindbedrag; geen toeslagen, geen aftrekposten en geen terugvorderingen. |
+| 1 | [Belasting: eenvoudig en zonder toeslagen](punten/01-belasting/README.md) | de drie tarieven van nu, drie kortingen en een kindbedrag; geen toeslagen, geen aftrekposten en geen terugvorderingen. |
 | 2 | [Toeslagen vervangen](punten/02-toeslagen/README.md) | Toeslagen verdwijnen in acht jaar; vaste kortingen, een kindbedrag en rechtstreeks betaalde kinderopvang. |
 | 3 | [Werk en sociale zekerheid](punten/03-werk/README.md) | Makkelijker aannemen, korte maar stevige WW en snel naar nieuw werk (Deens model). |
 | 4 | [Vermogen en winst](punten/04-vermogen-en-winst/README.md) | Winst in het bedrijf onbelast (Ests model); vermogen belast op echt rendement. |
@@ -110,8 +110,9 @@ punten/
   36-europa/README.md
 voor-jou/README.md        Wat betekent dit voor jou? Zes voorbeelden
 achtergrond/bronnen.md    Bronnen die op meerdere plekken terugkomen
-assets/                   Brochure (pdf), banner en opmaak van de website
-brochure/                 Bron van de brochure en het script dat de pdf maakt
+downloads/README.md       De pdf's om te delen of te printen
+assets/                   Pdf's, banner en opmaak van de website
+brochure/                 Bron van "Waar we voor staan" en de scripts die de pdf's maken
 CONTRIBUTING.md           Spelregels voor meeschrijvers
 _data/punten.yml          Thema's en punten voor de kaarten op de website
 _layouts/, _includes/     Opmaak van de website
@@ -123,5 +124,5 @@ De website [glu-nl.github.io/programma](https://glu-nl.github.io/programma/) wor
 
 ## Licentie
 
-- **Tekst** (programma, punten, brochure): [Creative Commons Naamsvermelding 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl). Vrij te hergebruiken, met bronvermelding. Zie [LICENSE](https://github.com/GLU-NL/programma/blob/main/LICENSE).
+- **Tekst** (programma, punten, pdf's): [Creative Commons Naamsvermelding 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl). Vrij te hergebruiken, met bronvermelding. Zie [LICENSE](https://github.com/GLU-NL/programma/blob/main/LICENSE).
 - **Code van de website:** MIT. Zie [LICENSE-CODE](https://github.com/GLU-NL/programma/blob/main/LICENSE-CODE).

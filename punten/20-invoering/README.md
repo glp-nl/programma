@@ -20,7 +20,7 @@ Nederland is niet in één kabinetsperiode te repareren. Wat in jaren is scheefg
 **Eerst dit, in de eerste kabinetsperiode:**
 
 1. **Begroting op koers.** Een begrotingswet met een dalend tekortpad, een uitgavenplafond en een zorg die meegroeit met de vergrijzing, niet harder ([punt 6](../06-begroting-en-rekensom/README.md)).
-2. **Werk moet lonen.** Twee kortingen en een kindbedrag; de toeslagen worden vervangen ([punt 1](../01-belasting/README.md) en [punt 2](../02-toeslagen/README.md)).
+2. **Werk moet lonen.** Drie kortingen en een kindbedrag; de toeslagen worden vervangen ([punt 1](../01-belasting/README.md) en [punt 2](../02-toeslagen/README.md)).
 3. **Migratie.** Tijdelijke bescherming, de route van vijf jaar, een puntensysteem en strengere gezinsmigratie, binnen het huidige recht ([punt 9](../09-migratie/README.md)).
 4. **Groen en stroom.** Het stroomnet uitbreiden, een landbouwakkoord met Wageningen, en de CO₂-prijs vastleggen ([punt 10](../10-groen/README.md) en [punt 11](../11-landbouw-stikstof-stroomnet/README.md)).
 5. **Kleinere overheid.** Een kabinet van vakmensen, minder ministeries en alle subsidies doorgelicht ([punt 5](../05-kleinere-overheid/README.md) en [punt 7](../07-bestuur/README.md)).

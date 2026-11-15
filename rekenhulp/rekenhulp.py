@@ -45,7 +45,7 @@ NU = dict(
 # de echte bedragen volgen uit een doorrekening.
 GLP_OVERGANG = dict(
     naam="GLP na 8 jaar",
-    # Werkhypothese november 2026 (punt 1): drie schijven zoals nu, twee kortingen die afbouwen,
+    # Werkhypothese november 2026 (punt 1): drie schijven zoals nu, drie kortingen, waarvan twee afbouwen,
     # geen toeslagen en geen aftrekposten. Doorgerekend met landelijk.py: circa 3,8 miljard.
     tarief_laag=0.3575,     # eerste schijf, zoals nu ...
     grens_laag=38_883,      # ... tot 38.883 euro
