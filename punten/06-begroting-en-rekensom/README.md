@@ -54,11 +54,11 @@ Wat we beloven staat ook in de tabel. Politie, justitie en defensie gaan direct 
 | Voorzieningen: zorg naar draagkracht en doelmatiger, AOW-leeftijd, WW, jeugdzorg, basisbeurs | circa 8 | 19% |
 | Ontwikkelingshulp | circa 1,5 | 3% |
 
-Alle posten, ook wat het programma kost, staan in de tabel hieronder.
+Alle posten, ook wat het programma kost, staan in de tabel hieronder, in miljard euro per jaar na acht jaar.
 
-| Post | Miljard euro per jaar, na acht jaar | Onderbouwing |
+| Post | Miljard per jaar | Onderbouwing |
 | --- | --- | --- |
-| **Opgave: tekort terug naar hooguit 1%** | circa 20 | Van [2,9% van het bbp](https://www.rijksoverheid.nl/themas/overheid-en-democratie/prinsjesdag/ontwikkeling-overheidsfinancien) naar 1%; 1% van het bbp is ruwweg 10 miljard |
+| **Opgave: tekort terug naar hooguit 1%** | circa 20 | Van [2,9% van het bbp](https://www.rijksoverheid.nl/themas/overheid-en-democratie/prinsjesdag/ontwikkeling-overheidsfinancien) naar 1%; 1% van het bbp is ruwweg 11 miljard |
 | **Opgave: NAVO-norm 3,5% in 2035** | 16 tot 19 | [Kabinetsraming](https://nos.nl/l/2571023); tot 2030 is de stap kleiner, want dan geldt [2,8%](https://zoek.officielebekendmakingen.nl/kst-1253220.pdf) |
 | NAVO-norm 1,5% voor brede weerbaarheid | 0 | Bestaande uitgaven van alle ministeries tellen [samen al op tot 17,45 miljard, ofwel 1,4%](https://www.rijksoverheid.nl/actueel/nieuws/2026/05/28/kabinet-maakt-eerste-inventarisatie-voor-15-van-de-navo-norm-richting-2035). Het laatste stukje vullen we binnen de bestaande begrotingen van Infrastructuur en Justitie |
 | Btw: laag tarief alleen nog voor boodschappen, cultuur en sport, de rest naar 21% | 3 tot 5 | Het hele verlaagde tarief kostte [13,4 in 2023](https://zoek.officielebekendmakingen.nl/blg-1086482.pdf); voedsel, cultuur en sport blijven laag belast. Eigen schatting, voedselaandeel niet nagezocht |
@@ -142,7 +142,7 @@ De grote belastingverlaging komt pas als het structurele tekort onder de 1% zit.
 
 Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
-- **Te streng of te ruim:** voor sommigen is hooguit 1% te streng. De adviseurs van het kabinet vinden 2% genoeg, en elk procent minder tekort kost ongeveer 10 miljard aan bezuinigingen of lasten. Voor anderen is 1% te ruim, omdat vergrijzing en een hogere rente de schuld later toch kunnen laten oplopen. En Nederland zit nu al ruim onder het Europese gemiddelde; waarom dan zo zuinig, als defensie, het stroomnet en woningbouw geld vragen? Ons antwoord: de vergrijzing komt nog, rente op schuld kost elk jaar geld, en wie in goede jaren een buffer heeft, hoeft in de volgende crisis niet hard te bezuinigen.
+- **Te streng of te ruim:** voor sommigen is hooguit 1% te streng. De adviseurs van het kabinet vinden 2% genoeg, en elk procent minder tekort kost ongeveer 11 miljard aan bezuinigingen of lasten. Voor anderen is 1% te ruim, omdat vergrijzing en een hogere rente de schuld later toch kunnen laten oplopen. En Nederland zit nu al ruim onder het Europese gemiddelde; waarom dan zo zuinig, als defensie, het stroomnet en woningbouw geld vragen? Ons antwoord: de vergrijzing komt nog, rente op schuld kost elk jaar geld, en wie in goede jaren een buffer heeft, hoeft in de volgende crisis niet hard te bezuinigen.
 - **De rekenregel is een aanname:** of de schuld bij 1% echt daalt, hangt af van groei en inflatie. Valt de groei tegen, dan daalt de schuld minder snel.
 - **De rekening:** het tekort terug naar 1% en de NAVO-norm samen vragen ruwweg 35 tot 40 miljard euro per jaar. Dat is ongeveer een tiende van alle uitgaven. Zonder ingrepen in zorg en sociale zekerheid is dat niet haalbaar, en juist die ingrepen zijn het minst populair.
 - **Een pad is geen garantie:** eerdere kabinetten beloofden ook een dalend tekort en haalden dat niet altijd. Daarom staat het pad in de wet, met een uitgavenplafond, en wachten bij tegenvallers eerst de nieuwe uitgaven.

@@ -72,7 +72,7 @@ blockquote{margin:12px 0;padding:10px 14px;background:var(--groen-zacht);border-
 blockquote p{margin:0}
 table{width:100%;border-collapse:collapse;font-size:8.5pt;line-height:1.35;margin:10px 0}
 th{background:var(--groen);color:#fff;text-align:left;font-weight:600}
-th,td{padding:5px 7px;border-bottom:1px solid var(--lijn);vertical-align:top;overflow-wrap:anywhere}
+th,td{padding:5px 7px;border-bottom:1px solid var(--lijn);vertical-align:top;overflow-wrap:break-word}
 tr{break-inside:avoid}
 tbody tr:nth-child(even) td{background:var(--groen-zacht)}
 code{font-size:9pt;background:var(--groen-zacht);padding:1px 4px;border-radius:3px}
