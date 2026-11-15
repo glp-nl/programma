@@ -14,7 +14,8 @@ Bijna alle bedragen zijn een orde van grootte of een eigen schatting. Een CPB-do
 
 - Klopt per rij de orde van grootte na acht jaar?
 - Tellen rijen dubbel? Wij twijfelen bij kleinere rijksdienst, subsidies doorlichten en subsidies op nulbasis, en bij fossiele tegenover fiscale regelingen ([dossier Rekensom](../dossiers/rekensom.md)).
-- Is "na acht jaar circa 15 miljard nog open, een tekort van ongeveer 1,4%" verdedigbaar als middenscenario?
+- Het doel is een schuld die nooit boven de 50% van het bbp komt, met een structureel tekort van hooguit 1%. In het middenscenario is het tekort na acht jaar ongeveer 1,4% en ontbreekt circa 5 miljard tot dat doel. Is dat verdedigbaar?
+- Onze eenvoudige rekensom laat de schuld eerst stijgen tot ongeveer 48% en daarna dalen ([dossier Rekensom](../dossiers/rekensom.md)). Klopt dat, ook met rente en realistische groei?
 
 **2. Het nieuwe belastingstelsel** ([punt 1](../punten/01-belasting/README.md), [rekenhulp](../rekenhulp/README.md))
 

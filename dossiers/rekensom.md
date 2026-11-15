@@ -6,6 +6,20 @@
 
 De tabel in [punt 6](../punten/06-begroting-en-rekensom/README.md) geeft per maatregel een bandbreedte na acht jaar, en een midden-, gunstig en tegenvallend totaal. Veel posten zijn een eigen schatting.
 
+## Het anker: de schuld
+
+Sinds november 2026 is het doel geen nul tekort meer, maar een schuld die nooit boven de 50% van het bbp komt, met een structureel tekort van hooguit 1% en in goede jaren een overschot voor aflossing en een reserve ([punt 6](../punten/06-begroting-en-rekensom/README.md)).
+
+Zo loopt de schuld volgens een eenvoudige eigen rekensom. Startpunt 43,7% van het bbp, groei in euro's 3,3% per jaar, en het tekort daalt in acht jaar gelijkmatig van 2,9% naar het eindpunt van het scenario. Daarna 1%, behalve in het tegenvallende scenario.
+
+| Scenario | Tekort na acht jaar | Schuld jaar 4 | Schuld jaar 8 | Schuld jaar 12 | Hoogste punt |
+| --- | --- | --- | --- | --- | --- |
+| Gunstig | 0,8% | 46,9% | 45,7% | 43,9% | 47% in jaar 5 |
+| Midden | 1,4% | 47,6% | 48,2% | 46,1% | 48% in jaar 6 en 7 |
+| Tegenvallend | 3,0% | 49,6% | 54,9% | 59,6% | boven 50% vanaf jaar 5 |
+
+In het tegenvallende scenario grijpt de schuldenrem in, dus zo ver komt het niet; de tabel laat zien hoe snel dat moment komt. Rentestijgingen, eenmalige uitgaven en de echte groei per jaar zitten er niet in. Dat moet een econoom nalopen.
+
 ## Wat ontbreekt
 
 Een model met per maatregel deze kolommen:
@@ -37,7 +51,7 @@ De drie scenario's per jaar doorgerekend, niet alleen in jaar acht.
 
 - Elke rij van punt 6 een regel in het model heeft, met bron of aanname.
 - Een onafhankelijk econoom het model heeft nagelopen.
-- De drie scenario's per jaar in punt 6 staan.
+- De drie scenario's per jaar in punt 6 staan, met tekort en schuld.
 
 ---
 

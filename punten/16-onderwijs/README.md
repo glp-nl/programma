@@ -4,7 +4,7 @@
 
 ## In het kort
 
-- Leraar wordt weer een topberoep: strenge selectie, goed salaris, veel vrijheid (Fins model). De selectie begint direct; het hogere salaris volgt zodra de begroting sluit ([punt 6](../06-begroting-en-rekensom/README.md)).
+- Leraar wordt weer een topberoep: strenge selectie, goed salaris, veel vrijheid (Fins model). De selectie begint direct; het hogere salaris volgt zodra het structurele tekort onder de 1% zit ([punt 6](../06-begroting-en-rekensom/README.md)).
 - Minder lesuren en administratie, meer tijd voor goede lessen.
 - Taal en rekenen eerst.
 
@@ -24,7 +24,7 @@ Onderwijs is het fundament van onze welvaart. Wij willen leraren met status en v
 Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 - **Onderwijs:** ook Finland ziet zijn PISA-scores dalen. Het Finse model is geen garantie.
-- **Strenger selecteren bij een tekort:** een strengere toelating maakt het lerarentekort eerst groter, en het hogere salaris komt pas als de begroting sluit. Zij-instromers en leraren die nu al voor de klas staan, hebben een eigen route nodig.
+- **Strenger selecteren bij een tekort:** een strengere toelating maakt het lerarentekort eerst groter, en het hogere salaris komt pas als het structurele tekort onder de 1% zit. Zij-instromers en leraren die nu al voor de klas staan, hebben een eigen route nodig.
 
 ---
 

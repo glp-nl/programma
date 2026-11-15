@@ -25,7 +25,7 @@ Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pu
 | 3 | [Werk en sociale zekerheid](punten/03-werk/README.md) | Makkelijker aannemen, korte maar stevige WW en snel naar nieuw werk (Deens model). |
 | 4 | [Vermogen en winst](punten/04-vermogen-en-winst/README.md) | Winst in het bedrijf onbelast (Ests model); vermogen belast op echt rendement. |
 | 5 | [Een kleinere overheid](punten/05-kleinere-overheid/README.md) | Minder ministeries, inhuur en subsidies; regels moeten zich bewijzen, anders stoppen ze. |
-| 6 | [Begroting en rekensom](punten/06-begroting-en-rekensom/README.md) | Elk jaar een kleiner tekort, op weg naar een begroting die sluit. Hier staat de hele rekensom. |
+| 6 | [Begroting en rekensom](punten/06-begroting-en-rekensom/README.md) | Elk jaar een kleiner tekort, tot hooguit 1%, zodat de schuld daalt en onder de 50% blijft. Hier staat de hele rekensom. |
 | 7 | [Bestuur door vakmensen](punten/07-bestuur/README.md) | Ministers op kennis gekozen, de Kamer beslist; op termijn één Kamer. |
 | 8 | [Rechtsstaat en vrijheid](punten/08-rechtsstaat/README.md) | Onafhankelijke rechters, privacy als grondrecht en menselijke maat. |
 | 9 | [Migratie](punten/09-migratie/README.md) | Wie vlucht is welkom, blijven moet je verdienen, puntensysteem voor talent. |
@@ -75,13 +75,13 @@ De rest komt daarna, in een vaste volgorde. Grote veranderingen in het bestuur l
 
 1. **Jaar 1 en 2: fundament.** Een begrotingswet met een dalend tekortpad, kabinet van vakmensen, stroomnet en landbouwakkoord. Werkenden merken het meteen met een tijdelijke werkbonus.
 2. **Jaar 3 en 4: nieuw stelsel.** Vaste kortingen in plaats van toeslagen, nieuwe regels voor werk en migratie.
-3. **Jaar 5 tot 8: oogsten.** Het tekort daalt fors. In het gunstige geval is het na acht jaar bijna weg; voor een sluitende begroting zijn nog extra keuzes nodig. Daarna gaat de belasting stap voor stap omlaag.
+3. **Jaar 5 tot 8: oogsten.** Het tekort daalt naar hooguit 1% en de schuld daalt. In het gunstige geval lukt dat binnen acht jaar; in het middenscenario zijn nog extra keuzes nodig. Daarna gaat de belasting stap voor stap omlaag.
 
 Meer in [punt 20: Invoering](punten/20-invoering/README.md).
 
 ## Eerlijk over de rekening
 
-Een simpel belastingstelsel waarin werken loont, een overheid die elk jaar minder tekort heeft tot ze niet meer uitgeeft dan er binnenkomt, en die zich beperkt tot haar kerntaken, en een land dat investeert in onderwijs, techniek en een schone leefomgeving. Niet alles kan tegelijk en niet iedereen gaat er direct op vooruit. Wij beloven daarom een volgorde en een eerlijke rekening, geen wonderen.
+Een simpel belastingstelsel waarin werken loont, een overheid die elk jaar minder leent, zodat de schuld daalt, en die zich beperkt tot haar kerntaken, en een land dat investeert in onderwijs, techniek en een schone leefomgeving. Niet alles kan tegelijk en niet iedereen gaat er direct op vooruit. Wij beloven daarom een volgorde en een eerlijke rekening, geen wonderen.
 
 Het verhaal is simpel: eerst de rekening betalen, dan investeren, dan de belasting omlaag. Wie wat bijdraagt en hoe het tekort dicht gaat, staat zwart op wit in [de rekensom](punten/06-begroting-en-rekensom/README.md). Bij elk punt staan ook de sterkste tegenargumenten. Eén kanttekening geldt voor het hele programma:
 

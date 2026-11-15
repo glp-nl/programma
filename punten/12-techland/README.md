@@ -26,7 +26,7 @@ We willen binnen de EU het land zijn waar technologiebedrijven het snelst groeie
 Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 - **Techland:** het 3%-doel voor R&D is al jaren moeilijk te halen.
-- **Bedrijven doen geen fundamenteel onderzoek:** ook met goede fiscale prikkels investeren bedrijven vooral in toepassing. Universiteiten en fundamenteel onderzoek krijgen in dit programma pas meer geld als de begroting sluit.
+- **Bedrijven doen geen fundamenteel onderzoek:** ook met goede fiscale prikkels investeren bedrijven vooral in toepassing. Universiteiten en fundamenteel onderzoek krijgen in dit programma pas meer geld als het structurele tekort onder de 1% zit.
 
 ---
 

@@ -90,7 +90,7 @@ python3 rekenhulp.py --marginaal
 | Kostwinner, partner 20.000, kinderen 3 en 7 | 36% (26%) | 44% (62%) | 46% (50%) | 56% (50%) | 56% (58%) | 56% (58%) | 56% (58%) | 56% (64%) | 60% (56%) | 60% (56%) | 50% (56%) |
 | Eenverdiener, kinderen 3 en 7 | 36% (5%) | 44% (54%) | 46% (63%) | 56% (63%) | 56% (72%) | 56% (58%) | 56% (58%) | 56% (64%) | 60% (64%) | 60% (56%) | 50% (56%) |
 
-Tussen 30.000 en 45.000 euro is de druk lager dan nu. Daarboven is hij soms hoger: vanaf 45.000 euro bouwen de werkkorting en het kindbedrag tegelijk af, en tot ongeveer 80.000 euro ook de algemene korting. De hoogste druk is 60%, tussen 80.000 en 120.000 euro voor ouders. Die piek is tijdelijk: hij hangt samen met het toptarief van 49,5%, dat blijft tot de begroting sluit. Onder de 25.000 euro is de druk hoger dan nu, omdat de werkkorting daar al vol is. Huur, hypotheek en eigen bijdragen in de zorg zitten er niet in.
+Tussen 30.000 en 45.000 euro is de druk lager dan nu. Daarboven is hij soms hoger: vanaf 45.000 euro bouwen de werkkorting en het kindbedrag tegelijk af, en tot ongeveer 80.000 euro ook de algemene korting. De hoogste druk is 60%, tussen 80.000 en 120.000 euro voor ouders. Die piek is tijdelijk: hij hangt samen met het toptarief van 49,5%, dat blijft tot het structurele tekort onder de 1% zit. Onder de 25.000 euro is de druk hoger dan nu, omdat de werkkorting daar al vol is. Huur, hypotheek en eigen bijdragen in de zorg zitten er niet in.
 
 ## Wat kost het voor heel Nederland?
 
@@ -120,7 +120,7 @@ Het is een ruw model. De box 1-opbrengst is geijkt op circa 138 miljard. De zorg
 - zorgtoeslag vervalt; het kindgebonden budget wordt een kindbedrag dat boven 45.000 euro afbouwt ([punt 2](../punten/02-toeslagen/README.md));
 - hypotheekrenteaftrek na acht jaar voor driekwart afgebouwd, daarna weg ([punt 13](../punten/13-wonen/README.md));
 - zelfstandigenaftrek weg; mkb-winstvrijstelling blijft volledig over de eerste 50.000 euro winst, daarboven na acht jaar half en daarna weg ([punt 6](../punten/06-begroting-en-rekensom/README.md));
-- gepensioneerden: geen AOW-premie over het inkomen tot de premiegrens, net als nu, maar wel een tijdelijke AOW-bijdrage van 10% over het inkomen tussen 25.000 euro en de premiegrens, tot de begroting sluit; plus een kleinere ouderenkorting van 1.200 euro (aanname) ([punt 17](../punten/17-aow-en-pensioen/README.md));
+- gepensioneerden: geen AOW-premie over het inkomen tot de premiegrens, net als nu, maar wel een tijdelijke AOW-bijdrage van 10% over het inkomen tussen 25.000 euro en de premiegrens, tot het structurele tekort onder de 1% zit; plus een kleinere ouderenkorting van 1.200 euro (aanname) ([punt 17](../punten/17-aow-en-pensioen/README.md));
 - boven 150.000 euro een zorgbijdrage van 4,85% zonder maximum ([punt 14](../punten/14-zorg/README.md));
 - overgangsgarantie: wie door het nieuwe stelsel lager uitkomt dan nu, krijgt het verschil; vergeleken bij dezelfde, al afgebouwde hypotheekrenteaftrek; in het eindbeeld vervalt die;
 - kindtegoed van 150 euro per kind van 4 tot 18 ([punt 30](../punten/30-sport-en-gezond-leven/README.md));

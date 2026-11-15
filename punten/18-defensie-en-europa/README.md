@@ -17,7 +17,7 @@ Veiligheid is de eerste kerntaak. Wij halen de NAVO-norm en betalen die uit de b
 - **Europa:** vóór de interne markt, vrijhandel en een Europese kapitaalmarkt waar groeibedrijven geld kunnen ophalen. Tegen gezamenlijke schulden en tegen Brusselse regels die nationaal beter kunnen. Hoe wij Europa zien, staat in [punt 36: Europa](../36-europa/README.md).
 - **Oekraïne:** steun houden we vol; de veiligheid van Europa wordt daar bepaald.
 - **Ontwikkelingshulp** gaat naar 0,2% en richt zich op noodhulp en opvang in de regio; afspraken over terugkeer lopen via handel en visa ([punt 29: Ontwikkelingshulp](../29-ontwikkelingshulp/README.md)).
-- **Op tijd, zoals afgesproken.** We halen 3,5% in 2035 en 2,8% in 2030. Later halen zou circa 3 miljard per jaar schelen, maar een afspraak met bondgenoten kom je na. De prijs: de begroting sluit een paar jaar later ([punt 6: Begroting en rekensom](../06-begroting-en-rekensom/README.md)).
+- **Op tijd, zoals afgesproken.** We halen 3,5% in 2035 en 2,8% in 2030. Later halen zou circa 3 miljard per jaar schelen, maar een afspraak met bondgenoten kom je na. De prijs: we halen het doel van hooguit 1% tekort een paar jaar later ([punt 6: Begroting en rekensom](../06-begroting-en-rekensom/README.md)).
 
 ## Kritiek en tegenargumenten
 

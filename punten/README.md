@@ -15,7 +15,7 @@ Wil je iets aanpassen? Open de map van dat punt en bewerk alleen dat bestand. Ko
 | 3 | [Werk en sociale zekerheid](03-werk/README.md) | Makkelijker aannemen, korte maar stevige WW en snel naar nieuw werk (Deens model). |
 | 4 | [Vermogen en winst](04-vermogen-en-winst/README.md) | Winst in het bedrijf onbelast (Ests model); vermogen belast op echt rendement. |
 | 5 | [Een kleinere overheid](05-kleinere-overheid/README.md) | Minder ministeries, inhuur en subsidies; regels moeten zich bewijzen, anders stoppen ze. |
-| 6 | [Begroting en rekensom](06-begroting-en-rekensom/README.md) | Elk jaar een kleiner tekort, op weg naar een begroting die sluit. Hier staat de hele rekensom. |
+| 6 | [Begroting en rekensom](06-begroting-en-rekensom/README.md) | Elk jaar een kleiner tekort, tot hooguit 1%, zodat de schuld daalt en onder de 50% blijft. Hier staat de hele rekensom. |
 | 7 | [Bestuur door vakmensen](07-bestuur/README.md) | Ministers op kennis gekozen, de Kamer beslist; op termijn één Kamer. |
 | 8 | [Rechtsstaat en vrijheid](08-rechtsstaat/README.md) | Onafhankelijke rechters, privacy als grondrecht en menselijke maat. |
 | 9 | [Migratie](09-migratie/README.md) | Wie vlucht is welkom, blijven moet je verdienen, puntensysteem voor talent. |
