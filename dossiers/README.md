@@ -6,6 +6,8 @@ Elk dossier heeft dezelfde opbouw: wat er nu in het programma staat, wat nog ont
 
 Alle dossiers samen staan ook in één [pdf](../assets/GLP-dossiers.pdf), om te delen met wie meedenkt.
 
+Wil je als econoom of jurist meekijken? Lees dan de [toetsvraag voor een econoom](../toetsing/econoom.md) of de [toetsvraag voor een jurist](../toetsing/jurist.md).
+
 | Dossier | Waarom | Punten |
 | --- | --- | --- |
 | [Rekensom](rekensom.md) | De begroting rust op schattingen. Elke maatregel apart, elke euro één keer. | [6](../punten/06-begroting-en-rekensom/README.md) |

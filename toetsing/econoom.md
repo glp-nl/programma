@@ -1,0 +1,58 @@
+# Toetsvraag voor een econoom
+
+> Wil je de rekensom van het Groen-Liberaal Platform narekenen? Hieronder staat wat we willen weten, in volgorde van belang.
+
+## Wie wij zijn
+
+Het Groen-Liberaal Platform (GLP) is een denktank, geen partij. Ons programma is open: iedereen kan meelezen en meeschrijven, en partijen mogen er vrij uit putten. We willen eerlijk zijn over wat onze plannen kosten. Daarom staat bij elk plan een bedrag, en daarom vragen we iemand van buiten om die bedragen te toetsen.
+
+Bijna alle bedragen zijn een orde van grootte of een eigen schatting. Een CPB-doorrekening is er niet. We vragen geen volledige doorrekening, wel een oordeel: klopt de orde van grootte, wat missen we, en waar rekenen we ons rijk?
+
+## Wat we vragen
+
+**1. De rekensom als geheel** ([punt 6](../punten/06-begroting-en-rekensom/README.md))
+
+- Klopt per rij de orde van grootte na acht jaar?
+- Tellen rijen dubbel? Wij twijfelen bij kleinere rijksdienst, subsidies doorlichten en subsidies op nulbasis, en bij fossiele tegenover fiscale regelingen ([dossier Rekensom](../dossiers/rekensom.md)).
+- Is "na acht jaar circa 15 miljard nog open, een tekort van ongeveer 1,4%" verdedigbaar als middenscenario?
+
+**2. Het nieuwe belastingstelsel** ([punt 1](../punten/01-belasting/README.md), [rekenhulp](../rekenhulp/README.md))
+
+- Het landelijke model op CBS-data komt op 4,0 miljard per jaar. Is de methode bruikbaar? Het mist lage inkomens: de zorgtoeslag komt uit op 4,9 tegen 6,5 miljard in werkelijkheid.
+- Klopt de tabel met de marginale druk? De hoogste druk is 60%, voor ouders tussen 80.000 en 120.000 euro.
+- De bijstand is een nettobedrag. Hoe beweegt die mee zonder zorgtoeslag, en wat kost dat?
+- Gedragseffecten zitten er niet in. Welke zijn het grootst?
+
+Alles is na te rekenen met `python3 rekenhulp.py`, `--marginaal`, `--koopkracht` en `python3 landelijk.py`.
+
+**3. Zorg** ([dossier Zorg](../dossiers/zorg.md))
+
+- Wij kiezen het demografiepad uit de ombuigingslijst van 2025: 7,3 miljard aan maatregelen in 2030. Die raming rekende nog met een verlaging van het eigen risico die niet doorgaat. Wij schatten dat het gat daardoor 4 tot 5 miljard kleiner is. Klopt dat?
+- Besparingen in de Zvw helpen de begroting alleen als de premie niet meedaalt. Hoe moet dat in de rekensom staan?
+
+**4. Vermogen** ([punt 4](../punten/04-vermogen-en-winst/README.md), [dossier Vermogen](../dossiers/vermogen.md))
+
+- Wat kost het om de box 3-wet van 2028 niet in te voeren en direct naar belasting bij verkoop te gaan? Wij rekenen 0,5 tot 2,5 miljard in jaar acht.
+- Wat levert de grens van 1 miljoen euro op, waarboven de waardestijging elk jaar wordt belast?
+- Wat levert het op als beleggen via een bv wordt belast als beleggen privé?
+- Wat kost de opbouwrekening voor starters tot 35 jaar?
+
+**5. Werk** ([dossier Werk](../dossiers/werk.md))
+
+- Wat doet een WW van 80% in de eerste drie maanden met de opbrengst van de kortere WW?
+- Wat kost een redelijk scholingsbudget per werkzoekende?
+- Wat kost een collectieve verzekering voor het tweede ziektejaar?
+
+**6. CO₂-prijs** ([dossier CO₂-prijs](../dossiers/co2-prijs.md))
+
+- De prijs stijgt met twee keer de achterstand op het klimaatpad, met grenzen van 25% erboven en 10% eronder. Reageert dat te hard of te zacht?
+
+## Wat we met je antwoord doen
+
+We verwerken het in het programma en de rekensom, en zeggen er eerlijk bij wat er verandert. Met je toestemming noemen we je naam. Je antwoord mag kort zijn: per vraag een oordeel en waar we fout zitten, is al veel waard.
+
+Reageren kan via een [issue](https://github.com/GLU-NL/programma/issues) of rechtstreeks per mail.
+
+---
+
+[Website](https://glu-nl.github.io/programma/) · [Toetsvraag voor een jurist](jurist.md)
