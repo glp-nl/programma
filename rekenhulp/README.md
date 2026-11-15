@@ -91,7 +91,7 @@ python3 rekenhulp.py --marginaal
 | Kostwinner, partner 20.000, kinderen 3 en 7 | 36% (26%) | 50% (62%) | 59% (50%) | 59% (50%) | 59% (58%) | 59% (58%) | 59% (58%) | 51% (64%) | 62% (56%) | 56% (56%) | 50% (56%) |
 | Eenverdiener, kinderen 3 en 7 | 36% (5%) | 50% (54%) | 59% (63%) | 59% (63%) | 59% (72%) | 59% (58%) | 59% (58%) | 51% (64%) | 62% (64%) | 56% (56%) | 50% (56%) |
 
-Tussen 35.000 en 45.000 euro is de druk meestal lager dan nu, behalve voor alleenstaande ouders rond 30.000 euro en kostwinners met een werkende partner. Daarboven is hij soms hoger: vanaf 30.000 euro bouwen de algemene korting en het kindbedrag af, en vanaf 35.000 euro ook de werkkorting. De hoogste druk is 62%, tussen 80.000 en 100.000 euro voor ouders. Die piek hangt samen met het toptarief van 49,5%. Dat gaat als laatste omlaag, als het structurele tekort onder de 1% zit. Onder de 25.000 euro is de druk hoger dan nu, omdat de werkkorting daar al vol is. Huur, hypotheek en eigen bijdragen in de zorg zitten er niet in.
+Tussen 35.000 en 45.000 euro is de druk meestal lager dan nu, behalve voor alleenstaande ouders rond 30.000 euro en kostwinners met een werkende partner. Daarboven is hij soms hoger: vanaf 30.000 euro bouwen de algemene korting en het kindbedrag af, en vanaf 35.000 euro ook de werkkorting. De hoogste druk is 62%, tussen 80.000 en 100.000 euro voor ouders. Die piek hangt samen met het toptarief van 49,5%. Dat gaat als laatste omlaag, naar 45%, als het structurele tekort onder de 1% zit. Onder de 25.000 euro is de druk hoger dan nu, omdat de werkkorting daar al vol is. Huur, hypotheek en eigen bijdragen in de zorg zitten er niet in.
 
 ## Schuldpad
 
@@ -142,7 +142,7 @@ Het is een ruw model. De box 1-opbrengst is geijkt op circa 138 miljard. De zorg
 - hypotheekrenteaftrek op bestaande hypotheken vanaf jaar 3 2,5 procentpunt per jaar lager: na acht jaar nog 60%, na zeventien jaar weg; nieuwe hypotheken geen aftrek ([punt 13](../punten/13-wonen/README.md));
 - zelfstandigenaftrek weg; mkb-winstvrijstelling blijft volledig over de eerste 50.000 euro winst, daarboven na acht jaar half en daarna weg ([punt 6](../punten/06-begroting-en-rekensom/README.md));
 - gepensioneerden: geen AOW-premie over het inkomen tot de premiegrens, net als nu, maar wel een tijdelijke AOW-bijdrage van 10% over het inkomen tussen 30.000 euro en de premiegrens, tot het structurele tekort onder de 1% zit; plus een kleinere ouderenkorting van 1.200 euro (aanname) ([punt 17](../punten/17-aow-en-pensioen/README.md));
-- boven 150.000 euro een zorgbijdrage van 4,85% zonder maximum ([punt 14](../punten/14-zorg/README.md));
+- boven 150.000 euro een zorgbijdrage van 4,85% zonder maximum, die na acht jaar in de wet vervalt ([punt 14](../punten/14-zorg/README.md));
 - overgangsgarantie: wie door het nieuwe stelsel lager uitkomt dan nu, krijgt het verschil; vergeleken bij dezelfde, al afgebouwde hypotheekrenteaftrek; in het eindbeeld vervalt die;
 - kindtegoed van 150 euro per kind van 4 tot 18 ([punt 30](../punten/30-sport-en-gezond-leven/README.md));
 - btw op horeca, logies en bloemen van 9% naar 21%.
