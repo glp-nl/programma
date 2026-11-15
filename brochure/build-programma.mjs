@@ -57,7 +57,7 @@ delen.push({ id: 'omslag', groen: true, html: groen(`
   <div style="margin-top:auto;display:flex;flex-direction:column;gap:16px">
     <div class="streep"></div>
     <p style="margin:0;font-size:18px;line-height:1.5;max-width:560px">${aantal} punten in ${data.thema.length} thema's. Per punt de hoofdlijn, de uitwerking en de sterkste tegenargumenten.</p>
-    <div class="klein">Concept, ${datum} · denktank, geen partij · naam is een werktitel · bedragen indicatief, niet doorgerekend door het CPB</div>
+    <div class="klein">Concept, ${datum} · naam is een werktitel · bedragen indicatief, niet doorgerekend door het CPB</div>
   </div>`, 'omslag') });
 delen.push({ id: 'intro', html: wit(`
   <p class="eyebrow">Open source politiek</p>

@@ -4,7 +4,7 @@
 
 ## Open source politiek
 
-Iedereen kan meelezen, meeschrijven en onze ideeën vrij gebruiken. Goede ideeën zijn van iedereen, ook van andere partijen. We zijn een denktank, geen partij.
+Iedereen kan meelezen, meeschrijven en onze ideeën vrij gebruiken. Goede ideeën zijn van iedereen, ook van andere partijen. We zijn een platform voor open source politiek.
 
 ## Eerlijk over de rekening
 

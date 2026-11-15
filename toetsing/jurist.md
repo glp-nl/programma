@@ -4,7 +4,7 @@
 
 ## Wie wij zijn
 
-Het Groen-Liberaal Platform (GLP) is een denktank, geen partij. Ons programma is open: iedereen kan meelezen en meeschrijven, en partijen mogen er vrij uit putten. Bij elk plan zeggen we of het nu al kan of een wijziging van wet, Grondwet of verdrag vraagt. Of we dat goed inschatten, kunnen we zelf niet beoordelen. Daarom vragen we iemand van buiten.
+Het Groen-Liberaal Platform (GLP) maakt open source politiek. Ons programma is open: iedereen kan meelezen en meeschrijven, en partijen mogen er vrij uit putten. Bij elk plan zeggen we of het nu al kan of een wijziging van wet, Grondwet of verdrag vraagt. Of we dat goed inschatten, kunnen we zelf niet beoordelen. Daarom vragen we iemand van buiten.
 
 We vragen geen volledig advies, wel een oordeel per onderwerp: houdbaar, houdbaar met aanpassingen, of niet houdbaar, met de belangrijkste reden.
 

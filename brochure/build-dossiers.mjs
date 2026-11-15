@@ -41,7 +41,7 @@ const delen = [
   <div style="margin-top:auto;display:flex;flex-direction:column;gap:16px">
     <div class="streep"></div>
     <p style="margin:0;font-size:18px;line-height:1.5;max-width:560px">${rijen.length} dossiers. Per dossier wat er in het programma staat, wat nog ontbreekt en wanneer het af is.</p>
-    <div class="klein">Werkdocument, ${datum} · denktank, geen partij · bedragen indicatief, niet doorgerekend door het CPB</div>
+    <div class="klein">Werkdocument, ${datum} · bedragen indicatief, niet doorgerekend door het CPB</div>
   </div>`) },
   { html: witD(`<p class="eyebrow">Open source politiek</p><h1 class="pagina-kop">Dossiers</h1>
   <p class="lead">${marked.parseInline(intro.split('\n\n')[0])}</p>
