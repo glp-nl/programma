@@ -14,12 +14,12 @@ Bijna alle bedragen zijn een orde van grootte of een eigen schatting. Een CPB-do
 
 - Klopt per rij de orde van grootte na acht jaar?
 - Tellen rijen dubbel? Wij twijfelen bij kleinere rijksdienst, subsidies doorlichten en subsidies op nulbasis, en bij fossiele tegenover fiscale regelingen ([dossier Rekensom](../dossiers/rekensom.md)).
-- Het doel is een schuld die nooit boven de 50% van het bbp komt, met een structureel tekort van hooguit 1%. In het middenscenario is het tekort na acht jaar ongeveer 1,4% en ontbreekt circa 5 miljard tot dat doel. Is dat verdedigbaar?
+- Het doel is een schuld die nooit boven de 50% van het bbp komt, met een structureel tekort van hooguit 1%. In het middenscenario is het tekort na acht jaar ongeveer 1,4% en ontbreekt circa 6 miljard tot dat doel. Is dat verdedigbaar?
 - Ons schuldpad laat de schuld in het middenscenario stijgen tot 49,5% rond 2031 en daarna dalen ([dossier Rekensom](../dossiers/rekensom.md), na te rekenen met `python3 schuldpad.py`). Kloppen de aannames over groei, rente en herfinanciering?
 
 **2. Het nieuwe belastingstelsel** ([punt 1](../punten/01-belasting/README.md), [rekenhulp](../rekenhulp/README.md))
 
-- Het landelijke model op CBS-data komt op 4,0 miljard per jaar. Is de methode bruikbaar? Het mist lage inkomens: de zorgtoeslag komt uit op 4,9 tegen 6,5 miljard in werkelijkheid.
+- Het landelijke model op CBS-data komt op 4,5 miljard per jaar. Is de methode bruikbaar? Het mist lage inkomens: de zorgtoeslag komt uit op 4,9 tegen 6,5 miljard in werkelijkheid.
 - Klopt de tabel met de marginale druk? De hoogste druk is 60%, voor ouders tussen 80.000 en 120.000 euro.
 - De bijstand is een nettobedrag. Hoe beweegt die mee zonder zorgtoeslag, en wat kost dat?
 - Gedragseffecten zitten er niet in. Welke zijn het grootst?

@@ -12,23 +12,24 @@ Na acht jaar, zonder overgangsgarantie, per jaar. Gemaakt met de [rekenhulp](../
 
 | Huishouden | Besteedbaar nu | Nieuw stelsel | Hypotheekrenteaftrek | Btw horeca | Samen | Samen in % |
 | --- | --- | --- | --- | --- | --- | --- |
-| Alleenstaand, huurt, huurtoeslag | 27.210 | −390 | 0 | −30 | −420 | −1,6% |
-| Alleenstaand, huurt | 33.850 | +30 | 0 | −90 | −60 | −0,2% |
-| Alleenstaand, koopt (hypotheek 250.000) | 45.550 | −30 | −3.060 | −130 | −3.220 | −7,1% |
-| Gezin, huurt, twee werkenden, kinderen 6 en 9 | 51.190 | +3.890 | 0 | −80 | +3.810 | +7,4% |
-| Gezin, koopt (hypotheek 360.000), kinderen 6 en 9 | 79.160 | +1.850 | −4.380 | −180 | −2.700 | −3,4% |
-| Eenverdiener, koopt (hypotheek 250.000), kinderen 3 en 7 | 54.880 | +1.200 | −3.030 | −100 | −1.930 | −3,5% |
-| Alleenstaande ouder, huurt, kind 5 | 40.140 | −910 | 0 | −40 | −950 | −2,4% |
-| Zzp'er, huurt | 39.960 | −750 | 0 | −100 | −850 | −2,1% |
-| AOW met pensioen, huis afbetaald | 34.180 | −1.030 | 0 | −90 | −1.120 | −3,3% |
+| Alleenstaand, huurt, huurtoeslag | 27.210 | +580 | 0 | −30 | +550 | +2,0% |
+| Alleenstaand, huurt | 33.850 | +650 | 0 | −90 | +560 | +1,7% |
+| Alleenstaand, koopt (hypotheek 250.000) | 45.550 | +140 | −1.630 | −130 | −1.620 | −3,6% |
+| Gezin, huurt, twee werkenden, kinderen 6 en 9 | 51.190 | +5.330 | 0 | −80 | +5.250 | +10,3% |
+| Gezin, koopt (hypotheek 360.000), kinderen 6 en 9 | 79.160 | +1.850 | −2.330 | −180 | −660 | −0,8% |
+| Gezin, koopt (hypotheek 770.000), kinderen 4 en 7 | 127.230 | −2.290 | −4.150 | −330 | −6.770 | −5,3% |
+| Eenverdiener, koopt (hypotheek 250.000), kinderen 3 en 7 | 54.880 | +820 | −1.620 | −100 | −890 | −1,6% |
+| Alleenstaande ouder, huurt, kind 5 | 40.140 | +690 | 0 | −40 | +650 | +1,6% |
+| Zzp'er, huurt | 39.960 | −480 | 0 | −100 | −580 | −1,4% |
+| AOW met pensioen, huis afbetaald | 34.180 | +40 | 0 | −90 | −50 | −0,1% |
 
-Aannames: hypotheekrente 4%, huur en zorgpremie gelijk aan nu, huurtoeslag blijft als woonbudget, uitgaven aan horeca en logies tussen 300 en 1.600 euro per jaar.
+Aannames: hypotheekrente 4%, huur en zorgpremie gelijk aan nu, huurtoeslag blijft als woonbudget, uitgaven aan horeca en logies tussen 300 en 3.000 euro per jaar.
 
 **Wat dit laat zien**
 
 - Werkende gezinnen die huren, gaan er het meest op vooruit.
-- Wie een hypotheek heeft, levert het meest in, door de afbouw van de aftrek. Dat is 3.000 tot 4.400 euro per jaar na acht jaar.
-- Alleenstaanden, zzp'ers en gepensioneerden leveren een paar honderd tot ruim 1.000 euro in.
+- Wie een hypotheek heeft, levert het meest in, door de afbouw van de aftrek: na acht jaar ongeveer 1.600 tot 2.300 euro per jaar, bij een hypotheek van 770.000 euro ruim 4.000.
+- Zzp'ers leveren een paar honderd euro in. Alleenstaanden die huren en gepensioneerden gaan er iets op vooruit of blijven gelijk.
 - De btw op horeca kost de meeste huishoudens minder dan 200 euro per jaar.
 
 ## Wat er nog niet in zit

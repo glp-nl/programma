@@ -3,7 +3,7 @@
 
 Vergelijkt het besteedbaar inkomen per jaar:
   - nu (regels 2026),
-  - GLP na acht jaar (drie schijven zoals nu, twee afbouwende kortingen, hypotheekrenteaftrek voor driekwart afgebouwd),
+  - GLP na acht jaar (drie schijven zoals nu, drie kortingen en een kindbedrag, hypotheekrenteaftrek op bestaande hypotheken voor 40% afgebouwd),
   - GLP eindbeeld (zelfde tarieven, aftrekposten volledig weg; lagere tarieven pas als het tekort onder 1% zit).
 
 Dit is geen doorrekening. Het is een open rekenvoorbeeld met versimpelingen,
@@ -50,35 +50,38 @@ GLP_OVERGANG = dict(
     tarief_laag=0.3575,     # eerste schijf, zoals nu ...
     grens_laag=38_883,      # ... tot 38.883 euro
     tarief=0.3756,          # tweede schijf, zoals nu
-    korting=4_000,          # algemene korting per volwassene (vervangt ook de zorgtoeslag) ...
+    korting=3_770,          # algemene korting per volwassene (vervangt ook de zorgtoeslag) ...
     korting_afbouw=0.08,    # ... bouwt vanaf 30.000 euro met 8% af ...
     korting_afbouw_vanaf=30_000,
     korting_afbouw_vloer=0, # ... tot nul, zoals de huidige algemene heffingskorting
+    alleen_extra=800,       # wie alleen woont: 800 euro extra algemene korting, bouwt niet af; betaald uit
+                            #     een lagere korting voor iedereen (4.000 naar 3.770), dus kostenneutraal
     zorgdeel=1_500,         # deel van de korting dat de zorgtoeslag vervangt (de helft van de huidige
                             #     maximale zorgtoeslag voor partners); wordt altijd uitbetaald, ook
                             #     aan een partner zonder inkomen
     werkkorting_pct=0.30,   # werkkorting: 30% van het arbeidsinkomen ...
-    werkkorting_max=5_000,  # ... tot maximaal 5.000 euro ...
-    werkkorting_afbouw=0.06,       # ... en bouwt vanaf 45.000 euro met 6% af, zoals de arbeidskorting
-    werkkorting_afbouw_vanaf=45_000,
+    werkkorting_max=5_400,  # ... tot maximaal 5.400 euro, zodat werkenden rond het minimumloon er niet op achteruitgaan ...
+    werkkorting_afbouw=0.07,       # ... en bouwt vanaf 35.000 euro met 7% af; zo betalen inkomens boven modaal
+    werkkorting_afbouw_vanaf=35_000,  # de hogere werkkorting en blijft het stelsel even duur
     toptarief_grens=80_000, # derde schijf boven 80.000 euro ...
     toptarief=0.495,        # ... gelijk aan het huidige toptarief; blijft zo tot de begroting sluit
     ouderkorting=2_500,     # werkende ouder met kind onder 12 (minstverdienende partner of alleenstaande ouder); vervangt de combinatiekorting
-    kindbedrag=1_500,       # vervangt het kindgebonden budget, altijd uitbetaald (Deens model)
+    kindbedrag=2_250,       # vervangt het kindgebonden budget, altijd uitbetaald (Deens model)
     kindbedrag_12plus=1_500,# extra per kind van 12 tot 18
     alo_bedrag=4_500,       # extra voor alleenstaande ouders
-    kind_afbouw_grens=45_000,  # boven 45.000 euro (hoogste inkomen in het huishouden) ...
-    kind_afbouw=0.04,          # ... daalt het kindbedrag met 4 cent per euro (was 6; lagere piek voor gezinnen, nog in discussie) ...
+    kind_afbouw_grens=30_000,  # boven 30.000 euro (hoogste inkomen in het huishouden) ...
+    kind_afbouw=0.06,          # ... daalt het kindbedrag met 6 cent per euro (hoger bedrag voor lage inkomens, zodat eenverdieners minder inleveren) ...
     kind_vloer=0,              # ... tot nul, zoals het kindgebonden budget nu
     korting_partner_kind=3_000,  # partner zonder inkomen met een minderjarig kind: 3.000 euro uitbetaald
     aow_premie_gat=0.179,   # AOW'ers betalen geen AOW-premie: 17,9 procentpunt minder ...
     premiegrens=38_883,     # ... over het inkomen tot de premiegrens, net als nu
     aow_bijdrage=0.10,      # tijdelijke AOW-bijdrage van gepensioneerden (tot de begroting sluit): 10% ...
-    aow_bijdrage_vrij=25_000,  # ... over het inkomen tussen 25.000 euro en de premiegrens
+    aow_bijdrage_vrij=30_000,  # ... over het inkomen tussen 30.000 euro en de premiegrens
     ouderenkorting=1_200,   # aanname: kleinere ouderenkorting blijft, zodat AOW'ers er niet op achteruitgaan
     zorgbijdrage_grens=150_000,  # boven 150.000 euro: zorgbijdrage zonder maximum
     zorgbijdrage_pct=0.0485,     # zelfde percentage als de huidige bijdrage voor zelfstandigen
-    hra_rest=0.25,          # punt 13: na acht jaar is driekwart afgebouwd
+    hra_rest=1 - 6 * 0.025 / 0.3756,  # punt 13: bestaande hypotheken, vanaf jaar 3 aftrektarief 2,5 procentpunt per jaar lager;
+                            #     na acht jaar is nog 60% over. Nieuwe hypotheken krijgen geen aftrek (niet in de voorbeelden)
     mkb_rest=0.5,           # punt 6: mkb-winstvrijstelling stap voor stap weg boven de grens ...
     mkb_klein_grens=50_000, # ... maar over de eerste 50.000 euro winst blijft hij volledig,
                             #     zodat zzp'ers met een kleine winst er niet op achteruitgaan
@@ -254,6 +257,10 @@ def glp_huishouden(h: Huishouden, G):
                  + max(0, ink - G["toptarief_grens"]) * G["toptarief"])
         else:
             b = ink * G["tarief"] + max(0, ink - G["toptarief_grens"]) * (G["toptarief"] - G["tarief"])
+        if i == idx and hra:
+            # aftrekbeperking, net als nu: aftrek in de toptariefschijf telt maar tegen 37,56%
+            in_top = min(hra, max(0, ink + hra - G["toptarief_grens"]))
+            b += in_top * (G["toptarief"] - P["aftrek_max_tarief"])
         if p.aow_leeftijd:
             b -= min(ink, G["premiegrens"]) * G["aow_premie_gat"]
             b += G["aow_bijdrage"] * max(0, min(ink, G["premiegrens"]) - G["aow_bijdrage_vrij"])
@@ -272,6 +279,8 @@ def glp_huishouden(h: Huishouden, G):
         # algemene korting, optioneel afbouwend boven een middeninkomen (standaard uit)
         alg = max(G.get("korting_afbouw_vloer", G.get("zorgdeel", 0)), G["korting"] - G.get("korting_afbouw", 0) * max(0, ink - G.get("korting_afbouw_vanaf", 0))) \
             if G.get("korting_afbouw") else G["korting"]
+        if len(h.personen) == 1:
+            alg += G.get("alleen_extra", 0)  # wie alleen woont, krijgt een hogere algemene korting
         t = b - alg - werk - ouder
         if G.get("uitbetaling_max") is not None and t < 0:
             # optioneel: hoeveel van de kortingen boven de verschuldigde belasting wordt uitbetaald
@@ -425,6 +434,8 @@ def koopkracht():
                    kinderen=[6, 9], horeca_uitgaven=700),
         Huishouden("Gezin, koopt (hypotheek 360.000), kinderen 6 en 9", [P(loon=53_000), P(loon=27_000)],
                    kinderen=[6, 9], hypotheekrente=14_400, woz=450_000, horeca_uitgaven=1_600),
+        Huishouden("Gezin, koopt (hypotheek 770.000), kinderen 4 en 7", [P(loon=110_000), P(loon=60_000)],
+                   kinderen=[4, 7], hypotheekrente=30_800, woz=900_000, horeca_uitgaven=3_000),
         Huishouden("Eenverdiener, koopt (hypotheek 250.000), kinderen 3 en 7", [P(loon=60_000), P()],
                    kinderen=[3, 7], hypotheekrente=10_000, woz=320_000, horeca_uitgaven=900),
         Huishouden("Alleenstaande ouder, huurt, kind 5", [P(loon=32_000)], kinderen=[5], horeca_uitgaven=400),
