@@ -39,11 +39,23 @@ Over de jaren heen betaalt een belegger ongeveer evenveel. Het verschil is wanne
 
 **Waarom de grens.** Zonder grens profiteren vooral grote vermogens van belasting bij verkoop. Wie veel heeft, hoeft nooit te verkopen: hij leent met zijn beleggingen als onderpand en de belasting wacht tientallen jaren. Dat uitstel is in feite een renteloze lening van de staat. Wie meer dan 1 miljoen euro heeft, kan de jaarlijkse belasting betalen zonder te verkopen. Zo blijven spaarders en starters volledig ontzien, en betaalt een groot vermogen elk jaar mee, net als wie werkt. Eerlijk is een kernwaarde.
 
-## Te overwegen: een opbouwrekening
+## Eigen geld, eigen huis: de opbouwrekening voor starters
 
-In het Verenigd Koninkrijk en Zweden kunnen mensen op een vaste rekening sparen en beleggen met een eenvoudige of geen belasting. Een Nederlandse versie zou kunnen: tot een vast bedrag per jaar inleggen, tot een maximum per persoon, zonder belasting over het rendement. Dat helpt vooral wie klein begint.
+Een algemene opbouwrekening, zoals de ISA in het Verenigd Koninkrijk, helpt vooral wie geld over heeft. Daarom alleen een gerichte versie, voor jongeren die sparen voor een eerste huis ([punt 13](../punten/13-wonen/README.md)), naar het voorbeeld van de [Canadese First Home Savings Account](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html).
 
-Eerlijk: dit is een nieuwe regeling, en het programma houdt het bewust bij zo weinig mogelijk regelingen. Met een ruime vrijstelling en belasting pas bij verkoop is hij misschien niet nodig. Daarom staat hij hier als vraag, niet als voorstel.
+| | |
+| --- | --- |
+| Voor wie | 18 tot 35 jaar, nog geen eigen huis |
+| Inleg | Hooguit 5.000 euro per jaar, en in totaal 10% van de NHG-grens per persoon (in 2026 ongeveer 47.000 euro), uit netto inkomen. De grens beweegt mee met de huizenprijzen |
+| Belasting | Groei is vrij, ook bij verkoop |
+| Waarvoor | Eigen inbreng bij een eerste huis tot de NHG-grens |
+| Niet gebruikt | Gaat belastingvrij naar het eigen pensioen |
+| Wanneer | Tegelijk met de nieuwe box 3 |
+| Doel | Meer starters met een eigen inbreng; evaluatie na vier jaar |
+
+Een starter die tien jaar 30.000 euro belegt, betaalt bij verkoop voor zijn eerste huis geen 9.500 euro belasting, maar niets.
+
+Eerlijk: dit is naast het kindtegoed en de werkbonus de derde nieuwe regeling in het programma. Steun aan kopers kan de prijzen opdrijven; de grenzen houden dat beperkt, en bouwen blijft de echte oplossing.
 
 ## Wat het kost
 
@@ -56,7 +68,7 @@ Eerlijk: dit is een nieuwe regeling, en het programma houdt het bewust bij zo we
 - Hoeveel jaar heeft de Belastingdienst nodig voor belasting bij verkoop, en wat kost de overgang precies?
 - Hoe stel je de aankoopprijs vast van bezit dat mensen al jaren hebben?
 - Hoeveel kost de vrijstelling van 1.800 euro tegenover de 1.000 euro waar het kabinet nu van uitgaat?
-- Een opbouwrekening: wel of niet, en tot welk bedrag?
+- Wat kost de opbouwrekening voor starters, en zijn 5.000 euro per jaar en 10% van de NHG-grens de goede grenzen?
 - Kunnen buitenlandse fondsen, zoals Ierse ETF's, het herbelegde dividend per belegger doorgeven, of wordt de Duitse terugval de regel?
 - Is 1 miljoen euro de goede grens? En hoe voorkom je dat mensen vermogen over familieleden verdelen om onder de grens te blijven?
 - Hoe sluit dit aan op box 2 en het Estse model voor ondernemers ([punt 4](../punten/04-vermogen-en-winst/README.md))?

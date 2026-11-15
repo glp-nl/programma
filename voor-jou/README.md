@@ -11,7 +11,7 @@ Eerlijk vooraf: de bedragen zijn nog niet doorgerekend door het CPB. Wat hier st
 *Sanne (26) werkt fulltime als verpleegkundige en huurt een appartement.*
 
 - **Wat ze als eerste merkt:** een werkbonus in jaar 1 en 2, en geen kleine terugvorderingen van toeslagen meer.
-- **Wat ze wint:** een eenvoudige belasting met een algemene korting en een werkkorting, waardoor ze ongeveer evenveel belasting betaalt als nu; elk extra uur werken levert netto meer op, want ze verliest geen toeslag. Er worden meer woningen gebouwd ([punt 13: Wonen](../punten/13-wonen/README.md)). Het eigen risico gaat niet omhoog.
+- **Wat ze wint:** een eenvoudige belasting met een algemene korting en een werkkorting, waardoor ze ongeveer evenveel belasting betaalt als nu; elk extra uur werken levert netto meer op, want ze verliest geen toeslag. Er worden meer woningen gebouwd, en voor haar eerste huis kan ze belastingvrij sparen of beleggen op een opbouwrekening ([punt 13: Wonen](../punten/13-wonen/README.md)). Het eigen risico gaat niet omhoog.
 - **Wat ze inlevert:** de AOW-leeftijd stijgt één op één mee met de levensverwachting, dus ze werkt later langer door ([punt 17: AOW](../punten/17-aow-en-pensioen/README.md)). Uit eten gaat naar 21% btw.
 - **Eerlijk:** de huurtoeslag verdwijnt het langzaamst, in het tempo waarin er woningen bijkomen. Tot die tijd kan iemand met een lage huur en veel huurtoeslag er tijdelijk iets op achteruitgaan.
 
