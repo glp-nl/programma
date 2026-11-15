@@ -38,7 +38,7 @@ Wil je iets aanpassen? Open de map van dat punt en bewerk alleen dat bestand. Ko
 | 26 | [Energierekening](26-energierekening/README.md) | De vervuiler betaalt, het huishouden houdt over: minder belasting op stroom, de CO₂-opbrengst terug naar mensen. |
 | 27 | [Dierenwelzijn](27-dierenwelzijn/README.md) | Heldere normen voor 2040, een eerlijk label in de winkel en snelle innovatie in de stal. |
 | 28 | [Caribisch Nederland](28-caribisch-nederland/README.md) | Gelijke basis voor iedere Nederlander, een klimaatplan voor Bonaire en ruimte voor een eigen economie. |
-| 29 | [Ontwikkelingshulp](29-ontwikkelingshulp/README.md) | Fors minder: alleen nog noodhulp en opvang in de regio, gekoppeld aan afspraken over terugkeer. |
+| 29 | [Ontwikkelingshulp](29-ontwikkelingshulp/README.md) | Fors minder: alleen nog noodhulp en opvang in de regio. Noodhulp gaat naar wie het nodig heeft; terugkeer regelen we via handel en visa. |
 | 30 | [Sport en gezond leven](30-sport-en-gezond-leven/README.md) | Elk kind sport en maakt cultuur mee, bewegen is gratis voor elk inkomen, en een suikerheffing op frisdrank betaalt mee. |
 | 31 | [Buitenland](31-buitenland/README.md) | Realistisch en Europees: Oekraïne steunen tot een rechtvaardige vrede, internationaal recht als maatstaf, en zakendoen met China zonder naïef te zijn. |
 | 32 | [Mbo, hoger onderwijs en studiefinanciering](32-mbo-en-hoger-onderwijs/README.md) | Het mbo gelijkwaardig, een basisbeurs voor het mbo en voor studies waar Nederland mensen voor tekortkomt, en lenen voor de rest. |

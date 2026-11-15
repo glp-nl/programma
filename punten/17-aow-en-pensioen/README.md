@@ -22,7 +22,7 @@ Wij maken de AOW houdbaar met vaste regels die automatisch meebewegen, zodat nie
 
 Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
-- **AOW:** een automatische rem raakt een grote en trouwe groep kiezers. Gepensioneerden dragen maar een klein deel bij, dus de werkende generatie betaalt het grootste deel van de AOW. Mensen met zwaar werk en een lagere levensverwachting betalen relatief het meest.
+- **AOW:** een automatische rem raakt een grote en trouwe groep kiezers. Gepensioneerden dragen maar een klein deel bij, dus de werkende generatie betaalt het grootste deel van de AOW. Mensen met zwaar werk en een lagere levensverwachting betalen relatief het meest. Een regeling via de werkgever helpt zelfstandigen niet, en niet iedere werkgever biedt haar aan.
 
 ---
 

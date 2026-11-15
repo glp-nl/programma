@@ -1,12 +1,12 @@
 # 29. Ontwikkelingshulp
 
-> Fors minder: alleen nog noodhulp en opvang in de regio, gekoppeld aan afspraken over terugkeer.
+> Fors minder: alleen nog noodhulp en opvang in de regio. Noodhulp gaat naar wie het nodig heeft; terugkeer regelen we via handel en visa.
 
 ## In het kort
 
 - Ontwikkelingshulp gaat naar 0,2% van wat we verdienen.
 - Alleen nog noodhulp bij rampen en oorlog, en opvang van vluchtelingen in de regio.
-- Hulp aan landen wordt gekoppeld aan afspraken over terugkeer van eigen inwoners.
+- Noodhulp gaat altijd naar wie het nodig heeft. Afspraken over terugkeer van eigen inwoners maken we via handel en visa.
 
 ## Uitwerking
 
@@ -17,7 +17,8 @@ Nederland besteedt nu [0,55% van het bruto nationaal inkomen aan ontwikkelingshu
 - **Naar 0,2%.** Het budget gaat stap voor stap omlaag naar 0,2% van het bruto nationaal inkomen.
 - **Alleen noodhulp.** Het geld gaat naar hulp bij rampen, hongersnood en oorlog, en naar opvang van vluchtelingen in de eigen regio. Langlopende ontwikkelingsprojecten stoppen.
 - **Opvang in de regio** krijgt voorrang, zodat vluchtelingen dicht bij huis veilig zijn ([punt 9: Migratie](../09-migratie/README.md)).
-- **Afspraken over terugkeer.** Landen die meewerken aan de terugkeer van hun eigen inwoners, krijgen voorrang bij handelsafspraken en noodhulp.
+- **Noodhulp naar behoefte.** Wie honger heeft of voor oorlog vlucht, krijgt hulp, ook als de eigen regering niet meewerkt. Noodhulp is nooit een drukmiddel.
+- **Afspraken over terugkeer via handel en visa.** Landen die meewerken aan de terugkeer van hun eigen inwoners, krijgen voorrang bij handelsafspraken en makkelijker visa voor hun burgers. Wie niet meewerkt, krijgt strengere visumregels, samen met andere EU-landen.
 - **Handel in plaats van hulp.** Nederland zet in op eerlijke handel en investeringen door bedrijven; dat doet meer voor welvaart dan subsidies.
 - **Asielopvang niet meer meetellen.** Kosten van asielopvang in Nederland tellen niet meer mee als ontwikkelingshulp; dat maakt het budget eerlijk zichtbaar.
 
@@ -29,7 +30,7 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 - **Internationale afspraak:** de VN-norm is 0,7%. Met 0,2% hoort Nederland bij de laagste gevers in Europa, en dat kost invloed in de wereld.
 - **Migratie:** critici wijzen erop dat armoede en instabiliteit juist migratie veroorzaken. Minder hulp kan op termijn meer migratie betekenen.
-- **Terugkeerafspraken** werken alleen als landen er echt iets voor terugkrijgen; met minder geld heeft Nederland minder te bieden.
+- **Terugkeerafspraken** werken alleen als landen er echt iets voor terugkrijgen. Zonder noodhulp als drukmiddel en met minder geld heeft Nederland minder te bieden, en strengere visa werken alleen als andere EU-landen meedoen.
 
 ---
 

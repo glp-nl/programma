@@ -16,17 +16,18 @@ Veiligheid is de eerste kerntaak. Wij halen de NAVO-norm en betalen die uit de b
 - **Europees inkopen, Nederlands verdienen:** gezamenlijke aanschaf met bondgenoten voor lagere prijzen, en een defensie-industrie die aansluit op onze techsector ([punt 12: Techland van Europa](../12-techland/README.md)).
 - **Europa:** vóór de interne markt, vrijhandel en een Europese kapitaalmarkt waar groeibedrijven geld kunnen ophalen. Tegen gezamenlijke schulden en tegen Brusselse regels die nationaal beter kunnen. Hoe wij Europa zien, staat in [punt 36: Europa](../36-europa/README.md).
 - **Oekraïne:** steun houden we vol; de veiligheid van Europa wordt daar bepaald.
-- **Ontwikkelingshulp** gaat naar 0,2% en richt zich op noodhulp, opvang in de regio en afspraken over terugkeer ([punt 29: Ontwikkelingshulp](../29-ontwikkelingshulp/README.md)).
-- **Open vraag: het tempo.** De norm betalen we uit de begroting, niet met schuld. Daardoor schuurt het tempo met ons doel om het tekort na acht jaar onder 1% te krijgen. Halen we 3,5% op tijd in 2035, of twee jaar later in 2037? Zie [punt 6: Begroting en rekensom](../06-begroting-en-rekensom/README.md). Laat weten wat jij vindt.
+- **Ontwikkelingshulp** gaat naar 0,2% en richt zich op noodhulp en opvang in de regio; afspraken over terugkeer lopen via handel en visa ([punt 29: Ontwikkelingshulp](../29-ontwikkelingshulp/README.md)).
+- **Op tijd, zoals afgesproken.** We halen 3,5% in 2035 en 2,8% in 2030. Later halen zou circa 3 miljard per jaar schelen, maar een afspraak met bondgenoten kom je na. De prijs: de begroting sluit een paar jaar later ([punt 6: Begroting en rekensom](../06-begroting-en-rekensom/README.md)).
 
 ## Kritiek en tegenargumenten
 
 Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
-- **NAVO-tempo:** wie de norm later haalt, breekt een afspraak die alle bondgenoten in 2025 maakten. Wie hem op tijd haalt, moet elders meer bezuinigen of het tekort langer laten staan. Beide keuzes hebben een prijs.
+- **NAVO-tempo:** de norm op tijd halen betekent dat het tekort langer blijft staan. Critici vinden dat Nederland met andere landen een later tempo had moeten zoeken, nu de begroting zo onder druk staat.
 - **Ontwikkelingshulp naar 0,2%:** critici waarschuwen dat minder hulp op termijn instabiliteit en migratie vergroot, en dat Nederland internationaal invloed verliest.
 - **Tegen gezamenlijke schulden:** Europese defensie vraagt grote investeringen in korte tijd. Sommige economen vinden dat gezamenlijke leningen daarvoor juist verstandig zijn, omdat iedereen er profijt van heeft.
 - **Europees inkopen:** samen aanschaffen is goedkoper, maar trager en politiek ingewikkeld. De Nederlandse industrie kan daarbij ook buiten de boot vallen.
+- **Waar gaat het geld heen?** Personeel, munitie, luchtverdediging, cyber of gezamenlijke inkoop: een volgorde voor de extra defensie-uitgaven staat er nog niet in.
 
 ---
 

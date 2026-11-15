@@ -6,7 +6,7 @@
 
 - Hulp bij de zorgpremie gaat rechtstreeks, zonder toeslag en zonder terugbetalen.
 - Doelmatiger zorg: dezelfde zorg tegen een betere prijs, zonder dat iemand zorg verliest. Het eigen risico gaat niet omhoog.
-- De zorguitgaven groeien niet harder dan de economie. Roken wordt duurder, samen met de buurlanden, zodat minder mensen ziek worden.
+- De zorguitgaven groeien mee met de vergrijzing, niet harder. In het basispakket alleen zorg die bewezen werkt. Roken wordt duurder, samen met de buurlanden, zodat minder mensen ziek worden.
 
 ## Uitwerking
 
@@ -18,13 +18,20 @@ Wij willen zorg die betaalbaar blijft voor wie het nodig heeft, zonder toeslagen
 - **Eigen risico begrenzen** op een percentage van het inkomen, zodat lage inkomens zonder toeslag niet onder hun zorgkosten bezwijken.
 - **Sport en gezond leven** staan in [punt 30](../30-sport-en-gezond-leven/README.md).
 - **Doelmatiger zorg en preventie:** verpleeghuizen worden vergeleken op kosten en kwaliteit, tarieven krijgen duidelijke normen, zorgverzekeraars krijgen een sterkere positie bij de inkoop, en geneesmiddelen worden scherper geprijsd. Dat levert binnen acht jaar naar schatting 1 tot 1,5 miljard op, op basis van de [ombuigingslijst van Financiën](https://www.rijksfinancien.nl/sites/default/files/rapporten/ombuigingslijst/Ombuigingslijst-2025.pdf), zonder zorg te schrappen. Meer inzet op preventie en minder administratie.
+- **Alleen bewezen zorg in het basispakket.** Wat we samen verzekeren, moet aantoonbaar werken en zijn geld waard zijn. De wet krijgt een vaste grens van 70.000 euro per gewonnen gezond levensjaar. Zorg die niet bewezen werkt of ver boven die grens zit, gaat stap voor stap uit het pakket, op advies van het Zorginstituut. Bestaande behandelingen worden eerst onderzocht. Ook de grens zelf moet zich bewijzen: na vier jaar toetst een onafhankelijke partij of het pakket werkzamer werd zonder dat wachtlijsten groeiden, en of het bedrag goed staat ([punt 5](../05-kleinere-overheid/README.md)). Dit levert pas laat op: na acht jaar 0,1 tot 0,2 miljard, structureel ongeveer 0,35 miljard, volgens maatregel 24 en 25 van de [ombuigingslijst](https://www.rijksfinancien.nl/sites/default/files/rapporten/ombuigingslijst/Ombuigingslijst-2025.pdf).
+- **Minder papierwerk, met AI.** Zorgverleners zijn [ongeveer 30% van hun tijd kwijt aan administratie](https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/werken-in-de-zorg/personeelstekort-in-zorg-en-welzijn-tegengaan). Spraakgestuurd rapporteren bespaarde in proeven [ongeveer een kwartier per dag](https://www.skipr.nl/nieuws/vilans-spraakgestuurd-rapporteren-levert-kwartier-tijd-winst-op). Wij maken dat de standaard: software luistert mee en schrijft het verslag, de zorgverlener controleert het en is verantwoordelijk. Besluiten over zorg neemt altijd een mens, en patiëntgegevens blijven in Europa ([punt 24](../24-digitaal-en-ai/README.md)). Registratie die niemand gebruikt, schrappen we. Doel: hooguit 20% van de tijd aan administratie, jaarlijks gemeten door het CBS. Geld boeken we er niet voor in; de tijd gaat naar zorg en helpt tegen het personeelstekort.
 - **Meer concurrentie en transparantie** tussen aanbieders en verzekeraars.
+- **Meegroeien met de vergrijzing, niet harder.** Er komen meer ouderen, en zij krijgen dezelfde zorg als nu. Alleen de groei daarbovenop remmen we. Daarvoor was in de raming van 2025 circa 7,3 miljard nodig in 2030, en waarschijnlijk minder nu het eigen risico niet wordt verlaagd. Wat we concreet noemen, levert 3 tot 4 miljard op ([punt 15](../15-ouderenzorg/README.md) en [punt 6](../06-begroting-en-rekensom/README.md)). De rest werken we uit in het [dossier Zorg](../../dossiers/zorg.md), met één harde eis: echte productiviteitswinst telt, minder zorg leveren of langere wachtlijsten tellen niet.
 
 ## Kritiek en tegenargumenten
 
 Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 - **Zorg:** zonder zorgtoeslag nemen de kosten voor lage inkomens toe, tenzij de vervangende hulp goed werkt.
+- **Meegroeien kost geld:** wie de zorg laat meegroeien met de vergrijzing, laat haar aandeel in de economie stijgen. Dat geld moet elders vandaan komen. En of onze maatregelen genoeg zijn, hangt af van een nieuwe raming.
+- **Een prijs per levensjaar:** een vaste grens in euro's voelt voor patiënten met een zeldzame of ernstige ziekte kil. En van veel bestaande behandelingen is de kosteneffectiviteit nog onbekend, dus het onderzoek kost jaren.
+- **AI in de spreekkamer:** meeluisterende software raakt de privacy van patiënten, en een fout in een automatisch verslag kan doorwerken in de behandeling. De meeste toepassingen zitten nog in de proeffase.
+- **Zorg mijden:** hogere eigen bijdragen voor wijkverpleging en Wmo kunnen mensen met weinig geld zorg laten uitstellen, waardoor ze later duurdere zorg nodig hebben.
 
 ---
 

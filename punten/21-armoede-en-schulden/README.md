@@ -16,8 +16,8 @@ Volgens het CBS leefde [3,1% van de mensen en 2,8% van de kinderen in armoede in
 **Onze lijn: werk moet lonen, en de overheid mag zelf geen oorzaak van schulden zijn.**
 
 - **Vaste kortingen, geen terugvorderingen.** De algemene korting, de werkkorting en het kindbedrag uit [punt 1: Belasting: eenvoudig en zonder toeslagen](../01-belasting/README.md) vervangt de toeslagen. Een groot deel van de schulden bij de overheid ontstaat nu door terugvorderingen van toeslagen; die verdwijnen.
-- **Meer uren werken loont altijd.** Omdat je geen toeslag meer verliest, houd je van elke extra euro meer over. Dat pakt de grootste oorzaak van armoede onder werkenden aan.
-- **De overheid als één schuldeiser.** Belastingdienst, CJIB, UWV, SVB en gemeente innen via één loket, met één betalingsregeling. Op een gemiste betaling volgt eerst een gesprek, geen verhoging.
+- **Meer uren werken loont altijd.** Je verliest geen toeslag meer als je meer gaat verdienen, en er komt achteraf geen terugvordering. Dat pakt de grootste oorzaak van armoede onder werkenden aan.
+- **De overheid als één schuldeiser.** Belastingdienst, CJIB, UWV, SVB en gemeente innen via één loket, met één betalingsregeling. Op een gemiste betaling volgt eerst een gesprek, geen verhoging. Het loket ziet alleen wat nodig is om te innen, en wie het oneens is, kan naar de Nationale ombudsman.
 - **Beslagvrije voet is heilig.** Wat je nodig hebt om van te leven, wordt nooit geïnd. Ook niet door de overheid.
 - **Snel hulp, vroeg signaleren.** Bij een betalingsachterstand op huur, energie of zorgpremie volgt binnen vier weken een aanbod voor hulp. Schuldhulp is gratis en heeft één vast aanspreekpunt.
 - **Achteraf betalen met een check.** Kopen op afbetaling en achteraf betalen kan alleen na een kredietcheck, net als een gewone lening.
@@ -29,6 +29,7 @@ Volgens het CBS leefde [3,1% van de mensen en 2,8% van de kinderen in armoede in
 
 Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
+- **Eén loket, één fout:** als gegevens worden gecombineerd, werkt een fout in één systeem door bij alle andere. Wie het overzicht beheert en wie de regeling vaststelt, moet nog worden uitgewerkt.
 - **Gerichtheid:** een vaste korting is minder gericht dan een toeslag. Mensen die niet werken en geen uitkering hebben, krijgen de korting niet uitbetaald. Critici vrezen dat daardoor een kleine groep tussen wal en schip valt.
 - **Volgens het CPB** stijgt de armoede ook bij het huidige kabinetsbeleid licht; [vooral het aantal mensen dat maandelijks 10% of minder tekortkomt neemt toe](https://www.binnenlandsbestuur.nl/sociaal/meer-mensen-in-armoede-door-beleid-kabinet-jetten). Zonder doorrekening weten we niet precies hoe ons pakket uitpakt.
 

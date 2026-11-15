@@ -16,7 +16,7 @@ De basisbeurs in het hoger onderwijs is [per september 2023 teruggekomen](https:
 **Onze lijn: investeren waar Nederland mensen tekortkomt, en een eerlijke eigen bijdrage voor de rest.**
 
 - **Mbo gelijkwaardig.** Vakmensen zijn net zo hard nodig als academici. Mbo-studenten houden de basisbeurs. Bedrijven betalen mee aan leerbanen (bbl), en in ruil daarvoor krijgen ze minder regels om leerlingen op te leiden.
-- **Basisbeurs voor tekortstudies.** In het hbo en wo blijft de basisbeurs voor studies waar Nederland structureel mensen tekortkomt: techniek en ICT, zorg, onderwijs en defensie. De lijst wordt elke vijf jaar herzien op basis van de arbeidsmarkt.
+- **Basisbeurs voor tekortstudies.** In het hbo en wo blijft de basisbeurs voor studies waar Nederland structureel mensen tekortkomt: techniek en ICT, zorg, onderwijs en defensie. De lijst wordt elke vijf jaar herzien op basis van de arbeidsmarkt. Wie begint aan een studie op de lijst, houdt de beurs tot het einde, ook als de studie later van de lijst gaat.
 - **Lenen voor de rest.** Voor andere studies wordt de basisbeurs een lening met lage rente en een terugbetaling die afhangt van je inkomen. Wie later goed verdient aan zijn studie, betaalt zelf mee.
 - **De beloofde tegemoetkoming blijft.** Wat studenten van het oude leenstelsel is toegezegd, betalen we gewoon uit. Een belofte is een belofte.
 - **Nederlands in de bachelor.** Engelstalige bacheloropleidingen alleen waar de arbeidsmarkt of de wetenschap daar echt om vraagt. Dat beperkt ook de druk op studentenhuisvesting.
@@ -29,6 +29,7 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 - **Toegankelijkheid:** critici vrezen dat jongeren uit gezinnen met weinig geld minder gaan studeren als ze moeten lenen. De aanvullende beurs voor lage inkomens blijft daarom bestaan.
 - **Wie bepaalt wat een tekortstudie is?** De arbeidsmarkt verandert sneller dan een lijst. Een student die nu begint, studeert pas over vier tot zes jaar af.
+- **Liberaal of sturend?** De overheid die via de beurs studiekeuzes stuurt, past niet vanzelf bij een liberaal programma. Studies met maatschappelijke waarde maar zonder tekort op de arbeidsmarkt vallen erbuiten.
 - **Weer een wijziging:** het stelsel is sinds 2015 twee keer omgegooid. Studenten en ouders willen vooral zekerheid.
 
 ---

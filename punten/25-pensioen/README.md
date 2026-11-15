@@ -15,7 +15,7 @@ Het nieuwe pensioenstelsel is volop in gang: [42 fondsen zijn al overgestapt](ht
 **Onze lijn: rust in de overgang, daarna meer vrijheid.**
 
 - **Afmaken.** Geen nieuwe wetswijzigingen tijdens de overgang. Fondsen en deelnemers hebben zekerheid nodig.
-- **Daarna keuzevrijheid.** Vanaf 2030 mag je je pensioenpot meenemen naar een andere aanbieder, als je de premie en beleggingen elders beter vindt. De verplichte deelname via de werkgever blijft, maar de uitvoerder kies je zelf.
+- **Daarna keuzevrijheid.** Vanaf 2030 mag je je pensioenpot meenemen naar een andere aanbieder, als je de premie en beleggingen elders beter vindt. De verplichte deelname via de werkgever blijft, maar de uitvoerder kies je zelf. Overstappen kan alleen naar een uitvoerder onder toezicht van De Nederlandsche Bank, met een plafond op de kosten. Wie niet kiest, blijft in het fonds van de sector.
 - **Zzp'ers welkom.** Zelfstandigen mogen vrijwillig meedoen met het pensioenfonds van hun sector, met dezelfde fiscale voordelen.
 - **Duidelijk overzicht.** Eén begrijpelijk overzicht van je pensioen en AOW, met wat je kunt verwachten in een goed en een slecht scenario.
 - **Samenhang:** de AOW volgt vaste regels ([punt 17: AOW](../17-aow-en-pensioen/README.md)).

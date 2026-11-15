@@ -15,7 +15,7 @@
 
 **Wie vervuilt, betaalt. Wie vergroent, verdient.** Wij willen een land dat we schoner doorgeven dan we het kregen: schone lucht, schoon water, meer natuur en minder afval. Niet door betutteling, maar door eerlijke prijzen, goede kennis en ruimte voor wie het beter doet.
 
-- **Eén eerlijke prijs op uitstoot** voor alle sectoren, ook de landbouw, lang van tevoren aangekondigd. De opbrengst gaat terug: wat huishoudens betalen via een lagere energierekening ([punt 26: Energierekening](../26-energierekening/README.md)), wat de landbouw betaalt naar boeren die omschakelen.
+- **Eén eerlijke prijs op uitstoot** voor alle sectoren, ook de landbouw, lang van tevoren aangekondigd. Waar het Europese emissiehandelssysteem al geldt, is dat de prijs: geen dubbele heffing. Voor sectoren erbuiten, zoals de landbouw, komt een nationale prijs die naar het Europese niveau groeit. De opbrengst gaat terug: wat huishoudens betalen via een lagere energierekening ([punt 26: Energierekening](../26-energierekening/README.md)), wat de landbouw betaalt naar boeren die omschakelen.
 - **De prijs doet het werk.** Een product met veel uitstoot, zoals vlees of zuivel uit een stal met hoge uitstoot, kan iets duurder worden. Een schoner alternatief wordt daardoor relatief goedkoper, en voor bedrijven loont het om te vernieuwen ([punt 12: Techland](../12-techland/README.md) en [punt 27: Dierenwelzijn](../27-dierenwelzijn/README.md)). De btw op boodschappen gaat niet omhoog, en wat de CO₂-prijs ophaalt, komt terug. Eerlijk: wie veel vervuilende producten koopt, betaalt per saldo iets meer; wie schoner kiest, houdt over.
 - **Kernenergie, wind, zon en opslag** naast elkaar, met snellere vergunningen en netuitbreiding ([punt 11: Groene landbouw, stikstof en stroomnet](../11-landbouw-stikstof-stroomnet/README.md)).
 - **Fossiele subsidies afbouwen** en tientallen versnipperde duurzaamheidssubsidies vervangen door die ene prijs.
@@ -45,6 +45,8 @@
 Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 - **CO₂-prijs en markt:** critici vinden dat prijsprikkels alleen niet snel genoeg tot klimaatdoelen leiden en dat lage inkomens zwaar worden geraakt zonder compensatie.
+- **Weglek:** een nationale prijs boven de Europese kan productie naar het buitenland duwen, zonder dat de uitstoot daalt. Bedrijven zonder technisch alternatief betalen dan vooral meer.
+- **De formule ontbreekt nog:** een automatische prijsstijging is pas automatisch als de formule in de wet staat. Een werkversie staat in het [dossier CO₂-prijs](../../dossiers/co2-prijs.md); doorgerekend is ze nog niet.
 
 ---
 

@@ -17,7 +17,7 @@ Sinds eind 2023 is er [een tekort aan plaatsen in de gevangenissen](https://zoek
 - **Snelrecht.** Bij eenvoudige zaken, zoals winkeldiefstal, geweld tegen hulpverleners en rellen, volgt de straf binnen weken. Er komen meer rechters, officieren van justitie en griffiers.
 - **Genoeg cellen.** Een eenmalige investering in renovatie en nieuwe cellen, en meer gevangenispersoneel met een beter salaris. Tweepersoonscellen worden normaal voor gedetineerden bij wie dat veilig kan; het personeel beslist mee.
 - **Niemand eerder vrij door ruimtegebrek.** Wie een straf krijgt, zit die uit. Voor lichte straffen kan een enkelband een alternatief zijn.
-- **Werken in de gevangenis.** Gedetineerden werken, leren een vak en betalen een deel van de kosten van hun verblijf terug. Dat helpt ook bij de terugkeer in de samenleving.
+- **Werken in de gevangenis.** Gedetineerden werken, leren een vak en betalen een deel van de kosten van hun verblijf terug. Die bijdrage komt alleen uit wat ze in de gevangenis verdienen, zodat niemand met een nieuwe schuld vrijkomt. Dat helpt ook bij de terugkeer in de samenleving.
 - **Ondermijning.** Zie [punt 19: Veiligheid, gemeenten en mobiliteit](../19-veiligheid-gemeenten-mobiliteit/README.md).
 
 **Wat het kost:** 0,3 tot 0,6 miljard per jaar structureel, plus een eenmalige investering van ongeveer 0,5 miljard in cellen (eigen schatting, op basis van de cijfers van DJI).

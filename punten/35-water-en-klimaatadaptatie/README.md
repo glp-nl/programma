@@ -27,6 +27,7 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 - **Kennis en focus:** waterschappen zijn gespecialiseerd en richten zich alleen op water. Critici vrezen dat water in de provincie moet concurreren met andere onderwerpen, ondanks een geoormerkte heffing.
 - **Democratie:** met de waterschapsverkiezingen verdwijnt een directe stem van inwoners, boeren en bedrijven over waterbeheer.
+- **Wie beslist bij botsing?** Als waterveiligheid botst met andere provinciale belangen, of tussen provincies, moet vastliggen wie het laatste woord heeft. Dat is nog niet uitgewerkt.
 - **Wonen:** niet bouwen in lage gebieden beperkt de plekken voor nieuwe woningen, juist in het westen waar de vraag het grootst is.
 
 ---

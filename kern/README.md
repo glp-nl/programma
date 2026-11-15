@@ -20,7 +20,7 @@ Eén eenvoudig stelsel zonder terugvorderingen achteraf. Een vergissing is geen 
 
 ## Een overheid die zich bewijst
 
-Minder regels en minder loketten. Elke regel moet laten zien dat hij werkt, anders stopt hij. Besluiten over mensen neemt altijd een mens.
+Vrijheid is het uitgangspunt: wie wil ingrijpen, moet dat uitleggen. Elke regel moet laten zien dat hij werkt, anders stopt hij. Besluiten over mensen neemt altijd een mens. Hoe we dat toetsen, staat in [punt 5](../punten/05-kleinere-overheid/README.md).
 
 ## Groen zonder subsidieloket
 

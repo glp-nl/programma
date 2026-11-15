@@ -24,6 +24,7 @@ Onderwijs is het fundament van onze welvaart. Wij willen leraren met status en v
 Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 - **Onderwijs:** ook Finland ziet zijn PISA-scores dalen. Het Finse model is geen garantie.
+- **Strenger selecteren bij een tekort:** een strengere toelating maakt het lerarentekort eerst groter, en het hogere salaris komt pas als de begroting sluit. Zij-instromers en leraren die nu al voor de klas staan, hebben een eigen route nodig.
 
 ---
 

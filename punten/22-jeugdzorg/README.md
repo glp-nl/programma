@@ -28,7 +28,7 @@ Sinds gemeenten in 2015 de jeugdzorg kregen, [stegen de kosten van 3,6 naar 8,1 
 Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 - **Weer een stelselwijziging:** de jeugdzorg zit nog in de nasleep van de vorige grote verandering in 2015. Een nieuwe verschuiving geeft opnieuw onrust bij aanbieders en medewerkers.
-- **Te hard snijden:** critici vrezen dat kinderen met lichte problemen zonder hulp later zware problemen krijgen. De besparing moet dus voorzichtig worden ingeboekt.
+- **Te hard snijden:** critici vrezen dat kinderen met lichte problemen zonder hulp later zware problemen krijgen. De besparing moet dus voorzichtig worden ingeboekt. Wat lichte en wat zware zorg is, wie bij twijfel beslist en wat er gebeurt als lokale hulp niet genoeg is, moet scherp in de wet staan.
 - **Rijk versus gemeente:** gemeenten zeggen dat ze te weinig geld krijgen; tegelijk [hielden gemeenten in 2023 en 2024 samen 4,6 miljard over](https://esb.nu/gemeenten-en-rijk-moeten-decentralisatie-jeugdzorg-samen-op-de-rails-krijgen/). Wie gelijk heeft, is omstreden.
 
 ---

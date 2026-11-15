@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" alt="Groen-Liberaal Platform. Groen. Liberaal. Eerlijk." width="100%">
 </p>
 
-**[Website](https://glu-nl.github.io/programma/)** · **[Waar we voor staan](kern/README.md)** · **[Alle punten](punten/README.md)** · **[Wat betekent dit voor jou?](voor-jou/README.md)** · **[Rekensom](punten/06-begroting-en-rekensom/README.md)** · **[Brochure (pdf)](assets/GLP-programma-op-hoofdlijnen.pdf)**  · **[Waar we voor staan (pdf)](assets/GLP-waar-we-voor-staan.pdf)** · **[Meeschrijven](CONTRIBUTING.md)**
+**[Website](https://glu-nl.github.io/programma/)** · **[Waar we voor staan](kern/README.md)** · **[Alle punten](punten/README.md)** · **[Wat betekent dit voor jou?](voor-jou/README.md)** · **[Rekensom](punten/06-begroting-en-rekensom/README.md)** · **[Dossiers](dossiers/README.md)** · **[Brochure (pdf)](assets/GLP-programma-op-hoofdlijnen.pdf)**  · **[Waar we voor staan (pdf)](assets/GLP-waar-we-voor-staan.pdf)** · **[Meeschrijven](CONTRIBUTING.md)**
 
 # Nederland weer op koers
 
@@ -46,7 +46,7 @@ Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pu
 | 26 | [Energierekening](punten/26-energierekening/README.md) | De vervuiler betaalt, het huishouden houdt over: minder belasting op stroom, de CO₂-opbrengst terug naar mensen. |
 | 27 | [Dierenwelzijn](punten/27-dierenwelzijn/README.md) | Heldere normen voor 2040, een eerlijk label in de winkel en snelle innovatie in de stal. |
 | 28 | [Caribisch Nederland](punten/28-caribisch-nederland/README.md) | Gelijke basis voor iedere Nederlander, een klimaatplan voor Bonaire en ruimte voor een eigen economie. |
-| 29 | [Ontwikkelingshulp](punten/29-ontwikkelingshulp/README.md) | Fors minder: alleen nog noodhulp en opvang in de regio, gekoppeld aan afspraken over terugkeer. |
+| 29 | [Ontwikkelingshulp](punten/29-ontwikkelingshulp/README.md) | Fors minder: alleen nog noodhulp en opvang in de regio. Noodhulp gaat naar wie het nodig heeft; terugkeer regelen we via handel en visa. |
 | 30 | [Sport en gezond leven](punten/30-sport-en-gezond-leven/README.md) | Elk kind sport en maakt cultuur mee, bewegen is gratis voor elk inkomen, en een suikerheffing op frisdrank betaalt mee. |
 | 31 | [Buitenland](punten/31-buitenland/README.md) | Realistisch en Europees: Oekraïne steunen tot een rechtvaardige vrede, internationaal recht als maatstaf, en zakendoen met China zonder naïef te zijn. |
 | 32 | [Mbo, hoger onderwijs en studiefinanciering](punten/32-mbo-en-hoger-onderwijs/README.md) | Het mbo gelijkwaardig, een basisbeurs voor het mbo en voor studies waar Nederland mensen voor tekortkomt, en lenen voor de rest. |
@@ -63,7 +63,7 @@ Zes voorbeelden, van starter tot boer: wat je als eerste merkt, wat je wint en w
 
 Nederland is niet in één kabinetsperiode te repareren. Daarom kiezen we vijf prioriteiten voor de eerste vier jaar:
 
-1. Begroting op orde
+1. Begroting op koers: elk jaar een kleiner tekort
 2. Werk moet lonen: geen toeslagen, geen terugvorderingen en werken levert altijd meer op
 3. Migratie: blijven moet je verdienen
 4. Groen en stroom: stroomnet, landbouwakkoord, CO₂-prijs
@@ -71,9 +71,9 @@ Nederland is niet in één kabinetsperiode te repareren. Daarom kiezen we vijf p
 
 De rest komt daarna, in een vaste volgorde. Grote veranderingen in het bestuur leggen we eerst voor aan de kiezer.
 
-1. **Jaar 1 en 2: fundament.** Begroting op orde, kabinet van vakmensen, stroomnet en landbouwakkoord. Werkenden merken het meteen met een tijdelijke werkbonus.
-2. **Jaar 3 en 4: nieuw stelsel.** Twee belastingtarieven, toeslagen vervangen, nieuwe regels voor werk en migratie.
-3. **Jaar 5 tot 8: oogsten.** Het tekort daalt fors. In het gunstige geval is het na acht jaar bijna weg; voor een sluitende begroting zijn nog keuzes in de zorg nodig. Daarna gaat de belasting stap voor stap omlaag.
+1. **Jaar 1 en 2: fundament.** Een begrotingswet met een dalend tekortpad, kabinet van vakmensen, stroomnet en landbouwakkoord. Werkenden merken het meteen met een tijdelijke werkbonus.
+2. **Jaar 3 en 4: nieuw stelsel.** Vaste kortingen in plaats van toeslagen, nieuwe regels voor werk en migratie.
+3. **Jaar 5 tot 8: oogsten.** Het tekort daalt fors. In het gunstige geval is het na acht jaar bijna weg; voor een sluitende begroting zijn nog extra keuzes nodig. Daarna gaat de belasting stap voor stap omlaag.
 
 Meer in [punt 20: Invoering](punten/20-invoering/README.md).
 

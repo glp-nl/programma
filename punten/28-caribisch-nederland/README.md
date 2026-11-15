@@ -27,6 +27,7 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 - **Gelijk of verschillend:** sommigen vinden dat inwoners van Caribisch Nederland precies dezelfde rechten moeten hebben als in Europees Nederland. Wij kiezen voor een minimum dat past bij de lokale situatie, niet voor volledige gelijkstelling.
 - **Hoger beroep:** het kabinet moet nog besluiten over [de uitvoering van het vonnis](https://zoek.officielebekendmakingen.nl/kst-32813-1552.pdf); de precieze kosten van het klimaatplan zijn onzeker.
+- **Hoe hoog is het minimum?** Hoe het sociaal minimum wordt berekend en hoe de eilanden meebeslissen, staat er nog niet in.
 
 ---
 

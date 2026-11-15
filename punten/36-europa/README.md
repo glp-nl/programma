@@ -41,6 +41,7 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 - **Te weinig Europa:** voorstanders van een sterker Europa zeggen dat grote vraagstukken als defensie, energie en de concurrentie met China en de VS juist meer Europese slagkracht en een groter gezamenlijk budget vragen. Een EU-begroting die niet groeit, maakt dat lastig.
 - **Te veel Europa:** wie verder wil, vindt dat dit plan de bestaande bevoegdheden van Brussel ongemoeid laat en dat een rode kaart zonder verdragswijziging een papieren belofte is.
 - **Niet haalbaar:** andere lidstaten moeten instemmen met de rode kaart en een uitzonderingspositie. Critici verwachten dat Nederland daarvoor iets moet inleveren.
+- **Spanningen:** gezamenlijke defensie zonder gezamenlijke schulden, en grotere Europese ambities met een EU-begroting die niet groeit. Een werkversie van wat Nederland per se wil en waar het op wil toegeven, staat in het [dossier Europa](../../dossiers/europa.md).
 
 ---
 

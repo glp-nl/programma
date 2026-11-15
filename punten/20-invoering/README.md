@@ -5,9 +5,9 @@
 ## In het kort
 
 - Nederland is niet in één kabinetsperiode te repareren; dat vraagt tijd en een vaste volgorde.
-- Eerst vijf prioriteiten: begroting op orde, werk moet lonen, migratie, groen en stroom, en een kleinere overheid.
+- Eerst vijf prioriteiten: begroting op koers, werk moet lonen, migratie, groen en stroom, en een kleinere overheid.
 
-1. **Jaar 1 en 2:** begroting op orde, kabinet van vakmensen, stroomnet en landbouwakkoord. Werkenden merken het meteen: een tijdelijke werkbonus en geen kleine terugvorderingen van toeslagen meer.
+1. **Jaar 1 en 2:** begrotingswet met een dalend tekortpad, kabinet van vakmensen, stroomnet en landbouwakkoord. Werkenden merken het meteen: een tijdelijke werkbonus en geen kleine terugvorderingen van toeslagen meer.
 2. **Jaar 3 en 4:** nieuw belastingstelsel, laag btw-tarief alleen voor boodschappen, cultuur en sport, toeslagen vervangen, nieuwe regels voor werk en migratie.
 3. **Jaar 5 tot 8:** het tekort fors kleiner. Sluit de begroting, dan eerst leraren, onderzoek en mantelzorg, daarna lagere belasting.
 
@@ -19,7 +19,7 @@ Nederland is niet in één kabinetsperiode te repareren. Wat in jaren is scheefg
 
 **Eerst dit, in de eerste kabinetsperiode:**
 
-1. **Begroting op orde.** Een begrotingswet met een dalend tekortpad, een uitgavenplafond en een groeinorm voor de zorg ([punt 6](../06-begroting-en-rekensom/README.md)).
+1. **Begroting op koers.** Een begrotingswet met een dalend tekortpad, een uitgavenplafond en een zorg die meegroeit met de vergrijzing, niet harder ([punt 6](../06-begroting-en-rekensom/README.md)).
 2. **Werk moet lonen.** Twee kortingen en een kindbedrag; de toeslagen worden vervangen ([punt 1](../01-belasting/README.md) en [punt 2](../02-toeslagen/README.md)).
 3. **Migratie.** Tijdelijke bescherming, de route van vijf jaar, een puntensysteem en strengere gezinsmigratie, binnen het huidige recht ([punt 9](../09-migratie/README.md)).
 4. **Groen en stroom.** Het stroomnet uitbreiden, een landbouwakkoord met Wageningen, en de CO₂-prijs vastleggen ([punt 10](../10-groen/README.md) en [punt 11](../11-landbouw-stikstof-stroomnet/README.md)).
@@ -31,9 +31,9 @@ Nederland is niet in één kabinetsperiode te repareren. Wat in jaren is scheefg
 
 De volgorde bepaalt of dit programma slaagt: eerst de begroting en de uitvoering op orde, dan de grote stelselwijziging, dan de belasting omlaag.
 
-1. **Jaar 1 en 2: fundament.** Vakkabinet met hoofdlijnenakkoord. Begrotingswet met een dalend tekortpad, uitgavenplafond en groeinorm voor de zorg. Vacaturestop bij de kernministeries en doorlichting van alle subsidies. CPB-doorrekening van het nieuwe belastingstelsel. Crisisaanpak stroomnet en een landbouwakkoord naar Deens voorbeeld. Start van de afbouw van de hypotheekrenteaftrek voor nieuwe leningen. Eerste lezing van de grondwetswijzigingen.
+1. **Jaar 1 en 2: fundament.** Vakkabinet met hoofdlijnenakkoord. Begrotingswet met een dalend tekortpad, uitgavenplafond en een groeinorm voor de zorg die de vergrijzing volgt. Vacaturestop bij de kernministeries en doorlichting van alle subsidies. CPB-doorrekening van het nieuwe belastingstelsel. Crisisaanpak stroomnet en een landbouwakkoord naar Deens voorbeeld. Start van de afbouw van de hypotheekrenteaftrek voor nieuwe leningen. Eerste lezing van de grondwetswijzigingen.
 2. **Jaar 3 en 4: stelselwijziging.** Invoering van het nieuwe stelsel met de algemene korting, de werkkorting, de ouderkorting en het kindbedrag. Zorgtoeslag en kindgebonden budget gaan erin op. Kinderopvang rechtstreeks betaald. Nieuw ontslagrecht en kortere, hogere WW. Puntensysteem voor arbeidsmigratie. Selectieve lerarenopleiding van start. Defensie op 2,8% van het bbp in 2030.
-3. **Jaar 5 tot en met 8: het tekort fors kleiner.** In het gunstige geval sluit de begroting; in het middenscenario zijn daarvoor nog keuzes in de zorg nodig. Prijs op uitstoot in de landbouw gaat in. Huurtoeslag verder afgebouwd naarmate er woningen bijkomen. Winstbelasting op uitgekeerde winst, eerst voor het mkb. Zodra de begroting sluit: eerst leraren, onderzoek en mantelzorg, daarna de belasting stapsgewijs omlaag. Op lange termijn streven we naar twee schijven met lagere tarieven; tot de begroting sluit, blijven het toptarief van 49,5% en de AOW-bijdrage van gepensioneerden bestaan. Iedereen draagt tijdelijk bij; daarna gaat de belasting voor iedereen omlaag. Tweede lezing van de grondwetswijzigingen na verkiezingen.
+3. **Jaar 5 tot en met 8: het tekort fors kleiner.** In het gunstige geval sluit de begroting; in het middenscenario zijn daarvoor nog extra keuzes nodig. Prijs op uitstoot in de landbouw gaat in. Huurtoeslag verder afgebouwd naarmate er woningen bijkomen. Winstbelasting op uitgekeerde winst, eerst voor het mkb. Zodra de begroting sluit: eerst leraren, onderzoek en mantelzorg, daarna de belasting stapsgewijs omlaag. Op lange termijn streven we naar twee schijven met lagere tarieven; tot de begroting sluit, blijven het toptarief van 49,5% en de AOW-bijdrage van gepensioneerden bestaan. Iedereen draagt tijdelijk bij; daarna gaat de belasting voor iedereen omlaag. Tweede lezing van de grondwetswijzigingen na verkiezingen.
 4. **Daarna:** één Kamer, hypotheekrenteaftrek volledig verdwenen, defensie op 3,5%, 3% van het bbp naar R&D, één publieke omroep, zware jeugdzorg naar het Rijk en waterschappen naar de provincies. Bestuurlijke veranderingen gaan eerst via een referendum.
 
 ## Kritiek en tegenargumenten
@@ -44,6 +44,7 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 - **Eerst de pijn, later de beloning:** de bezuinigingen komen vooraan, de lagere belasting achteraan. Dat maakt het programma politiek kwetsbaar.
 - **Uitvoering:** Belastingdienst en Toeslagen moeten in een paar jaar een nieuw stelsel invoeren. Eerdere grote stelselwijzigingen liepen vertraging op of gingen mis.
 - **Vakkabinet:** ministers van buiten de politiek missen soms draagvlak in de Kamer, en critici vrezen dat politieke verantwoording vervaagt.
+- **Wat blijft staan als een kabinet valt?** Daarom leggen we het eerst in de wet vast: het tekortpad, de vervaldatum voor regels en het nieuwe stelsel. Wat afhangt van Europese afspraken of een grondwetswijziging, kan een volgend kabinet nog stilleggen.
 
 ---
 

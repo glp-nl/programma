@@ -31,6 +31,7 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 - **Dubbel spoor:** strengere regels voor de overheid dan voor bedrijven kunnen de overheid trager maken in het benutten van AI.
 - **Europese cloud is duurder en soms minder goed** dan de grote Amerikaanse aanbieders. Afhankelijk zijn van één Europees bedrijf is ook een risico.
 - **Privacy:** één keer gegevens geven betekent meer koppeling van bestanden. Dat vraagt strikte wettelijke grenzen ([punt 8: Rechtsstaat en vrijheid](../08-rechtsstaat/README.md)).
+- **Europees is niet vanzelf veilig:** een Europese cloud vraagt harde eisen aan beveiliging, beschikbaarheid en overstappen naar een andere leverancier. De evaluatie na vier jaar moet ook naar privacy en discriminatie kijken.
 
 ---
 
