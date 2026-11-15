@@ -19,7 +19,7 @@ Getoetst door een jurist is dit nog niet. Het volgt wat [punt 9](../punten/09-mi
 | Naar vast verblijf | Vijf jaar werken, belasting betalen, taal op niveau | Idem | Idem | Idem, verblijf hangt aan de hoofdaanvrager |
 | Kan nu | Grotendeels | Ja, eigen beleid | Ja, bestaat al | Deels; strenger vraagt wijziging van EU-recht |
 
-**De klok van vijf jaar.** Werkloosheid buiten eigen schuld, zwangerschap, ziekte en mantelzorg zetten de klok stil, samen hooguit twee jaar. Wie langer stilstaat zonder dat het zijn schuld is, krijgt een individuele beoordeling.
+**De klok van vijf jaar.** Werkloosheid buiten eigen schuld, zwangerschap, ziekte en mantelzorg zetten de klok stil, samen hooguit twee jaar (eigen voorstel, niet uit een bron). Wie langer stilstaat zonder dat het zijn schuld is, krijgt een individuele beoordeling.
 
 **Misbruik door werkgevers.** De vergunning hangt niet aan één werkgever. Werkgevers die arbeidsmigranten in dienst nemen, staan in een openbaar register; wie de regels breekt, mag een tijd niemand meer aannemen.
 

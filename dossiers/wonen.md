@@ -18,11 +18,11 @@ Snellere vergunningen, minder regels, meer grond, 100.000 woningen per jaar waar
 | Provincie | Verdeelt het doel over regio's en gemeenten, wijst locaties aan, en grijpt in als een gemeente achterblijft |
 | Gemeente | Geeft vergunningen binnen vaste termijnen, maakt plannen en zorgt voor de grond |
 
-**Wie grijpt in.** Haalt een gemeente twee jaar achter elkaar minder dan 80% van haar afspraak, dan mag de provincie het bestemmingsplan zelf maken. Haalt een provincie het niet, dan mag het Rijk dat doen. Zo ligt per stap vast wie verantwoordelijk is.
+**Wie grijpt in.** Haalt een gemeente twee jaar achter elkaar minder dan 80% van haar afspraak, dan mag de provincie het bestemmingsplan zelf maken. Haalt een provincie het niet, dan mag het Rijk dat doen. Zo ligt per stap vast wie verantwoordelijk is. De 80% en de twee jaar zijn een eigen voorstel, niet uit een bron.
 
 **Grond.** De landbouwvrijstelling verdwijnt ([punt 11](../punten/11-landbouw-stikstof-stroomnet/README.md)). Wie landbouwgrond als bouwgrond verkoopt, betaalt dus belasting over de waardestijging. Gemeenten kunnen een deel van die stijging gebruiken voor wegen, groen en betaalbare woningen in dezelfde wijk.
 
-**Procedures.** Eén bezwaarronde, en bij woningbouwprojecten beslist de rechter binnen zes maanden.
+**Procedures.** Eén bezwaarronde, en bij woningbouwprojecten beslist de rechter binnen zes maanden. Die termijn is een eigen voorstel, niet uit een bron.
 
 ## Wat ontbreekt
 
