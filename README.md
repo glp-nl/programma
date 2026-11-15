@@ -10,6 +10,8 @@ Mensen weten zelf het beste wat goed is voor hun gezin, hun bedrijf en hun toeko
 
 **Het GLP is een platform voor open source politiek, voor nu en de volgende generatie.** Het programma is een open ideeënbank: iedereen kan meelezen en meeschrijven, en partijen mogen er vrij uit putten. Zo zijn ideeën het meest waard.
 
+**Wat is open source politiek?** De term komt uit de softwarewereld. Daar is de broncode van een programma openbaar: iedereen kan zien hoe het werkt, fouten melden en verbeteringen voorstellen. Wij doen hetzelfde met politiek, een beetje zoals Wikipedia. Het hele programma is openbaar, ook de rekensom en de sterkste tegenargumenten. Iedereen kan een verbetering voorstellen. Elke wijziging blijft zichtbaar: wat er veranderde, wie het voorstelde en waarom. En iedereen mag de ideeën vrij gebruiken, ook andere partijen, als ze de bron noemen.
+
 Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pull request verbeteringen voorstellen. Elk punt staat in een eigen map, dus wie iets wil aanpassen aan bijvoorbeeld zorg, opent gewoon de map `punten/14-zorg`.
 
 > **Status: concept.** De naam is een werktitel. Bedragen zijn indicatief en nog niet doorgerekend door het CPB.
