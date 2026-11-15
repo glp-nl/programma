@@ -17,7 +17,7 @@ Na acht jaar, zonder overgangsgarantie, per jaar. Gemaakt met de [rekenhulp](../
 | Alleenstaand, koopt (hypotheek 250.000) | 45.550 | +140 | −1.630 | −130 | −1.620 | −3,6% |
 | Gezin, huurt, twee werkenden, kinderen 6 en 9 | 51.190 | +5.330 | 0 | −80 | +5.250 | +10,3% |
 | Gezin, koopt (hypotheek 360.000), kinderen 6 en 9 | 79.160 | +1.850 | −2.330 | −180 | −660 | −0,8% |
-| Gezin, koopt (hypotheek 770.000), kinderen 4 en 7 | 127.230 | −2.290 | −4.150 | −330 | −6.770 | −5,3% |
+| Gezin, koopt (hypotheek 770.000), kinderen 4 en 7 | 132.190 | −2.500 | −4.150 | −330 | −6.980 | −5,3% |
 | Eenverdiener, koopt (hypotheek 250.000), kinderen 3 en 7 | 54.880 | +820 | −1.620 | −100 | −890 | −1,6% |
 | Alleenstaande ouder, huurt, kind 5 | 40.140 | +690 | 0 | −40 | +650 | +1,6% |
 | Zzp'er, huurt | 39.960 | −480 | 0 | −100 | −580 | −1,4% |

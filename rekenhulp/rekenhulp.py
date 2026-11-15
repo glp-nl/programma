@@ -434,7 +434,7 @@ def koopkracht():
                    kinderen=[6, 9], horeca_uitgaven=700),
         Huishouden("Gezin, koopt (hypotheek 360.000), kinderen 6 en 9", [P(loon=53_000), P(loon=27_000)],
                    kinderen=[6, 9], hypotheekrente=14_400, woz=450_000, horeca_uitgaven=1_600),
-        Huishouden("Gezin, koopt (hypotheek 770.000), kinderen 4 en 7", [P(loon=110_000), P(loon=60_000)],
+        Huishouden("Gezin, koopt (hypotheek 770.000), kinderen 4 en 7", [P(loon=110_000), P(loon=70_000)],
                    kinderen=[4, 7], hypotheekrente=30_800, woz=900_000, horeca_uitgaven=3_000),
         Huishouden("Eenverdiener, koopt (hypotheek 250.000), kinderen 3 en 7", [P(loon=60_000), P()],
                    kinderen=[3, 7], hypotheekrente=10_000, woz=320_000, horeca_uitgaven=900),

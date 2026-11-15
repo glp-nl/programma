@@ -69,7 +69,7 @@ delen.push({ id: 'inhoud', html: null });
 // Alle punten op nummer, met het thema klein boven elk punt.
 const alle = data.thema.flatMap((t) => t.punten.map((p) => ({ ...p, thema: t.titel }))).sort((x, y) => x.nr - y.nr);
 delen.push({ id: 'punten', punten: alle.map((p) => p.nr), html: wit(alle.map((p) => punt(p.map, p.thema)).join('\n')) });
-delen.push({ id: 'voor-jou', html: wit(`<p class="eyebrow">Zes voorbeelden</p><h1 class="pagina-kop">Wat betekent dit voor jou?</h1>
+delen.push({ id: 'voor-jou', html: wit(`<p class="eyebrow">Zeven voorbeelden</p><h1 class="pagina-kop">Wat betekent dit voor jou?</h1>
   ${md(lees('voor-jou/README.md').replace(/^# .+\n/, ''))}`) });
 delen.push({ id: 'bronnen', html: wit(`<p class="eyebrow">Achtergrond</p><h1 class="pagina-kop">Bronnen</h1>
   ${md(lees('achtergrond/bronnen.md').replace(/^# .+\n/, ''))}`) });

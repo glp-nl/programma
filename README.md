@@ -60,7 +60,7 @@ Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pu
 
 ## Wat betekent dit voor jou?
 
-Zes voorbeelden, van starter tot boer: wat je als eerste merkt, wat je wint en wat je inlevert. Zie [Wat betekent dit voor jou?](voor-jou/README.md)
+Zeven voorbeelden, van starter tot boer: wat je als eerste merkt, wat je wint en wat je inlevert. Zie [Wat betekent dit voor jou?](voor-jou/README.md)
 
 ## Zo pakken we het aan
 
@@ -108,7 +108,7 @@ punten/
   ...
   35-water-en-klimaatadaptatie/README.md
   36-europa/README.md
-voor-jou/README.md        Wat betekent dit voor jou? Zes voorbeelden
+voor-jou/README.md        Wat betekent dit voor jou? Zeven voorbeelden
 achtergrond/bronnen.md    Bronnen die op meerdere plekken terugkomen
 downloads/README.md       De pdf's om te delen of te printen
 assets/                   Pdf's, banner en opmaak van de website
