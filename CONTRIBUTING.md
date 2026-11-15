@@ -12,7 +12,7 @@ Alles wat je hier schrijft is openbaar: je voorstel, je reacties en je gebruiker
 Elk voorstel moet passen bij alle drie:
 
 - **Groen:** het maakt Nederland niet vuiler, en liefst schoner.
-- **Liberaal:** het geeft mensen en bedrijven meer vrijheid en verantwoordelijkheid, en de overheid niet meer taken zonder dat er een vervalt.
+- **Liberaal:** het geeft mensen en bedrijven meer vrijheid en verantwoordelijkheid, en de overheid niet meer taken zonder dat er een vervalt. Wil je dat de overheid ingrijpt, beantwoord dan de zes vragen uit [punt 5](punten/05-kleinere-overheid/README.md).
 - **Eerlijk:** het zegt wat het kost, wie het betaalt en wat de tegenargumenten zijn.
 
 ## De spelregels
@@ -34,7 +34,33 @@ Maak een nieuwe map in `punten/` met het volgende nummer, bijvoorbeeld `punten/2
 2. **Maak een pull request** met je wijziging. Kleine tekstwijzigingen doe je direct: open het bestand op GitHub en klik op het potloodje, of gebruik "Deze pagina verbeteren" onderaan elke pagina van de website.
 3. **Vul de checklist in** die bij elk pull request verschijnt.
 4. **Bespreking:** iedereen kan reageren. Houd het bij de inhoud.
-5. **Besluit:** de redactie voegt een voorstel samen na minstens twee goedkeuringen. Grote koerswijzigingen worden eerst voorgelegd aan alle deelnemers. *(Werkwijze nog vast te stellen.)*
+5. **Besluit:** zie hieronder.
+
+## Wie beslist
+
+Het programma wordt beheerd zoals open-source software: voorstellen, bespreking, review, besluit en een vaste versie.
+
+**Rollen**
+
+- **De redactie** bewaakt de samenhang van het programma en voegt voorstellen samen. Wie erin zit, staat in [`.github/CODEOWNERS`](.github/CODEOWNERS).
+- **De rekenmeester** is een lid van de redactie dat de rekensom bewaakt. Elk voorstel dat geld kost of oplevert, heeft zijn of haar goedkeuring nodig.
+- **Vakreviewers** kennen een thema, zoals zorg of migratie, en kijken mee bij voorstellen over dat thema.
+
+**Drie soorten voorstellen**
+
+| Soort | Voorbeeld | Wat er nodig is |
+| --- | --- | --- |
+| Correctie | Een fout, een verouderde bron, een onduidelijke zin | Eén goedkeuring van de redactie |
+| Uitwerking binnen de koers | Een punt beter onderbouwen, een dossier aanvullen | Twee goedkeuringen, waarvan die van de rekenmeester als het geld raakt |
+| Koerswijziging | Een andere kernzin, een nieuwe maatregel in "In het kort", een andere keuze in de rekensom | Eerst een issue met het label `koers`, minstens twee weken open voor reacties. Daarna besluit de redactie en schrijft ze in het issue waarom |
+
+Zolang er geen leden zijn, beslist de redactie over koerswijzigingen. Komen er leden, dan stemmen zij over koerswijzigingen; hoe precies, leggen we dan hier vast.
+
+**Tegenstrijdige voorstellen** legt de redactie naast elkaar in één issue. Ze kiest met de drie toetsstenen en de zes vragen uit punt 5, en schrijft op waarom. Een afgewezen voorstel blijft zichtbaar, met de reden.
+
+**Samenhang.** Een voorstel komt pas in het programma als het past bij de rest: de rekensom klopt nog, de kernzinnen op de voorpagina, in het overzicht en in de kaarten zijn gelijk, en de voorbeelden in [Wat betekent dit voor jou?](voor-jou/README.md) kloppen nog. Wat te groot is voor een punt, komt in een [dossier](dossiers/README.md).
+
+**Versies.** Het programma krijgt vaste versies, met een overzicht van wat er veranderd is en waarom. De pdf's horen bij een versie. Zo kan iedereen zien welke tekst op welk moment gold.
 
 ## Gedrag
 
