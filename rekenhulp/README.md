@@ -105,13 +105,14 @@ Het script haalt de schuld van het laatste jaar op bij het CBS, via de open [API
 
 Aannames, bovenaan in het script aan te passen:
 
-- groei 1,1% en inflatie 2,3% per jaar, de aannames van het [ministerie van Financiën](https://zoek.officielebekendmakingen.nl/blg-1229616.pdf);
-- tekort 2,9% in 2026, dalend in acht jaar naar het eindpunt van het scenario: 0,8%, 1,4% of 3,0%;
+- de groei na 2031 volgt de aannames van het [ministerie van Financiën](https://zoek.officielebekendmakingen.nl/blg-1229616.pdf);
+- tekort en bbp tot en met 2031 uit de [Miljoenennota 2027](https://www.rijksfinancien.nl/miljoenennota/2027), tabel 2; ons pad begint in 2028 bij het geraamde tekort van 2,5% en daalt in acht jaar naar het eindpunt van het scenario: een overschot van 0,4%, 0,9% of 2,2%. Dat eindpunt rekent het script uit de rekensom van punt 6;
+- na 2031 groei 1,1% en inflatie 2,3% per jaar;
 - gemiddelde rente op de schuld 2%, rente op nieuwe leningen 3%, en elk jaar wordt 10% van de schuld opnieuw geleend. Dit zijn eigen aannames die een econoom moet nalopen.
 
 Het tekortpad is inclusief rente. Een hogere rente verandert dus niet het schuldpad, maar wel hoeveel er bezuinigd moet worden om het pad te halen. Het script laat dat apart zien, net als het effect van lagere groei.
 
-Uitkomst: in het middenscenario stijgt de schuld tot 49,5% rond 2031 en daalt daarna. Bij een procentpunt minder groei komt hij op 53%.
+Uitkomst: in het middenscenario stijgt de schuld tot 48,3% in 2031 en daalt daarna. Bij een procentpunt minder groei komt hij op 50,6%. In het tegenvallende scenario komt hij vanaf 2032 boven de 50%.
 
 ## Wat kost het voor heel Nederland?
 

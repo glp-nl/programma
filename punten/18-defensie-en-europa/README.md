@@ -11,7 +11,7 @@
 
 Veiligheid is de eerste kerntaak. Wij halen de NAVO-norm en betalen die uit de begroting, niet met nieuwe schuld.
 
-- **NAVO-norm:** Nederland heeft zich vastgelegd op [2,8% van het bbp in 2030 en 3,5% in 2035](https://zoek.officielebekendmakingen.nl/kst-1253220.pdf). De extra kosten zijn geschat op [16 tot 19 miljard euro per jaar](https://nos.nl/l/2571023).
+- **NAVO-norm:** Nederland heeft zich vastgelegd op [2,8% van het bbp in 2030 en 3,5% in 2035](https://zoek.officielebekendmakingen.nl/kst-1253220.pdf). De extra kosten zijn geschat op [16 tot 19 miljard euro per jaar](https://nos.nl/l/2571023). De stap naar 2,8% zit al in de raming van de [Miljoenennota 2027](https://www.rijksfinancien.nl/miljoenennota/2027); de laatste stap naar 3,5% kost ongeveer 9 tot 11 miljard per jaar ([punt 6](../06-begroting-en-rekensom/README.md)).
 - **Betalen zonder lenen:** samen met het bestaande tekort ([punt 6: Begroting en rekensom](../06-begroting-en-rekensom/README.md)) is de opgave ruwweg 45 tot 50 miljard euro per jaar. Dat lukt alleen als zorg, sociale zekerheid en subsidies meedoen. Defensie krijgt voorrang binnen het uitgavenplafond.
 - **Europees inkopen, Nederlands verdienen:** gezamenlijke aanschaf met bondgenoten voor lagere prijzen, en een defensie-industrie die aansluit op onze techsector ([punt 12: Techland](../12-techland/README.md)).
 - **Europa:** vóór de interne markt, vrijhandel en een Europese kapitaalmarkt waar groeibedrijven geld kunnen ophalen. Tegen gezamenlijke schulden en tegen Brusselse regels die nationaal beter kunnen. Hoe wij Europa zien, staat in [punt 36: Europa](../36-europa/README.md).

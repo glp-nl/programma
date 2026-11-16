@@ -10,17 +10,19 @@ De tabel in [punt 6](../punten/06-begroting-en-rekensom/README.md) geeft per maa
 
 Sinds november 2026 is het doel geen nul tekort meer, maar een schuld die nooit boven de 50% van het bbp komt, met een structureel tekort van hooguit 1% en in goede jaren een overschot voor aflossing en een reserve ([punt 6](../punten/06-begroting-en-rekensom/README.md)).
 
-Zo loopt de schuld volgens het [schuldpad in de rekenhulp](../rekenhulp/README.md#schuldpad). Startpunt is de schuld van 2025 volgens het CBS, 44,7% van het bbp. Het tekort daalt van 2,9% in 2026 gelijkmatig naar het eindpunt van het scenario in 2033. De groei in euro's is 3,4% per jaar, naar de aannames van het ministerie van Financiën.
+Zo loopt de schuld volgens het [schuldpad in de rekenhulp](../rekenhulp/README.md#schuldpad). Startpunt is de schuld van 2025 volgens het CBS, 44,7% van het bbp. In 2026 en 2027 volgt het tekort de [Miljoenennota 2027](https://www.rijksfinancien.nl/miljoenennota/2027) (2,3% en 2,9%). Vanaf 2028 daalt het gelijkmatig van de geraamde 2,5% naar het eindpunt van het scenario in 2035. Het eindpunt volgt uit de rekensom in punt 6: 1% plus wat nog open is, gedeeld door 13,3 miljard (1% van het bbp in 2028). De groei in euro's volgt tot 2031 het bbp uit de Miljoenennota, daarna 3,4% per jaar. Zonder nieuw beleid is de schuld in 2031 volgens de Miljoenennota 49,6%.
 
-| Scenario | Tekort in 2033 | Hoogste schuld | Boven 50%? |
+| Scenario | Tekort in 2035 | Hoogste schuld | Boven 50%? |
 | --- | --- | --- | --- |
-| Gunstig | 0,8% | 48,4% in 2030 | Nee |
-| Midden | 1,4% | 49,5% in 2031 | Nee, maar de marge is een half procent |
-| Tegenvallend | 3,0% | stijgt door | Vanaf 2029 |
+| Gunstig | overschot van 0,4% | 47,5% in 2029 | Nee |
+| Midden | 0,9% | 48,3% in 2031 | Nee, de marge is 1,7 procentpunt |
+| Tegenvallend | 2,2% | 54,1% in 2040, stijgt door | Vanaf 2032 |
 
-**Gevoeligheid in het middenscenario.** Bij een procentpunt minder groei komt de schuld op 53%. Bij een procentpunt hogere rente op nieuwe leningen zijn de rentelasten in 2033 ongeveer 24 in plaats van 19,5 miljard; dat verschil moet extra worden bezuinigd om het pad te halen.
+**Gevoeligheid in het middenscenario.** Bij een procentpunt minder groei vanaf 2028 komt de schuld op 50,6%, net boven de grens. Bij een procentpunt hogere rente op nieuwe leningen zijn de rentelasten in 2035 ongeveer 26,4 in plaats van 21,2 miljard; dat verschil moet extra worden bezuinigd om het pad te halen.
 
-**Wat dit betekent.** De grens van 50% past in het middenscenario net. Bij elke tegenvaller grijpt de schuldenrem in, en moet het tekort de eerste jaren sneller omlaag dan het pad nu zegt. Rente, groei en eenmalige uitgaven moet een econoom nalopen.
+**Wat dit betekent.** De grens van 50% past in het middenscenario. Bij lagere groei of een tegenvallend pakket komt de schuld erboven; dan grijpt de schuldenrem in. Welke keuze dan voorligt, staat in [SAMENHANG.md](../SAMENHANG.md).
+
+**Wat niet in de opgave zit.** De Miljoenennota raamt tot 2031. Daarna lopen zorg en AOW door de vergrijzing verder op: zonder nieuw beleid kan het tekort in 2040 [4,4% zijn]({MN}). Die oploop staat niet als opgave in punt 6. De hogere AOW-leeftijd en de zorgnorm in de tabel vangen een deel op; hoeveel, moet een doorrekening laten zien. Rente, groei en eenmalige uitgaven moet een econoom nalopen.
 
 ## Wat ontbreekt
 
