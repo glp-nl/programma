@@ -41,6 +41,11 @@ Aannames: hypotheekrente 4%, huur en zorgpremie gelijk aan nu, huurtoeslag blijf
 - **Uitkeringen.** De bijstand is een nettobedrag; hoe die meebeweegt, zit nog niet goed in het model.
 - **De marginale druk** staat apart in de [rekenhulp](../rekenhulp/README.md#marginale-druk).
 
+## Open vragen
+
+- **Wie draagt de eerste jaren het meest?** De eerste acht jaar betalen hogere inkomens het meest, via het toptarief van 49,5%, de afbouw van de werkkorting en de zorgbijdrage boven 150.000 euro. Die zorgbijdrage vervalt na acht jaar in de wet. Daarna krijgen zij het meest terug: een alleenstaande met 200.000 euro gaat van 1.440 euro achteruit naar 7.730 euro vooruit ([punt 1](../punten/01-belasting/README.md)). Moeten hogere inkomens de eerste jaren minder bijdragen? De zorgbijdrage schrappen kost 1,7 miljard per jaar; het toptarief eerder verlagen kost meer.
+- **Woningbezitters.** Huishoudens met een hypotheek blijven er ook na de belastingverlaging op achteruitgaan, omdat de aftrek blijvend verdwijnt. Zie het [dossier Wonen](wonen.md).
+
 ## Klaar als
 
 - Het CPB of een onafhankelijk econoom het beeld heeft doorgerekend over alle huishoudens.

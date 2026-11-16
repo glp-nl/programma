@@ -35,6 +35,19 @@ Snellere vergunningen, minder regels, meer grond, 100.000 woningen per jaar waar
 | Water, stikstof, net | Hoe passen woningbouw en de beperkingen uit punt 11 en 35 samen? |
 | Hypotheekrenteaftrek | De aftrek valt buiten de overgangsgarantie en daalt in vaste stappen. Is dat genoeg voor recente kopers met een hoge hypotheek? |
 
+## Open vraag: het tempo van de afbouw
+
+De afbouw van de hypotheekrenteaftrek is de grootste dekking in de rekensom: 6,5 tot 8 miljard in jaar acht. De aftrek kost [12,1 miljard in 2027](../data/overzicht.md) en wordt elk jaar duurder. Een gezin met een hypotheek levert uiteindelijk 2.000 tot 3.000 euro per jaar in, ook na de verlaging naar twee schijven. Al ingebouwd: de afbouw begint pas in jaar 3 en loopt vijftien jaar, wie verhuist neemt de oude regel mee, en starters krijgen de opbouwrekening en de startersvrijstelling.
+
+| Mogelijkheid | Wat het doet | Wat het kost |
+| --- | --- | --- |
+| Zoals nu: 2,5 procentpunt per jaar vanaf jaar 3 | Na acht jaar 40% minder aftrek | 6,5 tot 8 miljard opbrengst in jaar acht |
+| Langzamer: 1,5 procentpunt per jaar | Minder per jaar voor bestaande eigenaren | Ruwweg 2,5 tot 3 miljard minder opbrengst (eigen schatting) |
+| Alleen nieuwe hypotheken zonder aftrek | Bestaande eigenaren merken niets | Na acht jaar een fractie van de opbrengst; groter verschil tussen starters en buren. Nog door te rekenen |
+| Afbouw zoals nu, deel van de opbrengst terug aan woningbezitters | Bijvoorbeeld een hogere vrijstelling in het eigenwoningforfait | Minder voor het tekort |
+
+Elke verzachting moet zeggen waar het geld vandaan komt. Weet je een betere aanpak of een doorrekening? [Doe een voorstel](../CONTRIBUTING.md).
+
 ## Klaar als
 
 - Er een woningbouwakkoord ligt met aantallen per regio, termijnen voor vergunningen en een verantwoordelijke per stap.

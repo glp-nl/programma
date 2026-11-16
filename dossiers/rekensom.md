@@ -51,6 +51,19 @@ De drie scenario's per jaar doorgerekend, niet alleen in jaar acht.
 - **Hypotheekrenteaftrek:** de tabel rekent op 7 tot 8 miljard na acht jaar, [punt 13](../punten/13-wonen/README.md) noemt circa 10 miljard bij volledige afschaffing. Beide kloppen alleen samen met een afbouwpad per jaar.
 - **Estse winstbelasting:** 0 in jaar acht, daarna tijdelijk tot 2 miljard. Dat moet in de jaren na acht zichtbaar zijn.
 
+## Open vragen
+
+- **Hoeveel tekort mag het zijn?** Wij kiezen voor hooguit 1% structureel tekort. Dan daalt de schuld op termijn richting 30% van het bbp. Bij 1,5% blijft de schuld net onder de 50%, zonder marge voor tegenvallers. Bij 2% blijft hij stijgen en komt hij vanaf ongeveer 2034 boven de 50% ([schuldpad](../rekenhulp/README.md#schuldpad)). Een tussenweg is 1% als structureel doel, met 2% als harde grens voor het feitelijke tekort, ook in slechte jaren.
+
+| Structureel tekort | Schuld 2035 | 2040 | 2060 | Ruimte per jaar |
+| --- | --- | --- | --- | --- |
+| 1% | 47,3% | 44,6% | 37,6% | 0 |
+| 1,5% | 49,2% | 48,6% | 47,0% | circa 6,5 miljard |
+| 2% | 51,0% | 52,5% | 56,4% | circa 13 miljard |
+
+- **Het gat in het middenscenario.** Na acht jaar staat er circa 2,5 miljard open, een tekort van 1,2%. Dat komt door de keuze dat werkenden tot ruim boven modaal er niet structureel op achteruitgaan. Laten we dat zo staan, of dichten we het? Elke verzachting elders, voor hogere inkomens of bij de hypotheekrenteaftrek, maakt het gat groter.
+- **Nu bijdragen, later erop vooruit.** Als de tijdelijke heffingen vervallen en de belasting naar twee schijven gaat, gaat nog 2% van de huishoudens er structureel op achteruit, tegen 8% in het eindbeeld ([punt 1](../punten/01-belasting/README.md)). Die verlaging kost ongeveer 9,5 miljard per jaar en komt pas als het tekort onder de 1% zit. Hoe brengen we dat eerlijk, zonder het als belofte te verkopen?
+
 ## Klaar als
 
 - Elke rij van punt 6 een regel in het model heeft, met bron of aanname.
