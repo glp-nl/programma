@@ -27,16 +27,31 @@
 
 **Wie gaat erop vooruit en wie achteruit?** Zo pakt de werkhypothese uit, in euro per jaar, voor belasting, kortingen, toeslagen en kindregelingen samen. De kolommen zijn het bruto inkomen van het huishouden. Hypotheekrenteaftrek en btw zitten er niet in; die staan in het [dossier Koopkracht](../../dossiers/koopkracht.md).
 
-| Huishouden | 15.000 | 25.000 | 35.000 | 50.000 | 75.000 | 100.000 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Alleenstaande werknemer | +2.470 | +270 | +490 | +800 | +280 | +390 |
-| Paar zonder kinderen, twee werkenden | +3.730 | +3.540 | +2.490 | +3.600 | +1.020 | +230 |
-| Tweeverdieners, twee kinderen | +3.070 | +2.880 | +1.740 | +3.600 | +3.600 | +1.960 |
-| Eenverdiener, twee kinderen | +2.610 | +400 | +320 | +1.800 | +1.850 | +2.360 |
-| Alleenstaande ouder, één kind | +2.910 | +2.740 | +1.310 | +1.870 | +1.740 | +2.260 |
-| Zzp'er | +3.840 | +1.620 | +410 | +1.440 | +250 | +800 |
-| AOW met pensioen | +490 | +60 | +50 | +370 | +630 | +760 |
-| Uitkering | −90 | −90 |  |  |  |  |
+| Huishouden | 15.000 | 25.000 | 35.000 | 50.000 | 75.000 | 100.000 | 150.000 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Alleenstaande werknemer | +2.470 | +270 | +490 | +800 | +280 | +390 | +990 |
+| Paar zonder kinderen, twee werkenden | +3.730 | +3.540 | +2.490 | +3.600 | +1.020 | +230 | −400 |
+| Tweeverdieners, twee kinderen | +3.070 | +2.880 | +1.740 | +3.600 | +3.600 | +1.960 | −130 |
+| Eenverdiener, twee kinderen | +2.610 | +400 | +320 | +1.800 | +1.850 | +2.360 | +3.190 |
+| Alleenstaande ouder, één kind | +2.910 | +2.740 | +1.310 | +1.870 | +1.740 | +2.260 | +960 |
+| Zzp'er | +3.840 | +1.620 | +410 | +1.440 | +250 | +800 | +580 |
+| AOW met pensioen | +490 | +60 | +50 | +370 | +630 | +760 | +760 |
+| Uitkering | −90 | −90 |  |  |  |  |  |
+
+**Tijdelijk, en daarna.** De tabel laat de stand na acht jaar zien, als de rekening nog betaald wordt. Wie dan inlevert, doet dat door drie dingen: twee tijdelijke heffingen, het toptarief van 49,5% dat als laatste omlaag gaat, en aftrekposten die verdwijnen, zoals de hypotheekrenteaftrek en de mkb-winstvrijstelling. De zorgbijdrage boven 150.000 euro en de AOW-bijdrage vervallen na acht jaar vanzelf, want zo staat het in de wet. Daarna gaat de belasting omlaag naar twee schijven, 35% en 45%, zodra het structurele tekort onder de 1% zit. Wat dat doet, in euro per jaar ten opzichte van nu, met de hypotheekrenteaftrek en de mkb-winstvrijstelling helemaal afgebouwd:
+
+| Huishouden | Eindbeeld, met tijdelijke heffingen | Tijdelijke heffingen vervallen | Daarna twee schijven, 35% en 45% |
+| --- | --- | --- | --- |
+| Zzp'er, 75.000 euro winst | −470 | −470 | +580 |
+| Zzp'er, 100.000 euro winst | −770 | −770 | +1.190 |
+| Zzp'er, 150.000 euro winst | −2.560 | −2.560 | +1.650 |
+| Paar, 100.000 en 50.000 euro | −400 | −400 | +2.420 |
+| Alleenstaand, 200.000 euro | −1.440 | +990 | +7.730 |
+| Gezin met hypotheek (Mark en Fatima) | −3.030 | −3.030 | −2.090 |
+| Uitkering, 15.000 euro | −90 | −90 | +20 |
+| Landelijk structureel achteruit | 8% | 7% | 2% |
+
+Wie succes heeft, gaat er dus uiteindelijk het meest op vooruit. De verlaging is wel geen garantie: ze kost ongeveer 9,5 miljard per jaar en komt pas als de begroting het toelaat. In het middenscenario zit het tekort na acht jaar nog op 1,2% ([punt 6](../06-begroting-en-rekensom/README.md)). Wie een hypotheek heeft, krijgt de afgebouwde aftrek maar deels terug via het lagere tarief.
 
 Bron: de [rekenhulp](../../rekenhulp/README.md), waarmee je ook je eigen huishouden kunt nalopen. Landelijk kost het stelsel volgens het [rekenmodel op CBS-data](../../rekenhulp/README.md) ongeveer 8 miljard per jaar. Wie werkt, gaat er vaker op vooruit dan wie niet werkt. Dat is bewust: werken moet lonen. De kortingen hangen niet af van het inkomen van je partner of je vermogen, dus terugvorderen achteraf bestaat niet meer. Tijdens de overgang wordt een netto verlies de eerste jaren bijgepast ([punt 2](../02-toeslagen/README.md)).
 
@@ -46,7 +61,7 @@ Dit is een werkhypothese, geen eindontwerp. De bedragen moeten een econoom en he
 
 Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
-- **Niet iedereen gaat erop vooruit:** onder modaal gaan werkenden, zelfstandigen en gepensioneerden er niet op achteruit; mensen met een uitkering leveren ongeveer 100 euro per jaar in. Zzp'ers met een winst vanaf ongeveer 75.000 euro leveren in het eindbeeld enkele honderden euro's in, en meer naarmate de winst hoger is. Wie meer dan 150.000 euro verdient, levert in via de zorgbijdrage. Landelijk gaat na de overgang ongeveer 8% van de huishoudens er structureel op achteruit, vooral met een hoog inkomen. Dat klopt, en het is een keuze: wie meer verdient, draagt meer. Een stelsel zonder toeslagen dat lage inkomens volledig beschermt, werken laat lonen én betaalbaar is, bestaat niet: van die drie kun je er maar twee tegelijk hebben. Wij kiezen voor werken loont en betaalbaar, met een vangnet via de bijstand voor wie niet kan werken.
+- **Niet iedereen gaat erop vooruit:** onder modaal gaan werkenden, zelfstandigen en gepensioneerden er niet op achteruit; mensen met een uitkering leveren ongeveer 100 euro per jaar in. Zzp'ers met een winst vanaf ongeveer 75.000 euro leveren in het eindbeeld enkele honderden euro's in, en meer naarmate de winst hoger is. Wie meer dan 150.000 euro verdient, levert tijdelijk in via de zorgbijdrage, die na acht jaar vervalt. Landelijk gaat na de overgang ongeveer 8% van de huishoudens er structureel op achteruit, vooral met een hoog inkomen. Dat klopt, en het is een keuze: wie meer verdient, draagt meer. Een stelsel zonder toeslagen dat lage inkomens volledig beschermt, werken laat lonen én betaalbaar is, bestaat niet: van die drie kun je er maar twee tegelijk hebben. Wij kiezen voor werken loont en betaalbaar, met een vangnet via de bijstand voor wie niet kan werken.
 - **Extra geld voor wie thuisblijft?** Nu krijgt een partner zonder inkomen meestal geen algemene heffingskorting uitbetaald. Bij een laag of middeninkomen krijgt het gezin wel zorgtoeslag. Het uitbetaalde zorgdeel van 1.500 of 3.000 euro vervangt die toeslag, het komt er niet bovenop. Bij een hoger gezinsinkomen, waar nu geen zorgtoeslag is, is het wel nieuw geld. Dat is een van de redenen dat een eenverdiener met kinderen er bij 100.000 euro op vooruitgaat (tabel hierboven); het kindbedrag is de andere.
 - **Zzp'ers met een hoge winst leveren in:** de zelfstandigenaftrek verdwijnt en zzp'ers krijgen geen extra zorgtoeslag meer doordat de mkb-vrijstelling hun toetsinkomen verlaagt. Daar staat 1.000 euro extra werkkorting tegenover, zodat zzp'ers met een kleine of gemiddelde winst erop vooruitgaan. Dat is het gevolg van één regime voor werknemers en zelfstandigen: dezelfde winst wordt hetzelfde belast als hetzelfde loon. Een zzp'er met 35.000 euro winst betaalt nog steeds minder belasting dan een werknemer met 35.000 euro loon, omdat de mkb-vrijstelling over de eerste 50.000 euro blijft. De overgangsgarantie vangt de eerste jaren op.
 - **Wie woont alleen?** De extra korting voor alleenstaanden betekent dat de Belastingdienst moet weten of je samenwoont. Bij getrouwden en geregistreerde partners is dat makkelijk, bij samenwoners niet. De AOW werkt al zo, maar het is een controle die we liever niet hadden.

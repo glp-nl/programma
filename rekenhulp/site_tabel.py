@@ -24,7 +24,7 @@ HUISHOUDENS = [
     ("Alleenstaande ouder, één kind", lambda x: H("", [P(loon=x)], kinderen=[5])),
     ("Zzp'er", lambda x: H("", [P(winst=x, urencriterium=True)])),
 ]
-INKOMENS = [15_000, 25_000, 35_000, 50_000, 75_000, 100_000]
+INKOMENS = [15_000, 25_000, 35_000, 50_000, 75_000, 100_000, 150_000]
 
 
 def verschil(h):
