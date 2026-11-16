@@ -124,6 +124,58 @@ Het landelijke model rekent het stelsel door voor alle huishoudens, gewogen met 
 
 Het is een ruw model. De box 1-opbrengst is geijkt op circa 138 miljard. De zorgtoeslag komt uit op 4,9 miljard tegen 6,5 in werkelijkheid, dus het model mist nog lage inkomens. Gedragseffecten zitten er niet in. Verbeteringen zijn welkom.
 
+### Wie gaat erop vooruit en wie achteruit?
+
+```
+python3 landelijk.py --verdeling
+```
+
+Structureel, na acht jaar zonder overgangsgarantie en zonder kindtegoed. Vooruit of achteruit betekent meer dan 100 euro per jaar.
+
+| Groep | Huishoudens (mln) | Vooruit | Gelijk | Achteruit | Gemiddeld verlies wie achteruitgaat | Achteruit in de overgang, met garantie |
+| --- | --- | --- | --- | --- | --- | --- |
+| Besteedbaar nu tot 25.000 | 1,44 | 77% | 21% | 1% | 351 | 0% |
+| Besteedbaar nu 25.000 tot 40.000 | 1,47 | 72% | 20% | 7% | 1.716 | 0% |
+| Besteedbaar nu 40.000 tot 60.000 | 1,48 | 60% | 22% | 18% | 234 | 0% |
+| Besteedbaar nu 60.000 tot 90.000 | 2,66 | 72% | 28% | 0% | - | 0% |
+| Besteedbaar nu 90.000 en meer | 1,04 | 8% | 0% | 92% | 2.967 | 0% |
+| Alleenstaand | 2,04 | 55% | 31% | 14% | 906 | 0% |
+| Alleenstaand, AOW | 1,04 | 71% | 28% | 1% | 8.760 | 0% |
+| Alleenstaande ouder | 0,29 | 99% | 0% | 1% | 7.660 | 0% |
+| Ouder met volwassen kind | 0,30 | 86% | 0% | 14% | 1.977 | 0% |
+| Paar zonder kinderen | 1,32 | 26% | 56% | 18% | 2.846 | 0% |
+| Paar, AOW | 0,97 | 99% | 0% | 1% | 21.999 | 0% |
+| Paar met kinderen | 1,21 | 74% | 0% | 26% | 3.577 | 0% |
+| Paar met volwassen kind | 0,75 | 48% | 0% | 52% | 1.657 | 0% |
+| Overig | 0,16 | 65% | 0% | 35% | 1.500 | 0% |
+| Alle huishoudens | 8,09 | 63% | 21% | 17% | 2.295 | 0% |
+
+Het landelijke model kent nog geen zzp'ers en geen eigen woning; die staan in de voorbeelden hierboven. De laatste kolom laat zien dat in de overgangsjaren niemand er netto op achteruitgaat. De gevoeligheid van de kosten voor de belangrijkste parameters staat in [GEVOELIGHEID.md](GEVOELIGHEID.md).
+
+## Eén dag extra werken: wat levert het op?
+
+```
+python3 extra_dag.py --markdown
+```
+
+Wat houd je over als jij of je partner een dag per week meer gaat werken, nu en in het GLP-stelsel? Inclusief kinderopvang, belasting, kortingen en toeslagen. Nu geldt de [kinderopvangtoeslag 2026](https://www.rijksoverheid.nl/onderwerpen/kinderopvangtoeslag/bedragen-kinderopvangtoeslag-2026); in het GLP-stelsel wordt de opvang rechtstreeks betaald, 96% van de maximumuurprijs van 11,23 euro ([punt 2](../punten/02-toeslagen/README.md)). Per jaar, in euro's.
+
+| Huishouden | Extra bruto | Extra opvang nu | Extra opvang GLP | Netto erbij nu | Netto erbij GLP | Per extra werkdag nu | Per extra werkdag GLP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Twee werkenden, kinderen van 1 en 3, laag inkomen (35.000 + partner 30.000 voltijds) | +6.000 | −920 | −510 | +4.620 | +3.340 | +90 | +60 |
+| Twee werkenden, kinderen van 1 en 3, middeninkomen (55.000 + partner 45.000 voltijds) | +9.000 | −2.970 | −510 | +3.720 | +4.720 | +70 | +90 |
+| Twee werkenden, kinderen van 1 en 3, hoger inkomen (90.000 + partner 75.000 voltijds) | +15.000 | −5.860 | −510 | +1.620 | +6.600 | +30 | +130 |
+| Alleenstaande ouder, kind van 2 (35.000 voltijds) | +7.000 | −260 | −260 | +6.740 | +4.240 | +130 | +80 |
+| Zzp'er, extra klus van een dag per week (winst 45.000 bij vier dagen) | +11.250 | 0 | 0 | +5.880 | +5.810 | +110 | +110 |
+
+Opvang 11 uur per dag, 52 weken, tegen de maximumuurprijs. GLP na acht jaar, zonder overgangsgarantie. Statisch en indicatief.
+
+**Wat opvalt.** Voor middeninkomens en hogere inkomens levert een extra dag in het GLP-stelsel meer op, vooral door de goedkopere opvang. Voor de minstverdienende ouder met een laag inkomen en voor de alleenstaande ouder levert een extra dag minder op dan nu: nu betalen zij door de combinatiekorting vaak geen belasting over die dag, in het GLP-stelsel wel. Dat botst met de belofte dat meer werken altijd merkbaar loont en staat als keuze in [SAMENHANG.md](../SAMENHANG.md).
+
+## Wat dit model is, en wat niet
+
+Een open rekenhulp per huishouden, [gevalideerd](VALIDATIE.md) tegen gepubliceerde bedragen en gewogen met CBS-data. Statisch: gedragseffecten, zoals meer werken omdat werken meer loont, zijn niet meegerekend. Btw zit er alleen in voor de horeca; de CO₂-prijs met terugsluis ([punt 26](../punten/26-energierekening/README.md)) en box 2 en 3 zitten er niet in. Het is geen model zoals dat van het CPB.
+
 ## Wat er wel en niet in zit
 
 **Nu (2026):**

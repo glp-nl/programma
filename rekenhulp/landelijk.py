@@ -8,7 +8,8 @@ Ijking: de inkomens zijn geschaald zodat de box 1-opbrengst nu circa 138 miljard
 loon- en inkomensheffing in 2025, inclusief box 2 en 3). De zorgtoeslag komt dan uit op 4,9 miljard
 (werkelijk circa 6,5): het model mist nog lage inkomens. Gedragseffecten zitten er niet in.
 
-Gebruik: python3 landelijk.py            (vanuit de map rekenhulp)
+Gebruik: python3 landelijk.py              (kosten)
+        python3 landelijk.py --verdeling  (wie gaat erop vooruit of achteruit)
 Bron: https://opendata.cbs.nl/ODataApi/odata/83932NED
 """
 import json, sys, importlib.util
@@ -76,7 +77,7 @@ for x in d:
         doel = best + ZORGPREMIE * volw
         uk = t not in ('alleen_aow', 'paar_aow') and doel / volw < UITKERING_GRENS
         s = zoek(f, doel, uk)
-        cellen.append((t, n * w, f(s, uk)))
+        cellen.append((t, n * w, f(s, uk)))  # (type, aantal huishoudens, huishouden)
 
 def som(G):
     tot = dict(n=0, bel=0, zt=0, kgb=0, kosten=0)
@@ -87,6 +88,57 @@ def som(G):
         tot['n'] += n; tot['bel'] += n * nu['belasting']; tot['zt'] += n * nu['zorgtoeslag']; tot['kgb'] += n * nu['kgb']; tot['kosten'] += n * k
         pt[t] = pt.get(t, 0) + n * k
     return tot, pt
+
+GROEPEN = [(0, 25_000, 'tot 25.000'), (25_000, 40_000, '25.000 tot 40.000'), (40_000, 60_000, '40.000 tot 60.000'),
+           (60_000, 90_000, '60.000 tot 90.000'), (90_000, 1e12, '90.000 en meer')]  # besteedbaar inkomen nu
+NAMEN = {'alleen_jong': 'Alleenstaand', 'alleen_aow': 'Alleenstaand, AOW', 'paar_jong': 'Paar zonder kinderen',
+         'paar_aow': 'Paar, AOW', 'paar_kind': 'Paar met kinderen', 'eenouder': 'Alleenstaande ouder',
+         'paar_volw_kind': 'Paar met volwassen kind', 'eenouder_volw_kind': 'Ouder met volwassen kind',
+         'overig': 'Overig'}
+
+
+def verdeling(grens=100):
+    """Aandeel huishoudens dat structureel vooruitgaat, gelijk blijft (binnen grens euro per jaar) of
+    achteruitgaat, per groep besteedbaar inkomen nu en per huishoudtype. Structureel = na acht jaar,
+    zonder overgangsgarantie en zonder kindtegoed (dat is geen inkomen). Laatste kolom: achteruit in de
+    overgangsjaren, met garantie (de garantie telt het kindtegoed mee, zoals in rekenhulp.py)."""
+    per = {}
+    for t, n, h in cellen:
+        nu = r.nu_huishouden(h)['netto']
+        g = r.glp_huishouden(h, dict(r.GLP_OVERGANG, garantie=False))
+        d = g['netto'] - g.get('kindtegoed', 0) - nu
+        dg = r.glp_huishouden(h, r.GLP_OVERGANG)['netto'] - nu
+        groep = next(naam for lo, hi, naam in GROEPEN if lo <= nu < hi)
+        for sleutel in (('inkomen', groep), ('type', NAMEN[t]), ('totaal', 'Alle huishoudens')):
+            v = per.setdefault(sleutel, dict(n=0, op=0, gelijk=0, af=0, verlies=0, af_garantie=0))
+            v['n'] += n
+            if d > grens: v['op'] += n
+            elif d < -grens: v['af'] += n; v['verlies'] += n * d
+            else: v['gelijk'] += n
+            if dg < -grens: v['af_garantie'] += n
+    return per
+
+
+def markdown_verdeling():
+    v = verdeling()
+    print('| Groep | Huishoudens (mln) | Vooruit | Gelijk | Achteruit | Gemiddeld verlies wie achteruitgaat | Achteruit in de overgang, met garantie |')
+    print('| --- | --- | --- | --- | --- | --- | --- |')
+    volgorde = [g[2] for g in GROEPEN]
+    sleutels = (sorted([k for k in v if k[0] == 'inkomen'], key=lambda k: volgorde.index(k[1]))
+                + [k for k in v if k[0] == 'type'] + [('totaal', 'Alle huishoudens')])
+    for k in sleutels:
+        a = v[k]
+        pct = lambda x: f"{x / a['n']:.0%}"
+        gem = f"{-a['verlies'] / a['af']:,.0f}".replace(',', '.') if a['af'] else '-'
+        label = ('Besteedbaar nu ' if k[0] == 'inkomen' else '') + k[1]
+        aantal = f"{a['n'] / 1e6:.2f}".replace('.', ',')
+        print(f"| {label} | {aantal} | {pct(a['op'])} | {pct(a['gelijk'])} | {pct(a['af'])} | {gem} | {pct(a['af_garantie'])} |")
+
+
+if __name__ == '__main__' and '--verdeling' in sys.argv:
+    print('Structureel, na acht jaar zonder overgangsgarantie. Vooruit of achteruit: meer dan 100 euro per jaar.\n')
+    markdown_verdeling()
+    sys.exit(0)
 
 if __name__ == '__main__':
     print(f"huishoudens in model: {sum(c[1] for c in cellen)/1e6:.2f} mln, overgeslagen (besteedbaar < 5.000): {overgeslagen/1e6:.2f} mln")
