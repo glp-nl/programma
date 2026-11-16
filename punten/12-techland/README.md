@@ -16,6 +16,7 @@ Innovatie is hoe we ons verdienvermogen, onze zorg en het klimaatprobleem tegeli
 **1. Vijf centra van wereldniveau**
 
 - Chips en hightech (Brainport Eindhoven), kanker en life sciences (Amsterdam en Leiden), voedsel en landbouw (Wageningen), energie, waterstof en logistiek (Rotterdam), en water en delta (Delft).
+- In de life sciences hoort ook onderzoek naar nieuwe medicijnen tegen depressie en PTSS, zoals psilocybine en MDMA ([punt 19](../19-veiligheid-gemeenten-mobiliteit/README.md)).
 - Per centrum regelt de overheid de voorwaarden: voorrang op het stroomnet ([punt 11](../11-landbouw-stikstof-stroomnet/README.md)), woningen voor werknemers ([punt 13](../13-wonen/README.md)) en vergunningen binnen een vaste wettelijke termijn. Geen extra subsidie en geen nieuwe organisatie; de bestaande regionale ontwikkelmaatschappijen voeren uit.
 
 **2. Talent**
