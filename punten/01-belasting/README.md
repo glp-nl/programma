@@ -25,7 +25,7 @@
 - **Laag btw-tarief alleen nog voor boodschappen, cultuur en sport.** Voedsel blijft 9%. Kaartjes voor podia, musea en concerten, boeken en sportbeoefening blijven ook 9%: een gezonde en fitte samenleving drukt minder op de zorg, en bij cultuur komt het geld via het publiek bij de makers ([punt 23: Cultuur en media](../23-cultuur-en-media/README.md)). Horeca, logies, bloemen en andere producten die nu laag belast zijn, gaan naar 21%. Het hele verlaagde tarief kostte de schatkist [naar verwachting 13,4 miljard in 2023](https://zoek.officielebekendmakingen.nl/blg-1086482.pdf); met de uitzonderingen voor voedsel, cultuur en sport blijft daarvan naar eigen schatting 3 tot 5 miljard over. Het kabinet keek zelf al naar [een uniform tarief met een uitzondering voor voedingsmiddelen](https://staten-generaal.nl/9370000/1/j4nvi0xeni9vr2l_j9vvkfvj6b325az/vmkw4qgsr0xo/f=/vmkt4p1b4yze.pdf). Belasting op consumptie remt werk minder af dan belasting op inkomen. Vrijstellingen voor zorg en onderwijs blijven bestaan.
 - **Roken wordt duurder, samen met de buurlanden.** Een pakje kost nu [11,50 tot 13,50 euro](https://nos.nl/l/2623040), en de accijns bracht in 2025 nog [2,6 miljard op, 15% minder dan een jaar eerder](https://www.accountancyvanmorgen.nl/2026/04/20/overheid-ontvangt-minder-inkomsten-uit-tabaksaccijns/). Rokers wijken uit naar de grens: in 2023 kwam [ongeveer 40% van de rookwaar uit goedkopere landen](https://www.taxlive.nl/nl/documenten/nieuws/rokers-kopen-meer-tabak-in-het-buitenland-door-accijnsverhoging/). Daarom stemmen wij verdere verhogingen af met België en Duitsland, dat [de prijs richting 12 euro in 2030 brengt](https://www.welingelichtekringen.nl/economie/sigaretten-drank-en-frisdrank-halen-in-duitsland-het-wordt-daar-duurder-maar-zoveel-mag-je-nog-altijd-meenemen), en zetten we in op hogere Europese minimumtarieven. Vapes en nieuwe nicotineproducten krijgen dezelfde regels als sigaretten. Eerlijk: dit is gezondheidsbeleid, geen geldbron. Volgens het kabinet levert [een hogere accijns nu geen extra opbrengst meer op](https://zoek.officielebekendmakingen.nl/ah-1258625.pdf).
 
-**Wie gaat erop vooruit en wie achteruit?** Zo pakt de werkhypothese uit, in euro per jaar, voor belasting, kortingen, toeslagen en kindregelingen samen. De kolommen zijn het bruto inkomen van het huishouden. Hypotheekrenteaftrek en btw zitten er niet in; die staan in het [dossier Koopkracht](../../dossiers/koopkracht.md).
+**Wie gaat erop vooruit en wie achteruit?** Zo pakt de werkhypothese na acht jaar uit, in euro per jaar ten opzichte van nu, voor belasting, kortingen, toeslagen en kindregelingen samen. De kolommen zijn het bruto inkomen van het huishouden. Hypotheekrenteaftrek en btw zitten er niet in; die staan in het [dossier Koopkracht](../../dossiers/koopkracht.md).
 
 | Huishouden | 15.000 | 25.000 | 35.000 | 50.000 | 75.000 | 100.000 | 150.000 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -38,20 +38,34 @@
 | AOW met pensioen | +490 | +60 | +50 | +370 | +630 | +760 | +760 |
 | Uitkering | −90 | −90 |  |  |  |  |  |
 
-**Tijdelijk, en daarna.** De tabel laat de stand na acht jaar zien, als de rekening nog betaald wordt. Wie dan inlevert, doet dat door drie dingen: twee tijdelijke heffingen, het toptarief van 49,5% dat als laatste omlaag gaat, en aftrekposten die verdwijnen, zoals de hypotheekrenteaftrek en de mkb-winstvrijstelling. De zorgbijdrage boven 150.000 euro en de AOW-bijdrage vervallen na acht jaar vanzelf, want zo staat het in de wet. Daarna gaat de belasting omlaag naar twee schijven, 35% en 45%, zodra het structurele tekort onder de 1% zit. Wat dat doet, in euro per jaar ten opzichte van nu, met de hypotheekrenteaftrek en de mkb-winstvrijstelling helemaal afgebouwd:
+**En na die acht jaar?** De tabel hierboven is de stand na acht jaar. Daarna verandert er nog drie keer iets.
 
-| Huishouden | Eindbeeld, met tijdelijke heffingen | Tijdelijke heffingen vervallen | Daarna twee schijven, 35% en 45% |
+1. **De tijdelijke heffingen vervallen.** De zorgbijdrage boven 150.000 euro en de AOW-bijdrage staan met een einddatum van acht jaar in de wet.
+2. **De laatste aftrekposten verdwijnen.** De hypotheekrenteaftrek en de mkb-winstvrijstelling boven 50.000 euro winst bouwen verder af.
+3. **De belasting gaat omlaag naar twee schijven, 35% en 45%.** Dat gebeurt pas als het structurele tekort onder de 1% zit. Het kost ongeveer 9,5 miljard per jaar en is dus geen garantie. In het middenscenario zit het tekort na acht jaar nog op 1,2% ([punt 6](../06-begroting-en-rekensom/README.md)).
+
+Wat een huishouden per stap overhoudt, in euro per jaar ten opzichte van nu:
+
+| Huishouden | Na acht jaar | Later, zonder belastingverlaging | Later, met twee schijven |
 | --- | --- | --- | --- |
-| Zzp'er, 75.000 euro winst | −470 | −470 | +580 |
-| Zzp'er, 100.000 euro winst | −770 | −770 | +1.190 |
-| Zzp'er, 150.000 euro winst | −2.560 | −2.560 | +1.650 |
-| Paar, 100.000 en 50.000 euro | −400 | −400 | +2.420 |
-| Alleenstaand, 200.000 euro | −1.440 | +990 | +7.730 |
-| Gezin met hypotheek (Mark en Fatima) | +850 | +850 | +1.790 |
+| Alleenstaande werknemer, 50.000 euro | +800 | +800 | +1.380 |
+| Tweeverdieners met twee kinderen, 75.000 euro | +3.600 | +3.600 | +4.360 |
+| Gezin met hypotheek (Mark en Fatima) | +730 | +1.070 | +2.010 |
+| AOW met pensioen, 50.000 euro | +370 | +1.250 | +1.830 |
 | Uitkering, 15.000 euro | −90 | −90 | +20 |
-| Landelijk structureel achteruit | 8% | 7% | 2% |
+| Paar, 100.000 en 50.000 euro | −400 | −400 | +2.420 |
+| Zzp'er, 75.000 euro winst | +250 | −470 | +580 |
+| Zzp'er, 150.000 euro winst | +580 | −2.560 | +1.650 |
+| Alleenstaand, 200.000 euro | −1.440 | +990 | +7.730 |
 
-Wie succes heeft, gaat er dus uiteindelijk het meest op vooruit. De verlaging is wel geen garantie: ze kost ongeveer 9,5 miljard per jaar en komt pas als de begroting het toelaat. In het middenscenario zit het tekort na acht jaar nog op 1,2% ([punt 6](../06-begroting-en-rekensom/README.md)). Wie een hypotheek heeft, levert de aftrek in. Wie aflost, heeft dan wel veel minder rente om af te trekken; het gezin in de tabel kocht in 2026 en lost in dertig jaar af ([rekenhulp](../../rekenhulp/README.md#hypotheek-in-de-tijd)). Met een grote hypotheek of zonder aflossing valt het minder gunstig uit.
+"Later" is na stap 1 en 2. De laatste kolom is na stap 3.
+
+- De meeste huishoudens blijven op een plus, met of zonder belastingverlaging.
+- Zzp'ers met een hoge winst leveren in zodra de mkb-winstvrijstelling boven 50.000 euro winst weg is. Met twee schijven komen ze weer op een plus.
+- Hoge inkomens dragen de eerste acht jaar het meest bij en krijgen daarna het meest terug.
+- Landelijk gaat zonder belastingverlaging 7% van de huishoudens er structureel op achteruit. Met twee schijven is dat 2%.
+
+Het gezin met hypotheek kocht in 2026 en lost in dertig jaar af ([rekenhulp](../../rekenhulp/README.md#hypotheek-in-de-tijd)). Met een grote hypotheek of zonder aflossing valt het minder gunstig uit.
 
 Bron: de [rekenhulp](../../rekenhulp/README.md), waarmee je ook je eigen huishouden kunt nalopen. Landelijk kost het stelsel volgens het [rekenmodel op CBS-data](../../rekenhulp/README.md) ongeveer 8 miljard per jaar. Wie werkt, gaat er vaker op vooruit dan wie niet werkt. Dat is bewust: werken moet lonen. De kortingen hangen niet af van het inkomen van je partner of je vermogen, dus terugvorderen achteraf bestaat niet meer. Tijdens de overgang wordt een netto verlies de eerste jaren bijgepast ([punt 2](../02-toeslagen/README.md)).
 

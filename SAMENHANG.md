@@ -4,10 +4,10 @@ Werkdocument van de redactie. Hier staat wat bij het bijwerken van het programma
 
 ## Voor de interne discussie
 
-**Het verhaal: nu samen investeren, later gaat iedereen erop vooruit.** Voorstel van 16 november 2026. Wat de rekenhulp erover zegt (punt 1, tabel "Tijdelijk, en daarna"):
+**Het verhaal: nu samen investeren, later gaat iedereen erop vooruit.** Voorstel van 16 november 2026. Wat de rekenhulp erover zegt (punt 1, tabel "En na die acht jaar?"):
 
 - Klopt voor bijna iedereen: na het vervallen van de tijdelijke heffingen en de stap naar twee schijven gaat nog 2% structureel achteruit, tegen 8% in het eindbeeld met heffingen. Hoge inkomens en zzp'ers met een hoge winst gaan er dan juist het meest op vooruit.
-- Bijgesteld op 16 november 2026 (laat): de rekenhulp hield de hypotheekrente zeventien jaar gelijk. Met aflossing, inflatie en WOZ-stijging komt het gezin uit de rekenhulp ook zonder aftrek op een plus (+850 in het eindbeeld, +1.790 na de stap naar twee schijven). Wie inlevert: alleenstaande kopers (een paar honderd euro), grote hypotheken (ruim 3.000 bij 770.000 euro) en nieuwe kopers. "Iedereen" blijft dus niet waar, maar de groep is kleiner dan gedacht. Eerst langs de econoom (`python3 rekenhulp/rekenhulp.py --hypotheek`).
+- Bijgesteld op 16 november 2026 (laat): de rekenhulp hield de hypotheekrente zeventien jaar gelijk. Met aflossing, inflatie en WOZ-stijging komt het gezin uit de rekenhulp ook zonder aftrek op een plus (+1.070 in het eindbeeld, +2.010 na de stap naar twee schijven, zonder btw op horeca). Wie inlevert: alleenstaande kopers (een paar honderd euro), grote hypotheken (ruim 3.000 bij 770.000 euro) en nieuwe kopers. "Iedereen" blijft dus niet waar, maar de groep is kleiner dan gedacht. Eerst langs de econoom (`python3 rekenhulp/rekenhulp.py --hypotheek`).
 - Voorwaardelijk: de stap naar twee schijven kost ongeveer 9,5 miljard per jaar en komt pas als het tekort onder 1% zit. In het middenscenario is het na acht jaar nog 1,2%. Alleen het vervallen van de zorgbijdrage en de AOW-bijdrage is zeker, want dat staat in de wet.
 - Mogelijke formulering: "Iedereen draagt nu bij om de rekening te betalen. Daarna gaat de belasting omlaag, voor iedereen die werkt, en wie het meest bijdroeg, krijgt dan ook het meest terug." Te bespreken: hoe eerlijk we zijn over de woningbezitters en over de voorwaarde.
 - Vragen voor de groep: willen we de hogere inkomens in de eerste acht jaar ontzien (zorgbijdrage schrappen kost 1,7 miljard, toptarief eerder omlaag kost meer), terwijl het middenscenario al circa 3 miljard tekortkomt?
@@ -25,7 +25,7 @@ Werkdocument van de redactie. Hier staat wat bij het bijwerken van het programma
 - Tussenweg: 1% structureel als doel houden en 2% vastleggen als harde bovengrens voor het feitelijke tekort, ook in slechte jaren. Dan klopt "altijd 2% of lager" en blijft het schuldanker staan. Het structurele gat van circa 3 miljard lost dat niet op.
 - Of we beter zijn dan andere partijen, is niet onderbouwd; alleen te vergelijken met een bron zoals Keuzes in Kaart van het CPB.
 
-**Hypotheekrenteaftrek.** Politiek het gevoeligste punt en de grootste enkele dekking: 6 tot 7 miljard in jaar acht, op een midden van circa 27. De aftrek kost 12,1 miljard in 2027 (Miljoenennota 2027, bijlage 4) en stijgt elk jaar. De overgangsgarantie geldt er bewust niet voor; het gezin met hypotheek uit de rekenhulp leverde in het oude model, zonder aflossing, 3.030 euro per jaar in; met aflossing komt het op een plus van 850. Alleenstaande kopers en grote hypotheken leveren wel in. Al ingebouwd: afbouw pas vanaf jaar 3 in vijftien jaar, meeneemregeling bij verhuizen, opbouwrekening en startersvrijstelling.
+**Hypotheekrenteaftrek.** Politiek het gevoeligste punt en de grootste enkele dekking: 6 tot 7 miljard in jaar acht, op een midden van circa 27. De aftrek kost 12,1 miljard in 2027 (Miljoenennota 2027, bijlage 4) en stijgt elk jaar. De overgangsgarantie geldt er bewust niet voor; het gezin met hypotheek uit de rekenhulp leverde in het oude model, zonder aflossing, 3.030 euro per jaar in; met aflossing komt het op een plus van ruim 1.000. Alleenstaande kopers en grote hypotheken leveren wel in. Al ingebouwd: afbouw pas vanaf jaar 3 in vijftien jaar, meeneemregeling bij verhuizen, opbouwrekening en startersvrijstelling.
 
 Knoppen, niet gekozen:
 
