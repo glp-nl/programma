@@ -1,0 +1,16 @@
+# Vier vaste typen publicaties. Niet uitbreiden zonder akkoord van de redactie.
+typen:
+  analyse:
+    naam: "Analyse"
+    omschrijving: "Een onderwerp grondig onderzoeken, met data en bronnen."
+  opinie:
+    naam: "Opinie"
+    omschrijving: "Een duidelijke politieke stelling innemen."
+  beleidsvoorstel:
+    naam: "Beleidsvoorstel"
+    omschrijving: "Een concreet alternatief uitwerken."
+  achtergrond:
+    naam: "Achtergrond"
+    omschrijving: "Uitleg over cijfers, bronnen en afwegingen."
+volgorde: [analyse, opinie, beleidsvoorstel, achtergrond]
+maanden: [januari, februari, maart, april, mei, juni, juli, augustus, september, oktober, november, december]

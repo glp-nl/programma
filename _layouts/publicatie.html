@@ -1,0 +1,32 @@
+---
+layout: default
+---
+{%- assign th = site.data.punten.thema | where: "id", page.thema | first -%}
+{%- assign woorden = content | number_of_words -%}{%- assign min = woorden | divided_by: 200 | plus: 1 -%}
+<article>
+  <div class="labels" style="margin-bottom:16px">
+    <span class="tag tag-type">{{ site.data.publicaties.typen[page.type].naam }}</span>
+    <a class="tag tag-thema" href="{{ '/themas/' | append: page.thema | append: '/' | relative_url }}">{{ th.titel }}</a>
+    {%- if page.status != "gepubliceerd" %}<span class="tag tag-thema">Concept, niet gepubliceerd</span>{% endif %}
+  </div>
+  <h1>{{ page.title }}</h1>
+  <p class="meta">{% include datum.html d=page.datum %} · {{ page.auteurs | join: ", " }} · {{ page.leestijd | default: min }} min lezen</p>
+  <p class="samenvatting" style="margin-top:1.5rem">{{ page.samenvatting }}</p>
+  {{ content }}
+  {%- if page.punten.size > 0 %}
+  <h2>Gerelateerd in het programma</h2>
+  <ul>
+    {%- for nr in page.punten %}
+    {%- for t in site.data.punten.thema %}{% for p in t.punten %}{% if p.nr == nr %}
+    <li><a href="{{ '/punten/' | append: p.map | append: '/' | relative_url }}">Punt {{ p.nr }}: {{ p.titel }}</a></li>
+    {%- endif %}{% endfor %}{% endfor %}
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+  <h2>Reageer of verbeter</h2>
+  <p>Zie je een fout, een betere bron of een sterker argument? <a href="{{ site.github_repo }}/issues/new/choose">Open een issue</a> of <a href="{{ site.github_repo }}/edit/main/{{ page.path }}">stel een wijziging voor</a>. Hoe dat werkt, staat in <a href="{{ '/CONTRIBUTING.html' | relative_url }}">Meeschrijven</a>.</p>
+  {%- assign naam = page.auteurs | join: ", " %}
+  {%- if page.ai_regel != "geen" %}
+  <p class="ai-regel">{% if page.ai_regel %}{{ page.ai_regel }}{% else %}Geschreven met hulp van AI. Inhoud en standpunt: {{ naam }}. <a href="{{ '/over/#ai' | relative_url }}">Zo werken we</a>.{% endif %}</p>
+  {%- endif %}
+</article>

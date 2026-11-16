@@ -91,10 +91,13 @@ a.kaart:hover { color: var(--inkt); }
 .lift:hover { box-shadow: var(--schaduw-hover); }
 .kaart-titel { margin: 0; font-family: var(--font-kop); font-weight: 800; font-size: 26px; line-height: 1.15; letter-spacing: -.02em; color: var(--zeegroen-diep); }
 .kaart p { margin: 0; font-size: 16px; line-height: 1.55; color: var(--tekst); }
+.kaart .kaart-titel { font-size: 26px; line-height: 1.15; color: var(--zeegroen-diep); }
+.kaart-groen .kaart-titel { color: var(--wit); }
 .kaart .verder { margin-top: auto; padding-top: 4px; font-size: 14px; font-weight: 600; color: var(--zeegroen); }
 .kaart-groen { background: var(--zeegroen); border-color: var(--zeegroen); color: var(--wit); }
 .kaart-groen .kaart-titel { color: var(--wit); }
 .kaart-groen p { color: var(--op-donker-zacht); }
+.kaart.kaart-groen .kaart-titel { color: var(--wit); }
 .kaart-tint { background: var(--tint); border-color: var(--tint); }
 .raster-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--gap); }
 .raster-pub { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--gap); }
@@ -102,7 +105,7 @@ a.kaart:hover { color: var(--inkt); }
 /* Groen, Vrij, Eerlijk */
 .beloften { padding-top: 24px; padding-bottom: 72px; }
 .belofte { min-height: 220px; padding: 32px; gap: 12px; }
-.belofte .kaart-titel { font-size: 40px; }
+.kaart.belofte .kaart-titel { font-size: 40px; }
 .belofte p { font-size: 17px; }
 
 /* Open source band */
@@ -112,13 +115,13 @@ a.kaart:hover { color: var(--inkt); }
 .stappen li { display: flex; gap: 18px; align-items: flex-start; background: rgba(255, 255, 255, .1); border: 1.5px solid rgba(255, 255, 255, .45); border-radius: var(--r-stap); padding: 22px; box-shadow: 0 10px 28px rgba(0, 0, 0, .18); }
 .stap-nr { flex: none; width: 44px; height: 44px; border-radius: var(--r-icoon); background: var(--wit); color: var(--zeegroen-diep); display: grid; place-items: center; font-family: var(--font-kop); font-weight: 800; font-size: 20px; }
 .stappen strong { display: block; font-size: 18px; color: var(--wit); }
-.stappen span { font-size: 16px; line-height: 1.5; color: var(--op-donker-zacht); }
+.stappen li > div > span { font-size: 16px; line-height: 1.5; color: var(--op-donker-zacht); }
 
 /* Bento met thema's */
 .bento { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap); }
 .bento .kaart { min-height: 180px; }
 .bento .groot { min-height: 260px; padding: 32px; justify-content: space-between; }
-.bento .groot .kaart-titel { font-size: 34px; }
+.bento .kaart.groot .kaart-titel { font-size: 34px; }
 .s4 { grid-column: span 4; } .s5 { grid-column: span 5; } .s6 { grid-column: span 6; } .s7 { grid-column: span 7; }
 @media (max-width: 900px) { .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); } .s4, .s5, .s6, .s7 { grid-column: span 2; } }
 
@@ -130,8 +133,8 @@ a.kaart:hover { color: var(--inkt); }
 .meta { margin: 0; font-size: 14px; color: var(--tekst-muted); }
 
 /* Cijfers */
-.cijfer { margin: 0; font-family: var(--font-kop); font-weight: 800; font-size: 64px; line-height: 1; letter-spacing: -.04em; color: var(--zeegroen); }
-.cijfer.diep { color: var(--zeegroen-diep); }
+.kaart .cijfer, .cijfer { margin: 0; font-family: var(--font-kop); font-weight: 800; font-size: 64px; line-height: 1; letter-spacing: -.04em; color: var(--zeegroen); }
+.kaart .cijfer.diep { color: var(--zeegroen-diep); }
 
 /* Rekenhulp */
 .reken { display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start; }
@@ -209,5 +212,5 @@ a.kaart:hover { color: var(--inkt); }
   .paneel, .reken .paneel { padding: 22px; }
   .menu .btn { margin-left: 0; }
   .site-header { position: relative; }
-  .cijfer { font-size: 52px; }
+  .kaart .cijfer { font-size: 52px; }
 }

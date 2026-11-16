@@ -2,6 +2,7 @@
 layout: default
 title: Nederland weer op koers.
 full: true
+bento_volgorde: [werk, innovatie, onderwijs, groen, migratie, overheid, wonen, zorg, veiligheid, wereld]
 bento:
   werk: "s7 groot kaart-groen"
   innovatie: "s5 groot kaart-tint"
@@ -77,7 +78,8 @@ bento:
       <p class="inleiding">Per punt de hoofdlijn, de uitwerking, wat het kost en de sterkste tegenargumenten.</p>
     </div></div>
     <div class="bento">
-      {%- for t in site.data.punten.thema %}
+      {%- for id in page.bento_volgorde %}
+      {%- assign t = site.data.punten.thema | where: "id", id | first %}
       {%- assign stijl = page.bento[t.id] | default: 's4' %}
       <a class="kaart lift {{ stijl }}" href="{{ '/themas/' | append: t.id | append: '/' | relative_url }}">
         <div style="display:flex;flex-direction:column;gap:10px">

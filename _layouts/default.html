@@ -39,10 +39,22 @@
     </div>
   </nav>
 </header>
+{%- assign dossier = nil -%}
+{%- if page.path contains 'dossiers/' and page.path != 'dossiers/README.md' -%}
+  {%- assign dossier_id = page.path | remove: 'dossiers/' | remove: '.md' -%}
+  {%- assign dossier = site.data.dossiers | where: "id", dossier_id | first -%}
+{%- endif -%}
 {% if page.full %}<main id="inhoud">
 {{ content }}
 </main>{% else %}<main id="inhoud" class="wrap content{% if page.path contains 'punten/' %} punt{% endif %}">
+{%- if dossier %}
+<p class="balk">Levend document · laatst bijgewerkt {% assign bijgewerkt = site.data.bijgewerkt[page.path] %}{% if bijgewerkt %}{% include datum.html d=bijgewerkt %}{% else %}onbekend{% endif %} · <a href="{{ site.github_repo }}/issues?q=is%3Aopen+label%3A%22dossier%3A{{ dossier.id }}%22">Doe mee op GitHub</a></p>
+{%- endif %}
 {{ content }}
+{%- if dossier %}
+<h2>Wijzigingsgeschiedenis en open vragen</h2>
+<p><a href="{{ site.github_repo }}/commits/main/{{ page.path }}">Wijzigingsgeschiedenis</a> van dit dossier: wat er veranderde, wie het voorstelde en waarom. <a href="{{ site.github_repo }}/issues?q=is%3Aopen+label%3A%22dossier%3A{{ dossier.id }}%22">Open vragen</a> staan als issue met het label <code>dossier:{{ dossier.id }}</code>.</p>
+{%- endif %}
 </main>{% endif %}
 <footer class="site-footer">
   <div class="wrap-wide footer-row">

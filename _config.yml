@@ -5,6 +5,16 @@ github_repo: https://github.com/GLU-NL/programma
 markdown: kramdown
 kramdown:
   auto_ids: true
+collections:
+  publicaties:
+    output: true
+    permalink: /publicaties/:name/
+defaults:
+  - scope:
+      path: ""
+      type: publicaties
+    values:
+      layout: publicatie
 plugins:
   - jekyll-readme-index
   - jekyll-relative-links

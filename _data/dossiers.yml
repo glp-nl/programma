@@ -1,0 +1,41 @@
+# Levende dossiers: titel, thema (id uit punten.yml), korte omschrijving en GitHub-label.
+- id: rekensom
+  titel: "Rekensom"
+  thema: overheid
+  omschrijving: "Elke maatregel apart, elke euro één keer, elk jaar zichtbaar."
+- id: zorg
+  titel: "Zorg"
+  thema: zorg
+  omschrijving: "De zorg groeit mee met de vergrijzing, niet harder. Dekken onze maatregelen dat?"
+- id: wonen
+  titel: "Wonen"
+  thema: wonen
+  omschrijving: "Van bouwen, bouwen, bouwen naar grond, aantallen per regio en snellere procedures."
+- id: migratie
+  titel: "Migratie"
+  thema: migratie
+  omschrijving: "Vier routes, een puntensysteem en een juridische toets."
+- id: vermogen
+  titel: "Vermogen"
+  thema: werk
+  omschrijving: "Een eerlijke box 3 die spaarders en kleine beleggers ontziet."
+- id: werk
+  titel: "Werk"
+  thema: werk
+  omschrijving: "Het Deense model als één pakket, met de verzekering voor zelfstandigen."
+- id: koopkracht
+  titel: "Koopkracht"
+  thema: werk
+  omschrijving: "Wat houdt een huishouden over, met huur, hypotheek en btw erbij?"
+- id: co2-prijs
+  titel: "CO₂-prijs"
+  thema: groen
+  omschrijving: "De formule waarmee de prijs vanzelf stijgt als Nederland achterloopt."
+- id: europa
+  titel: "Europa"
+  thema: wereld
+  omschrijving: "Wat we per se willen, wat we graag willen en waar we op toegeven."
+- id: uitvoering
+  titel: "Uitvoering"
+  thema: overheid
+  omschrijving: "Wat het programma per dienst vraagt, en in welke volgorde."

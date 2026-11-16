@@ -1,0 +1,85 @@
+---
+layout: default
+title: Publicaties en dossiers
+full: true
+---
+{%- assign pubs = site.publicaties | where: "status", "gepubliceerd" | sort: "datum" | reverse -%}
+<section class="sectie">
+  <div class="wrap-wide">
+    <div class="sectie-kop"><div>
+      <p class="eyebrow">Publicaties en inzichten</p>
+      <h1 class="h2">Hoe we denken, onderzoeken en meepraten</h1>
+      <p class="inleiding">Het programma zegt wat we willen. Hier laten we zien hoe we tot die keuzes komen: analyses met data en bronnen, opinies met een duidelijke stelling, uitgewerkte beleidsvoorstellen en achtergrond bij cijfers en afwegingen. Daarnaast de dossiers: levende werkdocumenten waar iedereen aan meeschrijft.</p>
+    </div></div>
+    <div class="knoppen" style="margin-bottom:40px">
+      <a class="btn btn-primair" href="#publicaties">Publicaties</a>
+      <a class="btn btn-tint" href="#dossiers">Dossiers</a>
+    </div>
+
+    <h2 id="publicaties" class="kaart-titel" style="margin:0 0 16px">Publicaties</h2>
+    {%- if pubs.size == 0 %}
+    <p class="inleiding">De eerste publicaties zijn in de maak. Ze verschijnen hier zodra de redactie ze heeft gelezen.</p>
+    {%- else %}
+    <div class="filters" id="filters" hidden>
+      <button type="button" class="pil" data-f="" aria-pressed="true">Alles</button>
+      {%- for t in site.data.publicaties.volgorde %}
+      <button type="button" class="pil" data-f="type:{{ t }}" aria-pressed="false">{{ site.data.publicaties.typen[t].naam }}</button>
+      {%- endfor %}
+      {%- for th in site.data.punten.thema %}{% assign n = pubs | where: "thema", th.id %}{% if n.size > 0 %}
+      <button type="button" class="pil" data-f="thema:{{ th.id }}" aria-pressed="false">{{ th.titel }}</button>
+      {%- endif %}{% endfor %}
+    </div>
+    {%- for t in site.data.publicaties.volgorde %}
+    {%- assign per = pubs | where: "type", t %}
+    {%- if per.size > 0 %}
+    <div class="per-type" data-type="{{ t }}">
+      <h3 class="eyebrow" style="margin:24px 0 12px">{{ site.data.publicaties.typen[t].naam }}</h3>
+      <div class="raster-pub">{% for p in per %}{% include publicatie-kaart.html p=p %}{% endfor %}</div>
+    </div>
+    {%- endif %}
+    {%- endfor %}
+    {%- endif %}
+
+    <h2 id="dossiers" class="kaart-titel" style="margin:72px 0 8px">Dossiers</h2>
+    <p class="inleiding" style="margin-bottom:24px">Geen gedateerde stukken, maar levende documenten. Ze groeien mee met discussie en bijdragen. Elke wijziging blijft zichtbaar.</p>
+    <div class="raster-pub">
+      {%- for d in site.data.dossiers %}
+      {%- assign th = site.data.punten.thema | where: "id", d.thema | first %}
+      {%- assign pad = 'dossiers/' | append: d.id | append: '.md' %}
+      <div class="kaart">
+        <div class="labels"><span class="tag tag-thema">{{ th.titel }}</span></div>
+        <p class="kaart-titel" style="font-size:24px">{{ d.titel }}</p>
+        <p>{{ d.omschrijving }}</p>
+        <p class="meta">Laatst bijgewerkt {% assign bijgewerkt = site.data.bijgewerkt[pad] %}{% if bijgewerkt %}{% include datum.html d=bijgewerkt %}{% else %}onbekend{% endif %}</p>
+        <div class="knoppen" style="margin-top:auto">
+          <a class="btn btn-primair" href="{{ '/dossiers/' | append: d.id | append: '.html' | relative_url }}">Lees het dossier</a>
+          <a class="btn btn-tint" href="{{ site.github_repo }}/issues?q=is%3Aopen+label%3A%22dossier%3A{{ d.id }}%22">Doe mee</a>
+        </div>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+<script>
+(function () {
+  var f = document.getElementById('filters');
+  if (!f) return;
+  f.hidden = false;
+  var knoppen = f.querySelectorAll('.pil');
+  knoppen.forEach(function (b) {
+    b.addEventListener('click', function () {
+      knoppen.forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+      b.setAttribute('aria-pressed', 'true');
+      var w = b.getAttribute('data-f').split(':');
+      document.querySelectorAll('.per-type').forEach(function (blok) {
+        var zichtbaar = 0;
+        blok.querySelectorAll('.kaart').forEach(function (k) {
+          var ok = !w[0] || k.getAttribute('data-' + w[0]) === w[1];
+          k.hidden = !ok; if (ok) zichtbaar++;
+        });
+        blok.hidden = zichtbaar === 0;
+      });
+    });
+  });
+})();
+</script>

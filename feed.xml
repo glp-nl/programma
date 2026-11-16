@@ -1,0 +1,25 @@
+---
+layout: null
+permalink: /feed.xml
+---
+<?xml version="1.0" encoding="utf-8"?>
+{%- assign pubs = site.publicaties | where: "status", "gepubliceerd" | sort: "datum" | reverse %}
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="nl">
+  <title>Groen Liberaal Platform: publicaties</title>
+  <subtitle>Analyses, opinies, beleidsvoorstellen en achtergrond.</subtitle>
+  <link href="{{ '/feed.xml' | absolute_url }}" rel="self"/>
+  <link href="{{ '/publicaties/' | absolute_url }}"/>
+  <id>{{ '/publicaties/' | absolute_url }}</id>
+  <updated>{% if pubs.size > 0 %}{{ pubs.first.datum | date_to_xmlschema }}{% else %}{{ site.time | date_to_xmlschema }}{% endif %}</updated>
+  {%- for p in pubs %}
+  <entry>
+    <title>{{ p.title | xml_escape }}</title>
+    <link href="{{ p.url | absolute_url }}"/>
+    <id>{{ p.url | absolute_url }}</id>
+    <updated>{{ p.datum | date_to_xmlschema }}</updated>
+    <author><name>{{ p.auteurs | join: ", " | xml_escape }}</name></author>
+    <category term="{{ p.type }}"/>
+    <summary>{{ p.samenvatting | xml_escape }}</summary>
+  </entry>
+  {%- endfor %}
+</feed>

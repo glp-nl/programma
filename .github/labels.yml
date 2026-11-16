@@ -1,0 +1,18 @@
+# Labels voor issues. Aanmaken op GitHub via Issues › Labels, of met de GitHub CLI:
+#   gh label create "dossier:zorg" --color 0E6F6B --description "Dossier Zorg"
+- { name: "bron", color: "DDEFEC", description: "Een betere of nieuwere bron" }
+- { name: "rekenfout", color: "FDF1E4", description: "Een bedrag of berekening klopt niet" }
+- { name: "idee", color: "0E6F6B", description: "Nieuw idee of verbetering" }
+- { name: "vraag", color: "EFF6F5", description: "Een vraag over het programma" }
+- { name: "goede eerste bijdrage", color: "7FC4BB", description: "Geschikt om mee te beginnen" }
+- { name: "koers", color: "0A3A39", description: "Koerswijziging, minstens twee weken open" }
+- { name: "dossier:rekensom", color: "0E6F6B" }
+- { name: "dossier:zorg", color: "0E6F6B" }
+- { name: "dossier:wonen", color: "0E6F6B" }
+- { name: "dossier:migratie", color: "0E6F6B" }
+- { name: "dossier:vermogen", color: "0E6F6B" }
+- { name: "dossier:werk", color: "0E6F6B" }
+- { name: "dossier:koopkracht", color: "0E6F6B" }
+- { name: "dossier:co2-prijs", color: "0E6F6B" }
+- { name: "dossier:europa", color: "0E6F6B" }
+- { name: "dossier:uitvoering", color: "0E6F6B" }

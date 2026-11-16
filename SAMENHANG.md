@@ -86,3 +86,13 @@ GLP eindbeeld, zonder overgangsgarantie en zonder kindtegoed. Het landelijke mod
 **Aanbeveling: e (a2 en c), circa 3,6 miljard.** Landelijk gaat dan nog 8% structureel achteruit. Onder de voorbeelden blijven alleen zzp'ers met 75.000 en 100.000 euro winst over (−470 en −770). Dat eerlijk benoemen: wie veel winst maakt als zzp'er, levert iets in voor één regime voor werknemers en zelfstandigen. Samen met de bevinding over een extra werkdag (opdracht 17) is er een tweede keuze: de ouderkorting laten meegroeien met het arbeidsinkomen van de minstverdienende ouder.
 
 Niet aangepast in het programma. Na de keuze: tabel in punt 1, rekenhulp (GLP_OVERGANG en GLP_EIND), de rij "nieuw belastingstelsel" in punt 6 en de bedragen op de website.
+
+## Publicaties en dossiers (opdracht 23)
+
+- **Cijfers in "Werken moet weer lonen" nagelopen** tegen [KVK, belastingtarieven 2026](https://www.kvk.nl/geldzaken/belastingtarieven-2026/): 78.426 euro, 49,5%, afbouw arbeidskorting 6,51% tussen 45.592 en 132.920 euro (samen ongeveer 56%) kloppen. Het kabinetsplan voor de kinderopvang (2029, 96% van de maximumuurprijs) en 55 van de 124 regelingen staan zo ook in punt 2 en 6. Niets herschreven.
+- **Spanning met de rekenhulp.** Het stuk zegt: "wie meer werkt, moet er aantoonbaar op vooruitgaan". De vergelijking van een extra werkdag (opdracht 17) laat zien dat dat in ons stelsel voor de minstverdienende ouder met een laag inkomen en de alleenstaande ouder minder oplevert dan nu. Voor middeninkomens, zoals het gezin in het stuk, levert het juist meer op. Graag vóór publicatie kiezen: de ouderkorting aanpassen (zie opdracht 18) of de zin nuanceren.
+- **Nog in te vullen door de auteur:** "[naam]" in de front matter en de verantwoording, en het vetgedrukte invulvak over de eigen opvangkosten. Het stuk staat op `status: concept` en `published: false`.
+- **Kinderopvang:** in punt 2 staat nu dat het alleen werkt met genoeg plekken en medewerkers, zoals in het stuk. Een concrete maatregel daarvoor heeft het programma nog niet.
+- **Reactietermijn** in CONTRIBUTING: binnen twee weken. Een eigen voorstel; graag bevestigen.
+- **Op GitHub nog doen:** de labels uit `.github/labels.yml` aanmaken. GitHub Discussions staat niet aan (vraagt moderatie, eerst akkoord).
+- **Concepten klaar, niet gepubliceerd:** achtergrond "De Miljoenennota 2027 in vijf cijfers", analyse "Wat levert het Klimaat- en energiefonds op?", beleidsvoorstel "De innovatiebox richten op onderzoek in Nederland", sjablonen voor wonen en een opinie. Zolang er minder dan drie stukken gepubliceerd zijn, toont de voorpagina het blok publicaties niet.
