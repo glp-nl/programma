@@ -2,6 +2,26 @@
 
 Werkdocument van de redactie. Hier staat wat bij het bijwerken van het programma opviel en wat een keuze vraagt. Het programma zelf is niet aangepast waar een keuze nodig is.
 
+## Besluiten 16 november 2026
+
+| Keuze | Besluit | Verwerkt |
+| --- | --- | --- |
+| Niemand structureel achteruit | Variant e: werkkorting bouwt af vanaf 45.000 euro, 1.000 euro extra werkkorting voor zelfstandigen met urencriterium. De formulering "niemand in één klap" blijft | Rekenhulp, punt 1, punt 2, punt 6, voor-jou, voorpagina |
+| Extra werkdag, ouderkorting | Ouderkorting laten meegroeien met het arbeidsinkomen; eerst doorrekenen, dan definitief kiezen | Doorgerekend, zie hieronder; programma nog niet aangepast |
+| Vergrijzing na 2031 | Eerst laten doorrekenen door de econoom, daarna kiezen | Vraag toegevoegd in `toetsing/econoom.md` |
+| Schuld boven 50% | De schuldenrem werkt zoals in punt 6: bij overschrijding moet het tekort sneller omlaag | Geen wijziging nodig |
+| WBSO-uitbetaling | Houden, uitleggen als verschuiving binnen bestaande regelingen | Punt 12 en het concept over de innovatiebox |
+| Bewijzen of stoppen | Subsidies, regels en heffingen vijf jaar; fiscale regelingen tien jaar met een toets na vijf; altijd bewijzen, anders stoppen | Punt 5, punt 12 en het concept over de innovatiebox |
+| Naam onder stukken | "De redactie" tot het besluit over namen | Opiniestuk |
+| Reactietermijn | Vier weken | CONTRIBUTING |
+| GitHub Discussions | Aanzetten zodra de site openbaar is | Nog te doen bij de lancering |
+| Domein | Voorlopig github.io | Geen CNAME |
+| Opvangplekken in punt 2 | Zin blijft staan; maatregel nog uitwerken | Zie Publicaties en dossiers |
+
+**Gevolg van variant e voor de begroting.** Het stelsel kost nu 8,2 miljard in plaats van 4,5 (7,7 in het landelijke model plus 0,5 voor zelfstandigen). De rij in punt 6 is min 7,5 tot 8,5, gedekt 11,5 tot 43,5 (midden circa 27,5). Het middenscenario komt daardoor uit op 1,2% tekort in 2035 in plaats van 0,9%: er staat weer circa 2,5 miljard open. Hoogste schuld in het middenscenario 48,7% in 2032, bij 1 procentpunt minder groei 51,4%. Tegenvallend 2,5% tekort, schuld boven 50% vanaf 2032. Landelijk gaat nu 84% erop vooruit, 7% blijft gelijk en 8% gaat achteruit.
+
+**Nieuwe keuze: hoe dicht je die 2,5 miljard?** Niet gekozen. Mogelijkheden: (a) zo laten en eerlijk zeggen dat het middenscenario het doel net mist; (b) de stap naar twee schijven kleiner maken, want "eerst de werkkorting omhoog" is met variant e al deels gezet; (c) een rij in de rekensom aan de bovenkant van de bandbreedte ophogen, bijvoorbeeld de fiscale regelingen voor bedrijven (2 tot 4), met een bron.
+
 ## Begroting na de Miljoenennota 2027
 
 Stand 16 november 2026. Bron: [Miljoenennota 2027, tabel 2](https://www.rijksfinancien.nl/miljoenennota/2027), [budgettaire tabellen](data/README.md) en `python3 rekenhulp/schuldpad.py`.
@@ -10,24 +30,26 @@ Stand 16 november 2026. Bron: [Miljoenennota 2027, tabel 2](https://www.rijksfin
 
 **Waarom dat met zorg gelezen moet worden.** De raming loopt tot 2031. Daarna lopen zorg en AOW door de vergrijzing verder op; zonder beleid kan het tekort in 2040 4,4% zijn. Die oploop staat niet als opgave in de tabel. Eerder ook niet, maar met een gat van 6,5 miljard was dat minder zichtbaar.
 
-Keuze voor de redactie:
+Besluit 16 november: (c). Eerdere opties:
 
 - (a) Zo laten, met de kanttekening in punt 6 en het dossier Rekensom (zo staat het nu).
 - (b) Een risicorij toevoegen, zoals bij de EU-afdracht: "Risico: oploop vergrijzing na 2031, min 0 tot 10" (ruwweg tot 0,7% bbp in 2035, af te leiden uit de lange-termijnraming van het CPB). Dan is het middenscenario weer een gat van enkele miljarden.
 - (c) De lange-termijnraming van het CPB (CEP 2026) eerst laten doorrekenen door de econoom in `toetsing/` en daarna kiezen.
 
-Aanbeveling: (b). Het past bij "eerlijk over de rekening" en voorkomt dat het programma rooskleuriger oogt door een nieuwe raming.
+Eerdere aanbeveling was (b). Het past bij "eerlijk over de rekening" en voorkomt dat het programma rooskleuriger oogt door een nieuwe raming.
 
 **Schuldpad tegen de grens van 50%.**
 
 | Scenario | Tekort in 2035 | Hoogste schuld |
 | --- | --- | --- |
-| Gunstig | overschot van 0,4% | 47,5% in 2029 |
-| Midden | 0,9% | 48,3% in 2031 |
-| Midden, 1 procentpunt minder groei | 0,9% | 50,6% |
-| Tegenvallend | 2,2% | boven 50% vanaf 2032, 54,1% in 2040 |
+| Gunstig | overschot van 0,1% | 47,6% in 2030 |
+| Midden | 1,2% | 48,7% in 2032 |
+| Midden, 1 procentpunt minder groei | 1,2% | 51,4% |
+| Tegenvallend | 2,5% | boven 50% vanaf 2032, 56,4% in 2040 |
 
-De schuld komt in twee varianten boven de 50%. Opties, niet gekozen:
+Stand na variant e. Eerder (werkhypothese 15 november): gunstig 0,4% overschot, midden 0,9% en 48,3%, tegenvallend 2,2%.
+
+De schuld komt in twee varianten boven de 50%. Besluit 16 november: (a), via de schuldenrem. Opties:
 
 - (a) Een sneller tekortpad in de eerste jaren, zodat de schuld vroeger piekt en lager.
 - (b) De schuldenrem tijdelijk op 52%, met een vast aflospad terug naar onder de 50%.
@@ -48,9 +70,25 @@ De opdracht noemde "Bouwstenen voor een beter belastingstelsel (2022)"; het rapp
 ## Rekenhulp: validatie en weging (opdracht 17)
 
 - **Validatie:** 31 van 31 referenties binnen de tolerantie ([rekenhulp/VALIDATIE.md](rekenhulp/VALIDATIE.md)). Het besteedbaar inkomen van een heel huishouden is nog niet getoetst aan de koopkrachtplaatjes; dat moet met de hand.
-- **Kosten:** het gewogen model komt uit op 4,5 miljard. Dat past in de rij "min 4 tot 5" in punt 6. Geen afwijking.
-- **Verdeling:** structureel gaat 63% van de huishoudens erop vooruit, 21% blijft gelijk en 17% gaat achteruit, gemiddeld 2.295 euro per jaar. Achteruit gaan vooral huishoudens met een besteedbaar inkomen boven 90.000 euro (92% van die groep) en paren met volwassen kinderen thuis (52%). Tussen 40.000 en 60.000 euro gaat 18% achteruit, gemiddeld 234 euro. Zzp'ers en eigenaren van een woning zitten niet in het landelijke model.
+- **Kosten:** het gewogen model kwam uit op 4,5 miljard, passend bij de rij "min 4 tot 5". Met variant e (besluit 16 november) is het 8,2 miljard en de rij min 7,5 tot 8,5.
+- **Verdeling (werkhypothese 15 november):** structureel gaat 63% van de huishoudens erop vooruit, 21% blijft gelijk en 17% gaat achteruit, gemiddeld 2.295 euro per jaar. Achteruit gaan vooral huishoudens met een besteedbaar inkomen boven 90.000 euro (92% van die groep) en paren met volwassen kinderen thuis (52%). Tussen 40.000 en 60.000 euro gaat 18% achteruit, gemiddeld 234 euro. Zzp'ers en eigenaren van een woning zitten niet in het landelijke model.
 - **Een extra werkdag:** voor de minstverdienende ouder met een laag inkomen levert een extra dag in het GLP-stelsel 60 euro op tegen 90 nu, en voor de alleenstaande ouder 80 tegen 130 nu. Reden: nu betalen zij door de combinatiekorting vaak geen belasting over die dag; in ons stelsel is de werkkorting al bij 18.000 euro loon op zijn maximum en de ouderkorting een vast bedrag. Voor midden- en hogere inkomens levert een extra dag juist meer op (90 tegen 70, 130 tegen 30). Dit botst met de belofte "wie meer werkt, gaat er aantoonbaar op vooruit" voor juist de groep waar de opiniestukken over gaan. Mogelijke richting, niet gekozen: de ouderkorting laten oplopen met het arbeidsinkomen van de minstverdienende ouder in plaats van een vast bedrag. Hoort bij de keuze in opdracht 18.
+
+**Doorrekening ouderkorting (16 november 2026).** `python3 rekenhulp/ouderkorting.py`, GLP na acht jaar met variant e:
+
+| Variant | Kosten stelsel (mld) | Extra (mld) | Landelijk achteruit | Extra werkdag: laag inkomen | Alleenstaande ouder | Middeninkomen | Verschil met nu, paar 35.000 + 12.000 | Verschil met nu, alleenstaande ouder 14.000 | Verschil met nu, alleenstaande ouder 21.000 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Nu (2026) |  |  |  | +90 | +130 | +70 | | | |
+| Nu in het programma: vast 2.500 euro | 8,2 | 0,0 | 8% | +60 | +80 | +90 | +5.150 | +5.470 | +4.170 |
+| A. 11,45% boven 6.239 euro, maximaal 2.500 (zoals de combinatiekorting nu) | 7,8 | −0,4 | 8% | +80 | +100 | +90 | +3.310 | +3.860 | +3.360 |
+| B. 11,45% boven 6.239 euro, maximaal 3.000 | 8,0 | −0,2 | 8% | +80 | +100 | +100 | +3.310 | +3.860 | +3.360 |
+| C. 15% boven 6.239 euro, maximaal 3.500 | 8,8 | 0,6 | 5% | +80 | +100 | +100 | +3.510 | +4.140 | +3.880 |
+| E. 25% boven 15.000 euro, maximaal 3.000 | 8,3 | 0,1 | 8% | +90 | +110 | +90 | +2.650 | +2.970 | +3.170 |
+| F. 30% boven 15.000 euro, maximaal 4.000 | 9,1 | 0,9 | 5% | +100 | +120 | +100 | +2.650 | +2.970 | +3.470 |
+
+Extra werkdag: wat één extra gewerkte dag netto oplevert, inclusief opvang (netto per jaar gedeeld door 52, zie extra_dag.py). Verschil met nu: per jaar, besteedbaar inkomen. Kosten: landelijk model plus de ondernemerskorting voor zzp'ers.
+
+Bevindingen. Geen variant haalt voor de alleenstaande ouder de 130 euro van nu; de oorzaak is dat zij nu over die dag vrijwel geen belasting betalen. Variant E brengt de ouder met een laag inkomen terug naar het niveau van nu (90 euro), de alleenstaande ouder naar 110, en kost 0,1 miljard. Variant F komt dichterbij (100 en 120) en verlaagt het aandeel dat achteruitgaat naar 5%, maar kost 0,9 miljard. Prijs van elke meegroeiende variant: ouders met een klein deeltijdinkomen krijgen minder ouderkorting dan met het vaste bedrag, al gaan ze er nog steeds 2.650 tot 3.500 euro per jaar op vooruit ten opzichte van nu. Aanbeveling: E. Nog niet doorgevoerd; na de keuze: `ouderkorting_pct` en `ouderkorting_vanaf` in `GLP_OVERGANG`, punt 1, de rekensom en de opiniezin.
 
 ## Niemand structureel achteruit: varianten (opdracht 18)
 
@@ -66,7 +104,7 @@ python3 rekenhulp/varianten.py
 
 | Variant | Kosten stelsel (mld) | Extra t.o.v. nu (mld) | Landelijk achteruit | Voorbeelden nog meer dan 100 euro achteruit | Hoogste marginale druk |
 | --- | --- | --- | --- | --- | --- |
-| 0. Werkhypothese nu | 4,5 | 0,0 | 17% | Alleenstaande werknemer 75k −420; Alleenstaande werknemer 100k −310; Paar, twee werkenden 100k −470; Zzp'er 35k −590; Zzp'er 50k −260; Zzp'er 75k −2.170; Zzp'er 100k −2.470 | 62% (Eenverdiener, twee kinderen, 80k) |
+| 0. Werkhypothese 15 november | 4,5 | 0,0 | 17% | Alleenstaande werknemer 75k −420; Alleenstaande werknemer 100k −310; Paar, twee werkenden 100k −470; Zzp'er 35k −590; Zzp'er 50k −260; Zzp'er 75k −2.170; Zzp'er 100k −2.470 | 62% (Eenverdiener, twee kinderen, 80k) |
 | a. Werkkorting bouwt minder af (5% in plaats van 7%) | 7,3 | 2,7 | 11% | Zzp'er 35k −590; Zzp'er 75k −1.370; Zzp'er 100k −1.170 | 60% (Eenverdiener, twee kinderen, 80k) |
 | a2. Werkkorting bouwt pas af vanaf 45.000 euro | 7,7 | 3,1 | 8% | Zzp'er 35k −590; Zzp'er 75k −1.470; Zzp'er 100k −1.770 | 62% (Eenverdiener, twee kinderen, 80k) |
 | b. Algemene korting 250 euro hoger | 7,5 | 3,0 | 16% | Alleenstaande werknemer 75k −170; Alleenstaande werknemer 100k −310; Zzp'er 35k −340; Zzp'er 75k −1.920; Zzp'er 100k −2.470 | 70% (Eenverdiener, twee kinderen, 80k) |
@@ -83,18 +121,18 @@ GLP eindbeeld, zonder overgangsgarantie en zonder kindtegoed. Het landelijke mod
 
 **Eenvoud.** a en a2 veranderen alleen een parameter. b raakt iedereen en verhoogt de marginale druk bij eenverdieners rond 80.000 tot 70%; afgeraden. c voegt een korting toe voor ondernemers; dat is geen aftrekpost, maar wel een extra regel. c2 is een bestaande regel ruimer houden.
 
-**Aanbeveling: e (a2 en c), circa 3,6 miljard.** Landelijk gaat dan nog 8% structureel achteruit. Onder de voorbeelden blijven alleen zzp'ers met 75.000 en 100.000 euro winst over (−470 en −770). Dat eerlijk benoemen: wie veel winst maakt als zzp'er, levert iets in voor één regime voor werknemers en zelfstandigen. Samen met de bevinding over een extra werkdag (opdracht 17) is er een tweede keuze: de ouderkorting laten meegroeien met het arbeidsinkomen van de minstverdienende ouder.
+**Besluit 16 november: e (a2 en c), circa 3,6 miljard. Doorgevoerd.** Landelijk gaat dan nog 8% structureel achteruit. Onder de voorbeelden blijven alleen zzp'ers met 75.000 en 100.000 euro winst over (−470 en −770). Dat eerlijk benoemen: wie veel winst maakt als zzp'er, levert iets in voor één regime voor werknemers en zelfstandigen. Samen met de bevinding over een extra werkdag (opdracht 17) is er een tweede keuze: de ouderkorting laten meegroeien met het arbeidsinkomen van de minstverdienende ouder.
 
-Niet aangepast in het programma. Na de keuze: tabel in punt 1, rekenhulp (GLP_OVERGANG en GLP_EIND), de rij "nieuw belastingstelsel" in punt 6 en de bedragen op de website.
+Doorgevoerd op 16 november: tabel in punt 1, rekenhulp (`GLP_OVERGANG`), de rij "nieuw belastingstelsel" in punt 6, het schuldpad en de bedragen op de website.
 
 ## Publicaties en dossiers (opdracht 23)
 
 - **Cijfers in "Werken moet weer lonen" nagelopen** tegen [KVK, belastingtarieven 2026](https://www.kvk.nl/geldzaken/belastingtarieven-2026/): 78.426 euro, 49,5%, afbouw arbeidskorting 6,51% tussen 45.592 en 132.920 euro (samen ongeveer 56%) kloppen. Het kabinetsplan voor de kinderopvang (2029, 96% van de maximumuurprijs) en 55 van de 124 regelingen staan zo ook in punt 2 en 6. Niets herschreven.
-- **Spanning met de rekenhulp.** Het stuk zegt: "wie meer werkt, moet er aantoonbaar op vooruitgaan". De vergelijking van een extra werkdag (opdracht 17) laat zien dat dat in ons stelsel voor de minstverdienende ouder met een laag inkomen en de alleenstaande ouder minder oplevert dan nu. Voor middeninkomens, zoals het gezin in het stuk, levert het juist meer op. Graag vóór publicatie kiezen: de ouderkorting aanpassen (zie opdracht 18) of de zin nuanceren.
-- **Nog in te vullen door de auteur:** "[naam]" in de front matter en de verantwoording, en het vetgedrukte invulvak over de eigen opvangkosten. Het stuk staat op `status: concept` en `published: false`.
-- **Kinderopvang:** in punt 2 staat nu dat het alleen werkt met genoeg plekken en medewerkers, zoals in het stuk. Een concrete maatregel daarvoor heeft het programma nog niet.
-- **Reactietermijn** in CONTRIBUTING: binnen twee weken. Een eigen voorstel; graag bevestigen.
-- **Op GitHub nog doen:** de labels uit `.github/labels.yml` aanmaken. GitHub Discussions staat niet aan (vraagt moderatie, eerst akkoord).
+- **Spanning met de rekenhulp.** Het stuk zegt: "wie meer werkt, moet er aantoonbaar op vooruitgaan". De vergelijking van een extra werkdag (opdracht 17) laat zien dat dat in ons stelsel voor de minstverdienende ouder met een laag inkomen en de alleenstaande ouder minder oplevert dan nu. Voor middeninkomens, zoals het gezin in het stuk, levert het juist meer op. Besluit: de ouderkorting laten meegroeien, na doorrekening (zie opdracht 17). Tot die keuze definitief is, blijft het stuk concept.
+- **Auteur:** "De redactie" (besluit 16 november). Let op: het stuk is in de ik-vorm geschreven ("mijn vrouw", "ik werk zelf als zzp'er"). Onder de naam van de redactie leest dat vreemd. Kiezen: herschrijven naar de wij-vorm, of wachten met publiceren tot het besluit over namen. Nog in te vullen: het vetgedrukte invulvak over de eigen opvangkosten. Het stuk staat op `status: concept` en `published: false`.
+- **Kinderopvang:** in punt 2 staat nu dat het alleen werkt met genoeg plekken en medewerkers, zoals in het stuk. Besluit 16 november: de zin blijft. **Nog uit te werken:** een concrete maatregel voor genoeg plekken en medewerkers, met kosten en een bron.
+- **Reactietermijn** in CONTRIBUTING: binnen vier weken (besluit 16 november).
+- **Op GitHub nog doen:** de labels uit `.github/labels.yml` aanmaken. GitHub Discussions gaat aan zodra de site openbaar is (besluit 16 november).
 - **Concepten klaar, niet gepubliceerd:** achtergrond "De Miljoenennota 2027 in vijf cijfers", analyse "Wat levert het Klimaat- en energiefonds op?", beleidsvoorstel "De innovatiebox richten op onderzoek in Nederland", sjablonen voor wonen en een opinie. Zolang er minder dan drie stukken gepubliceerd zijn, toont de voorpagina het blok publicaties niet.
 
 ## Eindcontrole samenhang (opdracht 24)
@@ -122,7 +160,9 @@ Niet aangepast in het programma. Na de keuze: tabel in punt 1, rekenhulp (GLP_OV
 2. **"Meer werken loont altijd."** Geldt niet voor elke extra werkdag van de minstverdienende ouder met een laag inkomen (opdracht 17). Kiezen: ouderkorting laten meegroeien met het arbeidsinkomen, of de zin nuanceren.
 3. **"Geen nieuwe subsidiepotten" tegenover de uitbetaling van de WBSO aan start-ups** (punt 12). Per saldo budgetneutraal, maar het is een nieuwe uitbetaling via RVO. Kiezen: zo laten en uitleggen als verschuiving binnen een bestaande regeling, of schrappen.
 4. **"Bewijzen of stoppen na vijf jaar" tegenover "de innovatiebox ligt tien jaar vast".** Voor bedrijven is stabiliteit het argument. Kiezen: de tien jaar houden als uitzondering met evaluatie na vijf, of ook hier vijf jaar.
-5. **Vergrijzing na 2031** buiten de opgave (zie boven): risicorij toevoegen of niet.
+5. **Vergrijzing na 2031** buiten de opgave (zie boven): eerst door de econoom laten doorrekenen (besluit 16 november).
+
+Besluiten over 1 tot en met 4: zie bovenaan, Besluiten 16 november 2026.
 
 ### Niet gedaan
 

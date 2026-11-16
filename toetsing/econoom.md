@@ -14,12 +14,13 @@ Bijna alle bedragen zijn een orde van grootte of een eigen schatting. Een CPB-do
 
 - Klopt per rij de orde van grootte na acht jaar?
 - Tellen rijen dubbel? Wij twijfelen bij kleinere rijksdienst, subsidies doorlichten en subsidies op nulbasis, en bij fossiele tegenover fiscale regelingen ([dossier Rekensom](../dossiers/rekensom.md)).
-- Het doel is een schuld die nooit boven de 50% van het bbp komt, met een structureel tekort van hooguit 1%. In het middenscenario is het tekort na acht jaar ongeveer 0,9%, net onder dat doel, maar zonder de oploop door vergrijzing na 2031. Is dat verdedigbaar?
-- Ons schuldpad laat de schuld in het middenscenario stijgen tot 48,3% in 2031 en daarna dalen ([dossier Rekensom](../dossiers/rekensom.md), na te rekenen met `python3 schuldpad.py`). Kloppen de aannames over groei, rente en herfinanciering?
+- Het doel is een schuld die nooit boven de 50% van het bbp komt, met een structureel tekort van hooguit 1%. In het middenscenario is het tekort na acht jaar ongeveer 1,2%, net boven dat doel, en dan nog zonder de oploop door vergrijzing na 2031. Is dat verdedigbaar?
+- Ons schuldpad laat de schuld in het middenscenario stijgen tot 48,7% in 2032 en daarna dalen ([dossier Rekensom](../dossiers/rekensom.md), na te rekenen met `python3 schuldpad.py`). Kloppen de aannames over groei, rente en herfinanciering?
+- Hoeveel loopt het structurele saldo tussen 2031 en 2035 op door de vergrijzing, vooral zorg en AOW, volgens de langetermijnraming van het CPB? Die oploop staat nu niet in de opgave. Met uw antwoord nemen we hem als rij in de rekensom op.
 
 **2. Het nieuwe belastingstelsel** ([punt 1](../punten/01-belasting/README.md), [rekenhulp](../rekenhulp/README.md))
 
-- Het landelijke model op CBS-data komt op 4,5 miljard per jaar. Is de methode bruikbaar? Het mist lage inkomens: de zorgtoeslag komt uit op 4,9 tegen 6,5 miljard in werkelijkheid.
+- Het landelijke model op CBS-data komt op 7,7 miljard per jaar, plus 0,5 miljard voor zelfstandigen buiten het model. Is de methode bruikbaar? Het mist lage inkomens: de zorgtoeslag komt uit op 4,9 tegen 6,5 miljard in werkelijkheid.
 - Klopt de tabel met de marginale druk? De hoogste druk is 60%, voor ouders tussen 80.000 en 120.000 euro.
 - De bijstand is een nettobedrag. Hoe beweegt die mee zonder zorgtoeslag, en wat kost dat?
 - Gedragseffecten zitten er niet in. Welke zijn het grootst?

@@ -17,13 +17,14 @@ spec.loader.exec_module(l)
 r = l.r
 P, H = r.Persoon, r.Huishouden
 
-BASIS = dict(r.GLP_EIND)
+# Vergelijkt met de werkhypothese van 15 november 2026; variant e is sinds 16 november de werkhypothese.
+BASIS = dict(r.GLP_EIND, werkkorting_afbouw_vanaf=35_000, ondernemerskorting=0)
 # Aantal ondernemers met zelfstandigenaftrek: de aftrek van 1.200 euro kost 234 miljoen in 2027
 # (Miljoenennota 2027, bijlage 4), bij een gemiddeld tarief van circa 37% is dat ruwweg 530.000 mensen.
 ZZP_AANTAL = 530_000
 
 VARIANTEN = {
-    "0. Werkhypothese nu": {},
+    "0. Werkhypothese 15 november": {},
     "a. Werkkorting bouwt minder af (5% in plaats van 7%)": dict(werkkorting_afbouw=0.05),
     "a2. Werkkorting bouwt pas af vanaf 45.000 euro": dict(werkkorting_afbouw_vanaf=45_000),
     "b. Algemene korting 250 euro hoger": dict(korting=BASIS["korting"] + 250),
@@ -44,9 +45,7 @@ INKOMENS = [15_000, 25_000, 35_000, 50_000, 75_000, 100_000]
 
 
 def glp(h, G):
-    g = r.glp_huishouden(h, G)
-    extra = G.get("ondernemerskorting", 0) * sum(1 for p in h.personen if p.winst > 0 and p.urencriterium)
-    return g["netto"] + extra
+    return r.glp_huishouden(h, G)["netto"]
 
 
 def verliezers(G):

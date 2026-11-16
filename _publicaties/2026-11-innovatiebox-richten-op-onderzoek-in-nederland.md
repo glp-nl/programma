@@ -23,9 +23,9 @@ Het gat zit dus bij de groeiers, niet bij de reuzen.
 ## Ons voorstel
 
 - **De innovatiebox blijft, maar gericht.** Het voordeel per bedrijf wordt begrensd op een veelvoud van de eigen uitgaven aan onderzoek in Nederland. Wie hier grote onderzoeksafdelingen heeft, merkt niets. Wie veel boxwinst heeft maar weinig onderzoek in Nederland doet, krijgt minder. De regel geldt voor iedereen gelijk; een uitzondering op naam mag ook niet onder de Europese staatssteunregels.
-- **De opbrengst gaat naar de WBSO voor groeiers.** Wie de korting niet kan gebruiken, mag dat na drie jaar alsnog of krijgt hem uitbetaald via RVO.
+- **De opbrengst gaat naar de WBSO voor groeiers.** Wie de korting niet kan gebruiken, mag dat na drie jaar alsnog of krijgt hem uitbetaald via RVO. Geen nieuwe subsidiepot: het blijft de bestaande WBSO.
 - **Per saldo ongeveer budgetneutraal** (eigen schatting, [punt 6]({{ '/punten/06-begroting-en-rekensom/' | relative_url }})).
-- **Stabiel.** De nieuwe opzet geldt minimaal tien jaar, met een evaluatie na vijf jaar. Voor de uitbreiding van de WBSO geldt bewijzen of stoppen.
+- **Stabiel, maar wel bewijzen.** Als fiscale regeling geldt de nieuwe opzet tien jaar, met een tussentijdse toets na vijf jaar. Daarna blijft de box alleen als hij aantoonbaar extra onderzoek oplevert. Voor de uitbetaling van de WBSO geldt de termijn voor subsidies: vijf jaar, bewijzen of stoppen.
 
 Uitgewerkt in [punt 12: Techland]({{ '/punten/12-techland/' | relative_url }}).
 

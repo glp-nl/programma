@@ -34,7 +34,7 @@ Je hebt alleen een gratis GitHub-account nodig.
 
 1. Ga naar [Issues](https://github.com/GLU-NL/programma/issues/new/choose) en kies een sjabloon: **Betere bron**, **Rekenfout**, **Nieuw idee of verbetering** of **Vraag**.
 2. Vul in over welk punt of dossier het gaat, wat er anders moet en welke bron je hebt. Gewone taal is genoeg.
-3. Klik op "Submit new issue". De redactie geeft het een label, zoals `dossier:zorg`, en reageert binnen twee weken.
+3. Klik op "Submit new issue". De redactie geeft het een label, zoals `dossier:zorg`, en reageert binnen vier weken.
 4. Komt je voorstel in het programma, dan zie je in de wijzigingsgeschiedenis wat er veranderde en waarom. Wordt het afgewezen, dan blijft het issue zichtbaar met de reden.
 
 Wil je zelf de tekst aanpassen? Klik onderaan elke pagina van de website op "Deze pagina verbeteren". GitHub maakt dan een voorstel (een pull request) voor je klaar. Zoek je een plek om te beginnen, kijk dan naar issues met het label `goede eerste bijdrage`. De labels staan in [`.github/labels.yml`](.github/labels.yml).
@@ -71,7 +71,7 @@ Zolang er geen leden zijn, beslist de redactie over koerswijzigingen. Komen er l
 
 **Samenhang.** Een voorstel komt pas in het programma als het past bij de rest: de rekensom klopt nog, de kernzinnen op de voorpagina, in het overzicht en in de kaarten zijn gelijk, en de voorbeelden in [Wat betekent dit voor jou?](voor-jou/README.md) kloppen nog. Wat te groot is voor een punt, komt in een [dossier](dossiers/README.md).
 
-**Reactietermijn.** De redactie reageert binnen twee weken op elk issue en elk pull request, ook als het antwoord is dat iets langer duurt.
+**Reactietermijn.** De redactie reageert binnen vier weken op elk issue en elk pull request, ook als het antwoord is dat iets langer duurt.
 
 **Publicaties.** Naast het programma verschijnen [publicaties](publicaties/index.html) van vier soorten: analyse, opinie, beleidsvoorstel en achtergrond. Elk stuk heeft een auteur en een datum, en wijzigingen na publicatie staan onderaan ("Bijgewerkt op ...: ..."). Een opinie is herkenbaar als opinie; een analyse en een achtergrond blijven feitelijk. Geen publicatie zonder bronnen en geen cijfer zonder datum. Een stuk staat eerst als concept in `_publicaties/` (met `status: concept` en `published: false`). Het verschijnt pas op de site als de redactie de status op `gepubliceerd` zet en `published: false` weghaalt. Lokaal bekijken kan met `jekyll serve --unpublished`. Kommaregels en stijl volgen Onze Taal; zie [DESIGN.md](DESIGN.md).
 

@@ -25,23 +25,24 @@ De werkhypothese uit [punt 1](../punten/01-belasting/README.md):
 
 - de drie tarieven van nu: 35,75% tot 38.883 euro, 37,56% tot 80.000 euro en 49,5% daarboven;
 - een algemene korting van 3.770 euro per volwassene, die vanaf 30.000 euro met 8% afbouwt tot nul. Wie alleen woont, krijgt 800 euro extra, die niet afbouwt. Een partner zonder inkomen krijgt 1.500 euro uitbetaald (het zorgdeel, ter vervanging van de zorgtoeslag) of 3.000 euro als er een minderjarig kind is;
-- een werkkorting van 30% van het arbeidsinkomen, tot maximaal 5.400 euro, die vanaf 35.000 euro met 7% afbouwt;
+- een werkkorting van 30% van het arbeidsinkomen, tot maximaal 5.400 euro, die vanaf 45.000 euro met 7% afbouwt;
+- een ondernemerskorting van 1.000 euro voor zelfstandigen die aan het urencriterium voldoen, in plaats van de zelfstandigenaftrek;
 - een ouderkorting van 2.500 euro voor de minstverdienende werkende ouder met een kind onder de 12;
 - een kindbedrag van 2.250 euro per kind, 1.500 euro extra vanaf 12 jaar en 4.500 euro extra voor alleenstaande ouders. Vanaf 30.000 euro (het hoogste inkomen in het huishouden) daalt het met 6 cent per euro, tot nul.
 
 | Huishouden | Besteedbaar nu | GLP na 8 jaar | GLP eindbeeld |
 | --- | --- | --- | --- |
-| De starter (Sanne): verpleegkundige, fulltime, huurt; geen huurtoeslag | 34.874 | +443 per jaar (+37 per maand) | +443 per jaar (+37 per maand) |
-| Het gezin (Mark en Fatima): twee werkenden, kinderen van 6 en 9, hypotheek van circa 320.000 | 82.765 | −1.354 per jaar (−113 per maand) | −3.933 per jaar (−328 per maand) |
-| De zzp'er (Daan): ICT-consultant, eenmanszaak, huurt | 61.041 | +0 per jaar (+0 per maand) | −2.343 per jaar (−195 per maand) |
+| De starter (Sanne): verpleegkundige, fulltime, huurt; geen huurtoeslag | 34.874 | +933 per jaar (+78 per maand) | +933 per jaar (+78 per maand) |
+| Het gezin (Mark en Fatima): twee werkenden, kinderen van 6 en 9, hypotheek van circa 320.000 | 82.765 | −654 per jaar (−55 per maand) | −3.233 per jaar (−269 per maand) |
+| De zzp'er (Daan): ICT-consultant, eenmanszaak, huurt | 61.041 | +248 per jaar (+21 per maand) | −643 per jaar (−54 per maand) |
 | De gepensioneerde (Wil): alleenstaand, AOW plus 15.000 pensioen, huis afbetaald | 34.178 | +0 per jaar (+0 per maand) | −48 per jaar (−4 per maand) |
 | De student (Lisa): bijbaan van 8.000 per jaar; basisbeurs buiten beschouwing | 9.548 | +2.496 per jaar (+208 per maand) | +2.496 per jaar (+208 per maand) |
 | Alleen AOW: alleenstaand, alleen AOW, huurt zonder huurtoeslag | 22.477 | +453 per jaar (+38 per maand) | +453 per jaar (+38 per maand) |
-| Hoger inkomen: alleenstaand, loondienst | 62.711 | +0 per jaar (+0 per maand) | −580 per jaar (−48 per maand) |
+| Hoger inkomen: alleenstaand, loondienst | 62.711 | +120 per jaar (+10 per maand) | +120 per jaar (+10 per maand) |
 | Hoog inkomen: alleenstaand, loondienst | 111.068 | +0 per jaar (+0 per maand) | −1.877 per jaar (−156 per maand) |
 | Alleenstaande ouder: werkt, 30.000 euro, kind van 5, huurt | 38.668 | +1.113 per jaar (+93 per maand) | +1.113 per jaar (+93 per maand) |
-| Eenverdiener: 50.000 euro, partner zonder inkomen, kinderen van 3 en 7 | 46.258 | +1.161 per jaar (+97 per maand) | +1.161 per jaar (+97 per maand) |
-| Zzp'er met laag inkomen: 30.000 euro winst, huurt | 31.056 | +0 per jaar (+0 per maand) | −493 per jaar (−41 per maand) |
+| Eenverdiener: 50.000 euro, partner zonder inkomen, kinderen van 3 en 7 | 46.258 | +1.861 per jaar (+155 per maand) | +1.861 per jaar (+155 per maand) |
+| Zzp'er met laag inkomen: 30.000 euro winst, huurt | 31.056 | +507 per jaar (+42 per maand) | +507 per jaar (+42 per maand) |
 | Laag inkomen: alleenstaand, parttime, huurtoeslag 200 per maand | 27.211 | +546 per jaar (+46 per maand) | +546 per jaar (+46 per maand) |
 
 "Na 8 jaar" is inclusief de overgangsgarantie, die het verschil bijpast. De garantie geldt alleen voor het nieuwe stelsel, niet voor de afbouw van de hypotheekrenteaftrek; daarom gaat het gezin met een hypotheek er na acht jaar wel op achteruit. In het eindbeeld is die garantie weg en zijn ook de hypotheekrenteaftrek en de mkb-winstvrijstelling boven 50.000 euro helemaal verdwenen. De btw op horeca zit in beide kolommen.
@@ -49,7 +50,7 @@ De werkhypothese uit [punt 1](../punten/01-belasting/README.md):
 **Wat dit laat zien:**
 
 - werkende paren, gezinnen met kinderen en de meeste alleenstaanden gaan erop vooruit, studenten met een bijbaan ook;
-- onder modaal gaan alleen zzp'ers en mensen met een uitkering erop achteruit; boven modaal leveren zzp'ers, alleenstaanden en paren met een hoog inkomen in;
+- onder modaal gaan alleen mensen met een uitkering er iets op achteruit; boven modaal leveren zzp'ers met een hoge winst en alleenstaanden met een hoog inkomen in;
 - woningbezitters leveren daarnaast de hypotheekrenteaftrek in, zoals het gezin van Mark en Fatima;
 - de druk op een extra verdiende euro is tussen 30.000 en 45.000 euro lager dan nu, en daarboven soms hoger; zie de marginale druk hieronder.
 
@@ -60,21 +61,21 @@ Een overzicht per huishoudtype en inkomen staat in [punt 1](../punten/01-belasti
 ```
 Algemene korting per volwassene (naast de werkkorting) waarbij het huishouden er niet op achteruitgaat
                                            na 8 jaar       eindbeeld
-  De starter (Sanne)                           3.327           3.327
-  Het gezin (Mark en Fatima)                   4.447           5.737
-  De zzp'er (Daan)                             5.222           6.235
+  De starter (Sanne)                           2.837           2.837
+  Het gezin (Mark en Fatima)                   4.097           5.387
+  De zzp'er (Daan)                                 0           4.535
   De gepensioneerde (Wil)                      3.818           3.818
   De student (Lisa)                            1.274           1.274
   Alleen AOW                                   3.317           3.317
-  Hoger inkomen                                6.180           6.180
+  Hoger inkomen                                    0               0
   Hoog inkomen                                15.477          15.477
   Alleenstaande ouder                          2.657           2.657
-  Eenverdiener                                 2.805           2.805
-  Zzp'er met laag inkomen                      4.263           4.263
+  Eenverdiener                                 2.455           2.455
+  Zzp'er met laag inkomen                      3.263           3.263
   Laag inkomen                                 3.224           3.224
 ```
 
-De extra 800 euro voor wie alleen woont, zit er al in. Voor zzp'ers, gepensioneerden en het gezin met een hypotheek is dat meer dan de 3.770 euro van de werkhypothese. Een stelsel zonder toeslagen waarin niemand erop achteruitgaat, kwam in eerdere doorrekeningen met dit model uit op 24 tot 30 miljard per jaar. Dat geld is er niet.
+De extra 800 euro voor wie alleen woont, zit er al in. Een 0 betekent dat het huishouden er bij elke algemene korting niet op achteruitgaat, omdat die bij dat inkomen al helemaal is afgebouwd of de garantie bijpast. Voor zzp'ers, gepensioneerden en het gezin met een hypotheek is dat meer dan de 3.770 euro van de werkhypothese. Een stelsel zonder toeslagen waarin niemand erop achteruitgaat, kwam in eerdere doorrekeningen met dit model uit op 24 tot 30 miljard per jaar. Dat geld is er niet.
 
 ## Marginale druk
 
@@ -86,12 +87,12 @@ python3 rekenhulp.py --marginaal
 
 | Huishouden | 20.000 | 30.000 | 40.000 | 45.000 | 50.000 | 60.000 | 70.000 | 79.000 | 90.000 | 110.000 | 130.000 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Alleenstaand | 36% (5%) | 44% (54%) | 53% (56%) | 53% (42%) | 53% (50%) | 53% (50%) | 53% (50%) | 45% (56%) | 56% (56%) | 56% (56%) | 50% (56%) |
-| Alleenstaande ouder, kind 5 | 36% (0%) | 50% (21%) | 59% (63%) | 59% (50%) | 59% (58%) | 59% (58%) | 59% (58%) | 51% (64%) | 62% (64%) | 62% (56%) | 55% (56%) |
-| Kostwinner, partner 20.000, kinderen 3 en 7 | 36% (26%) | 50% (62%) | 59% (50%) | 59% (50%) | 59% (58%) | 59% (58%) | 59% (58%) | 51% (64%) | 62% (56%) | 56% (56%) | 50% (56%) |
-| Eenverdiener, kinderen 3 en 7 | 36% (5%) | 50% (54%) | 59% (63%) | 59% (63%) | 59% (72%) | 59% (58%) | 59% (58%) | 51% (64%) | 62% (64%) | 56% (56%) | 50% (56%) |
+| Alleenstaand | 36% (5%) | 44% (54%) | 46% (56%) | 53% (42%) | 53% (50%) | 53% (50%) | 53% (50%) | 45% (56%) | 56% (56%) | 56% (56%) | 50% (56%) |
+| Alleenstaande ouder, kind 5 | 36% (0%) | 50% (21%) | 52% (63%) | 59% (50%) | 59% (58%) | 59% (58%) | 59% (58%) | 51% (64%) | 62% (64%) | 62% (56%) | 55% (56%) |
+| Kostwinner, partner 20.000, kinderen 3 en 7 | 36% (26%) | 50% (62%) | 52% (50%) | 59% (50%) | 59% (58%) | 59% (58%) | 59% (58%) | 51% (64%) | 62% (56%) | 56% (56%) | 50% (56%) |
+| Eenverdiener, kinderen 3 en 7 | 36% (5%) | 50% (54%) | 52% (63%) | 59% (63%) | 59% (72%) | 59% (58%) | 59% (58%) | 51% (64%) | 62% (64%) | 56% (56%) | 50% (56%) |
 
-Tussen 35.000 en 45.000 euro is de druk meestal lager dan nu, behalve voor alleenstaande ouders rond 30.000 euro en kostwinners met een werkende partner. Daarboven is hij soms hoger: vanaf 30.000 euro bouwen de algemene korting en het kindbedrag af, en vanaf 35.000 euro ook de werkkorting. De hoogste druk is 62%, tussen 80.000 en 100.000 euro voor ouders. Die piek hangt samen met het toptarief van 49,5%. Dat gaat als laatste omlaag, naar 45%, als het structurele tekort onder de 1% zit. Onder de 25.000 euro is de druk hoger dan nu, omdat de werkkorting daar al vol is. Huur, hypotheek en eigen bijdragen in de zorg zitten er niet in.
+Tussen 35.000 en 45.000 euro is de druk meestal lager dan nu, behalve voor alleenstaande ouders rond 30.000 euro en kostwinners met een werkende partner. Daarboven is hij soms hoger: vanaf 30.000 euro bouwen de algemene korting en het kindbedrag af, en vanaf 45.000 euro ook de werkkorting. De hoogste druk is 62%, tussen 80.000 en 100.000 euro voor ouders. Die piek hangt samen met het toptarief van 49,5%. Dat gaat als laatste omlaag, naar 45%, als het structurele tekort onder de 1% zit. Onder de 25.000 euro is de druk hoger dan nu, omdat de werkkorting daar al vol is. Huur, hypotheek en eigen bijdragen in de zorg zitten er niet in.
 
 ## Schuldpad
 
@@ -106,13 +107,13 @@ Het script haalt de schuld van het laatste jaar op bij het CBS, via de open [API
 Aannames, bovenaan in het script aan te passen:
 
 - de groei na 2031 volgt de aannames van het [ministerie van Financiën](https://zoek.officielebekendmakingen.nl/blg-1229616.pdf);
-- tekort en bbp tot en met 2031 uit de [Miljoenennota 2027](https://www.rijksfinancien.nl/miljoenennota/2027), tabel 2; ons pad begint in 2028 bij het geraamde tekort van 2,5% en daalt in acht jaar naar het eindpunt van het scenario: een overschot van 0,4%, 0,9% of 2,2%. Dat eindpunt rekent het script uit de rekensom van punt 6;
+- tekort en bbp tot en met 2031 uit de [Miljoenennota 2027](https://www.rijksfinancien.nl/miljoenennota/2027), tabel 2; ons pad begint in 2028 bij het geraamde tekort van 2,5% en daalt in acht jaar naar het eindpunt van het scenario: een overschot van 0,1%, 1,2% of 2,5%. Dat eindpunt rekent het script uit de rekensom van punt 6;
 - na 2031 groei 1,1% en inflatie 2,3% per jaar;
 - gemiddelde rente op de schuld 2%, rente op nieuwe leningen 3%, en elk jaar wordt 10% van de schuld opnieuw geleend. Dit zijn eigen aannames die een econoom moet nalopen.
 
 Het tekortpad is inclusief rente. Een hogere rente verandert dus niet het schuldpad, maar wel hoeveel er bezuinigd moet worden om het pad te halen. Het script laat dat apart zien, net als het effect van lagere groei.
 
-Uitkomst: in het middenscenario stijgt de schuld tot 48,3% in 2031 en daalt daarna. Bij een procentpunt minder groei komt hij op 50,6%. In het tegenvallende scenario komt hij vanaf 2032 boven de 50%.
+Uitkomst: in het middenscenario stijgt de schuld tot 48,7% in 2032 en daalt daarna. Bij een procentpunt minder groei komt hij op 51,4%. In het tegenvallende scenario komt hij vanaf 2032 boven de 50%.
 
 ## Wat kost het voor heel Nederland?
 
@@ -120,7 +121,7 @@ Uitkomst: in het middenscenario stijgt de schuld tot 48,3% in 2031 en daalt daar
 python3 landelijk.py
 ```
 
-Het landelijke model rekent het stelsel door voor alle huishoudens, gewogen met CBS-tabel [83932NED](https://opendata.cbs.nl/ODataApi/odata/83932NED) (besteedbaar inkomen naar huishoudtype en inkomensklasse, 2025). Per cel zoekt het het bruto inkomen waarbij de rekenhulp het besteedbaar inkomen van het CBS geeft. Daarna telt het het verschil op. Uitkomst: het stelsel kost ongeveer 4,5 miljard per jaar.
+Het landelijke model rekent het stelsel door voor alle huishoudens, gewogen met CBS-tabel [83932NED](https://opendata.cbs.nl/ODataApi/odata/83932NED) (besteedbaar inkomen naar huishoudtype en inkomensklasse, 2025). Per cel zoekt het het bruto inkomen waarbij de rekenhulp het besteedbaar inkomen van het CBS geeft. Daarna telt het het verschil op. Uitkomst: het stelsel kost ongeveer 7,7 miljard per jaar. Zzp'ers zitten niet in de CBS-tabel; met de ondernemerskorting voor ruwweg 530.000 zelfstandigen erbij is het 8,2 miljard.
 
 Het is een ruw model. De box 1-opbrengst is geijkt op circa 138 miljard. De zorgtoeslag komt uit op 4,9 miljard tegen 6,5 in werkelijkheid, dus het model mist nog lage inkomens. Gedragseffecten zitten er niet in. Verbeteringen zijn welkom.
 
@@ -136,19 +137,19 @@ Structureel, na acht jaar zonder overgangsgarantie en zonder kindtegoed. Vooruit
 | --- | --- | --- | --- | --- | --- | --- |
 | Besteedbaar nu tot 25.000 | 1,44 | 77% | 21% | 1% | 351 | 0% |
 | Besteedbaar nu 25.000 tot 40.000 | 1,47 | 72% | 20% | 7% | 1.716 | 0% |
-| Besteedbaar nu 40.000 tot 60.000 | 1,48 | 60% | 22% | 18% | 234 | 0% |
-| Besteedbaar nu 60.000 tot 90.000 | 2,66 | 72% | 28% | 0% | - | 0% |
-| Besteedbaar nu 90.000 en meer | 1,04 | 8% | 0% | 92% | 2.967 | 0% |
-| Alleenstaand | 2,04 | 55% | 31% | 14% | 906 | 0% |
+| Besteedbaar nu 40.000 tot 60.000 | 1,48 | 100% | 0% | 0% | - | 0% |
+| Besteedbaar nu 60.000 tot 90.000 | 2,66 | 100% | 0% | 0% | - | 0% |
+| Besteedbaar nu 90.000 en meer | 1,04 | 47% | 0% | 53% | 3.364 | 0% |
+| Alleenstaand | 2,04 | 84% | 15% | 1% | 8.033 | 0% |
 | Alleenstaand, AOW | 1,04 | 71% | 28% | 1% | 8.760 | 0% |
 | Alleenstaande ouder | 0,29 | 99% | 0% | 1% | 7.660 | 0% |
-| Ouder met volwassen kind | 0,30 | 86% | 0% | 14% | 1.977 | 0% |
-| Paar zonder kinderen | 1,32 | 26% | 56% | 18% | 2.846 | 0% |
+| Ouder met volwassen kind | 0,30 | 86% | 0% | 14% | 1.493 | 0% |
+| Paar zonder kinderen | 1,32 | 82% | 0% | 18% | 2.309 | 0% |
 | Paar, AOW | 0,97 | 99% | 0% | 1% | 21.999 | 0% |
-| Paar met kinderen | 1,21 | 74% | 0% | 26% | 3.577 | 0% |
-| Paar met volwassen kind | 0,75 | 48% | 0% | 52% | 1.657 | 0% |
-| Overig | 0,16 | 65% | 0% | 35% | 1.500 | 0% |
-| Alle huishoudens | 8,09 | 63% | 21% | 17% | 2.295 | 0% |
+| Paar met kinderen | 1,21 | 74% | 0% | 26% | 2.509 | 0% |
+| Paar met volwassen kind | 0,75 | 96% | 0% | 4% | 6.332 | 0% |
+| Overig | 0,16 | 97% | 0% | 3% | 5.167 | 0% |
+| Alle huishoudens | 8,09 | 84% | 7% | 8% | 3.013 | 0% |
 
 Het landelijke model kent nog geen zzp'ers en geen eigen woning; die staan in de voorbeelden hierboven. De laatste kolom laat zien dat in de overgangsjaren niemand er netto op achteruitgaat. De gevoeligheid van de kosten voor de belangrijkste parameters staat in [GEVOELIGHEID.md](GEVOELIGHEID.md).
 
@@ -163,7 +164,7 @@ Wat houd je over als jij of je partner een dag per week meer gaat werken, nu en 
 | Huishouden | Extra bruto | Extra opvang nu | Extra opvang GLP | Netto erbij nu | Netto erbij GLP | Per extra werkdag nu | Per extra werkdag GLP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Twee werkenden, kinderen van 1 en 3, laag inkomen (35.000 + partner 30.000 voltijds) | +6.000 | −920 | −510 | +4.620 | +3.340 | +90 | +60 |
-| Twee werkenden, kinderen van 1 en 3, middeninkomen (55.000 + partner 45.000 voltijds) | +9.000 | −2.970 | −510 | +3.720 | +4.720 | +70 | +90 |
+| Twee werkenden, kinderen van 1 en 3, middeninkomen (55.000 + partner 45.000 voltijds) | +9.000 | −2.970 | −510 | +3.720 | +4.790 | +70 | +90 |
 | Twee werkenden, kinderen van 1 en 3, hoger inkomen (90.000 + partner 75.000 voltijds) | +15.000 | −5.860 | −510 | +1.620 | +6.600 | +30 | +130 |
 | Alleenstaande ouder, kind van 2 (35.000 voltijds) | +7.000 | −260 | −260 | +6.740 | +4.240 | +130 | +80 |
 | Zzp'er, extra klus van een dag per week (winst 45.000 bij vier dagen) | +11.250 | 0 | 0 | +5.880 | +5.810 | +110 | +110 |

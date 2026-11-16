@@ -3,7 +3,7 @@ title: "Werken moet weer lonen"
 type: opinie
 thema: werk
 datum: 2026-11-16
-auteurs: ["[naam]"]
+auteurs: ["De redactie"]
 samenvatting: "Wie in Nederland meer gaat werken, houdt daar soms bijna niets van over. Een stapel regelingen staat in de weg. Groen Liberaal Platform wil een belastingstelsel dat je op één A4 kunt uitleggen, zonder toeslagen, en waarin meer werken altijd loont."
 punten: [1, 2, 6, 17]
 status: concept
@@ -72,7 +72,7 @@ Makkelijk wordt het niet. Er komt een overgang, zodat niemand er in één klap o
 
 ## Bronnen en verantwoording
 
-*Geschreven met hulp van AI. Inhoud en standpunt: [naam]. [Zo werken we]({{ '/over/#ai' | relative_url }}). De 30 euro is een eigen schatting voor ons gezin, geen landelijk gemiddelde.*
+*Geschreven met hulp van AI. Inhoud en standpunt: de redactie. [Zo werken we]({{ '/over/#ai' | relative_url }}). De 30 euro is een eigen schatting voor ons gezin, geen landelijk gemiddelde.*
 
 - [Staat van Gezinnen 2025: kinderopvang](https://www.maatschappelijkekinderopvang.nl/wp-content/uploads/2025/12/Staat-van-Gezinnen-2025-Kinderopvang.pdf) – ouders over werken dat niet loont door opvangkosten
 - [ESB: arbeidsmarktbaten van bijna gratis kinderopvang](https://esb.nu/arbeidsmarktbaten-van-bijna-gratis-kinderopvang-worden-onderschat/) – onduidelijk wat een extra dag werken netto oplevert

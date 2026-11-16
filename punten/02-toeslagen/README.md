@@ -24,7 +24,7 @@ Het toeslagenstelsel bereikt ruim 5,8 miljoen huishoudens en kost jaarlijks tien
 Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 - **Toeslagen vervangen:** een vast bedrag is minder gericht dan een toeslag. Huurders met een laag inkomen en alleenstaande ouders lopen het grootste risico om erop achteruit te gaan, en bijsturen kost geld.
-- **Kosten:** het nieuwe stelsel kost naar ons ruwe model ongeveer 4,5 miljard per jaar. Dat staat in [de rekensom](../06-begroting-en-rekensom/README.md) en gaat vóór lagere tarieven.
+- **Kosten:** het nieuwe stelsel kost naar ons ruwe model ongeveer 8 miljard per jaar. Dat staat in [de rekensom](../06-begroting-en-rekensom/README.md) en gaat vóór lagere tarieven.
 
 ---
 

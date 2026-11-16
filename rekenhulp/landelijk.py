@@ -15,6 +15,8 @@ Bron: https://opendata.cbs.nl/ODataApi/odata/83932NED
 import json, sys, importlib.util
 
 import os
+
+ZZP_AANTAL = 530_000  # ondernemers met zelfstandigenaftrek, zie varianten.py
 HIER = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location('r', os.path.join(HIER, 'rekenhulp.py'))
 r = importlib.util.module_from_spec(spec); spec.loader.exec_module(r)
@@ -149,5 +151,11 @@ if __name__ == '__main__':
         print(f"controle zorgtoeslag nu: {tot['zt']/1e9:.1f} mld (bekend: circa 6,5)")
         print(f"controle kindgebonden budget nu: {tot['kgb']/1e9:.1f} mld")
         print(f"KOSTEN STELSEL: {tot['kosten']/1e9:+.1f} mld")
+        if G.get("ondernemerskorting"):
+            # zzp'ers zitten niet in de CBS-tabel; de ondernemerskorting apart voor ruwweg 530.000 ondernemers
+            # (zelfstandigenaftrek 234 miljoen in 2027, Miljoenennota 2027 bijlage 4, bij circa 37% tarief)
+            zzp = G["ondernemerskorting"] * ZZP_AANTAL
+            print(f"   plus ondernemerskorting zzp'ers (buiten de CBS-tabel): {zzp/1e9:+.1f} mld,"
+                  f" samen {(tot['kosten'] + zzp)/1e9:+.1f} mld")
         for t, v in sorted(pt.items(), key=lambda kv: -kv[1]):
             print(f"   {t:20} {v/1e9:+.1f} mld")

@@ -34,7 +34,7 @@ Na 2031 lopen zorg en AOW door de vergrijzing verder op. Zonder nieuw beleid kan
 
 ## Wat betekent dit?
 
-De begroting staat er nu niet slecht voor, maar de richting is verkeerd. Het Groen Liberaal Platform wil het tekort elk jaar kleiner maken, tot hooguit 1% van het bbp, zodat de schuld daalt en onder de 50% blijft ([punt 6]({{ '/punten/06-begroting-en-rekensom/' | relative_url }})). In ons middenscenario piekt de schuld op 48,3% in 2031 en daalt daarna. Valt de groei een procentpunt lager uit, dan komt hij net boven de 50%. Dat kun je zelf narekenen met het [schuldpad]({{ '/rekenhulp/#schuldpad' | relative_url }}).
+De begroting staat er nu niet slecht voor, maar de richting is verkeerd. Het Groen Liberaal Platform wil het tekort elk jaar kleiner maken, tot hooguit 1% van het bbp, zodat de schuld daalt en onder de 50% blijft ([punt 6]({{ '/punten/06-begroting-en-rekensom/' | relative_url }})). In ons middenscenario piekt de schuld op 48,7% in 2032 en daalt daarna. Valt de groei een procentpunt lager uit, dan komt hij boven de 50%. Dat kun je zelf narekenen met het [schuldpad]({{ '/rekenhulp/#schuldpad' | relative_url }}).
 
 ## Wat we weten
 

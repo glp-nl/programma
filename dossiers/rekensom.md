@@ -14,11 +14,11 @@ Zo loopt de schuld volgens het [schuldpad in de rekenhulp](../rekenhulp/README.m
 
 | Scenario | Tekort in 2035 | Hoogste schuld | Boven 50%? |
 | --- | --- | --- | --- |
-| Gunstig | overschot van 0,4% | 47,5% in 2029 | Nee |
-| Midden | 0,9% | 48,3% in 2031 | Nee, de marge is 1,7 procentpunt |
-| Tegenvallend | 2,2% | 54,1% in 2040, stijgt door | Vanaf 2032 |
+| Gunstig | overschot van 0,1% | 47,6% in 2030 | Nee |
+| Midden | 1,2% | 48,7% in 2032 | Nee, de marge is 1,3 procentpunt |
+| Tegenvallend | 2,5% | 56,4% in 2040, stijgt door | Vanaf 2032 |
 
-**Gevoeligheid in het middenscenario.** Bij een procentpunt minder groei vanaf 2028 komt de schuld op 50,6%, net boven de grens. Bij een procentpunt hogere rente op nieuwe leningen zijn de rentelasten in 2035 ongeveer 26,4 in plaats van 21,2 miljard; dat verschil moet extra worden bezuinigd om het pad te halen.
+**Gevoeligheid in het middenscenario.** Bij een procentpunt minder groei vanaf 2028 komt de schuld op 51,4%, boven de grens. Bij een procentpunt hogere rente op nieuwe leningen zijn de rentelasten in 2035 ongeveer 26,8 in plaats van 21,5 miljard; dat verschil moet extra worden bezuinigd om het pad te halen.
 
 **Wat dit betekent.** De grens van 50% past in het middenscenario. Bij lagere groei of een tegenvallend pakket komt de schuld erboven; dan grijpt de schuldenrem in. Welke keuze dan voorligt, staat in [SAMENHANG.md](../SAMENHANG.md).
 

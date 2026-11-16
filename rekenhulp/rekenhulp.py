@@ -61,8 +61,10 @@ GLP_OVERGANG = dict(
                             #     aan een partner zonder inkomen
     werkkorting_pct=0.30,   # werkkorting: 30% van het arbeidsinkomen ...
     werkkorting_max=5_400,  # ... tot maximaal 5.400 euro, zodat werkenden rond het minimumloon er niet op achteruitgaan ...
-    werkkorting_afbouw=0.07,       # ... en bouwt vanaf 35.000 euro met 7% af; zo betalen vooral de hogere inkomens
-    werkkorting_afbouw_vanaf=35_000,  # de hogere werkkorting en blijft het stelsel even duur
+    werkkorting_afbouw=0.07,       # ... en bouwt vanaf 45.000 euro met 7% af (besluit 16 nov 2026, variant e;
+    werkkorting_afbouw_vanaf=45_000,  # was 35.000), zodat modale werkenden er niet structureel op achteruitgaan
+    ondernemerskorting=1_000,  # zzp'er met urencriterium: 1.000 euro korting in plaats van de zelfstandigenaftrek
+                               #     (besluit 16 nov 2026, variant e)
     toptarief_grens=80_000, # derde schijf boven 80.000 euro ...
     toptarief=0.495,        # ... gelijk aan het huidige toptarief; blijft zo tot de begroting sluit
     ouderkorting=2_500,     # werkende ouder met kind onder 12 (minstverdienende partner of alleenstaande ouder); vervangt de combinatiekorting
@@ -274,7 +276,13 @@ def glp_huishouden(h: Huishouden, G):
             werk = max(0, werk - G["werkkorting_afbouw"] * max(0, arbeid - G["werkkorting_afbouw_vanaf"]))
         jongste = min(h.kinderen) if h.kinderen else None
         if jongste is not None and jongste < 12 and arbeid > 0 and i == ouder_idx:
-            werk += G["ouderkorting"]
+            if G.get("ouderkorting_pct"):
+                # optioneel: ouderkorting groeit mee met het arbeidsinkomen, zoals de combinatiekorting nu
+                werk += min(G["ouderkorting"], G["ouderkorting_pct"] * max(0, arbeid - G.get("ouderkorting_vanaf", 0)))
+            else:
+                werk += G["ouderkorting"]
+        if p.winst > 0 and p.urencriterium:
+            werk += G.get("ondernemerskorting", 0)
         ouder = G["ouderenkorting"] if p.aow_leeftijd else 0
         # algemene korting, optioneel afbouwend boven een middeninkomen (standaard uit)
         alg = max(G.get("korting_afbouw_vloer", G.get("zorgdeel", 0)), G["korting"] - G.get("korting_afbouw", 0) * max(0, ink - G.get("korting_afbouw_vanaf", 0))) \
