@@ -49,6 +49,8 @@ Innovatie is hoe we ons verdienvermogen, onze zorg en het klimaatprobleem tegeli
 - Een vast deel van de inkoop voor innovatie bij het Rijk, Defensie en de zorg gaat naar nieuwe Nederlandse en Europese technologie, binnen de bestaande budgetten.
 - Universiteiten en bedrijven werken sneller samen dankzij standaardafspraken over octrooien en licenties voor spin-offs, zodat een start niet maanden vastzit in onderhandelingen.
 
+Voor nieuwe klimaattechnologie gaat maximaal een vijfde van het Klimaat- en energiefonds naar deze centra, met minstens de helft eigen geld van bedrijven en geld in stappen met mijlpalen ([punt 10](../10-groen/README.md)).
+
 **Wie betaalt:** het [gat naar 3% moet vooral uit bedrijven komen](https://ioplus.nl/nl/posts/nederlandse-high-techsector-is-veruit-de-grootste-private-investeerder-in-rd-). De overheid regelt de voorwaarden. De innovatiebox en de WBSO zijn samen ongeveer budgetneutraal, het fonds van fondsen valt binnen de Nationale Investeringsinstelling, en de inkoop binnen bestaande budgetten ([punt 6](../06-begroting-en-rekensom/README.md)).
 
 ## Kritiek en tegenargumenten

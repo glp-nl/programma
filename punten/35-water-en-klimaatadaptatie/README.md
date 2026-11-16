@@ -15,7 +15,7 @@ Nederland ligt grotendeels onder de zeespiegel; veiligheid tegen water is een ke
 **Onze lijn: veilig en droog, met minder bestuurslagen.**
 
 - **Water en bodem sturend.** Nieuwe woonwijken komen op plekken die hoog en veilig liggen en waar genoeg zoetwater is ([punt 13: Wonen](../13-wonen/README.md)). In diepe polders en uiterwaarden bouwen we niet meer zonder aantoonbaar veilig ontwerp.
-- **Deltaprogramma voorop.** Dijkversterking, ruimte voor de rivier en zoetwatervoorziening krijgen voorrang en snellere vergunningen. Natuur en water combineren we waar het kan, met kennis uit [Wageningen](../11-landbouw-stikstof-stroomnet/README.md).
+- **Deltaprogramma voorop.** Dijkversterking, ruimte voor de rivier en zoetwatervoorziening krijgen voorrang en snellere vergunningen. Natuur en water combineren we waar het kan, met kennis uit [Wageningen](../11-landbouw-stikstof-stroomnet/README.md). Een veiliger delta telt ook mee in het jaarlijkse overzicht van klimaatgeld ([punt 10](../10-groen/README.md)).
 - **Waterschappen naar de provincies.** De taken van de 21 waterschappen gaan op in de provincies. Dat scheelt verkiezingen, besturen en overhead. Het geld voor water blijft geoormerkt via een provinciale waterheffing, zodat het niet aan iets anders wordt uitgegeven. Omdat de waterschappen in de Grondwet staan, vraagt dit een grondwetswijziging; dat staat daarom op "daarna" en gaat via een referendum ([punt 34: Democratie en referendum](../34-democratie/README.md)).
 - **De vervuiler betaalt.** De zuiveringsheffing blijft gebaseerd op het principe dat wie vervuilt, betaalt.
 
