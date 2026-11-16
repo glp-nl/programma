@@ -1,5 +1,5 @@
 // Maakt assets/GLP-programma-volledig.pdf: het hele programma in de huisstijl.
-// Bron: README.md, _data/punten.yml, punten/*, voor-jou/ en achtergrond/bronnen.md.
+// Bron: brochure/inleiding.md, README.md, _data/punten.yml, punten/*, voor-jou/ en achtergrond/bronnen.md.
 // Eenmalig: npm install. Chromium: npx playwright install chromium, of CHROME=/pad/naar/chrome.
 //
 // Elk onderdeel (omslag, inleiding, thema, punt, ...) wordt apart gerenderd en daarna
@@ -43,8 +43,10 @@ const data = yaml.load(lees('_data/punten.yml'));
 const aantal = data.thema.reduce((n, t) => n + t.punten.length, 0);
 const readme = lees('README.md');
 const sectie = (kop) => readme.split(/\n(?=## )/).find((s) => s.startsWith(`## ${kop}`)) ?? '';
-const intro = readme.match(/# Nederland weer op koers\n\n([\s\S]*?)\n## /)[1]
-  .split('\n\n').filter((p) => !/pull request|opent gewoon de map/.test(p)).join('\n\n');
+// De inleiding is een essay in brochure/inleiding.md: eerst het verhaal en het gedachtegoed, daarna
+// de aanpak en de rekening uit README.md. De README zelf blijft kort.
+const intro = lees('brochure/inleiding.md');
+const leeswijzer = `<blockquote><p><strong>Zo lees je dit programma.</strong> Elk punt heeft dezelfde opbouw. Eerst de hoofdlijn in het kort, dan de uitwerking met cijfers en bronnen, en tot slot de kritiek en tegenargumenten. Punt 6 bevat de hele rekensom. Achterin staat wat het programma betekent voor zeven huishoudens. Dit is een concept. De bedragen zijn indicatief en nog niet doorgerekend door het CPB.</p></blockquote>`;
 
 
 // Onderdelen in volgorde. Groene pagina's krijgen geen paginanummer.
@@ -63,8 +65,11 @@ delen.push({ id: 'intro', html: wit(`
   <p class="eyebrow">Open source politiek</p>
   <h1 class="pagina-kop">Nederland weer op koers</h1>
   ${links(marked.parse(intro)).replace('<p>', '<p class="lead">')}
+  ${leeswijzer}
+  <div class="intro-2">
   ${links(marked.parse(sectie('Zo pakken we het aan')))}
-  ${links(marked.parse(sectie('Eerlijk over de rekening')))}`) });
+  ${links(marked.parse(sectie('Eerlijk over de rekening')))}</div>
+  <style>.intro-2{break-before:page}.intro-2>h2:first-child{margin-top:0}.intro-2 table{font-size:9.5pt;break-inside:avoid}.intro-2 td:nth-child(-n+2){white-space:nowrap}</style>`) });
 delen.push({ id: 'inhoud', html: null });
 // Alle punten op nummer, met het thema klein boven elk punt.
 const alle = data.thema.flatMap((t) => t.punten.map((p) => ({ ...p, thema: t.titel }))).sort((x, y) => x.nr - y.nr);

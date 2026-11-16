@@ -6,17 +6,21 @@
 
 # Nederland weer op koers
 
-Mensen weten zelf het beste wat goed is voor hun gezin, hun bedrijf en hun toekomst. De overheid doet minder, maar doet dat goed: veiligheid, rechtsstaat, infrastructuur, onderwijs en een vangnet voor wie het echt nodig heeft. Wij combineren economische vrijheid met zorg voor natuur en klimaat. Een gezond milieu is een voorwaarde voor welvaart, en prijsprikkels en innovatie werken beter dan verboden en subsidiecircussen.
-
-**Groen. Vrij. Eerlijk.** Groen: de vervuiler betaalt, de opbrengst gaat terug naar huishoudens en klimaatgeld moet aantoonbaar werken. Vrij: werken moet lonen, succes is geen straf en mensen en ondernemers maken zelf hun keuzes, met een kleinere overheid die dient in plaats van betuttelt. Eerlijk: gezonde financiën, met een tekort van hooguit 1% en een schuld onder de 50%, open kaart over kosten en tegenargumenten, en een overgang waarin niemand er in één klap op achteruitgaat.
-
-**Het GLP is een platform voor open source politiek, voor nu en de volgende generatie.** Het programma is een open ideeënbank: iedereen kan meelezen en meeschrijven, en partijen mogen er vrij uit putten. Zo zijn ideeën het meest waard.
-
-**Wat is open source politiek?** De term komt uit de softwarewereld. Daar is de broncode van een programma openbaar: iedereen kan zien hoe het werkt, fouten melden en verbeteringen voorstellen. Wij doen hetzelfde met politiek, een beetje zoals Wikipedia. Het hele programma is openbaar, ook de rekensom en de sterkste tegenargumenten. Iedereen kan een verbetering voorstellen. Elke wijziging blijft zichtbaar: wat er veranderde, wie het voorstelde en waarom. En iedereen mag de ideeën vrij gebruiken, ook andere partijen, als ze de bron noemen.
-
-Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pull request verbeteringen voorstellen. Elk punt staat in een eigen map, dus wie iets wil aanpassen aan bijvoorbeeld zorg, opent gewoon de map `punten/14-zorg`.
+Mensen weten zelf het beste wat goed is voor hun gezin, hun bedrijf en hun toekomst. De overheid doet minder en doet dat goed. Economische vrijheid en zorg voor natuur en klimaat horen bij elkaar, want een gezond land is een voorwaarde voor welvaart.
 
 > **Status: concept.** Bedragen zijn indicatief en nog niet doorgerekend door het CPB.
+
+## Groen. Vrij. Eerlijk.
+
+- **Groen.** De vervuiler betaalt en de opbrengst gaat terug naar huishoudens. Een eerlijke prijs en innovatie werken beter dan verboden en subsidies.
+- **Vrij.** Werken loont en succes is geen straf. Mensen en ondernemers maken hun eigen keuzes, met een kleinere overheid die dient in plaats van betuttelt.
+- **Eerlijk.** Bij elk plan staat wat het kost, wie het betaalt en wat de sterkste tegenargumenten zijn. De overheid leent elk jaar minder, tot een tekort van hooguit 1% en een schuld onder de 50%. Niemand gaat er in één klap op achteruit.
+
+## Open source politiek
+
+Het Groen Liberaal Platform maakt open source politiek, voor nu en de volgende generatie. De term komt uit de softwarewereld. Daar is de broncode van een programma openbaar, zodat iedereen kan zien hoe het werkt, fouten kan melden en verbeteringen kan voorstellen. Wij doen dat met een politiek programma.
+
+Alles is openbaar, ook de rekensom en de kritiek. Iedereen kan een verbetering voorstellen en elke wijziging blijft zichtbaar. Het programma is een ideeënbank waar partijen vrij uit mogen putten, als ze de bron noemen. Zo zijn ideeën het meest waard.
 
 ## Het programma in 37 punten
 
@@ -41,7 +45,7 @@ Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pu
 | 17 | [AOW](punten/17-aow-en-pensioen/README.md) | AOW-leeftijd volgt de levensverwachting; vaste regels in plaats van ruzie (Zweeds model). |
 | 18 | [Defensie en Europa](punten/18-defensie-en-europa/README.md) | NAVO-norm uit de begroting; vóór de Europese markt, tegen gezamenlijke schulden. |
 | 19 | [Veiligheid, gemeenten en mobiliteit](punten/19-veiligheid-gemeenten-mobiliteit/README.md) | Misdaadgeld afpakken, cannabis legaal en gereguleerd, gemeenten meer eigen ruimte. |
-| 20 | [Invoering in acht jaar](punten/20-invoering/README.md) | We kunnen niet alles in één keer repareren. Eerst vijf prioriteiten, dan het nieuwe stelsel, daarna de belasting omlaag. |
+| 20 | [Invoering in acht jaar](punten/20-invoering/README.md) | We kunnen niet alles in één keer repareren. Eerst zes prioriteiten, dan het nieuwe stelsel, daarna de belasting omlaag. |
 | 21 | [Armoede en schulden](punten/21-armoede-en-schulden/README.md) | Werk is de beste weg uit armoede; een kleine schuld blijft klein en de overheid jaagt niemand dieper de put in. |
 | 22 | [Jeugdzorg](punten/22-jeugdzorg/README.md) | Lichte hulp terug naar gezin, school en huisarts; zware zorg landelijk geregeld en goed betaald. |
 | 23 | [Cultuur en media](punten/23-cultuur-en-media/README.md) | Cultuur blijft betaalbaar: lage btw op kaartjes, een kindtegoed voor sport en cultuur, zekerheid voor makers en één sterke publieke omroep. |
@@ -66,29 +70,31 @@ Zeven voorbeelden, van starter tot boer: wat je als eerste merkt, wat je wint en
 
 ## Zo pakken we het aan
 
-Nederland is niet in één kabinetsperiode te repareren. Daarom kiezen we vijf prioriteiten voor de eerste vier jaar:
+Nederland is niet in één kabinetsperiode te repareren. We kiezen daarom zes prioriteiten voor de eerste vier jaar. De rest komt daarna, in een vaste volgorde.
 
-1. Begroting op koers: elk jaar een kleiner tekort
-2. Werk moet lonen: geen toeslagen, geen terugvorderingen en werken levert altijd meer op
-3. Migratie: blijven moet je verdienen
-4. Groen, stroom en innovatie: stroomnet, landbouwakkoord, CO₂-prijs en ruimte voor bedrijven die willen groeien
-5. Een kleinere overheid met vakmensen aan het roer
+1. **Begroting op koers.** Elk jaar een kleiner tekort, vastgelegd in de wet.
+2. **Werken loont.** Vaste kortingen in plaats van toeslagen, zonder terugvorderingen.
+3. **Bouwen.** Snellere vergunningen, minder regels en meer grond, want de wooncrisis raakt iedereen.
+4. **Grip op migratie.** Wie vlucht voor oorlog is welkom. Blijven moet je verdienen.
+5. **Groen, stroom en innovatie.** Een sneller stroomnet, een landbouwakkoord, een CO₂-prijs en ruimte voor bedrijven die willen groeien.
+6. **Een kleinere overheid.** Vakmensen aan het roer en regels die zich bewijzen.
 
-De rest komt daarna, in een vaste volgorde. Grote veranderingen in het bestuur leggen we eerst voor aan de kiezer.
-
-1. **Jaar 1 en 2: fundament.** Een begrotingswet met een dalend tekortpad, kabinet van vakmensen, stroomnet en landbouwakkoord. Werkenden merken het meteen met een tijdelijke werkbonus.
-2. **Jaar 3 en 4: nieuw stelsel.** Vaste kortingen in plaats van toeslagen, nieuwe regels voor werk en migratie.
-3. **Jaar 5 tot 8: oogsten.** Het tekort daalt naar hooguit 1% en de schuld daalt. In het gunstige scenario lukt dat binnen acht jaar. In het middenscenario komt het tekort uit op 1,2% en zijn nog keuzes nodig; valt het tegen, dan meer. Daarna gaat de belasting stap voor stap omlaag.
+| Wanneer | Fase | Wat er gebeurt |
+| --- | --- | --- |
+| Jaar 1 en 2 | Fundament | Een begrotingswet met een dalend tekortpad, een kabinet van vakmensen, sneller bouwen, het stroomnet en een landbouwakkoord. Werkenden krijgen meteen een tijdelijke werkbonus. |
+| Jaar 3 en 4 | Nieuw stelsel | Vaste kortingen in plaats van toeslagen en nieuwe regels voor werk en migratie. |
+| Jaar 5 tot 8 | Oogsten | Het tekort daalt verder en de schuld begint te dalen. |
+| Daarna | Verlagen | De belasting gaat stap voor stap omlaag, eerst de eerste schijf en de werkkorting. Grote veranderingen in het bestuur leggen we eerst voor aan de kiezer. |
 
 Meer in [punt 20: Invoering](punten/20-invoering/README.md).
 
 ## Eerlijk over de rekening
 
-Een simpel belastingstelsel waarin werken loont. Een overheid die elk jaar minder leent, zodat de schuld daalt, en die zich beperkt tot haar kerntaken. Een land dat investeert in onderwijs, techniek en een schone leefomgeving. Niet alles kan tegelijk en niet iedereen gaat er direct op vooruit. Wij beloven daarom een volgorde en een eerlijke rekening, geen wonderen.
+De volgorde is eerst de rekening betalen, dan investeren en dan de belasting omlaag. Niet alles kan tegelijk en niet iedereen gaat er direct op vooruit. Wij beloven een volgorde en een eerlijke rekening, geen wonderen.
 
-Het verhaal is simpel: eerst de rekening betalen, dan investeren, dan de belasting omlaag. Wie wat bijdraagt en hoe het tekort dicht gaat, staat zwart op wit in [de rekensom](punten/06-begroting-en-rekensom/README.md). Bij elk punt staan ook de sterkste tegenargumenten. Eén kanttekening geldt voor het hele programma:
+De opgave is ongeveer 30 miljard euro per jaar. Dat is nodig om het tekort terug te brengen naar hooguit 1% van het bbp en de laatste stap naar de NAVO-norm te zetten. Ruim de helft komt uit het schrappen van belastingvoordelen. De rest komt uit een kleinere overheid en uit keuzes in voorzieningen. In het middenscenario daalt het tekort in acht jaar van 2,5% naar ongeveer 1,2%, net boven het doel. Dan zijn nog keuzes nodig, en meer als het tegenvalt. De hele som staat in [punt 6: Begroting en rekensom](punten/06-begroting-en-rekensom/README.md).
 
-- **Buitenlandse voorbeelden:** wat in Denemarken, Zweden of Estland werkt, werkt hier niet vanzelf. Die landen zijn kleiner, hebben andere instituties en meer onderling vertrouwen.
+Bij elk punt staan de sterkste tegenargumenten. Buitenlandse voorbeelden gebruiken we als inspiratie en niet als bewijs. Wat in Denemarken, Zweden of Estland werkt, werkt hier niet vanzelf.
 
 ## Meeschrijven
 

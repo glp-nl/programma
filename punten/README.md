@@ -29,7 +29,7 @@ Wil je iets aanpassen? Open de map van dat punt en bewerk alleen dat bestand. Ko
 | 17 | [AOW](17-aow-en-pensioen/README.md) | AOW-leeftijd volgt de levensverwachting; vaste regels in plaats van ruzie (Zweeds model). |
 | 18 | [Defensie en Europa](18-defensie-en-europa/README.md) | NAVO-norm uit de begroting; vóór de Europese markt, tegen gezamenlijke schulden. |
 | 19 | [Veiligheid, gemeenten en mobiliteit](19-veiligheid-gemeenten-mobiliteit/README.md) | Misdaadgeld afpakken, cannabis legaal en gereguleerd, gemeenten meer eigen ruimte. |
-| 20 | [Invoering in acht jaar](20-invoering/README.md) | We kunnen niet alles in één keer repareren. Eerst vijf prioriteiten, dan het nieuwe stelsel, daarna de belasting omlaag. |
+| 20 | [Invoering in acht jaar](20-invoering/README.md) | We kunnen niet alles in één keer repareren. Eerst zes prioriteiten, dan het nieuwe stelsel, daarna de belasting omlaag. |
 | 21 | [Armoede en schulden](21-armoede-en-schulden/README.md) | Werk is de beste weg uit armoede; een kleine schuld blijft klein en de overheid jaagt niemand dieper de put in. |
 | 22 | [Jeugdzorg](22-jeugdzorg/README.md) | Lichte hulp terug naar gezin, school en huisarts; zware zorg landelijk geregeld en goed betaald. |
 | 23 | [Cultuur en media](23-cultuur-en-media/README.md) | Cultuur blijft betaalbaar: lage btw op kaartjes, een kindtegoed voor sport en cultuur, zekerheid voor makers en één sterke publieke omroep. |
