@@ -32,7 +32,7 @@ Sneller en meer bouwen, met minder regels. Starters bouwen belastingvrij eigen g
 
 ## Een overheid die zich bewijst
 
-Vrijheid is het uitgangspunt. Elke regel moet werken en te handhaven zijn, anders stopt hij. Ministers gekozen op kennis ([punt 5](../punten/05-kleinere-overheid/README.md)).
+Vrijheid is het uitgangspunt. Elke regel moet werken en te handhaven zijn, anders stopt hij. Ministers gekozen op kennis. Diensten die digitaal gewoon werken ([punt 5](../punten/05-kleinere-overheid/README.md) en [punt 24](../punten/24-digitaal-en-ai/README.md)).
 
 ## Grip op asiel
 
