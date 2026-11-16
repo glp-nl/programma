@@ -131,7 +131,12 @@ _config.yml               Instellingen van de website
 
 De website [glu-nl.github.io/programma](https://glu-nl.github.io/programma/) wordt bij elke wijziging op `main` automatisch opnieuw gebouwd. De huisstijl staat in [DESIGN.md](DESIGN.md).
 
-**Eigen domein (nog niet actief).** Is het domein vastgelegd en is er akkoord, zet dan een bestand `CNAME` in de hoofdmap met alleen de domeinnaam (bijvoorbeeld `groenliberaalplatform.nl`). Maak bij de domeinregistratie vier A-records naar 185.199.108.153, 185.199.109.153, 185.199.110.153 en 185.199.111.153, of een CNAME-record naar `glu-nl.github.io`. Vul daarna bij Settings › Pages › Custom domain hetzelfde domein in en zet **Enforce HTTPS** aan. Pas ook `site` in `brochure/huisstijl.mjs` aan en bouw de pdf's opnieuw.
+**Eigen domein: groenliberaalplatform.nl (gekozen 16 november 2026, nog niet actief).** Stappen, in deze volgorde:
+
+1. Registreer `groenliberaalplatform.nl`.
+2. Maak bij de registrar vier A-records voor het domein naar 185.199.108.153, 185.199.109.153, 185.199.110.153 en 185.199.111.153, en een CNAME-record voor `www` naar `glu-nl.github.io`.
+3. Vul bij Settings › Pages › Custom domain `groenliberaalplatform.nl` in. Een bestand `CNAME` is niet nodig: de site wordt gebouwd met GitHub Actions. Zet **Enforce HTTPS** aan zodra GitHub het certificaat heeft uitgegeven.
+4. Vervang daarna overal `glu-nl.github.io/programma` door `groenliberaalplatform.nl` (README, toetsing, PR-sjabloon, `brochure/huisstijl.mjs`, `brochure/kern.html` en `brochure/build-programma.mjs`) en bouw de pdf's opnieuw. Eerder niet, anders wijzen de links naar een domein dat nog niet werkt.
 
 ## Licentie
 
