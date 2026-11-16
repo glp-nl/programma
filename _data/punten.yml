@@ -2,8 +2,8 @@
 # Pas je de titel of de zin van een punt aan, doe dat dan ook hier.
 thema:
   - id: werk
-    titel: "Werk en geld"
-    zin: "Werken moet lonen, de belasting simpel en niemand dieper de put in."
+    titel: "Werk, belasting en pensioen"
+    zin: "Werken moet lonen, de belasting simpel en een pensioen waar je op kunt rekenen."
     punten:
       - nr: 1
         map: 01-belasting
@@ -21,13 +21,21 @@ thema:
         map: 04-vermogen-en-winst
         titel: "Vermogen en winst"
         zin: "Winst in het bedrijf onbelast (Ests model); vermogen belast op echt rendement."
+      - nr: 17
+        map: 17-aow-en-pensioen
+        titel: "AOW"
+        zin: "AOW-leeftijd volgt de levensverwachting; vaste regels in plaats van ruzie (Zweeds model)."
       - nr: 21
         map: 21-armoede-en-schulden
         titel: "Armoede en schulden"
         zin: "Werk is de beste weg uit armoede; een kleine schuld blijft klein en de overheid jaagt niemand dieper de put in."
+      - nr: 25
+        map: 25-pensioen
+        titel: "Pensioen"
+        zin: "De overgang naar het nieuwe stelsel afmaken zonder nieuwe draai, en daarna meer keuzevrijheid."
   - id: overheid
     titel: "Overheid en bestuur"
-    zin: "Een kleinere overheid die rekent, vakmensen aan het roer, en de kiezer beslist over grote veranderingen."
+    zin: "Een kleinere overheid die rekent en de kiezer laat beslissen over grote veranderingen."
     punten:
       - nr: 5
         map: 05-kleinere-overheid
@@ -41,33 +49,41 @@ thema:
         map: 07-bestuur
         titel: "Bestuur door vakmensen"
         zin: "Ministers op kennis gekozen, de Kamer beslist; op termijn één Kamer."
-      - nr: 8
-        map: 08-rechtsstaat
-        titel: "Rechtsstaat en vrijheid"
-        zin: "Onafhankelijke rechters, privacy als grondrecht en menselijke maat."
-      - nr: 24
-        map: 24-digitaal-en-ai
-        titel: "Digitale overheid en AI"
-        zin: "Een overheid die digitaal werkt zoals Estland, strenge regels als de overheid AI gebruikt, en ruimte voor innovatie."
-      - nr: 34
-        map: 34-democratie
-        titel: "Democratie en referendum"
-        zin: "Grote veranderingen leggen we voor aan de kiezer. Verder geen nieuwe bestuurslagen of ingewikkelde systemen."
       - nr: 20
         map: 20-invoering
         titel: "Invoering in acht jaar"
         zin: "We kunnen niet alles in één keer repareren. Eerst vijf prioriteiten, dan het nieuwe stelsel, daarna de belasting omlaag."
+      - nr: 34
+        map: 34-democratie
+        titel: "Democratie en referendum"
+        zin: "Grote veranderingen leggen we voor aan de kiezer. Verder geen nieuwe bestuurslagen of ingewikkelde systemen."
+  - id: veiligheid
+    titel: "Veiligheid en rechtsstaat"
+    zin: "Een sterke rechtsstaat, criminelen hard aanpakken en vrijheid voor iedereen."
+    punten:
+      - nr: 8
+        map: 08-rechtsstaat
+        titel: "Rechtsstaat en vrijheid"
+        zin: "Onafhankelijke rechters, privacy als grondrecht en menselijke maat."
+      - nr: 19
+        map: 19-veiligheid-gemeenten-mobiliteit
+        titel: "Veiligheid, gemeenten en mobiliteit"
+        zin: "Misdaadgeld afpakken, cannabis legaal en gereguleerd, gemeenten meer eigen ruimte."
+      - nr: 33
+        map: 33-justitie-en-gevangenissen
+        titel: "Justitie en gevangenissen"
+        zin: "Snel en zeker straffen: snelrecht, genoeg cellen, en gedetineerden die werken en meebetalen."
   - id: migratie
-    titel: "Migratie"
-    zin: "Bescherming voor wie vlucht. Blijven moet je verdienen."
+    titel: "Migratie en integratie"
+    zin: "Bescherming voor wie vlucht, werk als toegang en duidelijke regels voor wie wil blijven."
     punten:
       - nr: 9
         map: 09-migratie
         titel: "Migratie"
         zin: "Wie vlucht is welkom, blijven moet je verdienen, puntensysteem voor talent."
   - id: groen
-    titel: "Groen"
-    zin: "Wie vervuilt, betaalt. Wie vergroent, verdient. En droge voeten."
+    titel: "Klimaat, energie en natuur"
+    zin: "De vervuiler betaalt, huishoudens krijgen het terug en het stroomnet wordt sterker."
     punten:
       - nr: 10
         map: 10-groen
@@ -89,13 +105,49 @@ thema:
         map: 35-water-en-klimaatadaptatie
         titel: "Water en klimaatadaptatie"
         zin: "Water en bodem bepalen waar we bouwen, een sterk Deltaprogramma, en de waterschappen gaan op in de provincies."
+  - id: innovatie
+    titel: "Innovatie & AI"
+    zin: "Nederland toonaangevend in innovatie en AI, met een digitale overheid die werkt voor mensen."
+    punten:
+      - nr: 12
+        map: 12-techland
+        titel: "Techland: Nederland toonaangevend in innovatie"
+        zin: "Bouwen op onze wereldspelers, groeigeld voor wie wil opschalen, en een overheid die durft."
+      - nr: 24
+        map: 24-digitaal-en-ai
+        titel: "Digitale overheid en AI"
+        zin: "Een overheid die digitaal werkt zoals Estland, strenge regels als de overheid AI gebruikt, en ruimte voor innovatie."
+  - id: onderwijs
+    titel: "Onderwijs en cultuur"
+    zin: "Leraar weer een topberoep, sterke basisvakken en cultuur voor iedereen."
+    punten:
+      - nr: 16
+        map: 16-onderwijs
+        titel: "Onderwijs als fundament"
+        zin: "Leraar weer een topberoep (Fins model); taal en rekenen eerst."
+      - nr: 23
+        map: 23-cultuur-en-media
+        titel: "Cultuur en media"
+        zin: "Cultuur blijft betaalbaar: lage btw op kaartjes, een kindtegoed voor sport en cultuur, zekerheid voor makers en één sterke publieke omroep."
+      - nr: 32
+        map: 32-mbo-en-hoger-onderwijs
+        titel: "Mbo, hoger onderwijs en studiefinanciering"
+        zin: "Het mbo gelijkwaardig, een basisbeurs voor het mbo en voor studies waar Nederland mensen voor tekortkomt, en lenen voor de rest."
+  - id: wonen
+    titel: "Wonen en mobiliteit"
+    zin: "Sneller bouwen, betalen naar gebruik en de trein als ruggengraat."
+    punten:
+      - nr: 13
+        map: 13-wonen
+        titel: "Wonen"
+        zin: "Bouwen, bouwen, bouwen; de hypotheekrenteaftrek langzaam afbouwen."
       - nr: 37
         map: 37-mobiliteit
         titel: "Mobiliteit: betalen naar gebruik"
         zin: "Wie meer rijdt, vliegt of vervuilt, betaalt meer. Wie schoon of weinig reist, houdt over. De trein wordt de ruggengraat."
   - id: zorg
     titel: "Zorg en gezondheid"
-    zin: "Zorg die betaalbaar blijft, hulp voor wie het echt nodig heeft en een fit Nederland."
+    zin: "Betaalbare zorg, hulp dichtbij en gezond leven makkelijker maken."
     punten:
       - nr: 14
         map: 14-zorg
@@ -113,66 +165,14 @@ thema:
         map: 30-sport-en-gezond-leven
         titel: "Sport en gezond leven"
         zin: "Elk kind sport en maakt cultuur mee, bewegen is gratis voor elk inkomen, en een suikerheffing op frisdrank betaalt mee."
-  - id: toekomst
-    titel: "Toekomst"
-    zin: "Techniek, wonen, onderwijs, cultuur en een pensioen dat houdbaar is."
-    punten:
-      - nr: 12
-        map: 12-techland
-        titel: "Techland: Nederland toonaangevend in innovatie"
-        zin: "Bouwen op onze wereldspelers, groeigeld voor wie wil opschalen, en een overheid die durft."
-      - nr: 13
-        map: 13-wonen
-        titel: "Wonen"
-        zin: "Bouwen, bouwen, bouwen; de hypotheekrenteaftrek langzaam afbouwen."
-      - nr: 16
-        map: 16-onderwijs
-        titel: "Onderwijs als fundament"
-        zin: "Leraar weer een topberoep (Fins model); taal en rekenen eerst."
-      - nr: 32
-        map: 32-mbo-en-hoger-onderwijs
-        titel: "Mbo, hoger onderwijs en studiefinanciering"
-        zin: "Het mbo gelijkwaardig, een basisbeurs voor het mbo en voor studies waar Nederland mensen voor tekortkomt, en lenen voor de rest."
-      - nr: 23
-        map: 23-cultuur-en-media
-        titel: "Cultuur en media"
-        zin: "Cultuur blijft betaalbaar: lage btw op kaartjes, een kindtegoed voor sport en cultuur, zekerheid voor makers en één sterke publieke omroep."
-      - nr: 17
-        map: 17-aow-en-pensioen
-        titel: "AOW"
-        zin: "AOW-leeftijd volgt de levensverwachting; vaste regels in plaats van ruzie (Zweeds model)."
-      - nr: 25
-        map: 25-pensioen
-        titel: "Pensioen"
-        zin: "De overgang naar het nieuwe stelsel afmaken zonder nieuwe draai, en daarna meer keuzevrijheid."
-  - id: veilig
-    titel: "Veiligheid"
-    zin: "Veilig in een onrustige wereld, snel en zeker straffen."
+  - id: wereld
+    titel: "Nederland in Europa en de wereld"
+    zin: "Defensie op sterkte en een Europa dat doet wat het belooft, samen waar het moet en zelf waar het kan."
     punten:
       - nr: 18
         map: 18-defensie-en-europa
         titel: "Defensie en Europa"
         zin: "NAVO-norm uit de begroting; vóór de Europese markt, tegen gezamenlijke schulden."
-      - nr: 19
-        map: 19-veiligheid-gemeenten-mobiliteit
-        titel: "Veiligheid, gemeenten en mobiliteit"
-        zin: "Misdaadgeld afpakken, cannabis legaal en gereguleerd, gemeenten meer eigen ruimte."
-      - nr: 33
-        map: 33-justitie-en-gevangenissen
-        titel: "Justitie en gevangenissen"
-        zin: "Snel en zeker straffen: snelrecht, genoeg cellen, en gedetineerden die werken en meebetalen."
-  - id: wereld
-    titel: "Koninkrijk en wereld"
-    zin: "Eén Koninkrijk, realistisch in de wereld, samen in Europa waar het moet."
-    punten:
-      - nr: 31
-        map: 31-buitenland
-        titel: "Buitenland"
-        zin: "Realistisch en Europees: Oekraïne steunen tot een rechtvaardige vrede, internationaal recht als maatstaf, en zakendoen met China zonder naïef te zijn."
-      - nr: 36
-        map: 36-europa
-        titel: "Europa: samen waar het moet, zelf waar het kan"
-        zin: "Samenwerken waar Europa sterker maakt, zelf beslissen over al het andere. Geen gezamenlijke schulden en geen Europese belastingen."
       - nr: 28
         map: 28-caribisch-nederland
         titel: "Caribisch Nederland"
@@ -181,3 +181,11 @@ thema:
         map: 29-ontwikkelingshulp
         titel: "Ontwikkelingshulp"
         zin: "Fors minder: alleen nog noodhulp en opvang in de regio. Noodhulp gaat naar wie het nodig heeft; terugkeer regelen we via handel en visa."
+      - nr: 31
+        map: 31-buitenland
+        titel: "Buitenland"
+        zin: "Realistisch en Europees: Oekraïne steunen tot een rechtvaardige vrede, internationaal recht als maatstaf, en zakendoen met China zonder naïef te zijn."
+      - nr: 36
+        map: 36-europa
+        titel: "Europa: samen waar het moet, zelf waar het kan"
+        zin: "Samenwerken waar Europa sterker maakt, zelf beslissen over al het andere. Geen gezamenlijke schulden en geen Europese belastingen."
