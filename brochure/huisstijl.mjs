@@ -69,8 +69,10 @@ export const witCss = `${fonts}
 @page{size:A4;margin:20mm 20mm 22mm}
 .eyebrow{font-family:Inter,sans-serif;font-weight:700;font-size:8.5pt;letter-spacing:.08em;text-transform:uppercase;color:var(--zeegroen);margin:0 0 4px}
 .pagina-kop{font-size:28pt;color:var(--zeegroen-diep);margin:0 0 14px;line-height:1.1}
-h2{font-size:15pt;color:var(--zeegroen-diep);margin:20px 0 8px;break-after:avoid}
-h3{font-size:12pt;color:var(--zeegroen-diep);margin:14px 0 6px;break-after:avoid}
+h2{font-size:15pt;color:var(--zeegroen-diep);margin:20px 0 8px;break-after:avoid;break-inside:avoid}
+p,li{orphans:3;widows:3}
+.tussenkop{break-after:avoid;break-inside:avoid}
+h3,h4{font-size:12pt;color:var(--zeegroen-diep);margin:14px 0 6px;break-after:avoid;break-inside:avoid}
 ul,ol{padding-left:20px;margin:8px 0}
 li{margin:3px 0}
 li::marker{color:var(--zeegroen)}
@@ -105,7 +107,12 @@ pre{display:none}
 .kort li::before{content:"✓";position:absolute;left:2px;color:var(--zeegroen);font-weight:700}
 .kritiek{background:#FFFFFF;border:1px solid var(--lijn);border-left:4px solid var(--tekst-muted);border-radius:6px;padding:4px 16px 10px;margin:18px 0 0}
 .kritiek h2{color:var(--tekst);margin-top:10px}`;
-export const wit = (binnen) => `<!doctype html><html lang="nl"><head><meta charset="utf-8"><style>${witCss}</style></head><body>${binnen}</body></html>`;
+// Een alinea die alleen uit vet bestaat, is een tussenkop: die mag niet los onderaan een pagina staan.
+// Hetzelfde geldt voor een zin met een dubbele punt vlak voor een tabel of lijst.
+const koppen = (html) => html
+  .replace(/<p>(<strong>(?:(?!<\/strong>).)*<\/strong>)<\/p>/g, '<p class="tussenkop">$1</p>')
+  .replace(/<p>((?:(?!<\/p>).)*:)<\/p>(\s*<(?:table|ul|ol))/gs, '<p class="tussenkop">$1</p>$2');
+export const wit = (binnen) => `<!doctype html><html lang="nl"><head><meta charset="utf-8"><style>${witCss}</style></head><body>${koppen(binnen)}</body></html>`;
 
 // Rendert losse html-pagina's naar pdf. De lettertypen staan in ../assets/fonts.
 export async function maakRender(dir) {

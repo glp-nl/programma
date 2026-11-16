@@ -45,7 +45,11 @@ const readme = lees('README.md');
 const sectie = (kop) => readme.split(/\n(?=## )/).find((s) => s.startsWith(`## ${kop}`)) ?? '';
 // De inleiding is een essay in brochure/inleiding.md: eerst het verhaal en het gedachtegoed, daarna
 // de aanpak en de rekening uit README.md. De README zelf blijft kort.
-const intro = lees('brochure/inleiding.md');
+// Voetnoten: [^1] in de tekst wordt een cijfer in superschrift, de regels [^1]: ... komen onderaan als noten.
+const essay = lees('brochure/inleiding.md');
+const noten = [...essay.matchAll(/^\[\^(\d+)\]: (.+)$/gm)].map(([, n, tekst]) => `<li value="${n}">${marked.parseInline(tekst)}</li>`);
+const intro = essay.replace(/^\[\^\d+\]: .+\n?/gm, '').replace(/\[\^(\d+)\]/g, '<sup>$1</sup>');
+const notenBlok = noten.length ? links(`<ol class="noten">${noten.join('')}</ol>`) : '';
 const leeswijzer = `<blockquote><p><strong>Zo lees je dit programma.</strong> Elk punt heeft dezelfde opbouw. Eerst de hoofdlijn in het kort, dan de uitwerking met cijfers en bronnen, en tot slot de kritiek en tegenargumenten. Punt 6 bevat de hele rekensom. Achterin staat wat het programma betekent voor zeven huishoudens. Dit is een concept. De bedragen zijn indicatief en nog niet doorgerekend door het CPB.</p></blockquote>`;
 
 
@@ -66,10 +70,11 @@ delen.push({ id: 'intro', html: wit(`
   <h1 class="pagina-kop">Nederland weer op koers</h1>
   ${links(marked.parse(intro)).replace('<p>', '<p class="lead">')}
   ${leeswijzer}
+  ${notenBlok}
   <div class="intro-2">
   ${links(marked.parse(sectie('Zo pakken we het aan')))}
   ${links(marked.parse(sectie('Eerlijk over de rekening')))}</div>
-  <style>.intro-2{break-before:page}.intro-2>h2:first-child{margin-top:0}.intro-2 table{font-size:9.5pt;break-inside:avoid}.intro-2 td:nth-child(-n+2){white-space:nowrap}</style>`) });
+  <style>sup{font-size:7pt;line-height:0;color:var(--zeegroen);font-weight:600}.noten{margin:22px 0 0;padding:8px 0 0 16px;border-top:1px solid var(--lijn);font-size:8pt;line-height:1.4;color:var(--tekst-muted)}.noten li{margin:2px 0}.intro-2{break-before:page}.intro-2>h2:first-child{margin-top:0}.intro-2 table{font-size:9.5pt;break-inside:avoid}.intro-2 td:nth-child(-n+2){white-space:nowrap}</style>`) });
 delen.push({ id: 'inhoud', html: null });
 // Alle punten op nummer, met het thema klein boven elk punt.
 const alle = data.thema.flatMap((t) => t.punten.map((p) => ({ ...p, thema: t.titel }))).sort((x, y) => x.nr - y.nr);

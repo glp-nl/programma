@@ -1,8 +1,8 @@
-Nederland is een goed land dat op te veel plekken vastloopt. Dit programma laat zien hoe het weer vooruit kan, met meer vrijheid, een schoner land en een rekening die klopt.
+Nederland is een prachtig land. We zijn welvarend, vrij en goed in wat we doen. Juist daarom is het zonde dat er zoveel vastloopt. Dit programma laat zien hoe het weer vooruit kan, met meer vrijheid, een schoner land en een rekening die klopt.
 
-## Een goed land dat vastloopt
+## Waar het vastloopt
 
-Nederland is welvarend, veilig en vrij. Toch merken veel mensen dat het stroef gaat. Er zijn [384.000 woningen te weinig](https://www.volkshuisvestingnederland.nl/onderwerpen/berekening-woningbouwopgave), dus wie een huis zoekt, zoekt lang. Bedrijven die willen groeien, krijgen geen aansluiting op het stroomnet. Wie een dag extra gaat werken, houdt daar soms nauwelijks iets aan over. En wie een toeslag ontvangt, weet nooit zeker of hij die mag houden.
+Bijna iedereen kent wel een voorbeeld. Er zijn honderdduizenden woningen te weinig, dus wie een huis zoekt, zoekt lang.[^1] Bedrijven die willen groeien, krijgen geen aansluiting op het stroomnet.[^2] Wie een dag extra gaat werken, houdt daar soms nauwelijks iets aan over.[^3] En wie een toeslag ontvangt, weet nooit zeker of hij die mag houden.
 
 De reflex van de politiek is steeds dezelfde. Er komt een regeling bij, een loket, een subsidie of een uitzondering. Elke regeling is goed bedoeld, maar samen maken ze het land ingewikkelder, duurder en trager. De overheid groeit en lost minder op. De rekening schuift door naar later.
 
@@ -22,7 +22,7 @@ Zo'n prijs werkt beter dan verboden en subsidieloketten. Ondernemers en huishoud
 
 ## Eerlijk
 
-Eerlijk gaat bij ons over de rekening. De overheid geeft al jaren meer uit dan er binnenkomt en door de vergrijzing wordt dat verschil groter. Wij brengen het tekort elk jaar omlaag, zodat de schuld daalt. Pas daarna is er ruimte voor nieuwe uitgaven en lagere belastingen.
+Eerlijk gaat bij ons over de rekening. De overheid geeft al jaren meer uit dan er binnenkomt en door de vergrijzing wordt dat verschil groter.[^4] Wij brengen het tekort elk jaar omlaag, zodat de schuld daalt. Pas daarna is er ruimte voor nieuwe uitgaven en lagere belastingen.
 
 Dat betekent dat niet iedereen er meteen op vooruitgaat. Dat zeggen we erbij. Bij elk punt staat wat het kost, wie het betaalt en wat de sterkste tegenargumenten zijn, ook als die ons niet uitkomen. Veranderingen gaan stap voor stap, zodat niemand er in één klap op achteruitgaat.
 
@@ -35,3 +35,8 @@ Groen en zuinig lijken twee verschillende onderwerpen. Voor ons horen ze bij elk
 Het vertrouwen in de politiek groeit niet van mooiere beloftes. Het groeit als iedereen kan narekenen wat er staat. Daarom maakt het Groen Liberaal Platform open source politiek. De term komt uit de softwarewereld. Daar is de broncode van een programma openbaar, zodat iedereen kan zien hoe het werkt, fouten kan melden en verbeteringen kan voorstellen.
 
 Wij doen dat met een politiek programma. Alles is openbaar, ook de rekensom en de kritiek. Iedereen kan een verbetering voorstellen en elke wijziging blijft zichtbaar. Het programma is een ideeënbank waar partijen vrij uit mogen putten, als ze de bron noemen. Het is ook niet af. Lees mee, reken na en schrijf mee.
+
+[^1]: Het woningtekort is in 2026 384.000 woningen, 4,6% van de voorraad. Ministerie van Volkshuisvesting en Ruimtelijke Ordening, [berekening woningbouwopgave](https://www.volkshuisvestingnederland.nl/onderwerpen/berekening-woningbouwopgave).
+[^2]: Het elektriciteitsnet zit op veel plekken vol. Rijksoverheid, [maatregelen tegen netcongestie]($https://www.rijksoverheid.nl/onderwerpen/duurzame-energie/kabinet-neemt-maatregelen-tegen-vol-elektriciteitsnet-netcongestie). Zie punt 11.
+[^3]: In ons rekenvoorbeeld houdt een gezin met twee jonge kinderen nu ongeveer 30 euro over aan een extra werkdag. Zie de [rekenhulp](../rekenhulp/README.md).
+[^4]: Het tekort is 2,3% van het bbp in 2026 en 2,9% in 2027. [Miljoenennota 2027](https://www.rijksfinancien.nl/miljoenennota/2027), tabel 2.

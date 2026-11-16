@@ -5,7 +5,7 @@
 ## In het kort
 
 - Nederland is niet in één kabinetsperiode te repareren; dat vraagt tijd en een vaste volgorde.
-- Eerst zes prioriteiten: begroting op koers; werk moet lonen; bouwen; migratie; groen, stroom en innovatie; een kleinere overheid.
+- Eerst zes prioriteiten: begroting op koers; werk moet lonen; bouwen; migratie; groen, stroom en innovatie; een kleinere, digitale overheid.
 
 1. **Jaar 1 en 2:** begrotingswet met een dalend tekortpad, kabinet van vakmensen, sneller bouwen, stroomnet en landbouwakkoord. Werkenden merken het meteen: een tijdelijke werkbonus en geen kleine terugvorderingen van toeslagen meer.
 2. **Jaar 3 en 4:** nieuw belastingstelsel, laag btw-tarief alleen voor boodschappen, cultuur en sport, toeslagen vervangen, nieuwe regels voor werk en migratie.
@@ -24,7 +24,7 @@ Nederland is niet in één kabinetsperiode te repareren. Wat in jaren is scheefg
 3. **Bouwen.** De wooncrisis raakt iedereen. Snellere vergunningen, minder bouwregels en meer bouwgrond, met 100.000 woningen per jaar als doel. Het geld voor woningbouw blijft staan, ook als de begroting tegenvalt ([punt 13](../13-wonen/README.md) en [dossier Wonen](../../dossiers/wonen.md)).
 4. **Migratie.** Tijdelijke bescherming, de route van vijf jaar, een puntensysteem en strengere gezinsmigratie, binnen het huidige recht ([punt 9](../09-migratie/README.md)).
 5. **Groen, stroom en innovatie.** Het stroomnet uitbreiden, een landbouwakkoord met Wageningen en de CO₂-prijs vastleggen ([punt 10](../10-groen/README.md) en [punt 11](../11-landbouw-stikstof-stroomnet/README.md)). Met stroom, woningen en snelle vergunningen rond de centra van wereldniveau krijgen groeiende bedrijven ruimte ([punt 12](../12-techland/README.md)).
-6. **Kleinere overheid.** Een kabinet van vakmensen, minder ministeries en alle subsidies doorgelicht ([punt 5](../05-kleinere-overheid/README.md) en [punt 7](../07-bestuur/README.md)).
+6. **Een kleinere, digitale overheid.** Een kabinet van vakmensen, minder ministeries en alle subsidies doorgelicht ([punt 5](../05-kleinere-overheid/README.md) en [punt 7](../07-bestuur/README.md)). De overheid gaat digitaal werken naar Ests voorbeeld, eerst waar het de uitvoering het meest helpt ([punt 24](../24-digitaal-en-ai/README.md)).
 
 **Daarna, in een tweede kabinetsperiode of later:** één Kamer, een uitzonderingspositie in de EU, de rest van de hypotheekrenteaftrek op bestaande hypotheken weg, één publieke omroep, de zware jeugdzorg naar het Rijk, de waterschappen naar de provincies, en defensie naar 3,5%. Grote veranderingen in het bestuur leggen we eerst voor aan de kiezer ([punt 34](../34-democratie/README.md)).
 

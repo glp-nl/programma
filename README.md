@@ -77,7 +77,7 @@ Nederland is niet in één kabinetsperiode te repareren. We kiezen daarom zes pr
 3. **Bouwen.** Snellere vergunningen, minder regels en meer grond, want de wooncrisis raakt iedereen.
 4. **Grip op migratie.** Wie vlucht voor oorlog is welkom. Blijven moet je verdienen.
 5. **Groen, stroom en innovatie.** Een sneller stroomnet, een landbouwakkoord, een CO₂-prijs en ruimte voor bedrijven die willen groeien.
-6. **Een kleinere overheid.** Vakmensen aan het roer en regels die zich bewijzen.
+6. **Een kleinere, digitale overheid.** Vakmensen aan het roer, regels die zich bewijzen en diensten die digitaal gewoon werken.
 
 | Wanneer | Fase | Wat er gebeurt |
 | --- | --- | --- |
