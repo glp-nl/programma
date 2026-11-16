@@ -15,7 +15,7 @@
 - **Onafhankelijke rechters en een overheid die zich aan haar eigen regels houdt.** Wie gelijk krijgt van de rechter, krijgt dat ook van de overheid.
 - **Privacy als grondrecht:** de overheid verzamelt niet meer gegevens dan nodig en koppelt geen bestanden zonder wettelijke basis. De toeslagenaffaire mag zich niet herhalen.
 - **Vrijheid van meningsuiting, pers en onderwijs** staan niet ter discussie.
-- **Menselijke maat bij de overheid:** een vergissing is geen fraude, en elke burger heeft recht op een mens die meekijkt. Wie een besluit krijgt dat een computer voorbereidde, mag altijd vragen dat een mens het opnieuw beoordeelt.
+- **Menselijke maat bij de overheid:** een vergissing is geen fraude, en elke burger heeft recht op een mens die meekijkt. Wie een besluit krijgt dat een computer voorbereidde, mag altijd vragen dat een mens het opnieuw beoordeelt. Algoritmes van de overheid mogen nooit selecteren op afkomst of geloof ([punt 24: Digitale overheid en AI](../24-digitaal-en-ai/README.md)).
 - **Fout van de overheid, schade vergoed:** wie schade lijdt door een fout besluit, krijgt die vergoed zonder eerst naar de rechter te moeten. Klokkenluiders binnen de overheid zijn beschermd.
 
 **Weerbaar tegen ondermijning en buitenlandse beïnvloeding**
