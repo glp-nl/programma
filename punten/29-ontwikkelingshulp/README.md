@@ -20,6 +20,7 @@ Nederland besteedt nu [0,55% van het bruto nationaal inkomen aan ontwikkelingshu
 - **Noodhulp naar behoefte.** Wie honger heeft of voor oorlog vlucht, krijgt hulp, ook als de eigen regering niet meewerkt. Noodhulp is nooit een drukmiddel.
 - **Afspraken over terugkeer via handel en visa.** Landen die meewerken aan de terugkeer van hun eigen inwoners, krijgen voorrang bij handelsafspraken en makkelijker visa voor hun burgers. Wie niet meewerkt, krijgt strengere visumregels, samen met andere EU-landen.
 - **Handel in plaats van hulp.** Nederland zet in op eerlijke handel en investeringen door bedrijven; dat doet meer voor welvaart dan subsidies.
+- **Klimaat via handel en investeringen.** Klimaatsteun aan andere landen loopt voortaan via handel, investeringen door bedrijven en noodhulp bij klimaatrampen, niet via langlopende subsidieprojecten. Nederlandse kennis van water, landbouw en energie is daarbij ons sterkste exportproduct ([punt 12](../12-techland/README.md) en [punt 35](../35-water-en-klimaatadaptatie/README.md)).
 - **Asielopvang niet meer meetellen.** Kosten van asielopvang in Nederland tellen niet meer mee als ontwikkelingshulp; dat maakt het budget eerlijk zichtbaar.
 
 **Wat het kost:** dit levert 1 tot 2 miljard per jaar op ten opzichte van nu (eigen schatting).
@@ -29,6 +30,7 @@ Nederland besteedt nu [0,55% van het bruto nationaal inkomen aan ontwikkelingshu
 Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 - **Internationale afspraak:** de VN-norm is 0,7%. Met 0,2% hoort Nederland bij de laagste gevers in Europa, en dat kost invloed in de wereld.
+- **Klimaatsteun:** critici wijzen erop dat Nederland internationale klimaatafspraken heeft gemaakt. Ons antwoord: wij blijven bijdragen, maar via handel, investeringen en noodhulp, met meetbare resultaten.
 - **Migratie:** critici wijzen erop dat armoede en instabiliteit juist migratie veroorzaken. Minder hulp kan op termijn meer migratie betekenen.
 - **Terugkeerafspraken** werken alleen als landen er echt iets voor terugkrijgen. Zonder noodhulp als drukmiddel en met minder geld heeft Nederland minder te bieden, en strengere visa werken alleen als andere EU-landen meedoen.
 

@@ -5,14 +5,14 @@
 ## In het kort
 
 - Georganiseerde misdaad hard aanpakken en crimineel geld afpakken.
-- Gemeenten krijgen geld bij hun taken en meer eigen verantwoordelijkheid.
+- Gemeenten krijgen zekerheid: een fonds dat meegroeit met de economie, geld bij elke taak en meer eigen verantwoordelijkheid.
 - Drugscriminelen pakken we hard aan. Cannabis wordt legaal en gereguleerd voor volwassenen, zodat de criminele achterdeur dichtgaat. Xtc en andere harddrugs blijven verboden. Nieuwe medicijnen tegen zware depressie en PTSS komen snel bij patiënten zodra ze zijn goedgekeurd.
 
 ## Uitwerking
 
 - **Georganiseerde misdaad:** strenge controle in havens en op luchthavens, crimineel vermogen sneller afpakken en meer capaciteit bij recherche, Openbaar Ministerie en rechtspraak.
 - **Rechtspraak op tijd:** uitvoerende diensten in de keten worden ontzien bij de krimp van de overheid ([punt 6: Begroting en rekensom](../06-begroting-en-rekensom/README.md)).
-- **Gemeenten:** wie een taak krijgt, krijgt het geld erbij. Gemeenten krijgen meer eigen belastingruimte in ruil voor een lagere rijksbelasting, zodat kiezers lokaal kunnen afrekenen op uitgaven.
+- **Gemeenten: zekerheid en eigen verantwoordelijkheid.** Wie een taak krijgt, krijgt het geld erbij. Het gemeentefonds groeit vast mee met de economie (de nominale groei van het bbp), meerjarig vastgelegd in de wet, zodat gemeenten jaren vooruit kunnen plannen. Gemeenten krijgen meer eigen belastingruimte in ruil voor een lagere rijksbelasting, zodat kiezers lokaal kunnen afrekenen op uitgaven. Gemeenten met weinig eigen inkomsten, door een laag gemiddeld inkomen of lage WOZ-waarden, worden via de verdeling van het fonds gecompenseerd, zodat voorzieningen overal op peil blijven. En het Rijk neemt de specialistische jeugdzorg over ([punt 22](../22-jeugdzorg/README.md)), de grootste kostenpost van gemeenten. Op lange termijn groeit het fonds nu ook ongeveer met de economie mee; het verschil is zekerheid. Daarom staat er geen bedrag voor in de rekensom (eigen schatting).
 - **Mobiliteit:** eerst onderhoud van wegen, spoor en bruggen, dan nieuwe aanleg. Op termijn betalen naar gebruik in plaats van belasting op bezit, zonder dat de automobilist per saldo meer betaalt. Uitgewerkt in [punt 37: Mobiliteit](../37-mobiliteit/README.md).
 - **Landelijk gebied:** bereikbaarheid en voorzieningen blijven op peil; minder regels voor wie er wil bouwen of ondernemen.
 
@@ -48,7 +48,7 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 - **Xtc niet legaliseren:** voorstanders noemen dit half werk, omdat de criminele productie blijft. Ons antwoord: Nederland kan de wereldmarkt niet alleen legaliseren, daarom pakken we het aan bij de bron.
 - **Medische psychedelica:** het effect is reëel maar niet groot, en niet voor iedereen geschikt (risico bij aanleg voor psychose). Daarom alleen na goedkeuring en onder begeleiding.
 - **Toets van de lijsten:** critici vrezen dat dit de deur opent naar het afzwakken van verboden. Ons antwoord: de toets kan beide kanten op werken, ook strenger, en het parlement beslist.
-- **Meer belastingruimte voor gemeenten:** lokale lasten gaan per gemeente verschillen. Gemeenten met minder inkomsten moeten hogere tarieven heffen voor dezelfde voorzieningen.
+- **Meer belastingruimte voor gemeenten:** lokale lasten gaan per gemeente verschillen. Gemeenten met minder inkomsten moeten hogere tarieven heffen voor dezelfde voorzieningen. Daarom compenseert de verdeling van het gemeentefonds gemeenten met weinig eigen inkomsten.
 - **Betalen naar gebruik:** een heffing per kilometer vraagt registratie van ritten, wat schuurt met privacy. Wie op het platteland woont en ver moet rijden, is er bang voor.
 - **Misdaadgeld afpakken:** dat vraagt veel capaciteit bij politie, OM en rechtspraak, en de opbrengst valt in de praktijk vaak lager uit dan verwacht.
 

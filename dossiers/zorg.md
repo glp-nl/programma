@@ -12,11 +12,11 @@ Het programma gebruikt nu deze maatregelen uit die lijst ([punt 6](../punten/06-
 | --- | --- | --- |
 | Doelmatiger zorg | 2, 3, 7, 10, 11, 12, 13, 19 | circa 1,6 |
 | Zorgakkoorden, groei gelijk aan de vergrijzing | 5a | 0,45 |
-| Eigen bijdrage ouderenzorg naar vermogen | 51, 53 of 54, 55 | 0,4 tot 0,5 |
-| Zorg naar draagkracht | 6, 14, 16, 21, 37, 50, 57 | 1,7 |
+| Eigen bijdrage ouderenzorg naar vermogen, met vrijstelling voor het eigen huis en een spaarbuffer | 51, 53 of 54, 55 | 0,2 tot 0,4 (eigen schatting na vrijstelling) |
+| Zorg naar draagkracht, zonder lager pgb-tarief | 14, 21, 37, 50, 57 | 1,4 |
 | Alleen bewezen zorg in het basispakket | 24, 25 | 0,35 |
 
-Samen ruim 4 miljard structureel en 3 tot 4 miljard na acht jaar. Een deel loopt pas na 2035 helemaal op.
+Samen bijna 4 miljard structureel en 2,8 tot 4 miljard na acht jaar. Het lagere pgb-tarief voor zorg door familie en vrienden (maatregel 6 en 16) zit er bewust niet meer in. Een deel loopt pas na 2035 helemaal op.
 
 Dagbesteding en huishoudelijke hulp blijven, met een eigen bijdrage naar inkomen en de mogelijkheid om je aanvullend te verzekeren. Het geld voor de ouderenzorg uit het hoofdlijnenakkoord blijft. Elke nieuwe eigen bijdrage en de grens voor het pakket krijgen een meetbaar doel en een evaluatie na vier jaar ([punt 5](../punten/05-kleinere-overheid/README.md)).
 
@@ -84,7 +84,7 @@ Schrappen (maatregel 34 en 35) zou 0,9 miljard opleveren, maar dan verliezen men
 
 ## Wat dit betekent
 
-Wat het programma al noemt, levert na acht jaar 3 tot 4 miljard op. Het gat naar het demografiepad is na correctie voor het eigen risico ongeveer 2,5 tot 3,5 miljard. Dat dekt elkaar dus ongeveer. Daarnaast is er een buffer van circa 0,35 miljard. De opleidingsbudgetten uit de begroting van VWS (circa 0,17 miljard) kunnen er nog bij.
+Wat het programma al noemt, levert na acht jaar 2,8 tot 4 miljard op. Het gat naar het demografiepad is na correctie voor het eigen risico ongeveer 2,5 tot 3,5 miljard. Dat dekt elkaar dus ongeveer. Daarnaast is er een buffer van circa 0,35 miljard. De opleidingsbudgetten uit de begroting van VWS (circa 0,17 miljard) kunnen er nog bij.
 
 Let op: de lijst waarschuwt dat maatregelen elkaar kunnen overlappen, bijvoorbeeld de zorgakkoorden en de doelmatigheidsmaatregelen. En de besparingen in de Zvw tellen alleen als de premie niet meedaalt. Dit is dus een ordegrootte, geen sluitende som.
 
