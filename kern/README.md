@@ -1,6 +1,6 @@
 # Waar we voor staan
 
-> Groen. Liberaal. Eerlijk. Tien ideeën die Nederland weer op koers brengen, voor nu en de volgende generatie.
+> Groen. Vrij. Eerlijk. Tien ideeën die Nederland weer op koers brengen, voor nu en de volgende generatie.
 
 ## Open source politiek
 

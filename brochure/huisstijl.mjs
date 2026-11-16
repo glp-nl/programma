@@ -39,7 +39,7 @@ a{color:var(--groen);text-decoration:none}
 p,li{text-wrap:pretty}
 .logo{display:flex;align-items:center;gap:12px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px}`;
 
-export const logo = `<div class="logo"><svg width="46" height="30" viewBox="0 0 44 30" aria-hidden="true"><circle cx="15" cy="15" r="12" fill="none" stroke="#F2B33D" stroke-width="4"/><circle cx="29" cy="15" r="12" fill="none" stroke="#FFFFFF" stroke-width="4"/></svg>Groen-Liberaal Platform</div>`;
+export const logo = `<div class="logo"><svg width="46" height="30" viewBox="0 0 44 30" aria-hidden="true"><circle cx="15" cy="15" r="12" fill="none" stroke="#F2B33D" stroke-width="4"/><circle cx="29" cy="15" r="12" fill="none" stroke="#FFFFFF" stroke-width="4"/></svg>Groen Liberaal Platform</div>`;
 
 // Groene pagina's: omslag, thema's en achterkant. Eén A4 tot de rand.
 export const groenCss = `${fonts}

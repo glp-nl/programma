@@ -52,7 +52,7 @@ const delen = [];
 delen.push({ id: 'omslag', groen: true, html: groen(`
   <div style="margin-top:190px;display:flex;flex-direction:column;gap:26px">
     <h1>Nederland weer op koers.</h1>
-    <div class="motto">Groen. Liberaal. Eerlijk.</div>
+    <div class="motto">Groen. Vrij. Eerlijk.</div>
   </div>
   <div style="margin-top:auto;display:flex;flex-direction:column;gap:16px">
     <div class="streep"></div>
@@ -119,13 +119,13 @@ await sluit();
 if (inh.pdf.getPageCount() !== 1) console.warn('Let op: de inhoud is langer dan één pagina, de nummers kloppen dan niet.');
 
 const doc = await PDFDocument.create();
-doc.setTitle('Groen-Liberaal Platform: het volledige programma');
-doc.setAuthor('Groen-Liberaal Platform');
-doc.setCreator('Groen-Liberaal Platform');
-doc.setProducer('Groen-Liberaal Platform');
+doc.setTitle('Groen Liberaal Platform: het volledige programma');
+doc.setAuthor('Groen Liberaal Platform');
+doc.setCreator('Groen Liberaal Platform');
+doc.setProducer('Groen Liberaal Platform');
 const font = await doc.embedFont(StandardFonts.Helvetica);
 const grijs = rgb(0x4a / 255, 0x57 / 255, 0x52 / 255);
-const voet = `Groen-Liberaal Platform · Het volledige programma · concept ${datum}`;
+const voet = `Groen Liberaal Platform · Het volledige programma · concept ${datum}`;
 let nr = 0;
 for (const d of delen) {
   for (const p of await doc.copyPages(d.pdf, d.pdf.getPageIndices())) {

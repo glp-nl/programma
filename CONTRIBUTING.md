@@ -3,7 +3,7 @@
 
 # Meeschrijven aan het programma
 
-Iedereen mag meeschrijven aan het programma van het Groen-Liberaal Platform: open source politiek. Elk punt van het programma staat in een eigen map onder [`punten/`](punten/README.md), met één bestand: `README.md`. Wil je iets aan de zorg veranderen, dan pas je alleen `punten/14-zorg/README.md` aan. Een voorstel doe je met een pull request: een voorgestelde wijziging in de tekst die anderen kunnen lezen, bespreken en goedkeuren. Een redactie beslist uiteindelijk wat erin komt.
+Iedereen mag meeschrijven aan het programma van het Groen Liberaal Platform: open source politiek. Elk punt van het programma staat in een eigen map onder [`punten/`](punten/README.md), met één bestand: `README.md`. Wil je iets aan de zorg veranderen, dan pas je alleen `punten/14-zorg/README.md` aan. Een voorstel doe je met een pull request: een voorgestelde wijziging in de tekst die anderen kunnen lezen, bespreken en goedkeuren. Een redactie beslist uiteindelijk wat erin komt.
 
 Alles wat je hier schrijft is openbaar: je voorstel, je reacties en je gebruikersnaam.
 
@@ -12,7 +12,7 @@ Alles wat je hier schrijft is openbaar: je voorstel, je reacties en je gebruiker
 Elk voorstel moet passen bij alle drie:
 
 - **Groen:** het maakt Nederland niet vuiler, en liefst schoner.
-- **Liberaal:** het geeft mensen en bedrijven meer vrijheid en verantwoordelijkheid, en de overheid niet meer taken zonder dat er een vervalt. Wil je dat de overheid ingrijpt, beantwoord dan de zeven vragen uit [punt 5](punten/05-kleinere-overheid/README.md).
+- **Vrij:** het geeft mensen en bedrijven meer vrijheid en verantwoordelijkheid, en de overheid niet meer taken zonder dat er een vervalt. Wil je dat de overheid ingrijpt, beantwoord dan de zeven vragen uit [punt 5](punten/05-kleinere-overheid/README.md).
 - **Eerlijk:** het zegt wat het kost, wie het betaalt en wat de tegenargumenten zijn.
 
 ## De spelregels

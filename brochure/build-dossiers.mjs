@@ -57,13 +57,13 @@ for (const d of delen) d.pdf = await render(d.html, !d.groen);
 await sluit();
 
 const doc = await PDFDocument.create();
-doc.setTitle('Groen-Liberaal Platform: dossiers');
-doc.setAuthor('Groen-Liberaal Platform');
-doc.setCreator('Groen-Liberaal Platform');
-doc.setProducer('Groen-Liberaal Platform');
+doc.setTitle('Groen Liberaal Platform: dossiers');
+doc.setAuthor('Groen Liberaal Platform');
+doc.setCreator('Groen Liberaal Platform');
+doc.setProducer('Groen Liberaal Platform');
 const font = await doc.embedFont(StandardFonts.Helvetica);
 const grijs = rgb(0x4a / 255, 0x57 / 255, 0x52 / 255);
-const voet = `Groen-Liberaal Platform · Dossiers · werkdocument ${datum}`;
+const voet = `Groen Liberaal Platform · Dossiers · werkdocument ${datum}`;
 let nr = 0;
 for (const d of delen) {
   for (const p of await doc.copyPages(d.pdf, d.pdf.getPageIndices())) {

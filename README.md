@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Groen-Liberaal Platform. Groen. Liberaal. Eerlijk." width="100%">
+  <img src="assets/banner.svg" alt="Groen Liberaal Platform. Groen. Vrij. Eerlijk." width="100%">
 </p>
 
 **[Website](https://glu-nl.github.io/programma/)** · **[Waar we voor staan](kern/README.md)** · **[Alle punten](punten/README.md)** · **[Wat betekent dit voor jou?](voor-jou/README.md)** · **[Rekensom](punten/06-begroting-en-rekensom/README.md)** · **[Dossiers](dossiers/README.md)** · **[Downloads (pdf)](downloads/README.md)** · **[Meeschrijven](CONTRIBUTING.md)**
