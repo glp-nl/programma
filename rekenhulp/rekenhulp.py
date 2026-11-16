@@ -92,6 +92,23 @@ GLP_OVERGANG = dict(
     btw_horeca_stijging=1.21 / 1.09 - 1,
     garantie=True,          # punt 2: overgangsgarantie, niemand netto minder dan in het oude stelsel
 )
+# Hypotheek in de tijd. De voorbeelden geven de rente en de WOZ-waarde van 2026. Wie aflost, betaalt elk jaar
+# minder rente, en dus valt er minder aftrek te verliezen. Alles in prijzen van 2026. Bronnen in README.md.
+HYPOTHEEK = dict(
+    basisjaar=2026,
+    jaar_acht=2035,          # ons pad begint in 2028 (punt 6); na acht jaar is het 2035
+    jaar_eind=2044,          # afbouw vanaf jaar 3 (2030), vijftien stappen van 2,5 procentpunt: aftrek weg in 2044
+    looptijd=30,
+    rente_bestaand=0.0289,   # ECB/DNB, gemiddelde rente op uitstaande woninghypotheken in Nederland, september 2026
+    rente_nieuw=0.0390,      # idem, nieuw afgesloten, september 2026
+    woz_groei=0.038,         # CBS, gemiddelde WOZ-waarde 2005 tot 2026: 200.000 naar 438.000 euro, 3,8% per jaar
+    huur_groei=0.0277,       # CBS, gemiddelde huurverhoging 2006 tot 2026 (gevoeligheid: forfait volgt de huren)
+    inflatie=0.023,          # ministerie van Financien, zelfde aanname als schuldpad.py
+    hillen_2026=0.7187,      # aftrek bij geen of kleine eigenwoningschuld: deel van het forfait boven de rente
+    hillen_stap=0.048,       #     dat wordt weggestreept; daalt 4,8 procentpunt per jaar, nul in 2041
+    aftrek_jaren=30,         # renteaftrek hooguit dertig jaar; leningen van voor 2001 tellen vanaf 2001
+)
+
 # Eindbeeld: alle aftrekposten weg. Lagere tarieven en twee schijven komen pas als het tekort onder
 # de 1% zit; die zitten hier bewust niet in, omdat ze afhangen van de ruimte op dat moment.
 GLP_EIND = dict(GLP_OVERGANG, naam="GLP eindbeeld", garantie=False, hra_rest=0.0, mkb_rest=0.0)
@@ -117,6 +134,9 @@ class Huishouden:
     huurtoeslag: float = 0     # wat je nu krijgt; blijft in de overgang als woonbudget
     horeca_uitgaven: float = 0  # uit eten, hotels, bloemen per jaar
     toelichting: str = ""
+    hypotheek_start: int = 2026        # jaar van afsluiten; 2026 is net gekocht, de voorzichtige aanname
+    hypotheek_vorm: str = "annuiteit"  # of "aflossingsvrij"
+    hillen: float = 1.0                # deel van het forfait boven de rente dat wordt weggestreept (2026: afgerond alles)
 
 
 # ---------------------------------------------------------------------------
@@ -159,7 +179,7 @@ def nu_persoon(p: Persoon, jongste_kind: Optional[int], alleenstaand: bool,
         mkb = P["mkb_vrijstelling"] * max(0, winst_belastbaar)
         winst_belastbaar -= mkb
         aftrek_beperkt += mkb
-    aftrek_beperkt += hra_aftrek
+    aftrek_beperkt += max(0, hra_aftrek)
     inkomen = p.loon + winst_belastbaar + p.aow + p.pensioen - hra_aftrek
     bruto_belasting = box1_belasting(max(0, inkomen), p.aow_leeftijd)
     # aftrekbeperking: aftrek in de derde schijf telt maar tegen 37,56%
@@ -198,11 +218,46 @@ def kinderbijslag(kinderen):
     return t
 
 
-def nu_huishouden(h: Huishouden):
+def eigenwoningpost(h: Huishouden):
+    """Aftrekbare rente min het eigenwoningforfait. Positief is aftrek. Is het forfait hoger dan de rente,
+    dan is het een bijtelling, voor zover de aftrek bij geen of kleine eigenwoningschuld die niet wegstreept."""
+    saldo = h.hypotheekrente - NU["eigenwoningforfait"] * h.woz
+    return saldo if saldo >= 0 else saldo * (1 - h.hillen)
+
+
+def restschuld(jaren, rente, looptijd):
+    """Deel van een annuiteitenlening dat na een aantal jaren nog openstaat."""
+    jaren = min(max(jaren, 0), looptijd)
+    return (1 - (1 + rente) ** -(looptijd - jaren)) / (1 - (1 + rente) ** -looptijd)
+
+
+def hypotheek_in_jaar(h: Huishouden, jaar, forfait_groei=None):
+    """Hetzelfde huishouden in een later jaar, in prijzen van 2026: de rente daalt met de aflossing en de
+    inflatie, de WOZ-waarde stijgt, de aftrek bij geen of kleine schuld bouwt af zoals nu in de wet staat,
+    en na dertig jaar vervalt de renteaftrek. Inkomen, tarieven en kortingen blijven gelijk."""
+    H = HYPOTHEEK
+    t = jaar - H["basisjaar"]
+    if t <= 0 or not (h.hypotheekrente or h.woz):
+        return h
+    start = h.hypotheek_start
+    if h.hypotheek_vorm == "aflossingsvrij":
+        deel = 1.0
+    else:
+        i = H["rente_nieuw"] if start >= 2022 else H["rente_bestaand"]
+        deel = restschuld(jaar - start, i, H["looptijd"]) / restschuld(H["basisjaar"] - start, i, H["looptijd"])
+    if jaar >= max(start, 2001) + H["aftrek_jaren"]:
+        deel = 0.0
+    groei = H["woz_groei"] if forfait_groei is None else forfait_groei
+    return replace(h, hypotheekrente=h.hypotheekrente * deel / (1 + H["inflatie"]) ** t,
+                   woz=h.woz * ((1 + groei) / (1 + H["inflatie"])) ** t,
+                   hillen=max(0.0, H["hillen_2026"] - H["hillen_stap"] * t))
+
+
+def nu_huishouden(h: Huishouden, eigenwoning=None):
     P = NU
     alleen = len(h.personen) == 1
     jongste = min(h.kinderen) if h.kinderen else None
-    hra = max(0, h.hypotheekrente - P["eigenwoningforfait"] * h.woz) if h.hypotheekrente else 0
+    hra = eigenwoningpost(h) if eigenwoning is None else eigenwoning
     # HRA bij de hoogste verdiener
     idx = max(range(len(h.personen)), key=lambda i: h.personen[i].loon + h.personen[i].winst + h.personen[i].pensioen)
     # combinatiekorting: alleenstaande ouder of de minstverdienende werkende partner
@@ -240,7 +295,8 @@ def nu_huishouden(h: Huishouden):
 # ---------------------------------------------------------------------------
 def glp_huishouden(h: Huishouden, G):
     P = NU
-    hra_basis = max(0, h.hypotheekrente - P["eigenwoningforfait"] * h.woz) if h.hypotheekrente else 0
+    # punt 13: de aftrek en het forfait verdwijnen in hetzelfde tempo, dus het saldo krimpt mee
+    hra_basis = eigenwoningpost(h)
     hra = hra_basis * G["hra_rest"]
     idx = max(range(len(h.personen)), key=lambda i: h.personen[i].loon + h.personen[i].winst + h.personen[i].pensioen)
     ouder_idx = min(range(len(h.personen)), key=lambda i: h.personen[i].loon + h.personen[i].winst)
@@ -261,7 +317,7 @@ def glp_huishouden(h: Huishouden, G):
                  + max(0, ink - G["toptarief_grens"]) * G["toptarief"])
         else:
             b = ink * G["tarief"] + max(0, ink - G["toptarief_grens"]) * (G["toptarief"] - G["tarief"])
-        if i == idx and hra:
+        if i == idx and hra > 0:
             # aftrekbeperking, net als nu: aftrek in de toptariefschijf telt maar tegen 37,56%
             in_top = min(hra, max(0, ink + hra - G["toptarief_grens"]))
             b += in_top * (G["toptarief"] - P["aftrek_max_tarief"])
@@ -317,10 +373,7 @@ def glp_huishouden(h: Huishouden, G):
     if G.get("garantie"):
         # De garantie geldt voor het nieuwe stelsel, niet voor de afbouw van de hypotheekrenteaftrek
         # (punt 2 en 13). Vergelijk daarom met het oude stelsel bij dezelfde, al afgebouwde aftrek.
-        oud_h = h
-        if hra_basis:
-            oud_h = replace(h, hypotheekrente=P["eigenwoningforfait"] * h.woz + hra_basis * G["hra_rest"])
-        oud = nu_huishouden(oud_h)["netto"]
+        oud = nu_huishouden(h, eigenwoning=hra_basis * G["hra_rest"])["netto"]
         garantie = max(0.0, oud - netto)
         netto += garantie
     return dict(bruto=bruto, belasting=belasting, zorgtoeslag=0, kgb=kindbedrag, garantie=garantie,
@@ -361,9 +414,15 @@ VOORBEELDEN = [
 
 
 def bereken(h):
+    """Nu, na acht jaar en in het eindbeeld. Met een hypotheek vergelijken we in het jaar zelf: de rente
+    en de WOZ-waarde van dat jaar, in het oude en in het nieuwe stelsel."""
     nu = nu_huishouden(h)
-    a = glp_huishouden(h, GLP_OVERGANG)
-    b = glp_huishouden(h, GLP_EIND)
+    h8 = hypotheek_in_jaar(h, HYPOTHEEK["jaar_acht"])
+    he = hypotheek_in_jaar(h, HYPOTHEEK["jaar_eind"])
+    a = glp_huishouden(h8, GLP_OVERGANG)
+    b = glp_huishouden(he, GLP_EIND)
+    a["verschil"] = a["netto"] - nu_huishouden(h8)["netto"]
+    b["verschil"] = b["netto"] - nu_huishouden(he)["netto"]
     return nu, a, b
 
 
@@ -391,8 +450,10 @@ def tekst(h):
     print(f"  {'':34}{'Nu':>10}{'GLP 8 jr':>12}{'GLP eind':>12}")
     for r in rijen:
         print(f"  {labels[r]:34}{eur(nu[r]):>10}{eur(a[r]):>12}{eur(b[r]):>12}")
-    print(f"  {'Verschil met nu, per jaar':34}{'':>10}{plus(a['netto']-nu['netto']):>12}{plus(b['netto']-nu['netto']):>12}")
-    print(f"  {'Verschil met nu, per maand':34}{'':>10}{plus((a['netto']-nu['netto'])/12):>12}{plus((b['netto']-nu['netto'])/12):>12}")
+    print(f"  {'Verschil met nu, per jaar':34}{'':>10}{plus(a['verschil']):>12}{plus(b['verschil']):>12}")
+    print(f"  {'Verschil met nu, per maand':34}{'':>10}{plus(a['verschil']/12):>12}{plus(b['verschil']/12):>12}")
+    if h.hypotheekrente:
+        print("  Verschil met het oude stelsel in datzelfde jaar: de rente daalt met de aflossing, zie --hypotheek.")
 
 
 def markdown(hs):
@@ -401,8 +462,8 @@ def markdown(hs):
     for h in hs:
         nu, a, b = bereken(h)
         print(f"| {h.naam}: {h.toelichting} | {eur(nu['netto'])} | "
-              f"{plus(a['netto']-nu['netto'])} per jaar ({plus((a['netto']-nu['netto'])/12)} per maand) | "
-              f"{plus(b['netto']-nu['netto'])} per jaar ({plus((b['netto']-nu['netto'])/12)} per maand) |")
+              f"{plus(a['verschil'])} per jaar ({plus(a['verschil']/12)} per maand) | "
+              f"{plus(b['verschil'])} per jaar ({plus(b['verschil']/12)} per maand) |")
 
 
 def kalibreer(hs):
@@ -410,13 +471,14 @@ def kalibreer(hs):
     print("Algemene korting per volwassene (naast de werkkorting) waarbij het huishouden er niet op achteruitgaat")
     print(f"  {'':34}{'na 8 jaar':>16}{'eindbeeld':>16}")
     for h in hs:
-        nu = nu_huishouden(h)["netto"]
         uit = []
-        for G in (dict(GLP_OVERGANG, garantie=False), GLP_EIND):
+        for G, jaar in ((dict(GLP_OVERGANG, garantie=False), HYPOTHEEK["jaar_acht"]), (GLP_EIND, HYPOTHEEK["jaar_eind"])):
+            hj = hypotheek_in_jaar(h, jaar)
+            nu = nu_huishouden(hj)["netto"]
             lo, hi = 0, 30_000
             for _ in range(60):
                 mid = (lo + hi) / 2
-                if glp_huishouden(h, dict(G, korting=mid))["netto"] < nu:
+                if glp_huishouden(hj, dict(G, korting=mid))["netto"] < nu:
                     lo = mid
                 else:
                     hi = mid
@@ -461,14 +523,62 @@ def koopkracht():
     print("| Huishouden | Besteedbaar nu | Nieuw stelsel | Hypotheekrenteaftrek | Btw horeca | Samen | Samen in % |")
     print("| --- | --- | --- | --- | --- | --- | --- |")
     for h in hs:
+        nu_2026 = nu_huishouden(h)["netto"]
+        h = hypotheek_in_jaar(h, HYPOTHEEK["jaar_acht"])
         nu = nu_huishouden(h)["netto"]
         stelsel = glp_huishouden(replace(h, horeca_uitgaven=0), dict(G, hra_rest=1.0))["netto"] - nu
         met_hra = glp_huishouden(replace(h, horeca_uitgaven=0), G)["netto"] - nu
         totaal = glp_huishouden(h, G)["netto"] - nu
         pct = f"{totaal / nu:+.1%}".replace(".", ",").replace("-", "−")
-        print(f"| {h.naam} | {e(nu).lstrip('+')} | {e(stelsel)} | {e(met_hra - stelsel)} | {e(totaal - met_hra)} "
+        print(f"| {h.naam} | {e(nu_2026).lstrip('+')} | {e(stelsel)} | {e(met_hra - stelsel)} | {e(totaal - met_hra)} "
               f"| {e(totaal)} | {pct} |")
-    print("\nNa acht jaar, zonder overgangsgarantie. Huurtoeslag blijft als woonbudget; zorgpremie en huur gelijk.")
+    print("\nNa acht jaar (2035), zonder overgangsgarantie, in prijzen van 2026. Hypotheek afgesloten in 2026 en "
+          "afgelost als annuiteit. Huurtoeslag blijft als woonbudget; zorgpremie en huur gelijk.")
+
+
+def hypotheek():
+    """Wat de afbouw van de aftrek en het forfait een huishouden kost, als de rente meedaalt met de aflossing.
+    Per jaar, ten opzichte van het oude stelsel in datzelfde jaar, zonder overgangsgarantie en zonder btw."""
+    H = HYPOTHEEK
+    P = Persoon
+    hs = [
+        Huishouden("Mark en Fatima, hypotheek 320.000", [P(loon=55_000), P(loon=32_000)], kinderen=[6, 9],
+                   hypotheekrente=11_000, woz=450_000),
+        Huishouden("Gezin, twee werkenden, hypotheek 360.000", [P(loon=53_000), P(loon=27_000)], kinderen=[6, 9],
+                   hypotheekrente=14_400, woz=450_000),
+        Huishouden("Eenverdiener, hypotheek 250.000", [P(loon=60_000), P()], kinderen=[3, 7],
+                   hypotheekrente=10_000, woz=320_000),
+        Huishouden("Alleenstaand, hypotheek 250.000", [P(loon=55_000)], hypotheekrente=10_000, woz=300_000),
+        Huishouden("Gezin, hypotheek 770.000", [P(loon=110_000), P(loon=70_000)], kinderen=[4, 7],
+                   hypotheekrente=30_800, woz=900_000),
+    ]
+    profielen = [("annuiteit uit 2026", dict(hypotheek_start=2026)),
+                 ("annuiteit uit 2019", dict(hypotheek_start=2019)),
+                 ("aflossingsvrij uit 2010", dict(hypotheek_start=2010, hypotheek_vorm="aflossingsvrij"))]
+
+    def e(x):
+        v = int(round(x, -1))
+        return ("+" if v > 0 else "−" if v < 0 else "") + f"{abs(v):,}".replace(",", ".")
+
+    def verschil(h, jaar, G, groei=None):
+        hj = hypotheek_in_jaar(h, jaar, groei)
+        return glp_huishouden(hj, G)["netto"] - nu_huishouden(hj)["netto"]
+
+    G8, GE = dict(GLP_OVERGANG, garantie=False), GLP_EIND
+    print(f"| Huishouden | Hypotheek | Model zonder aflossen, aftrek weg | {H['jaar_acht']} | {H['jaar_eind']}, aftrek weg "
+          f"| {H['jaar_eind']}, forfait volgt de huren |")
+    print("| --- | --- | --- | --- | --- | --- |")
+    for h in hs:
+        vast = glp_huishouden(h, GE)["netto"] - nu_huishouden(h)["netto"]
+        for naam, prof in profielen:
+            hp = replace(h, **prof)
+            print(f"| {h.naam} | {naam} | {e(vast)} | {e(verschil(hp, H['jaar_acht'], G8))} "
+                  f"| {e(verschil(hp, H['jaar_eind'], GE))} | {e(verschil(hp, H['jaar_eind'], GE, H['huur_groei']))} |")
+    print("\nRente als deel van de rente in 2026, in prijzen van 2026:")
+    for naam, prof in profielen:
+        hp = replace(hs[0], **prof)
+        d = [hypotheek_in_jaar(hp, j).hypotheekrente / hp.hypotheekrente for j in (H["jaar_acht"], H["jaar_eind"])]
+        print(f"  {naam}: {d[0]:.0%} in {H['jaar_acht']}, {d[1]:.0%} in {H['jaar_eind']}")
 
 
 def marginaal():
@@ -506,12 +616,16 @@ if __name__ == "__main__":
                     help="toon per huishouden de korting waarbij het er niet op achteruitgaat")
     ap.add_argument("--koopkracht", action="store_true",
                     help="koopkracht na acht jaar, met huur, hypotheek en btw apart")
+    ap.add_argument("--hypotheek", action="store_true",
+                    help="afbouw van aftrek en forfait als de rente meedaalt met de aflossing")
     ap.add_argument("--marginaal", action="store_true",
                     help="toon de marginale druk (wat je inlevert van 100 euro extra loon), nu en GLP")
     args = ap.parse_args()
     hs = laad_json(args.json) if args.json else VOORBEELDEN
     if args.koopkracht:
         koopkracht()
+    elif args.hypotheek:
+        hypotheek()
     elif args.marginaal:
         marginaal()
     elif args.kalibreer:

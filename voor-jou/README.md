@@ -22,7 +22,7 @@ Eerlijk vooraf: de bedragen zijn nog niet doorgerekend door het CPB. Wat hier st
 - **Wat ze als eerste merken:** de werkbonus voor allebei, en geen terugvorderingen achteraf.
 - **Wat ze winnen:** kinderopvang wordt rechtstreeks aan de opvang betaald, zonder toeslag en zonder gedoe. Het kindbedrag wordt altijd uitbetaald. Elk kind krijgt een kindtegoed van 150 euro per jaar voor sport, zwemles of muziekles ([punt 30: Sport en gezond leven](../punten/30-sport-en-gezond-leven/README.md)).
 - **Wat ze inleveren:** de hypotheekrenteaftrek op hun bestaande hypotheek wordt vanaf jaar 3 in vijftien jaar afgebouwd, tegelijk met de winst uit het nieuwe stelsel; na acht jaar is 40% weg. De opbrengst gaat eerst naar het tekort en pas later terug via een lager tarief ([punt 13: Wonen](../punten/13-wonen/README.md)).
-- **Eerlijk:** voor een gezin met een grote, recente hypotheek weegt de afbouw van de aftrek het zwaarst. De huidige combinatiekorting wordt een ouderkorting voor de partner die het minst verdient, en de kinderopvang wordt rechtstreeks betaald. Door de kortingen en het kindbedrag houdt zo'n gezin ongeveer evenveel over. Met een hypotheek als die van Mark en Fatima kost de afbouw van de aftrek na acht jaar ongeveer 1.700 euro per jaar.
+- **Eerlijk:** voor een gezin met een grote, recente hypotheek weegt de afbouw van de aftrek het zwaarst. De huidige combinatiekorting wordt een ouderkorting voor de partner die het minst verdient, en de kinderopvang wordt rechtstreeks betaald. Met een hypotheek als die van Mark en Fatima kost de afbouw van de aftrek na acht jaar ongeveer 1.000 euro per jaar. Omdat ze aflossen, betalen ze dan al minder rente. Door de kortingen en het kindbedrag houden ze per saldo ongeveer 800 euro per jaar meer over ([rekenhulp](../rekenhulp/README.md#hypotheek-in-de-tijd)).
 
 ## Het gezin in de stad
 
@@ -30,7 +30,7 @@ Eerlijk vooraf: de bedragen zijn nog niet doorgerekend door het CPB. Wat hier st
 
 - **Wat ze als eerste merken:** de werkbonus voor allebei, en de kinderopvang wordt rechtstreeks aan de opvang betaald, zonder toeslag en zonder gedoe.
 - **Wat ze winnen:** er worden meer woningen gebouwd, dus als ze groter of kleiner willen wonen, is er weer iets te koop. Verhuizen ze, dan nemen ze hun hypotheek met de oude regel mee ([punt 13: Wonen](../punten/13-wonen/README.md)). Hun beleggingen worden pas belast bij verkoop ([punt 4: Vermogen en winst](../punten/04-vermogen-en-winst/README.md)). Hun kinderen kunnen later belastingvrij sparen voor een eerste huis.
-- **Wat ze inleveren:** de hypotheekrenteaftrek op hun bestaande hypotheek daalt vanaf jaar 3, in vijftien jaar. Na acht jaar houden ze ongeveer 7.000 euro per jaar minder over, ruim 5% van hun netto-inkomen. Ongeveer 4.100 daarvan is de aftrek, de rest het nieuwe stelsel en de btw op uit eten.
+- **Wat ze inleveren:** de hypotheekrenteaftrek op hun bestaande hypotheek daalt vanaf jaar 3, in vijftien jaar. Na acht jaar houden ze ongeveer 3.400 euro per jaar minder over, bijna 3% van hun netto-inkomen. Ongeveer 2.500 daarvan is de aftrek, de rest het nieuwe stelsel en de btw op uit eten.
 - **Eerlijk:** zij leveren van alle voorbeelden het meest in. De aftrek zat al in de prijs die ze voor hun huis betaalden; die ging naar de vorige eigenaar. Als de begroting op orde is, gaat de belasting naar twee schijven van 35% en 45%. Dan houden ze ongeveer 3.800 euro per jaar meer over, ruim de helft van wat ze nu inleveren.
 
 ## De zzp'er

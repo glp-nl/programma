@@ -37,14 +37,14 @@ Snellere vergunningen, minder regels, meer grond, 100.000 woningen per jaar waar
 
 ## Open vraag: het tempo van de afbouw
 
-De afbouw van de hypotheekrenteaftrek is de grootste dekking in de rekensom: 6,5 tot 8 miljard in jaar acht. De aftrek kost [12,1 miljard in 2027](../data/overzicht.md) en wordt elk jaar duurder. Een gezin met een hypotheek levert uiteindelijk 2.000 tot 3.000 euro per jaar in, ook na de verlaging naar twee schijven. Al ingebouwd: de afbouw begint pas in jaar 3 en loopt vijftien jaar, wie verhuist neemt de oude regel mee, en starters krijgen de opbouwrekening en de startersvrijstelling.
+De afbouw van de hypotheekrenteaftrek is de grootste dekking in de rekensom: 6 tot 7 miljard in jaar acht, na aftrek van het eigenwoningforfait dat in hetzelfde tempo verdwijnt. De aftrek kost [12,1 miljard in 2027](../data/overzicht.md) en wordt elk jaar duurder. Wie aflost, heeft elk jaar minder rente om af te trekken: een gezin met een gewone hypotheek komt daardoor ook zonder aftrek op een plus uit, een alleenstaande die net kocht levert een paar honderd euro per jaar in en een hypotheek van 770.000 euro kost ruim 3.000 euro ([rekenhulp](../rekenhulp/README.md#hypotheek-in-de-tijd)). Al ingebouwd: de afbouw begint pas in jaar 3 en loopt vijftien jaar, wie verhuist neemt de oude regel mee, en starters krijgen de opbouwrekening en de startersvrijstelling.
 
 | Mogelijkheid | Wat het doet | Wat het kost |
 | --- | --- | --- |
-| Zoals nu: 2,5 procentpunt per jaar vanaf jaar 3 | Na acht jaar 40% minder aftrek | 6,5 tot 8 miljard opbrengst in jaar acht |
-| Langzamer: 1,5 procentpunt per jaar | Minder per jaar voor bestaande eigenaren | Ruwweg 2,5 tot 3 miljard minder opbrengst (eigen schatting) |
+| Zoals nu: 2,5 procentpunt per jaar vanaf jaar 3 | Na acht jaar 40% minder aftrek | 6 tot 7 miljard opbrengst in jaar acht |
+| Langzamer: 1,5 procentpunt per jaar | Minder per jaar voor bestaande eigenaren | 0,8 tot 1,5 miljard minder opbrengst in jaar acht; het meeste geld komt van nieuwe hypotheken, niet van het tempo (eigen schatting) |
 | Alleen nieuwe hypotheken zonder aftrek | Bestaande eigenaren merken niets | Na acht jaar een fractie van de opbrengst; groter verschil tussen starters en buren. Nog door te rekenen |
-| Afbouw zoals nu, deel van de opbrengst terug aan woningbezitters | Bijvoorbeeld een hogere vrijstelling in het eigenwoningforfait | Minder voor het tekort |
+| Eigenwoningforfait mee afbouwen (gekozen, 16 november 2026) | Geen aftrek, geen bijtelling; scheelt een gezin met een woning van 450.000 euro uiteindelijk ongeveer 590 euro per jaar | Zit in de 6 tot 7 miljard; zonder deze keuze was het 8 tot 9 |
 
 Elke verzachting moet zeggen waar het geld vandaan komt. Weet je een betere aanpak of een doorrekening? [Doe een voorstel](../CONTRIBUTING.md).
 

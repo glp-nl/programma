@@ -95,7 +95,8 @@ Voor [punt 13](punten/13-wonen/README.md) en [punt 37](punten/37-mobiliteit/READ
 
 | Bron | Wat het is | Soort |
 | --- | --- | --- |
-| [CBS StatLine](https://statline.cbs.nl) | Woningvoorraad en bouw | API |
+| [CBS StatLine](https://statline.cbs.nl) | Woningvoorraad en bouw. In gebruik: 85036NED en 37610 (gemiddelde WOZ-waarde) en 70675ned (huurverhoging) | API |
+| [ECB, MFI-rentestatistiek](https://data-api.ecb.europa.eu/service/data/MIR/M.NL.B.A22.A.R.A.2250.EUR.O?lastNObservations=3&format=csvdata) | Gemiddelde rente op uitstaande en nieuwe woninghypotheken in Nederland, per maand | API |
 | Primos- en ABF-raming | Woningbehoefte; via [rijksoverheid.nl](https://www.rijksoverheid.nl) | Rapport |
 | [KiM](https://www.kimnet.nl) | Kennisinstituut voor Mobiliteitsbeleid | Rapport |
 | [ProRail](https://www.prorail.nl) en [NS](https://www.ns.nl) | Jaarverslagen | Rapport |

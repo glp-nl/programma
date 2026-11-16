@@ -7,10 +7,10 @@ Werkdocument van de redactie. Hier staat wat bij het bijwerken van het programma
 **Het verhaal: nu samen investeren, later gaat iedereen erop vooruit.** Voorstel van 16 november 2026. Wat de rekenhulp erover zegt (punt 1, tabel "Tijdelijk, en daarna"):
 
 - Klopt voor bijna iedereen: na het vervallen van de tijdelijke heffingen en de stap naar twee schijven gaat nog 2% structureel achteruit, tegen 8% in het eindbeeld met heffingen. Hoge inkomens en zzp'ers met een hoge winst gaan er dan juist het meest op vooruit.
-- Klopt niet voor iedereen: huishoudens met een hypotheek houden een verlies, omdat de aftrek blijvend verdwijnt (het gezin uit de rekenhulp −2.090 per jaar). "Iedereen" is dus niet waar te maken zonder extra compensatie.
+- Bijgesteld op 16 november 2026 (laat): de rekenhulp hield de hypotheekrente zeventien jaar gelijk. Met aflossing, inflatie en WOZ-stijging komt het gezin uit de rekenhulp ook zonder aftrek op een plus (+850 in het eindbeeld, +1.790 na de stap naar twee schijven). Wie inlevert: alleenstaande kopers (een paar honderd euro), grote hypotheken (ruim 3.000 bij 770.000 euro) en nieuwe kopers. "Iedereen" blijft dus niet waar, maar de groep is kleiner dan gedacht. Eerst langs de econoom (`python3 rekenhulp/rekenhulp.py --hypotheek`).
 - Voorwaardelijk: de stap naar twee schijven kost ongeveer 9,5 miljard per jaar en komt pas als het tekort onder 1% zit. In het middenscenario is het na acht jaar nog 1,2%. Alleen het vervallen van de zorgbijdrage en de AOW-bijdrage is zeker, want dat staat in de wet.
 - Mogelijke formulering: "Iedereen draagt nu bij om de rekening te betalen. Daarna gaat de belasting omlaag, voor iedereen die werkt, en wie het meest bijdroeg, krijgt dan ook het meest terug." Te bespreken: hoe eerlijk we zijn over de woningbezitters en over de voorwaarde.
-- Vragen voor de groep: willen we de hogere inkomens in de eerste acht jaar ontzien (zorgbijdrage schrappen kost 1,7 miljard, toptarief eerder omlaag kost meer), terwijl het middenscenario al 2,5 miljard tekortkomt?
+- Vragen voor de groep: willen we de hogere inkomens in de eerste acht jaar ontzien (zorgbijdrage schrappen kost 1,7 miljard, toptarief eerder omlaag kost meer), terwijl het middenscenario al circa 3 miljard tekortkomt?
 
 **Tekortnorm: 1%, 1,5% of 2%?** Vraag van 16 november 2026: kan het structurele tekort omhoog, "altijd 2% of lager"? Schuldpad (`rekenhulp/schuldpad.py`, zelfde aannames als punt 6, zonder de oploop door vergrijzing na 2031):
 
@@ -22,18 +22,20 @@ Werkdocument van de redactie. Hier staat wat bij het bijwerken van het programma
 
 - 2% past niet bij de grens van 50% schuld: die moet dan los. Het kabinet raamt zelf al 2,2 tot 2,5% en de Studiegroep Begrotingsruimte adviseert 2%; met 2% onderscheiden we ons dus niet.
 - 1,5% past op papier, zonder marge: een procentpunt minder groei of de vergrijzing na 2031 brengt de schuld boven 50%.
-- Tussenweg: 1% structureel als doel houden en 2% vastleggen als harde bovengrens voor het feitelijke tekort, ook in slechte jaren. Dan klopt "altijd 2% of lager" en blijft het schuldanker staan. Het structurele gat van 2,5 miljard lost dat niet op.
+- Tussenweg: 1% structureel als doel houden en 2% vastleggen als harde bovengrens voor het feitelijke tekort, ook in slechte jaren. Dan klopt "altijd 2% of lager" en blijft het schuldanker staan. Het structurele gat van circa 3 miljard lost dat niet op.
 - Of we beter zijn dan andere partijen, is niet onderbouwd; alleen te vergelijken met een bron zoals Keuzes in Kaart van het CPB.
 
-**Hypotheekrenteaftrek.** Politiek het gevoeligste punt en de grootste enkele dekking: 6,5 tot 8 miljard in jaar acht, op een midden van circa 27,5. De aftrek kost 12,1 miljard in 2027 (Miljoenennota 2027, bijlage 4) en stijgt elk jaar. De overgangsgarantie geldt er bewust niet voor; het gezin met hypotheek uit de rekenhulp levert in het eindbeeld 3.030 euro per jaar in en na de stap naar twee schijven nog 2.090. Dit is de enige groep waarvoor "later gaat iedereen erop vooruit" niet opgaat. Al ingebouwd: afbouw pas vanaf jaar 3 in vijftien jaar, meeneemregeling bij verhuizen, opbouwrekening en startersvrijstelling.
+**Hypotheekrenteaftrek.** Politiek het gevoeligste punt en de grootste enkele dekking: 6 tot 7 miljard in jaar acht, op een midden van circa 27. De aftrek kost 12,1 miljard in 2027 (Miljoenennota 2027, bijlage 4) en stijgt elk jaar. De overgangsgarantie geldt er bewust niet voor; het gezin met hypotheek uit de rekenhulp leverde in het oude model, zonder aflossing, 3.030 euro per jaar in; met aflossing komt het op een plus van 850. Alleenstaande kopers en grote hypotheken leveren wel in. Al ingebouwd: afbouw pas vanaf jaar 3 in vijftien jaar, meeneemregeling bij verhuizen, opbouwrekening en startersvrijstelling.
 
 Knoppen, niet gekozen:
 
-- (a) Langzamer afbouwen, 1,5 in plaats van 2,5 procentpunt per jaar: in jaar acht ruwweg 60% van de opbrengst, circa 4 tot 5 miljard (eigen grove rekensom). Het gat groeit met 2,5 tot 3 miljard.
+- (a) Langzamer afbouwen, 1,5 in plaats van 2,5 procentpunt per jaar: kost in jaar acht 0,8 tot 1,5 miljard (12,1 miljard maal het aandeel oude hypotheken maal 16 procentpunt minder afbouw). De eerdere schatting van 2,5 tot 3 was te hoog: het meeste geld komt van nieuwe hypotheken. Scheelt het gezin uit de rekenhulp in jaar acht een paar honderd euro per jaar; de aftrek is dan pas na vijfentwintig jaar weg.
 - (b) Alleen nieuwe hypotheken zonder aftrek, bestaande houden hem: politiek het makkelijkst, maar na acht jaar een fractie van de opbrengst en een groter verschil tussen starters en buren. Opbrengst nog door te rekenen.
-- (c) Zo laten, maar een deel van de opbrengst zichtbaar teruggeven aan woningbezitters, bijvoorbeeld via een hogere vrijstelling in het eigenwoningforfait. Dan gaat er minder naar het tekort.
+- (c) Gekozen op 16 november 2026: het eigenwoningforfait verdwijnt in hetzelfde tempo als de aftrek, "geen aftrek, geen bijtelling". Dat stond al in punt 13 en in de rekenhulp, maar niet in de rekensom. De rij is nu 6 tot 7 in plaats van 6,5 tot 8: saldo 9 miljard (aftrek 12,1, forfait 3,4, aftrek bij geen of kleine schuld 0,3), waarvan na acht jaar 66 tot 76% binnen is. Het gat in het middenscenario gaat van circa 2,5 naar circa 3 miljard; het tekort blijft afgerond 1,2%.
+- Nog te kiezen bij (c): geldt het ook voor eigenaren zonder hypotheek? Nu aangenomen van wel. Zij betalen in de huidige wet vanaf 2041 het volle forfait. Alleen voor wie een hypotheek heeft, kost minder, maar dan blijft het eigen huis in de aangifte.
+- Niet meegeteld: de aftrek van financieringskosten eigen woning, 0,77 miljard in 2027 (bijlage 4). Vervalt die ook, dan levert dat in jaar acht ruwweg 0,4 tot 0,7 miljard op, vooral betaald door nieuwe kopers en wie oversluit. Eerst langs de econoom.
 
-Elke verzachting kost geld bij een middenscenario dat al 2,5 miljard tekortkomt. Hangt daarom samen met de tekortnorm hierboven: wie de aftrek spaart, moet zeggen waar 3 tot 7 miljard vandaan komt, of een hoger tekort accepteren.
+Elke verzachting kost geld bij een middenscenario dat al circa 3 miljard tekortkomt. Hangt daarom samen met de tekortnorm hierboven: wie de aftrek spaart, moet zeggen waar 3 tot 7 miljard vandaan komt, of een hoger tekort accepteren.
 
 ## Besluiten 16 november 2026
 
@@ -47,6 +49,9 @@ Elke verzachting kost geld bij een middenscenario dat al 2,5 miljard tekortkomt.
 | Bewijzen of stoppen | Subsidies, regels en heffingen vijf jaar; fiscale regelingen tien jaar met een toets na vijf; altijd bewijzen, anders stoppen | Punt 5, punt 12 en het concept over de innovatiebox |
 | Naam onder stukken | "De redactie" tot het besluit over namen; het opiniestuk is herschreven naar de wij-vorm | Opiniestuk |
 | Gat van 2,5 miljard | (a) Zo laten: het middenscenario mist het doel net, en dat staat er eerlijk. De rekenvoorbeelden gaan nog langs de econoom en zijn voer voor interne discussie met andere aanhangers | Punt 6 ongewijzigd |
+| Eigenwoningforfait | Verdwijnt in hetzelfde tempo als de hypotheekrenteaftrek en staat nu in de rekensom: rij 6 tot 7, gedekt 11 tot 42,5 (midden circa 27), gat circa 3 miljard | Punt 6, punt 13, dossiers Rekensom, Wonen en Koopkracht, schuldpad |
+| Hypotheek in de tijd | De rekenhulp rekent bij een hypotheek met aflossing (annuïteit uit 2026), inflatie 2,3% en WOZ-stijging 3,8% per jaar, met bronnen van ECB, CBS en DNB. Aannames eerst langs de econoom voordat we er publiek op leunen | Rekenhulp (`--hypotheek`), punt 1, punt 13, voor-jou, dossiers Koopkracht en Wonen |
+| Prioriteiten | Zes in plaats van vijf: bouwen is de derde prioriteit, omdat de wooncrisis iedereen raakt. Kost geen extra geld: het gaat om vergunningen, regels en grond, en het geld voor woningbouw was al beschermd in punt 6 | Punt 20, README, overzichten, programma-pdf |
 | Reactietermijn | Vier weken | CONTRIBUTING |
 | GitHub Discussions | Aanzetten zodra de site openbaar is | Nog te doen bij de lancering |
 | Domein | Voorlopig github.io | Geen CNAME |
@@ -76,12 +81,12 @@ Eerdere aanbeveling was (b). Het past bij "eerlijk over de rekening" en voorkomt
 
 | Scenario | Tekort in 2035 | Hoogste schuld |
 | --- | --- | --- |
-| Gunstig | overschot van 0,1% | 47,6% in 2030 |
+| Gunstig | 0,0% | 47,6% in 2030 |
 | Midden | 1,2% | 48,7% in 2032 |
 | Midden, 1 procentpunt minder groei | 1,2% | 51,4% |
 | Tegenvallend | 2,5% | boven 50% vanaf 2032, 56,4% in 2040 |
 
-Stand na variant e. Eerder (werkhypothese 15 november): gunstig 0,4% overschot, midden 0,9% en 48,3%, tegenvallend 2,2%.
+Stand na variant e en het eigenwoningforfait. Eerder (werkhypothese 15 november): gunstig 0,4% overschot, midden 0,9% en 48,3%, tegenvallend 2,2%.
 
 De schuld komt in twee varianten boven de 50%. Besluit 16 november: (a), via de schuldenrem. Opties:
 

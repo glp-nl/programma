@@ -14,7 +14,7 @@ Zo loopt de schuld volgens het [schuldpad in de rekenhulp](../rekenhulp/README.m
 
 | Scenario | Tekort in 2035 | Hoogste schuld | Boven 50%? |
 | --- | --- | --- | --- |
-| Gunstig | overschot van 0,1% | 47,6% in 2030 | Nee |
+| Gunstig | 0,0%, de begroting sluit | 47,6% in 2030 | Nee |
 | Midden | 1,2% | 48,7% in 2032 | Nee, de marge is 1,3 procentpunt |
 | Tegenvallend | 2,5% | 56,4% in 2040, stijgt door | Vanaf 2032 |
 
@@ -48,7 +48,7 @@ De drie scenario's per jaar doorgerekend, niet alleen in jaar acht.
 ## Wat nog niet aansluit
 
 - **Overgangsgarantie en hypotheekrenteaftrek:** opgelost (november 2026). De aftrek valt buiten de garantie, in [punt 2](../punten/02-toeslagen/README.md), [punt 13](../punten/13-wonen/README.md) en de [rekenhulp](../rekenhulp/README.md). Of 1 tot 2 miljard voor de garantie klopt, moet de doorrekening nog laten zien.
-- **Hypotheekrenteaftrek:** de tabel rekent op 7 tot 8 miljard na acht jaar, [punt 13](../punten/13-wonen/README.md) noemt circa 10 miljard bij volledige afschaffing. Beide kloppen alleen samen met een afbouwpad per jaar.
+- **Hypotheekrenteaftrek:** de tabel rekent op 6 tot 7 miljard na acht jaar, na aftrek van het eigenwoningforfait dat mee verdwijnt; [punt 13](../punten/13-wonen/README.md) noemt circa 10 miljard bij volledige afschaffing. Beide kloppen alleen samen met een afbouwpad per jaar.
 - **Estse winstbelasting:** 0 in jaar acht, daarna tijdelijk tot 2 miljard. Dat moet in de jaren na acht zichtbaar zijn.
 
 ## Open vragen
@@ -61,7 +61,7 @@ De drie scenario's per jaar doorgerekend, niet alleen in jaar acht.
 | 1,5% | 49,2% | 48,6% | 47,0% | circa 6,5 miljard |
 | 2% | 51,0% | 52,5% | 56,4% | circa 13 miljard |
 
-- **Het gat in het middenscenario.** Na acht jaar staat er circa 2,5 miljard open, een tekort van 1,2%. Dat komt door de keuze dat werkenden tot ruim boven modaal er niet structureel op achteruitgaan. Laten we dat zo staan, of dichten we het? Elke verzachting elders, voor hogere inkomens of bij de hypotheekrenteaftrek, maakt het gat groter.
+- **Het gat in het middenscenario.** Na acht jaar staat er circa 3 miljard open, een tekort van 1,2%. Dat komt door de keuze dat werkenden tot ruim boven modaal er niet structureel op achteruitgaan, en doordat het eigenwoningforfait met de aftrek verdwijnt. Laten we dat zo staan, of dichten we het? Elke verzachting elders, voor hogere inkomens of bij de hypotheekrenteaftrek, maakt het gat groter.
 - **Nu bijdragen, later erop vooruit.** Als de tijdelijke heffingen vervallen en de belasting naar twee schijven gaat, gaat nog 2% van de huishoudens er structureel op achteruit, tegen 8% in het eindbeeld ([punt 1](../punten/01-belasting/README.md)). Die verlaging kost ongeveer 9,5 miljard per jaar en komt pas als het tekort onder de 1% zit. Hoe brengen we dat eerlijk, zonder het als belofte te verkopen?
 
 ## Klaar als

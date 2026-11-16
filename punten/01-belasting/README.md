@@ -47,11 +47,11 @@
 | Zzp'er, 150.000 euro winst | −2.560 | −2.560 | +1.650 |
 | Paar, 100.000 en 50.000 euro | −400 | −400 | +2.420 |
 | Alleenstaand, 200.000 euro | −1.440 | +990 | +7.730 |
-| Gezin met hypotheek (Mark en Fatima) | −3.030 | −3.030 | −2.090 |
+| Gezin met hypotheek (Mark en Fatima) | +850 | +850 | +1.790 |
 | Uitkering, 15.000 euro | −90 | −90 | +20 |
 | Landelijk structureel achteruit | 8% | 7% | 2% |
 
-Wie succes heeft, gaat er dus uiteindelijk het meest op vooruit. De verlaging is wel geen garantie: ze kost ongeveer 9,5 miljard per jaar en komt pas als de begroting het toelaat. In het middenscenario zit het tekort na acht jaar nog op 1,2% ([punt 6](../06-begroting-en-rekensom/README.md)). Wie een hypotheek heeft, krijgt de afgebouwde aftrek maar deels terug via het lagere tarief.
+Wie succes heeft, gaat er dus uiteindelijk het meest op vooruit. De verlaging is wel geen garantie: ze kost ongeveer 9,5 miljard per jaar en komt pas als de begroting het toelaat. In het middenscenario zit het tekort na acht jaar nog op 1,2% ([punt 6](../06-begroting-en-rekensom/README.md)). Wie een hypotheek heeft, levert de aftrek in. Wie aflost, heeft dan wel veel minder rente om af te trekken; het gezin in de tabel kocht in 2026 en lost in dertig jaar af ([rekenhulp](../../rekenhulp/README.md#hypotheek-in-de-tijd)). Met een grote hypotheek of zonder aflossing valt het minder gunstig uit.
 
 Bron: de [rekenhulp](../../rekenhulp/README.md), waarmee je ook je eigen huishouden kunt nalopen. Landelijk kost het stelsel volgens het [rekenmodel op CBS-data](../../rekenhulp/README.md) ongeveer 8 miljard per jaar. Wie werkt, gaat er vaker op vooruit dan wie niet werkt. Dat is bewust: werken moet lonen. De kortingen hangen niet af van het inkomen van je partner of je vermogen, dus terugvorderen achteraf bestaat niet meer. Tijdens de overgang wordt een netto verlies de eerste jaren bijgepast ([punt 2](../02-toeslagen/README.md)).
 

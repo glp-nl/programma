@@ -46,7 +46,7 @@ HERFINANCIERING = 0.10   # deel van de schuld dat elk jaar opnieuw wordt geleend
 
 # Rekensom punt 6, miljard euro per jaar na acht jaar: opgave en wat het pakket dekt (laag, midden, hoog).
 OPGAVE = {"Gunstig": 29.0, "Midden": 30.0, "Tegenvallend": 31.0}
-GEDEKT = {"Gunstig": 43.5, "Midden": 27.55, "Tegenvallend": 11.6}
+GEDEKT = {"Gunstig": 42.5, "Midden": 26.8, "Tegenvallend": 11.1}
 PROCENT_BBP = MN2027[START_PLAN][1] / 100   # 1% bbp in miljard, in het startjaar (13,3)
 
 # Tekort na acht jaar = 1% plus wat nog open is, omgerekend naar % bbp.

@@ -14,6 +14,7 @@ python3 landelijk.py                   # wat kost het stelsel voor heel Nederlan
 python3 rekenhulp.py --markdown        # uitkomst als tabel
 python3 rekenhulp.py --marginaal       # marginale druk, nu en GLP
 python3 rekenhulp.py --koopkracht      # koopkracht met huur, hypotheek en btw apart
+python3 rekenhulp.py --hypotheek       # aftrek en forfait als de rente meedaalt met de aflossing
 python3 schuldpad.py                   # hoe loopt de staatsschuld?
 ```
 
@@ -33,7 +34,7 @@ De werkhypothese uit [punt 1](../punten/01-belasting/README.md):
 | Huishouden | Besteedbaar nu | GLP na 8 jaar | GLP eindbeeld |
 | --- | --- | --- | --- |
 | De starter (Sanne): verpleegkundige, fulltime, huurt; geen huurtoeslag | 34.874 | +933 per jaar (+78 per maand) | +933 per jaar (+78 per maand) |
-| Het gezin (Mark en Fatima): twee werkenden, kinderen van 6 en 9, hypotheek van circa 320.000 | 82.765 | −154 per jaar (−13 per maand) | −2.733 per jaar (−228 per maand) |
+| Het gezin (Mark en Fatima): twee werkenden, kinderen van 6 en 9, hypotheek van circa 320.000 | 82.765 | +806 per jaar (+67 per maand) | +1.150 per jaar (+96 per maand) |
 | De zzp'er (Daan): ICT-consultant, eenmanszaak, huurt | 61.041 | +248 per jaar (+21 per maand) | −643 per jaar (−54 per maand) |
 | De gepensioneerde (Wil): alleenstaand, AOW plus 15.000 pensioen, huis afbetaald | 34.178 | +0 per jaar (+0 per maand) | −48 per jaar (−4 per maand) |
 | De student (Lisa): bijbaan van 8.000 per jaar; basisbeurs buiten beschouwing | 9.548 | +2.496 per jaar (+208 per maand) | +2.496 per jaar (+208 per maand) |
@@ -45,13 +46,13 @@ De werkhypothese uit [punt 1](../punten/01-belasting/README.md):
 | Zzp'er met laag inkomen: 30.000 euro winst, huurt | 31.056 | +507 per jaar (+42 per maand) | +507 per jaar (+42 per maand) |
 | Laag inkomen: alleenstaand, parttime, huurtoeslag 200 per maand | 27.211 | +546 per jaar (+46 per maand) | +546 per jaar (+46 per maand) |
 
-"Na 8 jaar" is inclusief de overgangsgarantie, die het verschil bijpast. De garantie geldt alleen voor het nieuwe stelsel, niet voor de afbouw van de hypotheekrenteaftrek; daarom gaat het gezin met een hypotheek er na acht jaar wel op achteruit. In het eindbeeld is die garantie weg en zijn ook de hypotheekrenteaftrek en de mkb-winstvrijstelling boven 50.000 euro helemaal verdwenen. De btw op horeca zit in beide kolommen.
+"Na 8 jaar" is inclusief de overgangsgarantie, die het verschil bijpast. De garantie geldt alleen voor het nieuwe stelsel, niet voor de afbouw van de hypotheekrenteaftrek. In het eindbeeld is die garantie weg en zijn ook de hypotheekrenteaftrek, het eigenwoningforfait en de mkb-winstvrijstelling boven 50.000 euro helemaal verdwenen. Bij een hypotheek vergelijken we in het jaar zelf, 2035 en 2044, met de rente die er dan nog is; zie [Hypotheek in de tijd](#hypotheek-in-de-tijd). De btw op horeca zit in beide kolommen.
 
 **Wat dit laat zien:**
 
 - werkende paren, gezinnen met kinderen en de meeste alleenstaanden gaan erop vooruit, studenten met een bijbaan ook;
 - onder modaal gaan alleen mensen met een uitkering er iets op achteruit; boven modaal leveren zzp'ers met een hoge winst en alleenstaanden met een hoog inkomen in;
-- woningbezitters leveren daarnaast de hypotheekrenteaftrek in, zoals het gezin van Mark en Fatima;
+- woningbezitters leveren de hypotheekrenteaftrek in, maar wie aflost, heeft elk jaar minder rente om af te trekken; met een gewone hypotheek blijft het gezin van Mark en Fatima daardoor op een plus;
 - de druk op een extra verdiende euro is tussen 30.000 en 45.000 euro lager dan nu, en daarboven soms hoger; zie de marginale druk hieronder.
 
 Een overzicht per huishoudtype en inkomen staat in [punt 1](../punten/01-belasting/README.md).
@@ -62,7 +63,7 @@ Een overzicht per huishoudtype en inkomen staat in [punt 1](../punten/01-belasti
 Algemene korting per volwassene (naast de werkkorting) waarbij het huishouden er niet op achteruitgaat
                                            na 8 jaar       eindbeeld
   De starter (Sanne)                           2.837           2.837
-  Het gezin (Mark en Fatima)                   3.847           5.137
+  Het gezin (Mark en Fatima)                   3.367           3.195
   De zzp'er (Daan)                                 0           4.535
   De gepensioneerde (Wil)                      3.818           3.818
   De student (Lisa)                            1.274           1.274
@@ -75,7 +76,7 @@ Algemene korting per volwassene (naast de werkkorting) waarbij het huishouden er
   Laag inkomen                                 3.224           3.224
 ```
 
-De extra 800 euro voor wie alleen woont, zit er al in. Een 0 betekent dat het huishouden er bij elke algemene korting niet op achteruitgaat, omdat die bij dat inkomen al helemaal is afgebouwd of de garantie bijpast. Voor zzp'ers, gepensioneerden en het gezin met een hypotheek is dat meer dan de 3.770 euro van de werkhypothese. Een stelsel zonder toeslagen waarin niemand erop achteruitgaat, kwam in eerdere doorrekeningen met dit model uit op 24 tot 30 miljard per jaar. Dat geld is er niet.
+De extra 800 euro voor wie alleen woont, zit er al in. Een 0 betekent dat het huishouden er bij elke algemene korting niet op achteruitgaat, omdat die bij dat inkomen al helemaal is afgebouwd of de garantie bijpast. Voor zzp'ers en gepensioneerden is dat meer dan de 3.770 euro van de werkhypothese. Een stelsel zonder toeslagen waarin niemand erop achteruitgaat, kwam in eerdere doorrekeningen met dit model uit op 24 tot 30 miljard per jaar. Dat geld is er niet.
 
 ## Marginale druk
 
@@ -107,13 +108,54 @@ Het script haalt de schuld van het laatste jaar op bij het CBS, via de open [API
 Aannames, bovenaan in het script aan te passen:
 
 - de groei na 2031 volgt de aannames van het [ministerie van Financiën](https://zoek.officielebekendmakingen.nl/blg-1229616.pdf);
-- tekort en bbp tot en met 2031 uit de [Miljoenennota 2027](https://www.rijksfinancien.nl/miljoenennota/2027), tabel 2; ons pad begint in 2028 bij het geraamde tekort van 2,5% en daalt in acht jaar naar het eindpunt van het scenario: een overschot van 0,1%, 1,2% of 2,5%. Dat eindpunt rekent het script uit de rekensom van punt 6;
+- tekort en bbp tot en met 2031 uit de [Miljoenennota 2027](https://www.rijksfinancien.nl/miljoenennota/2027), tabel 2; ons pad begint in 2028 bij het geraamde tekort van 2,5% en daalt in acht jaar naar het eindpunt van het scenario: 0,0%, 1,2% of 2,5%. Dat eindpunt rekent het script uit de rekensom van punt 6;
 - na 2031 groei 1,1% en inflatie 2,3% per jaar;
 - gemiddelde rente op de schuld 2%, rente op nieuwe leningen 3%, en elk jaar wordt 10% van de schuld opnieuw geleend. Dit zijn eigen aannames die een econoom moet nalopen.
 
 Het tekortpad is inclusief rente. Een hogere rente verandert dus niet het schuldpad, maar wel hoeveel er bezuinigd moet worden om het pad te halen. Het script laat dat apart zien, net als het effect van lagere groei.
 
 Uitkomst: in het middenscenario stijgt de schuld tot 48,7% in 2032 en daalt daarna. Bij een procentpunt minder groei komt hij op 51,4%. In het tegenvallende scenario komt hij vanaf 2032 boven de 50%.
+
+## Hypotheek in de tijd
+
+De voorbeelden geven de hypotheekrente van 2026. Wie aflost, betaalt elk jaar minder rente, en dus valt er elk jaar minder aftrek te verliezen. Tot 16 november 2026 hield de rekenhulp de rente zeventien jaar gelijk; dat overschatte het verlies. Nu vergelijken we in het jaar zelf, 2035 en 2044, het oude en het nieuwe stelsel bij de rente en de WOZ-waarde van dat jaar.
+
+```
+python3 rekenhulp.py --hypotheek
+```
+
+| Huishouden | Hypotheek | Model zonder aflossen, aftrek weg | 2035 | 2044, aftrek weg | 2044, forfait volgt de huren |
+| --- | --- | --- | --- | --- | --- |
+| Mark en Fatima, hypotheek 320.000 | annuiteit uit 2026 | −2.510 | +1.030 | +1.370 | +1.200 |
+| Mark en Fatima, hypotheek 320.000 | annuiteit uit 2019 | −2.510 | +1.300 | +2.360 | +2.190 |
+| Mark en Fatima, hypotheek 320.000 | aflossingsvrij uit 2010 | −2.510 | +610 | +3.400 | +3.230 |
+| Gezin, twee werkenden, hypotheek 360.000 | annuiteit uit 2026 | −2.790 | +1.960 | +2.220 | +2.050 |
+| Gezin, twee werkenden, hypotheek 360.000 | annuiteit uit 2019 | −2.790 | +2.320 | +3.520 | +3.340 |
+| Gezin, twee werkenden, hypotheek 360.000 | aflossingsvrij uit 2010 | −2.790 | +1.420 | +4.880 | +4.710 |
+| Eenverdiener, hypotheek 250.000 | annuiteit uit 2026 | −2.520 | +780 | +970 | +850 |
+| Eenverdiener, hypotheek 250.000 | annuiteit uit 2019 | −2.520 | +1.030 | +1.870 | +1.750 |
+| Eenverdiener, hypotheek 250.000 | aflossingsvrij uit 2010 | −2.520 | +410 | +2.820 | +2.700 |
+| Alleenstaand, hypotheek 250.000 | annuiteit uit 2026 | −3.240 | −200 | −280 | −370 |
+| Alleenstaand, hypotheek 250.000 | annuiteit uit 2019 | −3.240 | −30 | +490 | +390 |
+| Alleenstaand, hypotheek 250.000 | aflossingsvrij uit 2010 | −3.240 | −450 | +1.300 | +1.200 |
+| Gezin, hypotheek 770.000 | annuiteit uit 2026 | −10.990 | −3.110 | −3.210 | −3.460 |
+| Gezin, hypotheek 770.000 | annuiteit uit 2019 | −10.990 | −2.640 | −1.190 | −1.440 |
+| Gezin, hypotheek 770.000 | aflossingsvrij uit 2010 | −10.990 | −3.830 | +1.430 | +1.090 |
+
+Per jaar, zonder overgangsgarantie en zonder btw op horeca, in prijzen van 2026. Rente als deel van de rente in 2026: annuiteit uit 2026: 66% in 2035, 36% in 2044; annuiteit uit 2019: 56% in 2035, 18% in 2044; aflossingsvrij uit 2010: 81% in 2035, 0% in 2044.
+
+**Aannames, met bron**
+
+- annuïteit van dertig jaar; rente 3,9% voor leningen vanaf 2022 en 2,89% voor oudere, de gemiddelde rente op nieuwe en op uitstaande woninghypotheken in Nederland in september 2026 ([ECB, MFI-rentestatistiek](https://data-api.ecb.europa.eu/service/data/MIR/M.NL.B.A22.A.R.A.2250.EUR.O?lastNObservations=3&format=csvdata));
+- de WOZ-waarde stijgt 3,8% per jaar, het gemiddelde van 2005 tot 2026: van 200.000 naar 438.000 euro ([CBS 37610](https://opendata.cbs.nl/ODataApi/OData/37610) en [CBS 85036NED](https://www.cbs.nl/nl-nl/cijfers/detail/85036NED)). Van 2019 tot 2026 was het 8% per jaar; dat trekken we niet door;
+- inflatie 2,3% per jaar, zoals in het schuldpad. Tarieven, kortingen en inkomens blijven in prijzen van 2026 gelijk; een vast rentebedrag wordt dus elk jaar minder waard;
+- de aftrek bij geen of een kleine eigenwoningschuld bouwt af zoals nu in de wet staat: ruim 71% in 2026, elk jaar 4,8 procentpunt minder, nul in 2041 ([Wijzer in geldzaken](https://www.wijzeringeldzaken.nl/actueel/veranderingen-in-2026-op-het-gebied-van-wonen/dit-verandert-er-in-2026-op-het-gebied-van-wonen.pdf));
+- renteaftrek hooguit dertig jaar; daardoor heeft een aflossingsvrije lening uit 2010 in 2044 ook zonder ons plan geen aftrek meer ([NOS](https://nos.nl/l/2614217), nieuwsbericht; primaire bron nog toevoegen);
+- bijna 40% van de hypotheekschuld is aflossingsvrij ([DNB, maart 2026](https://www.dnb.nl/algemeen-nieuws/persbericht-2026/verruiming-leennormen-voor-huizenkopers-onwenselijk/)); daarom staat dat profiel er apart bij.
+
+**Wat dit laat zien.** Met een gewone hypotheek die wordt afgelost, komt een gezin ook zonder aftrek op een plus uit. Een alleenstaande die net kocht, levert een paar honderd euro in. Een hypotheek van 770.000 euro kost ruim 3.000 euro per jaar. De voorbeelden in de hoofdtabel gaan uit van een annuïteit uit 2026: net gekocht, de voorzichtige aanname.
+
+**Wat er niet in zit.** Wie verhuist en bijleent, krijgt over het extra deel geen aftrek. Nieuwe kopers krijgen geen aftrek en zitten niet in de voorbeelden. De rente bij een renteherziening kan hoger of lager uitvallen. Het percentage van het forfait wordt elk jaar bijgesteld; volgt de bijtelling de huren (2,8% per jaar, [CBS 70675ned](https://opendata.cbs.nl/ODataApi/OData/70675ned)) in plaats van de WOZ-waarde, dan scheelt dat 100 tot 350 euro per jaar, zie de laatste kolom. Dit is een eigen rekensom die een econoom moet nalopen.
 
 ## Wat kost het voor heel Nederland?
 
@@ -193,7 +235,7 @@ Een open rekenhulp per huishouden, [gevalideerd](VALIDATIE.md) tegen gepubliceer
 
 - de drie tarieven van nu met een algemene korting per volwassene, een werkkorting en een ouderkorting, uitbetaald aan wie werkt, een uitkering heeft of AOW krijgt; een partner zonder inkomen krijgt het zorgdeel (1.500 euro) uitbetaald, of 3.000 euro met een minderjarig kind ([punt 1](../punten/01-belasting/README.md));
 - zorgtoeslag vervalt; het kindgebonden budget wordt een kindbedrag dat boven 30.000 euro afbouwt ([punt 2](../punten/02-toeslagen/README.md));
-- hypotheekrenteaftrek op bestaande hypotheken vanaf jaar 3 2,5 procentpunt per jaar lager: na acht jaar nog 60%, na zeventien jaar weg; nieuwe hypotheken geen aftrek ([punt 13](../punten/13-wonen/README.md));
+- hypotheekrenteaftrek op bestaande hypotheken vanaf jaar 3 2,5 procentpunt per jaar lager: na acht jaar nog 60%, na zeventien jaar weg; nieuwe hypotheken geen aftrek; het eigenwoningforfait daalt in hetzelfde tempo mee; de rente daalt met de aflossing, zie [Hypotheek in de tijd](#hypotheek-in-de-tijd) ([punt 13](../punten/13-wonen/README.md));
 - zelfstandigenaftrek weg; mkb-winstvrijstelling blijft volledig over de eerste 50.000 euro winst, daarboven na acht jaar half en daarna weg ([punt 6](../punten/06-begroting-en-rekensom/README.md));
 - gepensioneerden: geen AOW-premie over het inkomen tot de premiegrens, net als nu, maar wel een tijdelijke AOW-bijdrage van 10% over het inkomen tussen 30.000 euro en de premiegrens, tot het structurele tekort onder de 1% zit; plus een kleinere ouderenkorting van 1.200 euro (aanname) ([punt 17](../punten/17-aow-en-pensioen/README.md));
 - boven 150.000 euro een zorgbijdrage van 4,85% zonder maximum, die na acht jaar in de wet vervalt ([punt 14](../punten/14-zorg/README.md));

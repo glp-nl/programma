@@ -32,6 +32,9 @@ BRONNEN = {
 # Fiscale regelingen die de rekensom (punt 6) of het programma gebruikt, zoals ze in tabel 4.3.2 heten.
 REGELINGEN = [
     "Hypotheekrenteaftrek",
+    "Eigenwoningforfait",
+    "Aftrek wegens geen of geringe eigenwoningschuld",
+    "Aftrek financieringskosten eigen woning",
     "Innovatiebox",
     "Afdrachtvermindering speur- en ontwikkelingswerk WBSO",
     "Laag vpb-tarief",

@@ -13,23 +13,23 @@ Na acht jaar, zonder overgangsgarantie, per jaar. Gemaakt met de [rekenhulp](../
 | Huishouden | Besteedbaar nu | Nieuw stelsel | Hypotheekrenteaftrek | Btw horeca | Samen | Samen in % |
 | --- | --- | --- | --- | --- | --- | --- |
 | Alleenstaand, huurt, huurtoeslag | 27.210 | +580 | 0 | −30 | +550 | +2,0% |
-| Alleenstaand, huurt | 33.850 | +650 | 0 | −90 | +560 | +1,7% |
-| Alleenstaand, koopt (hypotheek 250.000) | 45.550 | +140 | −1.630 | −130 | −1.620 | −3,6% |
-| Gezin, huurt, twee werkenden, kinderen 6 en 9 | 51.190 | +5.330 | 0 | −80 | +5.250 | +10,3% |
-| Gezin, koopt (hypotheek 360.000), kinderen 6 en 9 | 79.160 | +1.850 | −2.330 | −180 | −660 | −0,8% |
-| Gezin, koopt (hypotheek 770.000), kinderen 4 en 7 | 132.190 | −2.500 | −4.150 | −330 | −6.980 | −5,3% |
-| Eenverdiener, koopt (hypotheek 250.000), kinderen 3 en 7 | 54.880 | +820 | −1.620 | −100 | −890 | −1,6% |
-| Alleenstaande ouder, huurt, kind 5 | 40.140 | +690 | 0 | −40 | +650 | +1,6% |
-| Zzp'er, huurt | 39.960 | −480 | 0 | −100 | −580 | −1,4% |
+| Alleenstaand, huurt | 33.850 | +1.000 | 0 | −90 | +910 | +2,7% |
+| Alleenstaand, koopt (hypotheek 250.000) | 45.550 | +790 | −980 | −130 | −330 | −0,7% |
+| Gezin, huurt, twee werkenden, kinderen 6 en 9 | 51.190 | +2.830 | 0 | −80 | +2.750 | +5,4% |
+| Gezin, koopt (hypotheek 360.000), kinderen 6 en 9 | 79.160 | +3.360 | −1.400 | −180 | +1.790 | +2,3% |
+| Gezin, koopt (hypotheek 770.000), kinderen 4 en 7 | 132.190 | −600 | −2.510 | −330 | −3.440 | −2,7% |
+| Eenverdiener, koopt (hypotheek 250.000), kinderen 3 en 7 | 54.880 | +1.750 | −970 | −100 | +680 | +1,3% |
+| Alleenstaande ouder, huurt, kind 5 | 40.140 | +1.190 | 0 | −40 | +1.150 | +2,9% |
+| Zzp'er, huurt | 39.960 | +1.220 | 0 | −100 | +1.120 | +2,8% |
 | AOW met pensioen, huis afbetaald | 34.180 | +40 | 0 | −90 | −50 | −0,1% |
 
-Aannames: hypotheekrente 4%, huur en zorgpremie gelijk aan nu, huurtoeslag blijft als woonbudget, uitgaven aan horeca en logies tussen 300 en 3.000 euro per jaar.
+Aannames: in prijzen van 2026; de hypotheek is in 2026 afgesloten en wordt in dertig jaar afgelost, zodat de rente in 2035 lager is ([rekenhulp](../rekenhulp/README.md#hypotheek-in-de-tijd)); huur en zorgpremie gelijk aan nu, huurtoeslag blijft als woonbudget, uitgaven aan horeca en logies tussen 300 en 3.000 euro per jaar.
 
 **Wat dit laat zien**
 
 - Werkende gezinnen die huren, gaan er het meest op vooruit.
-- Wie een hypotheek heeft, levert het meest in, door de afbouw van de aftrek: na acht jaar ongeveer 1.600 tot 2.300 euro per jaar, bij een hypotheek van 770.000 euro ruim 4.000.
-- Zzp'ers leveren een paar honderd euro in. Alleenstaanden die huren en gepensioneerden gaan er iets op vooruit of blijven gelijk.
+- Wie een hypotheek heeft, levert de aftrek in: na acht jaar ongeveer 1.000 tot 1.400 euro per jaar, bij een hypotheek van 770.000 euro 2.500. Het nieuwe stelsel vangt dat bij een gewone hypotheek op: het gezin met twee werkenden en de eenverdiener komen hoger uit, de alleenstaande ruim 300 euro lager.
+- Zzp'ers met een gewone winst en alleenstaanden die huren, gaan erop vooruit. Gepensioneerden blijven ongeveer gelijk.
 - De btw op horeca kost de meeste huishoudens minder dan 200 euro per jaar.
 
 ## Wat er nog niet in zit
@@ -44,7 +44,7 @@ Aannames: hypotheekrente 4%, huur en zorgpremie gelijk aan nu, huurtoeslag blijf
 ## Open vragen
 
 - **Wie draagt de eerste jaren het meest?** De eerste acht jaar betalen hogere inkomens het meest, via het toptarief van 49,5%, de afbouw van de werkkorting en de zorgbijdrage boven 150.000 euro. Die zorgbijdrage vervalt na acht jaar in de wet. Daarna krijgen zij het meest terug: een alleenstaande met 200.000 euro gaat van 1.440 euro achteruit naar 7.730 euro vooruit ([punt 1](../punten/01-belasting/README.md)). Moeten hogere inkomens de eerste jaren minder bijdragen? De zorgbijdrage schrappen kost 1,7 miljard per jaar; het toptarief eerder verlagen kost meer.
-- **Woningbezitters.** Huishoudens met een hypotheek blijven er ook na de belastingverlaging op achteruitgaan, omdat de aftrek blijvend verdwijnt. Zie het [dossier Wonen](wonen.md).
+- **Woningbezitters.** Wie aflost, heeft elk jaar minder rente om af te trekken. Daardoor komt een gezin met een gewone hypotheek ook zonder aftrek op een plus uit; alleenstaande kopers en grote hypotheken leveren in ([rekenhulp](../rekenhulp/README.md#hypotheek-in-de-tijd)). Kloppen de aannames over aflossing, inflatie en WOZ-waarde? Zie het [dossier Wonen](wonen.md).
 
 ## Klaar als
 
