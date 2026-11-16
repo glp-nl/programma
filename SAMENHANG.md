@@ -2,6 +2,16 @@
 
 Werkdocument van de redactie. Hier staat wat bij het bijwerken van het programma opviel en wat een keuze vraagt. Het programma zelf is niet aangepast waar een keuze nodig is.
 
+## Voor de interne discussie
+
+**Het verhaal: nu samen investeren, later gaat iedereen erop vooruit.** Voorstel van 16 november 2026. Wat de rekenhulp erover zegt (punt 1, tabel "Tijdelijk, en daarna"):
+
+- Klopt voor bijna iedereen: na het vervallen van de tijdelijke heffingen en de stap naar twee schijven gaat nog 2% structureel achteruit, tegen 8% in het eindbeeld met heffingen. Hoge inkomens en zzp'ers met een hoge winst gaan er dan juist het meest op vooruit.
+- Klopt niet voor iedereen: huishoudens met een hypotheek houden een verlies, omdat de aftrek blijvend verdwijnt (het gezin uit de rekenhulp −2.090 per jaar). "Iedereen" is dus niet waar te maken zonder extra compensatie.
+- Voorwaardelijk: de stap naar twee schijven kost ongeveer 9,5 miljard per jaar en komt pas als het tekort onder 1% zit. In het middenscenario is het na acht jaar nog 1,2%. Alleen het vervallen van de zorgbijdrage en de AOW-bijdrage is zeker, want dat staat in de wet.
+- Mogelijke formulering: "Iedereen draagt nu bij om de rekening te betalen. Daarna gaat de belasting omlaag, voor iedereen die werkt, en wie het meest bijdroeg, krijgt dan ook het meest terug." Te bespreken: hoe eerlijk we zijn over de woningbezitters en over de voorwaarde.
+- Vragen voor de groep: willen we de hogere inkomens in de eerste acht jaar ontzien (zorgbijdrage schrappen kost 1,7 miljard, toptarief eerder omlaag kost meer), terwijl het middenscenario al 2,5 miljard tekortkomt?
+
 ## Besluiten 16 november 2026
 
 | Keuze | Besluit | Verwerkt |
