@@ -25,6 +25,16 @@ Werkdocument van de redactie. Hier staat wat bij het bijwerken van het programma
 - Tussenweg: 1% structureel als doel houden en 2% vastleggen als harde bovengrens voor het feitelijke tekort, ook in slechte jaren. Dan klopt "altijd 2% of lager" en blijft het schuldanker staan. Het structurele gat van 2,5 miljard lost dat niet op.
 - Of we beter zijn dan andere partijen, is niet onderbouwd; alleen te vergelijken met een bron zoals Keuzes in Kaart van het CPB.
 
+**Hypotheekrenteaftrek.** Politiek het gevoeligste punt en de grootste enkele dekking: 6,5 tot 8 miljard in jaar acht, op een midden van circa 27,5. De aftrek kost 12,1 miljard in 2027 (Miljoenennota 2027, bijlage 4) en stijgt elk jaar. De overgangsgarantie geldt er bewust niet voor; het gezin met hypotheek uit de rekenhulp levert in het eindbeeld 3.030 euro per jaar in en na de stap naar twee schijven nog 2.090. Dit is de enige groep waarvoor "later gaat iedereen erop vooruit" niet opgaat. Al ingebouwd: afbouw pas vanaf jaar 3 in vijftien jaar, meeneemregeling bij verhuizen, opbouwrekening en startersvrijstelling.
+
+Knoppen, niet gekozen:
+
+- (a) Langzamer afbouwen, 1,5 in plaats van 2,5 procentpunt per jaar: in jaar acht ruwweg 60% van de opbrengst, circa 4 tot 5 miljard (eigen grove rekensom). Het gat groeit met 2,5 tot 3 miljard.
+- (b) Alleen nieuwe hypotheken zonder aftrek, bestaande houden hem: politiek het makkelijkst, maar na acht jaar een fractie van de opbrengst en een groter verschil tussen starters en buren. Opbrengst nog door te rekenen.
+- (c) Zo laten, maar een deel van de opbrengst zichtbaar teruggeven aan woningbezitters, bijvoorbeeld via een hogere vrijstelling in het eigenwoningforfait. Dan gaat er minder naar het tekort.
+
+Elke verzachting kost geld bij een middenscenario dat al 2,5 miljard tekortkomt. Hangt daarom samen met de tekortnorm hierboven: wie de aftrek spaart, moet zeggen waar 3 tot 7 miljard vandaan komt, of een hoger tekort accepteren.
+
 ## Besluiten 16 november 2026
 
 | Keuze | Besluit | Verwerkt |
