@@ -12,6 +12,19 @@ Werkdocument van de redactie. Hier staat wat bij het bijwerken van het programma
 - Mogelijke formulering: "Iedereen draagt nu bij om de rekening te betalen. Daarna gaat de belasting omlaag, voor iedereen die werkt, en wie het meest bijdroeg, krijgt dan ook het meest terug." Te bespreken: hoe eerlijk we zijn over de woningbezitters en over de voorwaarde.
 - Vragen voor de groep: willen we de hogere inkomens in de eerste acht jaar ontzien (zorgbijdrage schrappen kost 1,7 miljard, toptarief eerder omlaag kost meer), terwijl het middenscenario al 2,5 miljard tekortkomt?
 
+**Tekortnorm: 1%, 1,5% of 2%?** Vraag van 16 november 2026: kan het structurele tekort omhoog, "altijd 2% of lager"? Schuldpad (`rekenhulp/schuldpad.py`, zelfde aannames als punt 6, zonder de oploop door vergrijzing na 2031):
+
+| Structureel tekort | Schuld 2035 | 2040 | 2060 | Hoogste schuld | Geld vrij per jaar |
+| --- | --- | --- | --- | --- | --- |
+| 1% (nu) | 47,3% | 44,6% | 37,6% | 48,4% in 2032 | 0 |
+| 1,5% | 49,2% | 48,6% | 47,0% | 49,3% in 2034 | circa 6,5 miljard |
+| 2% | 51,0% | 52,5% | 56,4% | blijft stijgen, richting 60% | circa 13 miljard |
+
+- 2% past niet bij de grens van 50% schuld: die moet dan los. Het kabinet raamt zelf al 2,2 tot 2,5% en de Studiegroep Begrotingsruimte adviseert 2%; met 2% onderscheiden we ons dus niet.
+- 1,5% past op papier, zonder marge: een procentpunt minder groei of de vergrijzing na 2031 brengt de schuld boven 50%.
+- Tussenweg: 1% structureel als doel houden en 2% vastleggen als harde bovengrens voor het feitelijke tekort, ook in slechte jaren. Dan klopt "altijd 2% of lager" en blijft het schuldanker staan. Het structurele gat van 2,5 miljard lost dat niet op.
+- Of we beter zijn dan andere partijen, is niet onderbouwd; alleen te vergelijken met een bron zoals Keuzes in Kaart van het CPB.
+
 ## Besluiten 16 november 2026
 
 | Keuze | Besluit | Verwerkt |
