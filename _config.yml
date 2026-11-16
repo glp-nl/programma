@@ -1,6 +1,7 @@
 title: Groen Liberaal Platform (GLP)
 description: Groen. Vrij. Eerlijk. Een platform voor open source politiek, voor nu en de volgende generatie. Iedereen kan meeschrijven.
 lang: nl
+github_repo: https://github.com/GLU-NL/programma
 markdown: kramdown
 kramdown:
   auto_ids: true
@@ -26,3 +27,10 @@ exclude:
   - LICENSE
   - LICENSE-CODE
   - .github
+  - design
+  - scripts
+  - data/rijksfinancien
+  - SAMENHANG.md
+  - DESIGN.md
+  - rekenhulp/tests
+  - rekenhulp/__pycache__

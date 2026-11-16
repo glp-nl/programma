@@ -9,7 +9,7 @@ import { marked } from 'marked';
 import yaml from 'js-yaml';
 import { PDFDocument, PDFName, StandardFonts, rgb } from 'pdf-lib';
 import { readFileSync, writeFileSync } from 'fs';
-import { links, md, groen, wit, maakRender } from './huisstijl.mjs';
+import { links, md, groen, wit, maakRender, aiRegel, voetKleur } from './huisstijl.mjs';
 import { fileURLToPath } from 'url';
 import path from 'path';
 
@@ -57,7 +57,7 @@ delen.push({ id: 'omslag', groen: true, html: groen(`
   <div style="margin-top:auto;display:flex;flex-direction:column;gap:16px">
     <div class="streep"></div>
     <p style="margin:0;font-size:18px;line-height:1.5;max-width:560px">${aantal} punten in ${data.thema.length} thema's. Per punt de hoofdlijn, de uitwerking en de sterkste tegenargumenten.</p>
-    <div class="klein">Concept, ${datum} · naam is een werktitel · bedragen indicatief, niet doorgerekend door het CPB</div>
+    <div class="klein">Concept, ${datum} · bedragen indicatief, niet doorgerekend door het CPB</div>
   </div>`, 'omslag') });
 delen.push({ id: 'intro', html: wit(`
   <p class="eyebrow">Open source politiek</p>
@@ -80,6 +80,7 @@ delen.push({ id: 'achter', groen: true, html: groen(`
     <div class="url">glu-nl.github.io/programma</div>
     <div class="streep"></div>
     <div class="klein">Tekst onder Creative Commons Naamsvermelding 4.0: vrij te hergebruiken, met bronvermelding.</div>
+    <div class="klein">${aiRegel}</div>
   </div>`) });
 
 function inhoud(paginas) {
@@ -124,7 +125,7 @@ doc.setAuthor('Groen Liberaal Platform');
 doc.setCreator('Groen Liberaal Platform');
 doc.setProducer('Groen Liberaal Platform');
 const font = await doc.embedFont(StandardFonts.Helvetica);
-const grijs = rgb(0x4a / 255, 0x57 / 255, 0x52 / 255);
+const grijs = rgb(...voetKleur);
 const voet = `Groen Liberaal Platform · Het volledige programma · concept ${datum}`;
 let nr = 0;
 for (const d of delen) {

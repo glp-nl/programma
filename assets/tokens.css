@@ -1,0 +1,58 @@
+/* Huisstijl "zeegroen" van het Groen Liberaal Platform. Uitleg en regels: DESIGN.md.
+   Eén merkgroen. Geen goud, geen blauw, geen verlopen als achtergrond. */
+
+@font-face { font-family: "Inter"; font-weight: 400; font-style: normal; font-display: swap; src: url("fonts/inter-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 400; font-style: italic; font-display: swap; src: url("fonts/inter-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 500; font-style: normal; font-display: swap; src: url("fonts/inter-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 600; font-style: normal; font-display: swap; src: url("fonts/inter-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 700; font-style: normal; font-display: swap; src: url("fonts/inter-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 700; font-style: normal; font-display: swap; src: url("fonts/bricolage-grotesque-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 800; font-style: normal; font-display: swap; src: url("fonts/bricolage-grotesque-latin-800-normal.woff2") format("woff2"); }
+
+:root {
+  /* Kleur */
+  --zeegroen: #0E6F6B;        /* merkkleur: vlakken, knoppen, accenten, vinkjes */
+  --zeegroen-diep: #0A3A39;   /* koppen, nadruktekst, voettekst-achtergrond */
+  --inkt: #091F1E;            /* donkerste tekst */
+  --tekst: #2E4644;           /* lopende tekst */
+  --tekst-zacht: #455B59;     /* secundaire tekst */
+  --tekst-muted: #506663;     /* kleine toelichtingen */
+  --tint: #DDEFEC;            /* lichte vlakken, secundaire knoppen */
+  --tint-2: #EFF6F5;          /* zeer lichte vlakken */
+  --achtergrond: #F4F9F8;     /* paginagrond */
+  --lijn: #D3E5E2;            /* randen en scheidingslijnen */
+  --lijn-sterk: #C1D8D4;      /* randen van keuzeknoppen */
+  --wit: #FFFFFF;
+  /* Op donkere achtergrond */
+  --op-donker: #FFFFFF;
+  --op-donker-zacht: #DDEFEC;
+  --op-donker-muted: #BFDDD8;
+  --ring-donker: #7FC4BB;     /* accentring logo en dunne accentlijn */
+  /* Negatief bedrag, alleen in de rekenhulp */
+  --negatief-tekst: #8A3D06;
+  --negatief-vlak: #FDF1E4;
+  --negatief-rand: #F1D6B8;
+
+  /* Letters */
+  --font-kop: "Bricolage Grotesque", Inter, system-ui, sans-serif;
+  --font-tekst: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --h1: clamp(3rem, 7vw, 5.6rem);
+  --h2: clamp(2.2rem, 4.5vw, 3.4rem);
+
+  /* Vorm en ruimte */
+  --container: 1200px;
+  --gutter: 24px;
+  --sectie: 88px;
+  --r-kaart: 24px;
+  --r-paneel: 28px;
+  --r-stap: 20px;
+  --r-icoon: 14px;
+  --r-pil: 999px;
+  --gap: 16px;
+  --klik: 44px;
+
+  /* Schaduw */
+  --schaduw: 0 1px 2px rgba(10,58,57,.06), 0 4px 10px rgba(10,58,57,.06), 0 14px 32px rgba(10,58,57,.10);
+  --schaduw-hover: 0 2px 4px rgba(10,58,57,.08), 0 10px 20px rgba(10,58,57,.10), 0 24px 48px rgba(10,58,57,.14);
+  --schaduw-paneel: 0 1px 2px rgba(10,58,57,.05), 0 24px 48px rgba(10,58,57,.08);
+}

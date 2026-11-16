@@ -5,7 +5,7 @@ import { PDFDocument, StandardFonts, rgb } from 'pdf-lib';
 import { readFileSync, writeFileSync } from 'fs';
 import { fileURLToPath } from 'url';
 import path from 'path';
-import { md, groen, wit, maakRender } from './huisstijl.mjs';
+import { md, groen, wit, maakRender, aiRegel, voetKleur } from './huisstijl.mjs';
 
 const dir = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(dir, '..');
@@ -35,13 +35,14 @@ const witD = (binnen) => wit(binnen).replace('</style>', `${extraCss}</style>`);
 const delen = [
   { groen: true, html: groen(`
   <div style="margin-top:190px;display:flex;flex-direction:column;gap:26px">
-    <h1 style="font-size:96px;line-height:.95;letter-spacing:-2px">Dossiers.</h1>
+    <h1 style="font-size:96px;line-height:.95;letter-spacing:-.035em">Dossiers.</h1>
     <div class="motto">Waar we nu aan werken.</div>
   </div>
   <div style="margin-top:auto;display:flex;flex-direction:column;gap:16px">
     <div class="streep"></div>
     <p style="margin:0;font-size:18px;line-height:1.5;max-width:560px">${rijen.length} dossiers. Per dossier wat er in het programma staat, wat nog ontbreekt en wanneer het af is.</p>
     <div class="klein">Werkdocument, ${datum} · bedragen indicatief, niet doorgerekend door het CPB</div>
+    <div class="klein">${aiRegel}</div>
   </div>`) },
   { html: witD(`<p class="eyebrow">Open source politiek</p><h1 class="pagina-kop">Dossiers</h1>
   <p class="lead">${marked.parseInline(intro.split('\n\n')[0])}</p>
@@ -62,7 +63,7 @@ doc.setAuthor('Groen Liberaal Platform');
 doc.setCreator('Groen Liberaal Platform');
 doc.setProducer('Groen Liberaal Platform');
 const font = await doc.embedFont(StandardFonts.Helvetica);
-const grijs = rgb(0x4a / 255, 0x57 / 255, 0x52 / 255);
+const grijs = rgb(...voetKleur);
 const voet = `Groen Liberaal Platform · Dossiers · werkdocument ${datum}`;
 let nr = 0;
 for (const d of delen) {

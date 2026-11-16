@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Groen Liberaal Platform. Groen. Vrij. Eerlijk." width="100%">
+  <img src="assets/banner.svg" alt="Groen Liberaal Platform. Groen. Vrij. Eerlijk. Open source denktank, voor nu en de volgende generatie." width="100%">
 </p>
 
 **[Website](https://glu-nl.github.io/programma/)** · **[Waar we voor staan](kern/README.md)** · **[Alle punten](punten/README.md)** · **[Wat betekent dit voor jou?](voor-jou/README.md)** · **[Rekensom](punten/06-begroting-en-rekensom/README.md)** · **[Dossiers](dossiers/README.md)** · **[Downloads (pdf)](downloads/README.md)** · **[Meeschrijven](CONTRIBUTING.md)**
@@ -111,7 +111,14 @@ punten/
 voor-jou/README.md        Wat betekent dit voor jou? Zeven voorbeelden
 achtergrond/bronnen.md    Bronnen die op meerdere plekken terugkomen
 downloads/README.md       De pdf's om te delen of te printen
-assets/                   Pdf's, banner en opmaak van de website
+assets/                   Pdf's, banner, logo, lettertypen en opmaak (tokens.css en style.css)
+themas/                   Eén pagina per thema
+publicaties/, _publicaties/  Publicaties: analyses, opinies, beleidsvoorstellen en achtergrond
+rekenhulp/                De open rekenhulp, met validatie en gevoeligheid
+data/, scripts/           Open data voor de rekensom en het script dat ze bijwerkt
+BRONNEN.md                Bronnenbibliotheek per thema
+DESIGN.md                 Huisstijl: kleuren, letters, vorm en redactie-afspraken
+design/                   Het goedgekeurde ontwerp van de voorpagina (niet gepubliceerd)
 brochure/                 Bron van "Waar we voor staan" en de scripts die de pdf's maken
 CONTRIBUTING.md           Spelregels voor meeschrijvers
 _data/punten.yml          Thema's en punten voor de kaarten op de website
@@ -120,7 +127,9 @@ _config.yml               Instellingen van de website
 .github/                  Sjablonen en de automatische publicatie
 ```
 
-De website [glu-nl.github.io/programma](https://glu-nl.github.io/programma/) wordt bij elke wijziging op `main` automatisch opnieuw gebouwd.
+De website [glu-nl.github.io/programma](https://glu-nl.github.io/programma/) wordt bij elke wijziging op `main` automatisch opnieuw gebouwd. De huisstijl staat in [DESIGN.md](DESIGN.md).
+
+**Eigen domein (nog niet actief).** Is het domein vastgelegd en is er akkoord, zet dan een bestand `CNAME` in de hoofdmap met alleen de domeinnaam (bijvoorbeeld `groenliberaalplatform.nl`). Maak bij de domeinregistratie vier A-records naar 185.199.108.153, 185.199.109.153, 185.199.110.153 en 185.199.111.153, of een CNAME-record naar `glu-nl.github.io`. Vul daarna bij Settings › Pages › Custom domain hetzelfde domein in en zet **Enforce HTTPS** aan. Pas ook `site` in `brochure/huisstijl.mjs` aan en bouw de pdf's opnieuw.
 
 ## Licentie
 

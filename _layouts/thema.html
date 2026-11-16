@@ -1,0 +1,29 @@
+---
+layout: default
+full: true
+---
+{%- assign t = site.data.punten.thema | where: "id", page.thema | first -%}
+<section class="sectie">
+  <div class="wrap-wide">
+    <div class="sectie-kop"><div>
+      <p class="eyebrow"><a href="{{ '/#themas' | relative_url }}" style="color:inherit">Het programma</a> · thema</p>
+      <h1 class="h2">{{ t.titel }}</h1>
+      <p class="inleiding">{{ t.zin }}</p>
+    </div></div>
+    <div class="raster-3">
+      {%- for p in t.punten %}
+      <a class="kaart lift" href="{{ '/punten/' | append: p.map | append: '/' | relative_url }}">
+        <p class="meta">Punt {{ p.nr }}</p>
+        <p class="kaart-titel" style="font-size:24px">{{ p.titel }}</p>
+        <p>{{ p.zin | slice: 0 | upcase }}{{ p.zin | slice: 1, 600 }}</p>
+        <span class="verder">Lees verder</span>
+      </a>
+      {%- endfor %}
+    </div>
+    {%- assign pubs = site.publicaties | where: "status", "gepubliceerd" | where: "thema", page.thema | sort: "datum" | reverse -%}
+    {%- if pubs.size > 0 %}
+    <h2 class="kaart-titel" style="margin:56px 0 20px">Publicaties over dit thema</h2>
+    <div class="raster-pub">{% for p in pubs %}{% include publicatie-kaart.html p=p %}{% endfor %}</div>
+    {%- endif %}
+  </div>
+</section>

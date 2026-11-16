@@ -1,181 +1,200 @@
 ---
 layout: default
-title: Nederland weer op koers
+title: Nederland weer op koers.
 full: true
+bento:
+  werk: "s7 groot kaart-groen"
+  innovatie: "s5 groot kaart-tint"
+  onderwijs: "s4"
+  groen: "s4"
+  migratie: "s4"
+  overheid: "s6"
+  wonen: "s6"
+  zorg: "s4"
+  veiligheid: "s4"
+  wereld: "s4 kaart-groen"
 ---
-{%- assign root = '/' | relative_url -%}
-<section class="hero">
-  <div class="wrap-wide hero-grid">
-    <div>
-      <p class="eyebrow">Open source politiek · voor nu en de volgende generatie</p>
-      <h1>Nederland weer op koers</h1>
-      <p class="lead">Een overheid die stap voor stap minder leent en haar schuld laat dalen, werk dat loont, een schoon land, ruimte voor wie iets wil opbouwen, en een land dat toonaangevend is in innovatie. Geen wonderen, wel een duidelijke koers en een eerlijke rekening.</p>
-      <div class="actions">
-        <a class="btn btn-gold" href="#themas">Bekijk de thema's</a>
-        <a class="btn btn-ghost" href="{{ '/CONTRIBUTING.html' | relative_url }}">Schrijf mee</a>
-      </div>
+{%- assign vink = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>' -%}
+<section class="wrap-wide hero">
+  <div class="hero-tekst">
+    <p class="label">Open source denktank · concept 2026</p>
+    <h1>Nederland weer op koers.</h1>
+    <p class="slogan"><span>Groen.</span> <span>Vrij.</span> <span>Eerlijk.</span></p>
+    <p class="hero-lead">Een programma voor nu en de volgende generatie. Werken moet lonen, de vervuiler betaalt en de overheid zegt vooraf wat het kost en wie het betaalt. Iedereen kan meelezen en meeschrijven.</p>
+    <div class="knoppen">
+      <a class="btn btn-primair" href="#themas">Bekijk de thema's</a>
+      <a class="btn btn-rand" href="#meeschrijven">Schrijf mee</a>
     </div>
-    <ul class="pillars" aria-label="Onze drie toetsstenen">
-      <li><strong>Groen</strong><span>Wie vervuilt, betaalt. Wie vergroent, verdient.</span></li>
-      <li><strong>Liberaal</strong><span>Meer vrijheid, minder regels, een kleinere overheid.</span></li>
-      <li><strong>Eerlijk</strong><span>We zeggen vooraf wat het kost en wie het betaalt.</span></li>
+  </div>
+  <div class="paneel">
+    <h2>Onze speerpunten</h2>
+    <ul class="vinklijst">
+      <li>{{ vink }}<p style="margin:0"><strong>Werken loont.</strong> Geen toeslagen en minder belasting op werk.</p></li>
+      <li>{{ vink }}<p style="margin:0"><strong>Begroting op koers en toonaangevend in innovatie.</strong> Gezonde financiën en ruimte voor bedrijven die willen groeien.</p></li>
+      <li>{{ vink }}<p style="margin:0"><strong>Klimaat: de vervuiler betaalt.</strong> De opbrengst gaat terug naar huishoudens.</p></li>
+      <li>{{ vink }}<p style="margin:0"><strong>Grip op migratie.</strong> Werk als toegang en duidelijke regels voor wie wil blijven.</p></li>
+      <li>{{ vink }}<p style="margin:0"><strong>Sneller bouwen.</strong> Meer woningen; stikstof en stroomnet blokkeren het bouwen niet langer.</p></li>
+      <li>{{ vink }}<p style="margin:0"><strong>Betaalbare zorg.</strong> Zorg die betaalbaar blijft, met hulp dichtbij.</p></li>
     </ul>
+    <a class="btn btn-tint" style="align-self:flex-start" href="#themas">Alle thema's</a>
   </div>
 </section>
 
-<nav class="theme-bar" aria-label="Thema's">
-  <div class="wrap-wide theme-bar-row">
-    {%- for t in site.data.punten.thema %}
-    <a href="#{{ t.id }}" class="chip">{% include icoon.html id=t.id %}<span>{{ t.titel }}</span></a>
-    {%- endfor %}
+<section class="wrap-wide beloften" aria-labelledby="beloften">
+  <h2 id="beloften" class="sr-only">Waar we voor staan</h2>
+  <div class="raster-3">
+    <article class="kaart kaart-groen belofte lift"><p class="kaart-titel">Groen</p><p>Wie vervuilt, betaalt. Wie vergroent, verdient. De opbrengst van de CO₂-prijs gaat terug naar huishoudens.</p></article>
+    <article class="kaart kaart-groen belofte lift"><p class="kaart-titel">Vrij</p><p>Werken moet lonen en succes is geen straf. Een kleinere overheid die dient in plaats van betuttelt.</p></article>
+    <article class="kaart kaart-groen belofte lift"><p class="kaart-titel">Eerlijk</p><p>We zeggen vooraf wat het kost en wie het betaalt. Bij elk punt staan ook de sterkste tegenargumenten.</p></article>
   </div>
-</nav>
+</section>
 
-<section id="themas" class="section">
+<section id="meeschrijven" class="sectie sectie-groen">
+  <div class="wrap-wide band">
+    <div>
+      <p class="eyebrow">Open source politiek</p>
+      <h2 class="h2">Politiek met open broncode. Iedereen schrijft mee.</h2>
+      <p class="inleiding">Het hele programma is openbaar, ook de rekensom. Iedereen kan een verbetering voorstellen en elke wijziging blijft zichtbaar: wat er veranderde, wie het voorstelde en waarom. Andere partijen mogen de ideeën vrij gebruiken, met bronvermelding.</p>
+      <div class="knoppen" style="margin-top:8px">
+        <a class="btn btn-wit" href="{{ site.github_repo }}">Bekijk op GitHub</a>
+        <a class="btn btn-rand-wit" href="{{ '/downloads/' | relative_url }}">Download de brochure (pdf)</a>
+        <a class="btn btn-rand-wit" href="{{ '/dossiers/' | relative_url }}">Bekijk de dossiers en doe mee</a>
+      </div>
+    </div>
+    <ol class="stappen">
+      <li><span class="stap-nr">1</span><div><strong>Lees mee</strong><span>Elk punt, elk bedrag en elke bron staat online.</span></div></li>
+      <li><span class="stap-nr">2</span><div><strong>Stel een verbetering voor</strong><span>Een betere bron, een rekenfout of een sterker idee: iedereen mag het aandragen.</span></div></li>
+      <li><span class="stap-nr">3</span><div><strong>Zie elke wijziging</strong><span>Wat er veranderde, wie het voorstelde en waarom. Niets verdwijnt stilletjes.</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="themas" class="sectie">
   <div class="wrap-wide">
-    <h2 class="section-title">Het programma in 37 punten</h2>
-    <p class="section-lead">Kies een thema en klik door naar een punt voor de uitwerking, de cijfers en de kritiek.</p>
-
-    {%- for t in site.data.punten.thema %}
-    <div class="theme" id="{{ t.id }}">
-      <div class="theme-head">
-        <span class="theme-icon">{% include icoon.html id=t.id %}</span>
-        <div>
-          <h3>{{ t.titel }}</h3>
+    <div class="sectie-kop"><div>
+      <p class="eyebrow">Het programma</p>
+      <h2 class="h2">Tien thema's, één verhaal.</h2>
+      <p class="inleiding">Per punt de hoofdlijn, de uitwerking, wat het kost en de sterkste tegenargumenten.</p>
+    </div></div>
+    <div class="bento">
+      {%- for t in site.data.punten.thema %}
+      {%- assign stijl = page.bento[t.id] | default: 's4' %}
+      <a class="kaart lift {{ stijl }}" href="{{ '/themas/' | append: t.id | append: '/' | relative_url }}">
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <p class="kaart-titel">{{ t.titel }}</p>
           <p>{{ t.zin }}</p>
         </div>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{%- assign gepubliceerd = site.publicaties | where: "status", "gepubliceerd" | sort: "datum" | reverse -%}
+{%- if gepubliceerd.size >= 3 %}
+<section id="publicaties" class="sectie sectie-tint">
+  <div class="wrap-wide">
+    <div class="sectie-kop">
+      <div>
+        <p class="eyebrow">Publicaties en inzichten</p>
+        <h2 class="h2">Hoe we denken, onderzoeken en meepraten</h2>
+        <p class="inleiding">Analyses, opinies, beleidsvoorstellen en achtergrond. Altijd met bronnen, en eerlijk over wat we nog niet weten.</p>
       </div>
-      <div class="cards">
-        {%- for p in t.punten %}
-        <a class="card" href="{{ '/punten/' | append: p.map | append: '/' | relative_url }}">
-          <span class="num">{{ p.nr }}</span>
-          <h4>{{ p.titel }}</h4>
-          <p>{{ p.zin }}</p>
-          <span class="more">Lees verder <span aria-hidden="true">→</span></span>
-        </a>
-        {%- endfor %}
+      <a class="btn btn-primair" href="{{ '/publicaties/' | relative_url }}">Alle publicaties</a>
+    </div>
+    <div class="raster-pub">
+      {%- for p in gepubliceerd limit: 3 %}{% include publicatie-kaart.html p=p %}{% endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}
+
+<section id="rekensom" class="sectie sectie-wit">
+  <div class="wrap-wide">
+    <div class="sectie-kop">
+      <div>
+        <p class="eyebrow">Gezonde financiën</p>
+        <h2 class="h2">We geven de volgende generatie ruimte, geen schuld.</h2>
       </div>
+      <a class="btn btn-tint" href="{{ '/punten/06-begroting-en-rekensom/' | relative_url }}">Bekijk de hele rekensom</a>
     </div>
-    {%- endfor %}
-  </div>
-</section>
-
-<section class="section section-tint">
-  <div class="wrap-wide">
-    <h2 class="section-title">Wat betekent dit voor jou?</h2>
-    <p class="section-lead">Zeven voorbeelden: wat je als eerste merkt, wat je wint en wat je inlevert. Eerlijk, ook waar het pijn doet.</p>
-    <div class="cards">
-        <a class="card" href="{{ '/voor-jou/' | relative_url }}#de-starter">
-          <h4>De starter</h4>
-          <p>Sanne, 26, verpleegkundige, huurt</p>
-          <span class="more">Wat merk ik ervan <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="card" href="{{ '/voor-jou/' | relative_url }}#het-gezin">
-          <h4>Het gezin</h4>
-          <p>Twee werkende ouders, twee kinderen, koophuis</p>
-          <span class="more">Wat merk ik ervan <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="card" href="{{ '/voor-jou/' | relative_url }}#het-gezin-in-de-stad">
-          <h4>Het gezin in de stad</h4>
-          <p>Thomas en Noor, twee kinderen, grote hypotheek</p>
-          <span class="more">Wat merk ik ervan <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="card" href="{{ '/voor-jou/' | relative_url }}#de-zzper">
-          <h4>De zzp'er</h4>
-          <p>Daan, 41, ICT-consultant</p>
-          <span class="more">Wat merk ik ervan <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="card" href="{{ '/voor-jou/' | relative_url }}#de-gepensioneerde">
-          <h4>De gepensioneerde</h4>
-          <p>Wil, 72, AOW en aanvullend pensioen</p>
-          <span class="more">Wat merk ik ervan <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="card" href="{{ '/voor-jou/' | relative_url }}#de-boer">
-          <h4>De boer</h4>
-          <p>Gerrit, 52, melkveebedrijf</p>
-          <span class="more">Wat merk ik ervan <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="card" href="{{ '/voor-jou/' | relative_url }}#de-student">
-          <h4>De student</h4>
-          <p>Lisa, 19, kiest een studie</p>
-          <span class="more">Wat merk ik ervan <span aria-hidden="true">→</span></span>
-        </a>
+    <div class="raster-3">
+      <div class="kaart"><p class="cijfer">≤ 1%</p><p>Structureel tekort in gewone jaren. Elk jaar een kleine stap, geen harde klap in één keer.</p></div>
+      <div class="kaart"><p class="cijfer">&lt; 50%</p><p>Staatsschuld als harde grens, vastgelegd in de wet. In een crisis bezuinigen we niet extra.</p></div>
+      <div class="kaart"><p class="cijfer diep">→ 30%</p><p>Waar de schuld op lange termijn naartoe daalt, zonder extra bezuinigingen. Alleen discipline.</p></div>
     </div>
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap-wide">
-    <h2 class="section-title">Zo pakken we het aan</h2>
-    <p class="section-lead">Nederland is niet in één kabinetsperiode te repareren. Daarom kiezen we vijf prioriteiten voor de eerste vier jaar. De rest komt daarna, in een vaste volgorde.</p>
-    <ol class="prio">
-      <li><strong>Begroting op koers</strong><span>Elk jaar een kleiner tekort, tot hooguit 1%, zodat de schuld daalt.</span></li>
-      <li><strong>Werk moet lonen</strong><span>Geen toeslagen en geen terugvorderingen. Werken levert altijd meer op.</span></li>
-      <li><strong>Migratie</strong><span>Blijven moet je verdienen.</span></li>
-      <li><strong>Groen en stroom</strong><span>Stroomnet, landbouwakkoord, CO₂-prijs.</span></li>
-      <li><strong>Kleinere overheid</strong><span>Vakmensen aan het roer.</span></li>
-    </ol>
-    <ol class="steps">
-      <li><span class="step-n">Jaar 1–2</span><h4>Fundament</h4><p>Begrotingswet met een dalend tekortpad, kabinet van vakmensen, stroomnet en landbouwakkoord. Werkenden merken het meteen met een werkbonus.</p></li>
-      <li><span class="step-n">Jaar 3–4</span><h4>Nieuw stelsel</h4><p>Vaste kortingen in plaats van toeslagen, nieuwe regels voor werk en migratie.</p></li>
-      <li><span class="step-n">Jaar 5–8</span><h4>Tekort fors kleiner</h4><p>Elk jaar een kleiner tekort. Zit het tekort onder de 1%, dan eerst investeren in leraren en onderzoek, daarna lagere belasting.</p></li>
-    </ol>
-    <p class="center"><a class="link-arrow" href="{{ '/punten/20-invoering/' | relative_url }}">De hele invoering <span aria-hidden="true">→</span></a></p>
+<section id="reken" class="sectie">
+  <div class="wrap-wide reken">
+    <div>
+      <p class="eyebrow">Rekenhulp</p>
+      <h2 class="h2">Reken het zelf uit.</h2>
+      <p class="inleiding">Wat betekent het programma voor jouw huishouden? We laten het eerlijk zien: bij de invoering en op termijn. De berekening is openbaar en na te rekenen.</p>
+    </div>
+    <div class="paneel">
+      <div>
+        <h3>Kies je situatie</h3>
+        <p class="meta">Huishouden en bruto huishoudinkomen.</p>
+      </div>
+      <fieldset>
+        <legend>Huishouden</legend>
+        <div class="pillen" id="hh">
+          {%- for h in site.data.rekenhulp.huishoudens %}
+          <button type="button" class="pil" data-i="{{ forloop.index0 }}" aria-pressed="{% if forloop.index0 == 2 %}true{% else %}false{% endif %}">{{ h }}</button>
+          {%- endfor %}
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Bruto inkomen per jaar</legend>
+        <div class="pillen" id="ink">
+          {%- for x in site.data.rekenhulp.inkomens %}
+          <button type="button" class="pil" data-i="{{ forloop.index0 }}" aria-pressed="{% if forloop.index0 == 3 %}true{% else %}false{% endif %}">€ {{ x | divided_by: 1000 }}.000</button>
+          {%- endfor %}
+        </div>
+      </fieldset>
+      <div aria-live="polite" style="display:flex;flex-direction:column;gap:10px">
+        <p class="meta" id="r-label" style="font-weight:600;color:var(--tekst)">Kies een huishouden en een inkomen.</p>
+        <div class="uitkomsten">
+          <div class="uitkomst"><p class="kop">Bij invoering</p><p class="bedrag" id="r-start">–</p><p class="noot" id="r-start-noot"></p></div>
+          <div class="uitkomst termijn" id="r-lang"><p class="kop">Op termijn</p><p class="bedrag" id="r-lang-bedrag">–</p><p class="noot" id="r-lang-noot"></p></div>
+        </div>
+      </div>
+      <noscript><p class="meta">Zonder JavaScript: de hele tabel staat in <a href="{{ '/punten/01-belasting/' | relative_url }}">punt 1</a>.</p></noscript>
+      <p class="klein">Werkhypothese, indicatief: belasting, kortingen, toeslagen en kindregelingen samen, na acht jaar. Zonder hypotheekrenteaftrek en btw. Niet doorgerekend door het CPB. <a href="{{ '/rekenhulp/' | relative_url }}">Reken het zelf na</a>.</p>
+    </div>
   </div>
 </section>
 
-<section class="section section-tint">
-  <div class="wrap-wide">
-    <h2 class="section-title">Waar we nu aan werken</h2>
-    <p class="section-lead">Het programma zegt wat we willen. De dossiers werken uit hoe het moet werken, en wat nog openligt. Denk mee.</p>
-    <div class="cards">
-        <a class="card" href="{{ '/dossiers/rekensom.html' | relative_url }}">
-          <h4>Rekensom</h4>
-          <p>Elke maatregel apart, elke euro één keer, elk jaar zichtbaar.</p>
-          <span class="more">Naar het dossier <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="card" href="{{ '/dossiers/zorg.html' | relative_url }}">
-          <h4>Zorg</h4>
-          <p>De zorg groeit mee met de vergrijzing, niet harder. Hoe dekken we dat?</p>
-          <span class="more">Naar het dossier <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="card" href="{{ '/dossiers/wonen.html' | relative_url }}">
-          <h4>Wonen</h4>
-          <p>Van bouwen, bouwen, bouwen naar grond, aantallen en snellere procedures.</p>
-          <span class="more">Naar het dossier <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="card" href="{{ '/dossiers/migratie.html' | relative_url }}">
-          <h4>Migratie</h4>
-          <p>Vier routes, een puntensysteem en een juridische toets.</p>
-          <span class="more">Naar het dossier <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="card" href="{{ '/dossiers/uitvoering.html' | relative_url }}">
-          <h4>Uitvoering</h4>
-          <p>Een kleinere overheid die grote hervormingen kan invoeren.</p>
-          <span class="more">Naar het dossier <span aria-hidden="true">→</span></span>
-        </a>
-    </div>
-    <p class="center"><a class="link-arrow" href="{{ '/dossiers/' | relative_url }}">Alle dossiers <span aria-hidden="true">→</span></a></p>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap-wide split">
-    <div class="panel">
-      <h2>Eerlijk over de rekening</h2>
-      <p>Politieke partijen beloven vaak alles. Wij zeggen vooraf wat elk plan kost, wie wat bijdraagt en hoe de schuld daalt: eerst de rekening betalen, dan investeren, dan de belasting omlaag. Elk punt bevat ook de sterkste tegenargumenten.</p>
-      <a class="btn btn-green" href="{{ '/punten/06-begroting-en-rekensom/' | relative_url }}">Bekijk de rekensom</a>
-    </div>
-    <div class="panel panel-dark">
-      <h2>Schrijf mee</h2>
-      <p>Dit is open source politiek, een beetje zoals Wikipedia. Het hele programma is openbaar, ook de rekensom. Iedereen kan een verbetering voorstellen, elke wijziging blijft zichtbaar, en iedereen mag de ideeën gebruiken, ook andere partijen.</p>
-      <ol class="mini-steps">
-        <li>Kies een punt.</li>
-        <li>Klik op "Deze pagina verbeteren".</li>
-        <li>Toets: groen, liberaal en eerlijk.</li>
-        <li>Bespreek het met anderen.</li>
-      </ol>
-      <a class="btn btn-gold" href="{{ '/CONTRIBUTING.html' | relative_url }}">Zo werkt meeschrijven</a>
-    </div>
-  </div>
-</section>
+<script>
+(function () {
+  var d = {{ site.data.rekenhulp | jsonify }};
+  var hh = 2, ink = 3;
+  function eur(v) { return Math.abs(v).toLocaleString('nl-NL'); }
+  function toon() {
+    var v = d.tabel[hh][ink];
+    var neg = v < 0, pos = v > 0;
+    document.getElementById('r-label').textContent = d.huishoudens[hh] + ', € ' + eur(d.inkomens[ink]) + ' bruto per jaar';
+    document.getElementById('r-start').textContent = neg ? 'Nooit minder' : (pos ? '+ € ' + eur(v) : '€ 0');
+    document.getElementById('r-start-noot').textContent = neg ? 'De overgangsgarantie past het verschil de eerste jaren automatisch bij.' : 'Per jaar, direct vanaf de invoering.';
+    document.getElementById('r-lang-bedrag').textContent = (pos ? '+ € ' : neg ? '− € ' : '€ ') + eur(v) + ' per jaar';
+    document.getElementById('r-lang-noot').textContent = neg ? 'Aftrekposten en toeslagen verdwijnen; daar staat een simpelere belasting tegenover. Dit verschil willen we nog verkleinen.' : 'Per jaar, ook na de overgangsperiode.';
+    document.getElementById('r-lang').className = 'uitkomst termijn' + (neg ? ' negatief' : '');
+  }
+  function kies(id, zet) {
+    var knoppen = document.querySelectorAll('#' + id + ' .pil');
+    knoppen.forEach(function (b) {
+      b.addEventListener('click', function () {
+        knoppen.forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+        b.setAttribute('aria-pressed', 'true');
+        zet(parseInt(b.getAttribute('data-i'), 10));
+        toon();
+      });
+    });
+  }
+  kies('hh', function (i) { hh = i; });
+  kies('ink', function (i) { ink = i; });
+  toon();
+})();
+</script>

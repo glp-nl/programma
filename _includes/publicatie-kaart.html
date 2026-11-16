@@ -1,0 +1,9 @@
+{%- assign p = include.p -%}
+{%- assign th = site.data.punten.thema | where: "id", p.thema | first -%}
+<a class="kaart lift" href="{{ p.url | relative_url }}" data-type="{{ p.type }}" data-thema="{{ p.thema }}">
+  <div class="labels"><span class="tag tag-type">{{ site.data.publicaties.typen[p.type].naam }}</span><span class="tag tag-thema">{{ th.titel }}</span></div>
+  <p class="kaart-titel" style="font-size:24px">{{ p.title }}</p>
+  <p>{{ p.samenvatting }}</p>
+  <p class="meta">{{ p.datum | date: "%-d-%-m-%Y" }}{% if p.leestijd %} · {{ p.leestijd }} min lezen{% endif %}</p>
+  <span class="verder">Lees verder</span>
+</a>

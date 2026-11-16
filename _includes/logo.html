@@ -1,0 +1,3 @@
+{%- if include.donker -%}<svg class="logo-ringen" width="{{ include.w | default: 40 }}" height="{{ include.h | default: 26 }}" viewBox="0 0 40 26" aria-hidden="true"><circle cx="13" cy="13" r="10" fill="none" stroke="#7FC4BB" stroke-width="3.5"/><circle cx="26" cy="13" r="10" fill="none" stroke="#FFFFFF" stroke-width="3.5"/></svg>
+{%- else -%}<svg class="logo-ringen" width="{{ include.w | default: 40 }}" height="{{ include.h | default: 26 }}" viewBox="0 0 40 26" aria-hidden="true"><circle cx="13" cy="13" r="10" fill="none" stroke="#0A3A39" stroke-width="3.5"/><circle cx="26" cy="13" r="10" fill="none" stroke="#0E6F6B" stroke-width="3.5"/></svg>
+{%- endif -%}

@@ -1,20 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Groen Liberaal Platform. Groen. Vrij. Eerlijk.">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0E5A3C"/>
-      <stop offset="1" stop-color="#093D29"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
-  <circle cx="1080" cy="40" r="190" fill="#FFFFFF" opacity="0.04"/>
-  <circle cx="1140" cy="300" r="140" fill="#F2B33D" opacity="0.07"/>
-  <g transform="translate(80,108)">
-    <circle cx="52" cy="52" r="42" fill="none" stroke="#F2B33D" stroke-width="13"/>
-    <circle cx="104" cy="52" r="42" fill="none" stroke="#FFFFFF" stroke-width="13"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Groen Liberaal Platform. Groen. Vrij. Eerlijk. Open source denktank, voor nu en de volgende generatie.">
+  <rect width="1200" height="320" fill="#0E6F6B"/>
+  <g transform="translate(72 104) scale(4)"><circle cx="13" cy="13" r="10" fill="none" stroke="#7FC4BB" stroke-width="3.5"/><circle cx="26" cy="13" r="10" fill="none" stroke="#FFFFFF" stroke-width="3.5"/></g>
+  <g font-family="'Bricolage Grotesque', Inter, 'Helvetica Neue', Arial, sans-serif">
+    <text x="290" y="140" fill="#FFFFFF" font-size="58" font-weight="800" letter-spacing="-1">Groen Liberaal Platform</text>
+    <text x="292" y="192" fill="#FFFFFF" font-size="32" font-weight="700">Groen. Vrij. Eerlijk.</text>
   </g>
-  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <text x="290" y="150" fill="#FFFFFF" font-size="58" font-weight="800" letter-spacing="-1">Groen Liberaal Platform</text>
-    <text x="292" y="200" fill="#F2B33D" font-size="30" font-weight="700">Groen. Vrij. Eerlijk.</text>
-    <text x="292" y="244" fill="#E6F2EC" font-size="21" font-weight="400" opacity="0.9">Open source politiek, voor nu en de volgende generatie.</text>
-  </g>
+  <text x="292" y="236" fill="#DDEFEC" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="22">Open source denktank, voor nu en de volgende generatie.</text>
 </svg>
