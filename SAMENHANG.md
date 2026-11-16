@@ -96,3 +96,34 @@ Niet aangepast in het programma. Na de keuze: tabel in punt 1, rekenhulp (GLP_OV
 - **Reactietermijn** in CONTRIBUTING: binnen twee weken. Een eigen voorstel; graag bevestigen.
 - **Op GitHub nog doen:** de labels uit `.github/labels.yml` aanmaken. GitHub Discussions staat niet aan (vraagt moderatie, eerst akkoord).
 - **Concepten klaar, niet gepubliceerd:** achtergrond "De Miljoenennota 2027 in vijf cijfers", analyse "Wat levert het Klimaat- en energiefonds op?", beleidsvoorstel "De innovatiebox richten op onderzoek in Nederland", sjablonen voor wonen en een opinie. Zolang er minder dan drie stukken gepubliceerd zijn, toont de voorpagina het blok publicaties niet.
+
+## Eindcontrole samenhang (opdracht 24)
+
+### a. Dubbelingen samengevoegd
+
+- **AI in de uitvoering:** het kader van drie niveaus stond in punt 5 en punt 24. Uitgewerkt in punt 24; punt 5 verwijst met één zin.
+- **Innovatie:** het innovatiedeel van het Klimaat- en energiefonds staat in punt 10 en verwijst naar de centra in punt 12; punt 12 verwijst terug. Geen tweede innovatieverhaal.
+- **Stroomnet:** uitgewerkt in punt 11. Punt 10, 12, 13, 26 en 37 verwijzen.
+- **Mentale gezondheid:** punt 14 (hulp dichtbij, nieuwe behandelingen); punt 30 alleen schermen en sociale media. Geen overlap.
+- **Fraude:** uitgewerkt in punt 24; punt 8 verwijst; punt 2 noemt alleen dat het stelsel fraudegevoelig is.
+- **Gemeenten:** uitgewerkt in punt 19; punt 22 (jeugdzorg) en 21 raken het en worden in 19 genoemd.
+
+### b. Tegenstrijdigheden opgelost
+
+- **Nul tekort:** nergens meer als doel; overal het schuldanker (hooguit 1% tekort, schuld onder 50%, op termijn richting 30%).
+- **Inkomenstoetsen in de ouderenzorg:** één automatische berekening via de aangifte, geen aparte aanvraag (punt 15).
+- **Prioriteiten:** innovatie hoort nu bij de vierde prioriteit, "groen, stroom en innovatie" (README en punt 20). Nog steeds vijf.
+- **Lijstkomma's:** vier opsommingen met een komma voor het laatste "en" herschreven (punt 10, 12, 20, 31). De overige ", en" en ", of" (circa 280) staan tussen twee hoofdzinnen met een eigen onderwerp; volgens Onze Taal mag dat. Niet een voor een herschreven.
+- **Rekensom:** elke regel verwijst nu naar een punt; elke maatregel staat er één keer in.
+
+### c. Tegenstrijdigheden die een keuze vragen
+
+1. **"Niemand gaat er structureel op achteruit."** De rode draad in opdracht 24 noemt dit als belofte, maar het programma belooft het sinds 15 november bewust niet meer: na de overgang gaat volgens het landelijke model 17% er structureel op achteruit. In de README staat nu "een overgang waarin niemand er in één klap op achteruitgaat". Kiezen: de belofte terug (dan variant e uit opdracht 18 of verder) of de huidige, eerlijkere formulering houden.
+2. **"Meer werken loont altijd."** Geldt niet voor elke extra werkdag van de minstverdienende ouder met een laag inkomen (opdracht 17). Kiezen: ouderkorting laten meegroeien met het arbeidsinkomen, of de zin nuanceren.
+3. **"Geen nieuwe subsidiepotten" tegenover de uitbetaling van de WBSO aan start-ups** (punt 12). Per saldo budgetneutraal, maar het is een nieuwe uitbetaling via RVO. Kiezen: zo laten en uitleggen als verschuiving binnen een bestaande regeling, of schrappen.
+4. **"Bewijzen of stoppen na vijf jaar" tegenover "de innovatiebox ligt tien jaar vast".** Voor bedrijven is stabiliteit het argument. Kiezen: de tien jaar houden als uitzondering met evaluatie na vijf, of ook hier vijf jaar.
+5. **Vergrijzing na 2031** buiten de opgave (zie boven): risicorij toevoegen of niet.
+
+### Niet gedaan
+
+- **Per punt één zin over groen, vrij of eerlijk.** Bij de meeste punten blijkt de bijdrage al uit "In het kort". Een standaardzin onder elk van de 37 punten leest als opvulling; daarom niet toegevoegd. Wil de redactie het toch, dan is het een kleine klus per punt.

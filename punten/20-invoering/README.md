@@ -5,7 +5,7 @@
 ## In het kort
 
 - Nederland is niet in één kabinetsperiode te repareren; dat vraagt tijd en een vaste volgorde.
-- Eerst vijf prioriteiten: begroting op koers, werk moet lonen, migratie, groen en stroom, en een kleinere overheid.
+- Eerst vijf prioriteiten: begroting op koers; werk moet lonen; migratie; groen, stroom en innovatie; een kleinere overheid.
 
 1. **Jaar 1 en 2:** begrotingswet met een dalend tekortpad, kabinet van vakmensen, stroomnet en landbouwakkoord. Werkenden merken het meteen: een tijdelijke werkbonus en geen kleine terugvorderingen van toeslagen meer.
 2. **Jaar 3 en 4:** nieuw belastingstelsel, laag btw-tarief alleen voor boodschappen, cultuur en sport, toeslagen vervangen, nieuwe regels voor werk en migratie.
@@ -22,7 +22,7 @@ Nederland is niet in één kabinetsperiode te repareren. Wat in jaren is scheefg
 1. **Begroting op koers.** Een begrotingswet met een dalend tekortpad, een uitgavenplafond en een zorg die meegroeit met de vergrijzing, niet harder ([punt 6](../06-begroting-en-rekensom/README.md)).
 2. **Werk moet lonen.** Drie kortingen en een kindbedrag; de toeslagen worden vervangen ([punt 1](../01-belasting/README.md) en [punt 2](../02-toeslagen/README.md)).
 3. **Migratie.** Tijdelijke bescherming, de route van vijf jaar, een puntensysteem en strengere gezinsmigratie, binnen het huidige recht ([punt 9](../09-migratie/README.md)).
-4. **Groen en stroom.** Het stroomnet uitbreiden, een landbouwakkoord met Wageningen, en de CO₂-prijs vastleggen ([punt 10](../10-groen/README.md) en [punt 11](../11-landbouw-stikstof-stroomnet/README.md)).
+4. **Groen, stroom en innovatie.** Het stroomnet uitbreiden, een landbouwakkoord met Wageningen en de CO₂-prijs vastleggen ([punt 10](../10-groen/README.md) en [punt 11](../11-landbouw-stikstof-stroomnet/README.md)). Met stroom, woningen en snelle vergunningen rond de centra van wereldniveau krijgen groeiende bedrijven ruimte ([punt 12](../12-techland/README.md)).
 5. **Kleinere overheid.** Een kabinet van vakmensen, minder ministeries en alle subsidies doorgelicht ([punt 5](../05-kleinere-overheid/README.md) en [punt 7](../07-bestuur/README.md)).
 
 **Daarna, in een tweede kabinetsperiode of later:** één Kamer, een uitzonderingspositie in de EU, de rest van de hypotheekrenteaftrek op bestaande hypotheken weg, één publieke omroep, de zware jeugdzorg naar het Rijk, de waterschappen naar de provincies, en defensie naar 3,5%. Grote veranderingen in het bestuur leggen we eerst voor aan de kiezer ([punt 34](../34-democratie/README.md)).

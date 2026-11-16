@@ -8,13 +8,15 @@
 
 Mensen weten zelf het beste wat goed is voor hun gezin, hun bedrijf en hun toekomst. De overheid doet minder, maar doet dat goed: veiligheid, rechtsstaat, infrastructuur, onderwijs en een vangnet voor wie het echt nodig heeft. Wij combineren economische vrijheid met zorg voor natuur en klimaat. Een gezond milieu is een voorwaarde voor welvaart, en prijsprikkels en innovatie werken beter dan verboden en subsidiecircussen.
 
+**Groen. Vrij. Eerlijk.** Groen: de vervuiler betaalt, de opbrengst gaat terug naar huishoudens en klimaatgeld moet aantoonbaar werken. Vrij: werken moet lonen, succes is geen straf en mensen en ondernemers maken zelf hun keuzes, met een kleinere overheid die dient in plaats van betuttelt. Eerlijk: gezonde financiën, met een tekort van hooguit 1% en een schuld onder de 50%, open kaart over kosten en tegenargumenten, en een overgang waarin niemand er in één klap op achteruitgaat.
+
 **Het GLP is een platform voor open source politiek, voor nu en de volgende generatie.** Het programma is een open ideeënbank: iedereen kan meelezen en meeschrijven, en partijen mogen er vrij uit putten. Zo zijn ideeën het meest waard.
 
 **Wat is open source politiek?** De term komt uit de softwarewereld. Daar is de broncode van een programma openbaar: iedereen kan zien hoe het werkt, fouten melden en verbeteringen voorstellen. Wij doen hetzelfde met politiek, een beetje zoals Wikipedia. Het hele programma is openbaar, ook de rekensom en de sterkste tegenargumenten. Iedereen kan een verbetering voorstellen. Elke wijziging blijft zichtbaar: wat er veranderde, wie het voorstelde en waarom. En iedereen mag de ideeën vrij gebruiken, ook andere partijen, als ze de bron noemen.
 
 Dit programma is open. Iedereen kan het lezen, er kritiek op geven en via een pull request verbeteringen voorstellen. Elk punt staat in een eigen map, dus wie iets wil aanpassen aan bijvoorbeeld zorg, opent gewoon de map `punten/14-zorg`.
 
-> **Status: concept.** De naam is een werktitel. Bedragen zijn indicatief en nog niet doorgerekend door het CPB.
+> **Status: concept.** Bedragen zijn indicatief en nog niet doorgerekend door het CPB.
 
 ## Het programma in 37 punten
 
@@ -69,7 +71,7 @@ Nederland is niet in één kabinetsperiode te repareren. Daarom kiezen we vijf p
 1. Begroting op koers: elk jaar een kleiner tekort
 2. Werk moet lonen: geen toeslagen, geen terugvorderingen en werken levert altijd meer op
 3. Migratie: blijven moet je verdienen
-4. Groen en stroom: stroomnet, landbouwakkoord, CO₂-prijs
+4. Groen, stroom en innovatie: stroomnet, landbouwakkoord, CO₂-prijs en ruimte voor bedrijven die willen groeien
 5. Een kleinere overheid met vakmensen aan het roer
 
 De rest komt daarna, in een vaste volgorde. Grote veranderingen in het bestuur leggen we eerst voor aan de kiezer.
@@ -82,7 +84,7 @@ Meer in [punt 20: Invoering](punten/20-invoering/README.md).
 
 ## Eerlijk over de rekening
 
-Een simpel belastingstelsel waarin werken loont, een overheid die elk jaar minder leent, zodat de schuld daalt, en die zich beperkt tot haar kerntaken, en een land dat investeert in onderwijs, techniek en een schone leefomgeving. Niet alles kan tegelijk en niet iedereen gaat er direct op vooruit. Wij beloven daarom een volgorde en een eerlijke rekening, geen wonderen.
+Een simpel belastingstelsel waarin werken loont. Een overheid die elk jaar minder leent, zodat de schuld daalt, en die zich beperkt tot haar kerntaken. Een land dat investeert in onderwijs, techniek en een schone leefomgeving. Niet alles kan tegelijk en niet iedereen gaat er direct op vooruit. Wij beloven daarom een volgorde en een eerlijke rekening, geen wonderen.
 
 Het verhaal is simpel: eerst de rekening betalen, dan investeren, dan de belasting omlaag. Wie wat bijdraagt en hoe het tekort dicht gaat, staat zwart op wit in [de rekensom](punten/06-begroting-en-rekensom/README.md). Bij elk punt staan ook de sterkste tegenargumenten. Eén kanttekening geldt voor het hele programma:
 
@@ -92,7 +94,7 @@ Het verhaal is simpel: eerst de rekening betalen, dan investeren, dan de belasti
 
 1. **Kies een punt.** Open de map in [`punten/`](punten/README.md). Elk punt is één bestand: `README.md`.
 2. **Pas het aan.** Klik op het potloodje rechtsboven, of op "Deze pagina verbeteren" onderaan de website. GitHub maakt dan zelf een pull request voor je.
-3. **Toets het.** Groen, liberaal en eerlijk. Kost het geld, dan pas je ook de rekensom aan. Elk feit krijgt een bron.
+3. **Toets het.** Groen, vrij en eerlijk. Kost het geld, dan pas je ook de rekensom aan. Elk feit krijgt een bron.
 4. **Bespreek het.** Iedereen kan reageren; de redactie voegt het samen na twee goedkeuringen.
 
 Alle spelregels staan in [CONTRIBUTING.md](CONTRIBUTING.md). Liever eerst overleggen? [Open een issue](https://github.com/GLU-NL/programma/issues/new/choose).
