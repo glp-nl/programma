@@ -15,8 +15,8 @@
 - **Drie kortingen in plaats van zes heffingskortingen en de zorgtoeslag.** Een korting gaat af van de belasting die je betaalt. De algemene korting is er voor iedereen. De werkkorting en de ouderkorting krijg je alleen als je werkt.
   - **Algemene korting, voor iedereen:** ongeveer 3.800 euro per volwassene. Die vervangt ook de zorgtoeslag. Wie alleen woont, krijgt 800 euro extra, omdat die de vaste lasten niet kan delen. Vanaf 30.000 euro bouwt ze langzaam af, zoals de huidige algemene heffingskorting. Betaal je minder belasting dan de korting, omdat je weinig verdient, een uitkering hebt of AOW krijgt, dan krijg je het verschil maandelijks uitgekeerd.
   - **Werkkorting, alleen als je werkt:** 30% van het arbeidsinkomen, in loondienst of als zelfstandige, tot maximaal ongeveer 5.400 euro. Vanaf 45.000 euro bouwt ze langzaam af. Zo gaat tot ruim boven modaal niemand die werkt erop achteruit. Zelfstandigen die aan het urencriterium voldoen, krijgen 1.000 euro extra werkkorting in plaats van de zelfstandigenaftrek.
-  - **Ouderkorting, alleen voor werkende ouders met een kind onder de 12:** ongeveer 2.500 euro. Die gaat naar de partner die het minst verdient of naar de alleenstaande ouder. Ze vervangt de combinatiekorting.
-- **Een partner zonder inkomen krijgt minder dan wie werkt.** Van de algemene korting krijgt die partner alleen het deel voor de zorgpremie uitbetaald: ongeveer 1.500 euro, zodat iedereen de zorgpremie kan betalen ([punt 14: Zorg](../14-zorg/README.md)). Zorgt die partner thuis voor een minderjarig kind, dan is dat 3.000 euro. Werkkorting en ouderkorting zijn er niet. Een werkende ouder komt zo op maximaal ruim 11.500 euro aan kortingen, een ouder die thuisblijft op 3.000 euro.
+  - **Ouderkorting, alleen voor werkende ouders met een kind onder de 12:** groeit mee met wat je verdient, 25% van het arbeidsinkomen boven 15.000 euro, tot maximaal 3.000 euro. Zo levert elke extra werkdag ook bij een laag inkomen merkbaar meer op. Die gaat naar de partner die het minst verdient of naar de alleenstaande ouder. Ze vervangt de combinatiekorting.
+- **Een partner zonder inkomen krijgt minder dan wie werkt.** Van de algemene korting krijgt die partner alleen het deel voor de zorgpremie uitbetaald: ongeveer 1.500 euro, zodat iedereen de zorgpremie kan betalen ([punt 14: Zorg](../14-zorg/README.md)). Zorgt die partner thuis voor een minderjarig kind, dan is dat 3.000 euro. Werkkorting en ouderkorting zijn er niet. Een werkende ouder komt zo op maximaal ruim 12.000 euro aan kortingen, een ouder die thuisblijft op 3.000 euro.
 - **Een kindbedrag in plaats van het kindgebonden budget:** 2.250 euro per kind, 1.500 euro extra vanaf 12 jaar en 4.500 euro extra voor alleenstaande ouders. Het hangt niet af van werk, net als het kindgebonden budget nu. Vanaf 30.000 euro (het hoogste inkomen in het gezin) wordt het lager, met 6 cent per euro. Zo gaat het meeste naar gezinnen met een laag inkomen, ook als er maar één ouder werkt. Het loopt via de belasting, dus zonder aanvraag en zonder terugvordering. [Denemarken doet hetzelfde](https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits). Economen noemen zo'n stelsel een [werkbaar alternatief voor het toeslagenstelsel](https://esb.nu/een-werkbaar-alternatief-voor-het-toeslagenstelsel/).
 - **Aftrekposten en losse heffingskortingen verdwijnen**, waaronder de hypotheekrenteaftrek ([punt 13: Wonen](../13-wonen/README.md)) en de zelfstandigenaftrek. Een aangifte past op één A4.
 - **Eén regime voor werknemers en zelfstandigen**, in stappen ingevoerd zodat ondernemers zich kunnen aanpassen.
@@ -31,9 +31,9 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | Alleenstaande werknemer | +2.470 | +270 | +490 | +800 | +280 | +390 |
 | Paar zonder kinderen, twee werkenden | +3.730 | +3.540 | +2.490 | +3.600 | +1.020 | +230 |
-| Tweeverdieners, twee kinderen | +5.570 | +5.380 | +4.240 | +5.680 | +3.600 | +1.460 |
+| Tweeverdieners, twee kinderen | +3.070 | +2.880 | +1.740 | +3.600 | +3.600 | +1.960 |
 | Eenverdiener, twee kinderen | +2.610 | +400 | +320 | +1.800 | +1.850 | +2.360 |
-| Alleenstaande ouder, één kind | +5.410 | +2.740 | +810 | +1.370 | +1.240 | +1.760 |
+| Alleenstaande ouder, één kind | +2.910 | +2.740 | +1.310 | +1.870 | +1.740 | +2.260 |
 | Zzp'er | +3.840 | +1.620 | +410 | +1.440 | +250 | +800 |
 | AOW met pensioen | +490 | +60 | +50 | +370 | +630 | +760 |
 | Uitkering | −90 | −90 |  |  |  |  |

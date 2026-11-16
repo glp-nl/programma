@@ -7,20 +7,21 @@ Werkdocument van de redactie. Hier staat wat bij het bijwerken van het programma
 | Keuze | Besluit | Verwerkt |
 | --- | --- | --- |
 | Niemand structureel achteruit | Variant e: werkkorting bouwt af vanaf 45.000 euro, 1.000 euro extra werkkorting voor zelfstandigen met urencriterium. De formulering "niemand in één klap" blijft | Rekenhulp, punt 1, punt 2, punt 6, voor-jou, voorpagina |
-| Extra werkdag, ouderkorting | Ouderkorting laten meegroeien met het arbeidsinkomen; eerst doorrekenen, dan definitief kiezen | Doorgerekend, zie hieronder; programma nog niet aangepast |
+| Extra werkdag, ouderkorting | Variant E: 25% van het arbeidsinkomen boven 15.000 euro, maximaal 3.000 euro (tweede besluit 16 november) | Rekenhulp, punt 1, punt 6, opiniestuk |
 | Vergrijzing na 2031 | Eerst laten doorrekenen door de econoom, daarna kiezen | Vraag toegevoegd in `toetsing/econoom.md` |
 | Schuld boven 50% | De schuldenrem werkt zoals in punt 6: bij overschrijding moet het tekort sneller omlaag | Geen wijziging nodig |
 | WBSO-uitbetaling | Houden, uitleggen als verschuiving binnen bestaande regelingen | Punt 12 en het concept over de innovatiebox |
 | Bewijzen of stoppen | Subsidies, regels en heffingen vijf jaar; fiscale regelingen tien jaar met een toets na vijf; altijd bewijzen, anders stoppen | Punt 5, punt 12 en het concept over de innovatiebox |
-| Naam onder stukken | "De redactie" tot het besluit over namen | Opiniestuk |
+| Naam onder stukken | "De redactie" tot het besluit over namen; het opiniestuk is herschreven naar de wij-vorm | Opiniestuk |
+| Gat van 2,5 miljard | (a) Zo laten: het middenscenario mist het doel net, en dat staat er eerlijk. De rekenvoorbeelden gaan nog langs de econoom en zijn voer voor interne discussie met andere aanhangers | Punt 6 ongewijzigd |
 | Reactietermijn | Vier weken | CONTRIBUTING |
 | GitHub Discussions | Aanzetten zodra de site openbaar is | Nog te doen bij de lancering |
 | Domein | Voorlopig github.io | Geen CNAME |
 | Opvangplekken in punt 2 | Zin blijft staan; maatregel nog uitwerken | Zie Publicaties en dossiers |
 
-**Gevolg van variant e voor de begroting.** Het stelsel kost nu 8,2 miljard in plaats van 4,5 (7,7 in het landelijke model plus 0,5 voor zelfstandigen). De rij in punt 6 is min 7,5 tot 8,5, gedekt 11,5 tot 43,5 (midden circa 27,5). Het middenscenario komt daardoor uit op 1,2% tekort in 2035 in plaats van 0,9%: er staat weer circa 2,5 miljard open. Hoogste schuld in het middenscenario 48,7% in 2032, bij 1 procentpunt minder groei 51,4%. Tegenvallend 2,5% tekort, schuld boven 50% vanaf 2032. Landelijk gaat nu 84% erop vooruit, 7% blijft gelijk en 8% gaat achteruit.
+**Gevolg van variant e en ouderkorting E voor de begroting.** Het stelsel kost nu 8,3 miljard in plaats van 4,5 (7,8 in het landelijke model plus 0,5 voor zelfstandigen); dat past in dezelfde rij. De rij in punt 6 is min 7,5 tot 8,5, gedekt 11,5 tot 43,5 (midden circa 27,5). Het middenscenario komt daardoor uit op 1,2% tekort in 2035 in plaats van 0,9%: er staat weer circa 2,5 miljard open. Hoogste schuld in het middenscenario 48,7% in 2032, bij 1 procentpunt minder groei 51,4%. Tegenvallend 2,5% tekort, schuld boven 50% vanaf 2032. Landelijk gaat nu 84% erop vooruit, 7% blijft gelijk en 8% gaat achteruit.
 
-**Nieuwe keuze: hoe dicht je die 2,5 miljard?** Niet gekozen. Mogelijkheden: (a) zo laten en eerlijk zeggen dat het middenscenario het doel net mist; (b) de stap naar twee schijven kleiner maken, want "eerst de werkkorting omhoog" is met variant e al deels gezet; (c) een rij in de rekensom aan de bovenkant van de bandbreedte ophogen, bijvoorbeeld de fiscale regelingen voor bedrijven (2 tot 4), met een bron.
+**Hoe dicht je die 2,5 miljard?** Besluit 16 november: (a), zo laten, met de kanttekening hierboven. Opties waren: (a) zo laten en eerlijk zeggen dat het middenscenario het doel net mist; (b) de stap naar twee schijven kleiner maken, want "eerst de werkkorting omhoog" is met variant e al deels gezet; (c) een rij in de rekensom aan de bovenkant van de bandbreedte ophogen, bijvoorbeeld de fiscale regelingen voor bedrijven (2 tot 4), met een bron.
 
 ## Begroting na de Miljoenennota 2027
 
@@ -79,16 +80,16 @@ De opdracht noemde "Bouwstenen voor een beter belastingstelsel (2022)"; het rapp
 | Variant | Kosten stelsel (mld) | Extra (mld) | Landelijk achteruit | Extra werkdag: laag inkomen | Alleenstaande ouder | Middeninkomen | Verschil met nu, paar 35.000 + 12.000 | Verschil met nu, alleenstaande ouder 14.000 | Verschil met nu, alleenstaande ouder 21.000 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nu (2026) |  |  |  | +90 | +130 | +70 | | | |
-| Nu in het programma: vast 2.500 euro | 8,2 | 0,0 | 8% | +60 | +80 | +90 | +5.150 | +5.470 | +4.170 |
+| Vast 2.500 euro (werkhypothese tot 16 november) | 8,2 | 0,0 | 8% | +60 | +80 | +90 | +5.150 | +5.470 | +4.170 |
 | A. 11,45% boven 6.239 euro, maximaal 2.500 (zoals de combinatiekorting nu) | 7,8 | −0,4 | 8% | +80 | +100 | +90 | +3.310 | +3.860 | +3.360 |
 | B. 11,45% boven 6.239 euro, maximaal 3.000 | 8,0 | −0,2 | 8% | +80 | +100 | +100 | +3.310 | +3.860 | +3.360 |
 | C. 15% boven 6.239 euro, maximaal 3.500 | 8,8 | 0,6 | 5% | +80 | +100 | +100 | +3.510 | +4.140 | +3.880 |
-| E. 25% boven 15.000 euro, maximaal 3.000 | 8,3 | 0,1 | 8% | +90 | +110 | +90 | +2.650 | +2.970 | +3.170 |
+| E. 25% boven 15.000 euro, maximaal 3.000 (besluit 16 november) | 8,3 | 0,1 | 8% | +90 | +110 | +90 | +2.650 | +2.970 | +3.170 |
 | F. 30% boven 15.000 euro, maximaal 4.000 | 9,1 | 0,9 | 5% | +100 | +120 | +100 | +2.650 | +2.970 | +3.470 |
 
 Extra werkdag: wat één extra gewerkte dag netto oplevert, inclusief opvang (netto per jaar gedeeld door 52, zie extra_dag.py). Verschil met nu: per jaar, besteedbaar inkomen. Kosten: landelijk model plus de ondernemerskorting voor zzp'ers.
 
-Bevindingen. Geen variant haalt voor de alleenstaande ouder de 130 euro van nu; de oorzaak is dat zij nu over die dag vrijwel geen belasting betalen. Variant E brengt de ouder met een laag inkomen terug naar het niveau van nu (90 euro), de alleenstaande ouder naar 110, en kost 0,1 miljard. Variant F komt dichterbij (100 en 120) en verlaagt het aandeel dat achteruitgaat naar 5%, maar kost 0,9 miljard. Prijs van elke meegroeiende variant: ouders met een klein deeltijdinkomen krijgen minder ouderkorting dan met het vaste bedrag, al gaan ze er nog steeds 2.650 tot 3.500 euro per jaar op vooruit ten opzichte van nu. Aanbeveling: E. Nog niet doorgevoerd; na de keuze: `ouderkorting_pct` en `ouderkorting_vanaf` in `GLP_OVERGANG`, punt 1, de rekensom en de opiniezin.
+Bevindingen. Geen variant haalt voor de alleenstaande ouder de 130 euro van nu; de oorzaak is dat zij nu over die dag vrijwel geen belasting betalen. Variant E brengt de ouder met een laag inkomen terug naar het niveau van nu (90 euro), de alleenstaande ouder naar 110, en kost 0,1 miljard. Variant F komt dichterbij (100 en 120) en verlaagt het aandeel dat achteruitgaat naar 5%, maar kost 0,9 miljard. Prijs van elke meegroeiende variant: ouders met een klein deeltijdinkomen krijgen minder ouderkorting dan met het vaste bedrag, al gaan ze er nog steeds 2.650 tot 3.500 euro per jaar op vooruit ten opzichte van nu. Besluit 16 november: E. Doorgevoerd in `GLP_OVERGANG`, punt 1, de rekensom, de rekenhulp en het opiniestuk. Blijft over: de alleenstaande ouder houdt aan een extra dag 110 euro over tegen 130 nu. Meer werken loont dus wel, maar voor die groep iets minder dan nu.
 
 ## Niemand structureel achteruit: varianten (opdracht 18)
 
@@ -128,8 +129,8 @@ Doorgevoerd op 16 november: tabel in punt 1, rekenhulp (`GLP_OVERGANG`), de rij 
 ## Publicaties en dossiers (opdracht 23)
 
 - **Cijfers in "Werken moet weer lonen" nagelopen** tegen [KVK, belastingtarieven 2026](https://www.kvk.nl/geldzaken/belastingtarieven-2026/): 78.426 euro, 49,5%, afbouw arbeidskorting 6,51% tussen 45.592 en 132.920 euro (samen ongeveer 56%) kloppen. Het kabinetsplan voor de kinderopvang (2029, 96% van de maximumuurprijs) en 55 van de 124 regelingen staan zo ook in punt 2 en 6. Niets herschreven.
-- **Spanning met de rekenhulp.** Het stuk zegt: "wie meer werkt, moet er aantoonbaar op vooruitgaan". De vergelijking van een extra werkdag (opdracht 17) laat zien dat dat in ons stelsel voor de minstverdienende ouder met een laag inkomen en de alleenstaande ouder minder oplevert dan nu. Voor middeninkomens, zoals het gezin in het stuk, levert het juist meer op. Besluit: de ouderkorting laten meegroeien, na doorrekening (zie opdracht 17). Tot die keuze definitief is, blijft het stuk concept.
-- **Auteur:** "De redactie" (besluit 16 november). Let op: het stuk is in de ik-vorm geschreven ("mijn vrouw", "ik werk zelf als zzp'er"). Onder de naam van de redactie leest dat vreemd. Kiezen: herschrijven naar de wij-vorm, of wachten met publiceren tot het besluit over namen. Nog in te vullen: het vetgedrukte invulvak over de eigen opvangkosten. Het stuk staat op `status: concept` en `published: false`.
+- **Spanning met de rekenhulp.** Het stuk zegt: "wie meer werkt, moet er aantoonbaar op vooruitgaan". De vergelijking van een extra werkdag (opdracht 17) laat zien dat dat in ons stelsel voor de minstverdienende ouder met een laag inkomen en de alleenstaande ouder minder oplevert dan nu. Voor middeninkomens, zoals het gezin in het stuk, levert het juist meer op. Opgelost met ouderkorting E: in alle voorbeelden levert een extra dag nu iets op, voor een laag inkomen evenveel als nu (90 euro). Het stuk noemt nu de bedragen uit de rekenhulp.
+- **Auteur:** "De redactie" (besluit 16 november). Let op: het stuk is in de ik-vorm geschreven ("mijn vrouw", "ik werk zelf als zzp'er"). Onder de naam van de redactie leest dat vreemd. Besluit: herschreven naar de wij-vorm, met een voorbeeldgezin uit de rekenhulp (30 euro nu, 130 in ons stelsel) in plaats van eigen ervaring. Het invulvak is vervallen. Het stuk staat op `status: concept` en `published: false`.
 - **Kinderopvang:** in punt 2 staat nu dat het alleen werkt met genoeg plekken en medewerkers, zoals in het stuk. Besluit 16 november: de zin blijft. **Nog uit te werken:** een concrete maatregel voor genoeg plekken en medewerkers, met kosten en een bron.
 - **Reactietermijn** in CONTRIBUTING: binnen vier weken (besluit 16 november).
 - **Op GitHub nog doen:** de labels uit `.github/labels.yml` aanmaken. GitHub Discussions gaat aan zodra de site openbaar is (besluit 16 november).

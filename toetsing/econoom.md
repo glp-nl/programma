@@ -20,7 +20,8 @@ Bijna alle bedragen zijn een orde van grootte of een eigen schatting. Een CPB-do
 
 **2. Het nieuwe belastingstelsel** ([punt 1](../punten/01-belasting/README.md), [rekenhulp](../rekenhulp/README.md))
 
-- Het landelijke model op CBS-data komt op 7,7 miljard per jaar, plus 0,5 miljard voor zelfstandigen buiten het model. Is de methode bruikbaar? Het mist lage inkomens: de zorgtoeslag komt uit op 4,9 tegen 6,5 miljard in werkelijkheid.
+- Het landelijke model op CBS-data komt op 7,8 miljard per jaar, plus 0,5 miljard voor zelfstandigen buiten het model. Is de methode bruikbaar? Het mist lage inkomens: de zorgtoeslag komt uit op 4,9 tegen 6,5 miljard in werkelijkheid.
+- Kloppen de rekenvoorbeelden in punt 1 en de rekenhulp? Sinds 16 november bouwt de werkkorting pas af vanaf 45.000 euro, krijgen zelfstandigen 1.000 euro extra werkkorting en groeit de ouderkorting mee met het arbeidsinkomen (25% boven 15.000 euro, tot 3.000 euro). Daarmee mist het middenscenario het doel van 1% tekort net, met circa 2,5 miljard.
 - Klopt de tabel met de marginale druk? De hoogste druk is 60%, voor ouders tussen 80.000 en 120.000 euro.
 - De bijstand is een nettobedrag. Hoe beweegt die mee zonder zorgtoeslag, en wat kost dat?
 - Gedragseffecten zitten er niet in. Welke zijn het grootst?

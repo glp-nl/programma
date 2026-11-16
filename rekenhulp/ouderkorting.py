@@ -27,12 +27,12 @@ ed.r = r
 P, H = r.Persoon, r.Huishouden
 
 VARIANTEN = {
-    "Nu in het programma: vast 2.500 euro": {},
+    "Vast 2.500 euro (werkhypothese tot 16 november)": dict(ouderkorting=2_500, ouderkorting_pct=None),
     "A. 11,45% boven 6.239 euro, maximaal 2.500 (zoals de combinatiekorting nu)":
-        dict(ouderkorting_pct=0.1145, ouderkorting_vanaf=6_239),
+        dict(ouderkorting_pct=0.1145, ouderkorting_vanaf=6_239, ouderkorting=2_500),
     "B. 11,45% boven 6.239 euro, maximaal 3.000": dict(ouderkorting_pct=0.1145, ouderkorting_vanaf=6_239, ouderkorting=3_000),
     "C. 15% boven 6.239 euro, maximaal 3.500": dict(ouderkorting_pct=0.15, ouderkorting_vanaf=6_239, ouderkorting=3_500),
-    "E. 25% boven 15.000 euro, maximaal 3.000": dict(ouderkorting_pct=0.25, ouderkorting_vanaf=15_000, ouderkorting=3_000),
+    "E. 25% boven 15.000 euro, maximaal 3.000 (besluit 16 november)": dict(ouderkorting_pct=0.25, ouderkorting_vanaf=15_000, ouderkorting=3_000),
     "F. 30% boven 15.000 euro, maximaal 4.000": dict(ouderkorting_pct=0.30, ouderkorting_vanaf=15_000, ouderkorting=4_000),
 }
 

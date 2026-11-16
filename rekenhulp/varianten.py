@@ -18,7 +18,7 @@ r = l.r
 P, H = r.Persoon, r.Huishouden
 
 # Vergelijkt met de werkhypothese van 15 november 2026; variant e is sinds 16 november de werkhypothese.
-BASIS = dict(r.GLP_EIND, werkkorting_afbouw_vanaf=35_000, ondernemerskorting=0)
+BASIS = dict(r.GLP_EIND, werkkorting_afbouw_vanaf=35_000, ondernemerskorting=0, ouderkorting=2_500, ouderkorting_pct=None)
 # Aantal ondernemers met zelfstandigenaftrek: de aftrek van 1.200 euro kost 234 miljoen in 2027
 # (Miljoenennota 2027, bijlage 4), bij een gemiddeld tarief van circa 37% is dat ruwweg 530.000 mensen.
 ZZP_AANTAL = 530_000

@@ -67,7 +67,9 @@ GLP_OVERGANG = dict(
                                #     (besluit 16 nov 2026, variant e)
     toptarief_grens=80_000, # derde schijf boven 80.000 euro ...
     toptarief=0.495,        # ... gelijk aan het huidige toptarief; blijft zo tot de begroting sluit
-    ouderkorting=2_500,     # werkende ouder met kind onder 12 (minstverdienende partner of alleenstaande ouder); vervangt de combinatiekorting
+    ouderkorting=3_000,     # werkende ouder met kind onder 12 (minstverdienende partner of alleenstaande ouder); vervangt de combinatiekorting.
+    ouderkorting_pct=0.25,  # Besluit 16 nov 2026 (variant E): groeit mee met het arbeidsinkomen, 25% boven 15.000 euro,
+    ouderkorting_vanaf=15_000,  # tot maximaal 3.000 euro, zodat een extra werkdag ook voor lage inkomens loont
     kindbedrag=2_250,       # vervangt het kindgebonden budget, altijd uitbetaald (Deens model)
     kindbedrag_12plus=1_500,# extra per kind van 12 tot 18
     alo_bedrag=4_500,       # extra voor alleenstaande ouders

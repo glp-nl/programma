@@ -6,7 +6,7 @@ Hoe veranderen de kosten van het stelsel als de belangrijkste parameters schuive
 python3 rekenhulp/gevoeligheid.py
 ```
 
-**Basis:** het stelsel kost +7,7 miljard per jaar (plus is wat huishoudens erop vooruitgaan). Daarbovenop komt de ondernemerskorting voor zzp'ers, ongeveer 0,5 miljard, buiten het model; samen 8,2 miljard.
+**Basis:** het stelsel kost +7,8 miljard per jaar (plus is wat huishoudens erop vooruitgaan). Daarbovenop komt de ondernemerskorting voor zzp'ers, ongeveer 0,5 miljard, buiten het model; samen 8,3 miljard.
 
 | Parameter | Nu in het model | Variatie | Effect op de kosten (miljard per jaar) |
 | --- | --- | --- | --- |
@@ -18,8 +18,8 @@ python3 rekenhulp/gevoeligheid.py
 | Werkkorting, maximum | 5.400 | +500 euro | +4,23 |
 | Werkkorting, afbouw vanaf | 45.000 | −5.000 euro | −1,50 |
 | Werkkorting, afbouw vanaf | 45.000 | +5.000 euro | +1,37 |
-| Ouderkorting | 2.500 | −500 euro | −0,63 |
-| Ouderkorting | 2.500 | +500 euro | +0,63 |
+| Ouderkorting | 3.000 | −500 euro | −0,45 |
+| Ouderkorting | 3.000 | +500 euro | +0,21 |
 | Kindbedrag | 2.250 | −250 euro per kind | −0,52 |
 | Kindbedrag | 2.250 | +250 euro per kind | +0,57 |
 | Mkb-winstvrijstelling, grens | 50.000 | −10.000 euro winst | +0,00 |
