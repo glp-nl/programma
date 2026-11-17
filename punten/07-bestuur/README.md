@@ -1,6 +1,6 @@
 # 7. Bestuur door vakmensen
 
-> Ministers op kennis gekozen, de Kamer beslist; op termijn één Kamer.
+> Je wilt bestuurd worden door mensen die weten waar ze over praten. Ministers kiezen we op kennis en ervaring, de Tweede Kamer beslist. Op termijn is er één Kamer.
 
 ## In het kort
 

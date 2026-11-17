@@ -1,6 +1,6 @@
 # 6. Begroting en rekensom
 
-> Elk jaar een kleiner tekort, tot hooguit 1% van het bbp, zodat de staatsschuld daalt en onder de 50% van het bbp blijft. Hier staat de hele rekensom.
+> Wat we nu lenen, betaalt de volgende generatie terug. Het tekort wordt elk jaar kleiner, tot hooguit 1% van het bbp, zodat de staatsschuld daalt en onder de 50% van het bbp blijft. Hier staat de hele rekensom.
 
 ## In het kort
 

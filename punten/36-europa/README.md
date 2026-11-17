@@ -1,6 +1,6 @@
 # 36. Europa: samen waar het moet, zelf waar het kan
 
-> Samenwerken waar Europa sterker maakt, zelf beslissen over al het andere. Geen gezamenlijke schulden en geen Europese belastingen.
+> Europa is er voor wat we samen beter kunnen, niet voor alles. We werken samen waar Europa ons sterker maakt en beslissen zelf over al het andere. Geen gezamenlijke schulden en geen Europese belastingen.
 
 ## In het kort
 

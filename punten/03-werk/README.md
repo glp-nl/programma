@@ -1,14 +1,15 @@
 # 3. Werk en sociale zekerheid
 
-> Makkelijker aannemen, korte maar stevige WW en snel naar nieuw werk (Deens model).
+> Wie een baan verliest, wil vooral snel weer aan het werk. Aannemen wordt makkelijker, de WW is kort maar stevig en je krijgt direct hulp naar nieuw werk, zoals in Denemarken.
 
 ## In het kort
 
-- Makkelijker aannemen en ontslaan, een korte maar stevige WW en direct hulp naar nieuw werk (Deens model). Wie arbeidsongeschikt raakt, krijgt eerst hulp bij herstel; de toegang tot een uitkering wordt strenger voor nieuwe gevallen; wie nu een uitkering heeft, houdt die.
+- Verlies je je baan, dan krijg je een korte maar stevige WW en direct hulp naar nieuw werk. Aannemen en ontslaan wordt makkelijker (Deens model).
+- Raak je arbeidsongeschikt, dan krijg je eerst hulp bij herstel. De toegang tot een uitkering wordt strenger voor nieuwe gevallen. Wie nu een uitkering heeft, houdt die.
 
 ## Uitwerking
 
-Wij ruilen baanzekerheid in voor werkzekerheid: makkelijker aannemen en ontslaan, een korte maar stevige uitkering en snelle begeleiding naar nieuw werk.
+Wat telt als je je baan verliest, is dat je snel weer werk hebt. Daarom ruilen wij baanzekerheid in voor werkzekerheid: makkelijker aannemen en ontslaan, een korte maar stevige uitkering en snelle begeleiding naar nieuw werk.
 
 - **Voorbeeld Denemarken:** bedrijven kunnen daar [makkelijk ontslaan met een lage vergoeding, terwijl werklozen een hoge uitkering en actieve begeleiding en scholing krijgen](https://nos.nl/nieuwsuur/artikel/2157517-het-deense-model-snel-ontslagen-maar-ook-zo-weer-aan-het-werk). Volgens onderzoek [bleef de langdurige werkloosheid er laag, ook na de crisis, doordat mensen snel weer werk vinden](https://wol.iza.org/articles/the-danish-labor-market/v2/long).
 - **Wat wij overnemen:** soepeler ontslagrecht, een WW die maximaal 12 maanden duurt maar in de eerste maanden hoger is, en verplichte scholing of omscholing vanaf dag één.

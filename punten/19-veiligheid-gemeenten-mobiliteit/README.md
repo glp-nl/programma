@@ -1,10 +1,10 @@
 # 19. Veiligheid, gemeenten en mobiliteit
 
-> Misdaadgeld afpakken, cannabis legaal en gereguleerd, gemeenten meer eigen ruimte.
+> In je eigen straat hoor je je veilig te voelen. We pakken misdaadgeld af en maken cannabis legaal en gereguleerd, zodat de criminele achterdeur dichtgaat. Gemeenten krijgen meer eigen ruimte.
 
 ## In het kort
 
-- Georganiseerde misdaad hard aanpakken en crimineel geld afpakken.
+- We pakken georganiseerde misdaad hard aan en pakken crimineel geld af.
 - Gemeenten krijgen zekerheid: een fonds dat meegroeit met de economie, geld bij elke taak en meer eigen verantwoordelijkheid.
 - Drugscriminelen pakken we hard aan. Cannabis wordt legaal en gereguleerd voor volwassenen, zodat de criminele achterdeur dichtgaat. Xtc en andere harddrugs blijven verboden. Nieuwe medicijnen tegen zware depressie en PTSS komen snel bij patiënten zodra ze zijn goedgekeurd.
 

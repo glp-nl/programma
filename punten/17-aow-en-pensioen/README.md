@@ -1,6 +1,6 @@
 # 17. AOW
 
-> AOW-leeftijd volgt de levensverwachting; vaste regels in plaats van ruzie (Zweeds model).
+> Op je AOW moet je kunnen rekenen, nu en over dertig jaar. De AOW-leeftijd volgt de levensverwachting en er komen vaste regels in plaats van politieke ruzie, zoals in Zweden.
 
 ## In het kort
 

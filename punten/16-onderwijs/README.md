@@ -1,11 +1,11 @@
 # 16. Onderwijs als fundament
 
-> Leraar weer een topberoep (Fins model); taal en rekenen eerst.
+> Een goede leraar maakt voor een kind het verschil. Leraar wordt weer een topberoep, zoals in Finland. Taal en rekenen gaan voor.
 
 ## In het kort
 
 - Leraar wordt weer een topberoep: strenge selectie, goed salaris, veel vrijheid (Fins model). De selectie begint direct; het hogere salaris volgt zodra het structurele tekort onder de 1% zit ([punt 6](../06-begroting-en-rekensom/README.md)).
-- Minder lesuren en administratie, meer tijd voor goede lessen.
+- Leraren krijgen minder lesuren en administratie en meer tijd voor goede lessen.
 - Taal en rekenen eerst.
 
 ## Uitwerking

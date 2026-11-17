@@ -1,10 +1,10 @@
 # 2. Toeslagen vervangen
 
-> Toeslagen verdwijnen in acht jaar; vaste kortingen, een kindbedrag en rechtstreeks betaalde kinderopvang.
+> Niemand zou bang hoeven zijn om een dag extra te werken, uit vrees voor een brief waarin staat dat je een toeslag moet terugbetalen. Daarom vervangen we de toeslagen in acht jaar door vaste kortingen, een kindbedrag en kinderopvang die rechtstreeks wordt betaald. Wie meer werkt, houdt daar ook echt iets van over.
 
 ## In het kort
 
-- Toeslagen verdwijnen in acht jaar; daarvoor in de plaats komen vaste kortingen, een kindbedrag en rechtstreeks betaalde kinderopvang.
+- Je krijgt geen toeslag meer die je later moet terugbetalen. In acht jaar komen daar vaste kortingen, een kindbedrag en rechtstreeks betaalde kinderopvang voor in de plaats.
 
 ## Uitwerking
 

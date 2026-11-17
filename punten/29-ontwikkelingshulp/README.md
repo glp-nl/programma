@@ -1,6 +1,6 @@
 # 29. Ontwikkelingshulp
 
-> Fors minder: alleen nog noodhulp en opvang in de regio. Noodhulp gaat naar wie het nodig heeft; terugkeer regelen we via handel en visa.
+> Bij een ramp of een oorlog helpen we, omdat het dan om mensenlevens gaat. Verder wordt ontwikkelingshulp fors minder, met alleen nog noodhulp en opvang in de regio. Terugkeer regelen we via handel en visa.
 
 ## In het kort
 

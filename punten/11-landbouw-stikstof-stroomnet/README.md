@@ -1,6 +1,6 @@
 # 11. Groene landbouw, stikstof en stroomnet
 
-> Boeren betaald voor natuur, Wageningen als motor, akkoord naar Deens voorbeeld.
+> Boeren zorgen voor ons eten en ons landschap en willen weten waar ze aan toe zijn. We betalen hen voor natuur, schoon water en een gezonde bodem, met de kennis van Wageningen en een akkoord naar Deens voorbeeld.
 
 ## In het kort
 

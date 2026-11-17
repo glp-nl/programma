@@ -1,10 +1,10 @@
 # 28. Caribisch Nederland
 
-> Gelijke basis voor iedere Nederlander, een klimaatplan voor Bonaire en ruimte voor een eigen economie.
+> Wie op Bonaire, Sint Eustatius of Saba woont, is net zo goed Nederlander. Dat betekent een gelijke basis voor iedereen, een klimaatplan voor de eilanden en ruimte voor een eigen economie.
 
 ## In het kort
 
-- Een sociaal minimum dat past bij de prijzen op de eilanden.
+- Wie op de eilanden woont, krijgt een sociaal minimum dat past bij de prijzen daar.
 - Een klimaatplan voor Bonaire, Sint Eustatius en Saba, zoals de rechter eist.
 - Een lage vlaktaks en eenvoudige regels als vestigingsvoordeel voor ondernemers.
 

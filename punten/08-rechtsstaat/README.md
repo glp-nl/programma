@@ -1,11 +1,11 @@
 # 8. Rechtsstaat en vrijheid
 
-> Onafhankelijke rechters, privacy als grondrecht en menselijke maat.
+> Een vergissing is geen fraude. De overheid houdt zich aan haar eigen regels, met onafhankelijke rechters, privacy als grondrecht en altijd een mens die meekijkt.
 
 ## In het kort
 
-- Onafhankelijke rechters en een overheid die zich aan haar eigen regels houdt.
-- Privacy als grondrecht: de toeslagenaffaire mag zich niet herhalen.
+- Rechters zijn onafhankelijk en de overheid houdt zich aan haar eigen regels.
+- Je privacy is een grondrecht. De toeslagenaffaire mag zich niet herhalen.
 - Een vergissing is geen fraude; elke burger heeft recht op een mens die meekijkt.
 - Weerbaar tegen ondermijning: buitenlands geld zichtbaar, ondermijnende organisaties verboden op bewijs en getoetst door de rechter, en geen censuur van meningen.
 - Eén maatstaf voor iedereen: discriminatie op werk aangepakt, en geweld vanwege afkomst, geloof, geaardheid of genderidentiteit zwaar en snel bestraft.

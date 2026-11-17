@@ -1,6 +1,6 @@
 # 34. Democratie en referendum
 
-> Grote veranderingen leggen we voor aan de kiezer. Verder geen nieuwe bestuurslagen of ingewikkelde systemen.
+> Over grote veranderingen die je moeilijk terugdraait, hoort de kiezer het laatste woord te hebben. Die leggen we aan je voor. Verder geen nieuwe bestuurslagen of ingewikkelde systemen.
 
 ## In het kort
 

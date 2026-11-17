@@ -1,6 +1,6 @@
 # 12. Techland: Nederland toonaangevend in innovatie
 
-> Bouwen op onze wereldspelers, groeigeld voor wie wil opschalen, en een overheid die durft.
+> De banen van morgen ontstaan waar vandaag iets nieuws wordt bedacht. We bouwen door op onze wereldspelers, met groeigeld voor bedrijven die willen opschalen en een overheid die eerste klant durft te zijn.
 
 ## In het kort
 

@@ -1,6 +1,6 @@
 # 35. Water en klimaatadaptatie
 
-> Water en bodem bepalen waar we bouwen, een sterk Deltaprogramma, en de waterschappen gaan op in de provincies.
+> Droge voeten zijn in Nederland nooit vanzelfsprekend geweest. Daarom bepalen water en bodem waar we bouwen, krijgt het Deltaprogramma voorrang en gaan de waterschappen op in de provincies.
 
 ## In het kort
 

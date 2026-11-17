@@ -1,6 +1,6 @@
 # 18. Defensie en Europa
 
-> NAVO-norm uit de begroting; vóór de Europese markt, tegen gezamenlijke schulden.
+> Vrijheid en veiligheid zijn niet vanzelfsprekend. Defensie groeit naar de NAVO-norm, betaald uit de begroting en niet met schulden. We zijn voor de Europese markt en tegen gezamenlijke schulden.
 
 ## In het kort
 

@@ -1,6 +1,6 @@
 # 27. Dierenwelzijn
 
-> Heldere normen voor 2040, een eerlijk label in de winkel en snelle innovatie in de stal.
+> Dieren verdienen een goed leven en boeren verdienen duidelijkheid. Dat vraagt heldere normen voor 2040, een eerlijk label in de winkel en snelle innovatie in de stal.
 
 ## In het kort
 

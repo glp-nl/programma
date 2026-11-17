@@ -1,6 +1,6 @@
 # 30. Sport en gezond leven
 
-> Elk kind sport en maakt cultuur mee, bewegen is gratis voor elk inkomen, en een suikerheffing op frisdrank betaalt mee.
+> Elk kind moet kunnen sporten, zwemmen of muziek maken, wat de ouders ook verdienen. Er komt een kindtegoed en bewegen is gratis voor elk inkomen. Een suikerheffing op frisdrank betaalt mee.
 
 ## In het kort
 

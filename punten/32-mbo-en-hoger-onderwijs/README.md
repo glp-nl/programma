@@ -1,6 +1,6 @@
 # 32. Mbo, hoger onderwijs en studiefinanciering
 
-> Het mbo gelijkwaardig, een basisbeurs voor het mbo en voor studies waar Nederland mensen voor tekortkomt, en lenen voor de rest.
+> Een vak leren is net zo veel waard als studeren. Het mbo wordt gelijkwaardig en de basisbeurs blijft voor het mbo en voor studies waar Nederland mensen voor tekortkomt. Voor de rest wordt het lenen.
 
 ## In het kort
 

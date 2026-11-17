@@ -1,6 +1,6 @@
 # 33. Justitie en gevangenissen
 
-> Snel en zeker straffen: snelrecht, genoeg cellen, en gedetineerden die werken en meebetalen.
+> Wie slachtoffer wordt, wil dat de dader snel en zeker wordt gestraft. Snelrecht wordt de regel, er komen genoeg cellen en gedetineerden werken en betalen mee.
 
 ## In het kort
 

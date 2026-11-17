@@ -1,6 +1,6 @@
 # 26. Energierekening
 
-> De vervuiler betaalt, het huishouden houdt over: minder belasting op stroom, de CO₂-opbrengst terug naar mensen.
+> Je energierekening moet je kunnen betalen, ook als we het klimaat serieus nemen. De vervuiler betaalt en het huishouden houdt over. De belasting op stroom gaat omlaag en de opbrengst van de CO₂-prijs gaat terug naar mensen.
 
 ## In het kort
 

@@ -1,10 +1,10 @@
 # 25. Pensioen
 
-> De overgang naar het nieuwe stelsel afmaken zonder nieuwe draai, en daarna meer keuzevrijheid.
+> Over je pensioen wil je rust en geen nieuwe verrassingen. We maken de overgang naar het nieuwe stelsel af zonder nieuwe draai. Daarna krijg je meer keuzevrijheid.
 
 ## In het kort
 
-- Geen nieuwe draai aan de overgang: het nieuwe stelsel wordt afgemaakt.
+- Je pensioen krijgt geen nieuwe draai. De overgang naar het nieuwe stelsel maken we af.
 - Daarna mag je kiezen: blijven in het fonds van je sector, of een eigen pensioenpot bij een andere aanbieder.
 - Zzp'ers mogen vrijwillig meedoen met het fonds van hun sector.
 

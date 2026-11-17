@@ -1,10 +1,10 @@
 # 5. Een kleinere overheid
 
-> Minder ministeries, inhuur en subsidies; regels moeten zich bewijzen, anders stoppen ze.
+> De overheid is er voor mensen, niet andersom. We willen minder ministeries, minder inhuur en minder subsidies. Elke regel moet bewijzen dat hij werkt, anders stopt hij.
 
 ## In het kort
 
-- Minder ministeries, beleidsambtenaren, externe inhuur en subsidies. Uitvoering, zoals politie en Belastingdienst, ontzien we.
+- We willen minder ministeries, beleidsambtenaren, externe inhuur en subsidies. De mensen die het werk doen, zoals bij politie en Belastingdienst, ontzien we.
 - Regels moeten zich bewijzen, anders stoppen ze: elke nieuwe regel, heffing en subsidie heeft een meetbaar doel en vervalt na vijf jaar, tenzij het nut is bewezen. Fiscale regelingen krijgen tien jaar, zodat bedrijven kunnen plannen, met een toets na vijf jaar.
 - Voordat de overheid ingrijpt, beantwoordt ze zeven vragen. Vrijheid is het uitgangspunt; ingrijpen moet je uitleggen.
 

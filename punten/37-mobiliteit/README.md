@@ -1,6 +1,6 @@
 # 37. Mobiliteit: betalen naar gebruik
 
-> Wie meer rijdt, vliegt of vervuilt, betaalt meer. Wie schoon of weinig reist, houdt over. De trein wordt de ruggengraat.
+> Of je nu fietst, rijdt of de trein neemt, je wilt ergens kunnen komen en eerlijk betalen. Wie meer rijdt, vliegt of vervuilt, betaalt meer. Wie schoon of weinig reist, houdt over. De trein wordt de ruggengraat.
 
 ## In het kort
 

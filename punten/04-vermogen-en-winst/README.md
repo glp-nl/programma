@@ -1,6 +1,6 @@
 # 4. Vermogen en winst
 
-> Winst in het bedrijf onbelast (Ests model); vermogen belast op echt rendement.
+> Wie een bedrijf opbouwt of spaart voor later, verdient een belasting die klopt met wat er echt is verdiend. Winst die in het bedrijf blijft, belasten we niet, zoals in Estland. Over vermogen betaal je over het rendement dat je echt hebt behaald.
 
 ## In het kort
 

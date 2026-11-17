@@ -1,6 +1,6 @@
 # 13. Wonen
 
-> Bouwen, bouwen, bouwen; de hypotheekrenteaftrek langzaam afbouwen.
+> Een eigen plek hoort binnen bereik te zijn, ook als je net begint. Dat begint met sneller en meer bouwen. De hypotheekrenteaftrek bouwen we langzaam af, zodat wie net kocht niet in één keer wordt geraakt.
 
 ## In het kort
 

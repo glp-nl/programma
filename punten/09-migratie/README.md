@@ -1,6 +1,6 @@
 # 9. Migratie
 
-> Wie vlucht is welkom, blijven moet je verdienen, puntensysteem voor talent.
+> Wie vlucht voor oorlog of vervolging, is hier altijd welkom. Blijven verdien je door te werken, belasting te betalen en de taal te leren. Wie met werk of kennis iets toevoegt, komt via een puntensysteem.
 
 ## In het kort
 

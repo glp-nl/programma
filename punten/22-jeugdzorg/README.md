@@ -1,6 +1,6 @@
 # 22. Jeugdzorg
 
-> Lichte hulp terug naar gezin, school en huisarts; zware zorg landelijk geregeld en goed betaald.
+> Een kind dat echt hulp nodig heeft, moet die ook krijgen. Lichte hulp gaat terug naar gezin, school en huisarts. De zware zorg regelt het Rijk landelijk en betaalt die goed.
 
 ## In het kort
 

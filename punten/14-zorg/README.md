@@ -1,17 +1,17 @@
 # 14. Zorg die betaalbaar blijft
 
-> Hulp bij de premie zonder toeslag, doelmatiger zorg, eigen risico niet omhoog.
+> Als je ouders ouder worden, wil je zeker weten dat er goede zorg is en dat de premie betaalbaar blijft voor wie na hen komt. Daarom kiezen we voor zorg die bewezen werkt, hulp bij de premie zonder toeslag en een eigen risico dat niet omhooggaat.
 
 ## In het kort
 
-- Hulp bij de zorgpremie gaat rechtstreeks, zonder toeslag en zonder terugbetalen.
-- Doelmatiger zorg: dezelfde zorg tegen een betere prijs, zonder dat iemand zorg verliest. Het eigen risico gaat niet omhoog.
+- Hulp bij je zorgpremie krijg je rechtstreeks, zonder toeslag en zonder terugbetalen.
+- Je houdt dezelfde zorg, tegen een betere prijs. Niemand verliest zorg en het eigen risico gaat niet omhoog.
 - De zorguitgaven groeien mee met de vergrijzing, niet harder. In het basispakket alleen zorg die bewezen werkt.
-- Mentale gezondheid: lichte hulp dichtbij, zodat zware hulp sneller komt. Roken wordt duurder, samen met de buurlanden, zodat minder mensen ziek worden.
+- Voor mentale gezondheid is er lichte hulp dichtbij, zodat zware hulp sneller komt. Roken wordt duurder, samen met de buurlanden, zodat minder mensen ziek worden.
 
 ## Uitwerking
 
-Wij willen zorg die betaalbaar blijft voor wie het nodig heeft, zonder toeslagenstelsel.
+Als je ziek wordt, moet de zorg er zijn en moet je de premie kunnen betalen. Wij willen zorg die betaalbaar blijft voor wie het nodig heeft, zonder toeslagenstelsel.
 
 - **Startpunt:** de basisverzekering kost in 2026 gemiddeld [€159,30 per maand, met een eigen risico van €385](https://www.keuze.nl/zorgverzekering/basisverzekering). De premie stijgt vooral door [vergrijzing en hogere lonen voor zorgpersoneel](https://www.zorgwijzer.nl/faq/veranderingen-in-de-zorg).
 - **Toeslag vervalt, hulp blijft:** de algemene korting vervangt de zorgtoeslag. Het zorgdeel daarvan, ongeveer 1.500 euro per jaar, krijgt iedere volwassene maandelijks uitbetaald, ook wie geen inkomen heeft. Geen jaarlijkse herberekening en niets terugbetalen. Zie [punt 1: Belasting](../01-belasting/README.md) en [punt 2: Toeslagen vervangen](../02-toeslagen/README.md).

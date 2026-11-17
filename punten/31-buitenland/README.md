@@ -1,6 +1,6 @@
 # 31. Buitenland
 
-> Realistisch en Europees: Oekraïne steunen tot een rechtvaardige vrede, internationaal recht als maatstaf, en zakendoen met China zonder naïef te zijn.
+> Wat er in de wereld gebeurt, merk je ook hier. We steunen Oekraïne tot een rechtvaardige vrede, nemen het internationaal recht als maatstaf en doen zaken met China zonder naïef te zijn.
 
 ## In het kort
 

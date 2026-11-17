@@ -1,6 +1,6 @@
 # 23. Cultuur en media
 
-> Cultuur blijft betaalbaar: lage btw op kaartjes, een kindtegoed voor sport en cultuur, zekerheid voor makers en één sterke publieke omroep.
+> Een concert, een boek of een avond in het theater hoort voor iedereen bereikbaar te zijn. De btw op kaartjes blijft laag en er is een kindtegoed voor sport en cultuur. Makers krijgen zekerheid en er komt één sterke publieke omroep.
 
 ## In het kort
 

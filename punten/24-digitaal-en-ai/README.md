@@ -1,6 +1,6 @@
 # 24. Digitale overheid en AI
 
-> Een overheid die digitaal werkt zoals Estland, strenge regels als de overheid AI gebruikt, en ruimte voor innovatie.
+> Je gegevens zijn van jou. Je geeft ze maar één keer, zoals in Estland. Je ziet zelf welke dienst ze heeft ingezien. Gebruikt de overheid AI, dan gelden strenge regels en beslist over mensen altijd een mens. Voor innovatie maken we ruimte.
 
 ## In het kort
 

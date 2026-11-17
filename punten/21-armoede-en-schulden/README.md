@@ -1,6 +1,6 @@
 # 21. Armoede en schulden
 
-> Werk is de beste weg uit armoede; een kleine schuld blijft klein en de overheid jaagt niemand dieper de put in.
+> Een schuld mag je leven niet overnemen. Een kleine schuld blijft klein, je krijgt binnen vier weken hulp en de overheid jaagt niemand dieper de put in. Werk blijft de beste weg uit armoede.
 
 ## In het kort
 

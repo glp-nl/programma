@@ -1,6 +1,6 @@
 # 10. Groen op de liberale manier
 
-> Wie vervuilt, betaalt. Wie vergroent, verdient. Kernenergie naast wind en zon.
+> We willen een land doorgeven dat schoner is dan we het kregen. Wie vervuilt, betaalt. Wie vergroent, verdient. Kernenergie komt naast wind en zon.
 
 ## In het kort
 

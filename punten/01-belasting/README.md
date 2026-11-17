@@ -1,6 +1,6 @@
 # 1. Belasting: eenvoudig en zonder toeslagen
 
-> de drie tarieven van nu, drie kortingen en een kindbedrag. Geen toeslagen, geen aftrekposten en geen terugvorderingen.
+> Je moet kunnen snappen wat je betaalt en wat je overhoudt. De drie tarieven blijven zoals ze zijn. Toeslagen, aftrekposten en terugvorderingen achteraf verdwijnen en er blijven drie kortingen en een kindbedrag over.
 
 ## In het kort
 
