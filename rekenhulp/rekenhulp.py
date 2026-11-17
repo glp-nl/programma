@@ -151,19 +151,20 @@ def box1_belasting(inkomen, aow):
     return b
 
 
+# Arbeidskorting 2026 in stappen: (bovengrens, korting aan het begin van de stap, percentage over het meerdere).
+# Staat als tabel, zodat de rekenhulp op de website (assets/rekenhulp.js) dezelfde getallen gebruikt.
+ARBEIDSKORTING = [(11_965, 0, 0.08324), (25_845, 996, 0.31009), (45_592, 5_300, 0.0195), (132_920, 5_685, -0.0651)]
+
+
 def arbeidskorting(a, aow):
     if a <= 0:
         return 0
-    if a <= 11_965:
-        k = 0.08324 * a
-    elif a <= 25_845:
-        k = 996 + 0.31009 * (a - 11_965)
-    elif a <= 45_592:
-        k = 5_300 + 0.0195 * (a - 25_845)
-    elif a <= 132_920:
-        k = 5_685 - 0.0651 * (a - 45_592)
-    else:
-        k = 0
+    k, onder = 0, 0
+    for grens, basis, pct in ARBEIDSKORTING:
+        if a <= grens:
+            k = basis + pct * (a - onder)
+            break
+        onder = grens
     return k / 2 if aow else k   # AOW-tabel is ongeveer de helft
 
 

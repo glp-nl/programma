@@ -123,6 +123,7 @@ assets/                   Pdf's, banner, logo, lettertypen en opmaak (tokens.css
 themas/                   Eén pagina per thema
 publicaties/, _publicaties/  Publicaties: analyses, opinies, beleidsvoorstellen en achtergrond
 rekenhulp/                De open rekenhulp, met validatie en gevoeligheid
+reken/                    De rekenhulp op de website, met vrije invoer
 data/, scripts/           Open data voor de rekensom en het script dat ze bijwerkt
 BRONNEN.md                Bronnenbibliotheek per thema
 DESIGN.md                 Huisstijl: kleuren, letters, vorm en redactie-afspraken

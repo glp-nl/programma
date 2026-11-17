@@ -214,3 +214,20 @@ a.kaart:hover { color: var(--inkt); }
   .site-header { position: relative; }
   .kaart .cijfer { font-size: 52px; }
 }
+
+/* Rekenhulp met vrije invoer (rekenhulp/index.html) */
+.rk { display: flex; flex-direction: column; gap: 32px; }
+.rk-kop { display: flex; flex-direction: column; gap: 14px; max-width: 760px; }
+.rk-rij { gap: 24px; }
+.rk-rij > .paneel:first-child { flex: 1 1 420px; gap: 22px; }
+.rk-rij legend { padding: 0; margin: 0 0 10px; font-weight: 700; font-size: 15px; color: var(--zeegroen-diep); }
+.rk-uit { position: sticky; top: 16px; }
+.rk-live { display: flex; flex-direction: column; gap: 12px; }
+.rk-drie { grid-template-columns: 1fr; }
+.rk-stappen { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; line-height: 1.5; color: var(--tekst); }
+.velden { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 12px; }
+.velden:empty, .rk [hidden] { display: none; }
+.veld { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 14px; color: var(--tekst); }
+.veld small { font-weight: 400; color: var(--tekst-muted); }
+.veld input { width: 100%; min-height: var(--klik); padding: 10px 14px; border: 1.5px solid var(--lijn-sterk); border-radius: var(--r-icoon); background: var(--wit); color: var(--inkt); font: 500 16px var(--font-tekst); }
+@media (max-width: 900px) { .rk-uit { position: static; } }

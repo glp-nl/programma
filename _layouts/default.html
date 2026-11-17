@@ -33,7 +33,7 @@
     <div class="menu">
       <a href="{{ '/#themas' | relative_url }}">Programma</a>
       <a href="{{ '/publicaties/' | relative_url }}"{% if page.url contains '/publicaties/' %} aria-current="page"{% endif %}>Publicaties</a>
-      <a href="{{ '/punten/06-begroting-en-rekensom/' | relative_url }}"{% if page.url contains '06-begroting' %} aria-current="page"{% endif %}>Rekensom</a>
+      <a href="{{ '/reken/' | relative_url }}"{% if page.url == '/reken/' %} aria-current="page"{% endif %}>Rekenhulp</a>
       <a href="{{ '/downloads/' | relative_url }}"{% if page.url contains '/downloads/' %} aria-current="page"{% endif %}>Downloads</a>
       <a href="{{ '/CONTRIBUTING.html' | relative_url }}"{% if page.url contains 'CONTRIBUTING' %} aria-current="page"{% endif %}>Meeschrijven</a>
       <a class="btn btn-primair" href="{{ '/punten/' | relative_url }}">Lees het programma</a>
@@ -84,7 +84,8 @@ wanneer het af is. De werkversie met de uitwerking staat op GitHub. {% endcommen
       <a href="{{ '/kern/' | relative_url }}">Waar we voor staan</a>
       <a href="{{ '/dossiers/' | relative_url }}">Dossiers</a>
       <a href="{{ '/overgenomen/' | relative_url }}">Overgenomen</a>
-      <a href="{{ '/rekenhulp/' | relative_url }}">Rekenhulp</a>
+      <a href="{{ '/punten/06-begroting-en-rekensom/' | relative_url }}">Rekensom</a>
+      <a href="{{ '/rekenhulp/' | relative_url }}">Uitleg bij de rekenhulp</a>
       <a href="{{ '/BRONNEN.html' | relative_url }}">Bronnen</a>
       <a href="{{ '/downloads/' | relative_url }}">Downloads</a>
       <a href="{{ '/over/#ai' | relative_url }}">AI en eigen oordeel</a>
