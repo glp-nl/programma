@@ -1,34 +1,48 @@
 <!doctype html><html lang="nl"><head><meta charset="utf-8"><title>Waar we voor staan</title><style>
 @font-face{font-family:'Inter';font-weight:400;src:url(../assets/fonts/inter-latin-400-normal.woff2)}
 @font-face{font-family:'Inter';font-weight:600;src:url(../assets/fonts/inter-latin-600-normal.woff2)}
+@font-face{font-family:'Inter';font-weight:700;src:url(../assets/fonts/inter-latin-700-normal.woff2)}
 @font-face{font-family:'Bricolage Grotesque';font-weight:700;src:url(../assets/fonts/bricolage-grotesque-latin-700-normal.woff2)}
 @font-face{font-family:'Bricolage Grotesque';font-weight:800;src:url(../assets/fonts/bricolage-grotesque-latin-800-normal.woff2)}
+:root{--zeegroen:#0E6F6B;--zeegroen-diep:#0A3A39;--tekst:#2E4644;--tekst-muted:#506663;--tint-2:#EFF6F5;--lijn:#D3E5E2;--ring:#7FC4BB}
 @page{size:794px 1123px;margin:0}
 html,body{margin:0;padding:0}
 *{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.page{width:794px;height:1123px;overflow:hidden;position:relative;color:#fff;font-family:Inter,system-ui,sans-serif;padding:56px 60px 48px;display:flex;flex-direction:column;
-  background:#0A3A39}
-.ring{display:none}
-.logo{display:flex;align-items:center;gap:12px;font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:800;font-size:20px}
-.eyebrow{margin-top:24px;font-family:Inter,sans-serif;font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#7FC4BB}
-h1{margin:10px 0 6px;font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:800;font-size:58px;line-height:1;letter-spacing:-.03em}
-.motto{font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:24px;color:#FFFFFF}
-.streep{flex:none;height:3px;width:110px;background:#7FC4BB;margin:16px 0 16px}
-.lijst{display:grid;grid-template-columns:1fr 1fr;gap:18px 32px;position:relative;z-index:1}
-.idee{display:flex;gap:14px}
-.nr{flex:none;width:34px;height:34px;border-radius:50%;border:2px solid #7FC4BB;color:#7FC4BB;font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:800;font-size:16px;display:flex;align-items:center;justify-content:center;margin-top:2px}
-.idee h2{margin:0 0 5px;font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:800;font-size:20px;line-height:1.2}
-.idee p{margin:0;font-size:14.5px;line-height:1.48;color:#DDEFEC}
-.breed{grid-column:1 / -1}
-.voet{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;position:relative;z-index:1}
-.url{font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:800;font-size:20px;color:#7FC4BB}
-.klein{font-size:12px;opacity:.85;text-align:right;line-height:1.5}
-</style></head><body><div class="page"><div class="ring"></div>
+.page{width:794px;height:1123px;overflow:hidden;display:flex;flex-direction:column;font-family:Inter,system-ui,sans-serif;background:#fff}
+/* Kop effen diep zeegroen, zoals de omslag van het programma. De slogan is de titel. De punten staan op wit. */
+.kop{background:var(--zeegroen-diep);color:#fff;padding:44px 60px 34px}
+.logo{display:flex;align-items:center;gap:12px;font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:800;font-size:20px;line-height:1}
+h1{margin:30px 0 0;font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:800;font-size:66px;line-height:.95;letter-spacing:-.035em}
+.quote{margin-top:12px;font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:24px;color:var(--ring)}
+/* Tien punten in twee kolommen met een dunne lijn tussen de rijen */
+.lijst{flex:1;display:grid;grid-template-columns:1fr 1fr;column-gap:44px;padding:8px 60px 0;align-content:start}
+.idee{display:flex;gap:14px;padding:14px 0 13px;border-bottom:1px solid var(--lijn)}
+.idee:nth-last-child(-n+2){border-bottom:0}
+.nr{flex:none;width:36px;font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:800;font-size:30px;line-height:1;color:var(--zeegroen);letter-spacing:-.03em}
+.idee h2{margin:2px 0 4px;font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:800;font-size:18px;line-height:1.2;letter-spacing:-.01em;color:var(--zeegroen-diep)}
+.idee p{margin:0;font-size:14px;line-height:1.5;color:var(--tekst)}
+/* Voet op tint */
+.voet{background:var(--tint-2);border-top:1px solid var(--lijn);padding:16px 60px 20px}
+.voet-rij{display:flex;justify-content:space-between;align-items:baseline;margin-top:2px}
+.voet .klein{font-size:13px;font-weight:600;color:var(--tekst)}
+.platform{font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:700;font-size:17px;color:var(--zeegroen-diep)}
+.url{font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:800;font-size:20px;color:var(--zeegroen)}
+/* Groene versie: dezelfde pagina, helemaal in diep zeegroen. Het bouwscript zet de klasse 'groen' op de pagina. */
+.groen{background:var(--zeegroen-diep);color:#fff}
+.groen .idee{border-bottom-color:rgba(127,196,187,.28)}
+.groen .nr{color:var(--ring)}
+.groen .idee h2{color:#fff}
+.groen .idee p{color:#DDEFEC}
+.groen .voet{background:none;border-top:0}
+.groen .voet .klein{color:#DDEFEC}
+.groen .url{color:var(--ring)}
+.groen .platform{color:#fff}
+</style></head><body><div class="page">
+<div class="kop">
 <div class="logo"><svg width="46" height="30" viewBox="0 0 40 26" aria-hidden="true"><circle cx="13" cy="13" r="10" fill="none" stroke="#7FC4BB" stroke-width="3.5"/><circle cx="26" cy="13" r="10" fill="none" stroke="#FFFFFF" stroke-width="3.5"/></svg>Groen Liberaal Platform</div>
-<div class="eyebrow">Open source politiek</div>
-<h1>Waar we voor staan</h1>
-<div class="motto">Groen. Vrij. Eerlijk.</div>
-<div class="streep"></div>
+<h1>Groen. Vrij. Eerlijk.</h1>
+<div class="quote">Voor nu en de volgende generatie.</div>
+</div>
 <div class="lijst">
   <div class="idee"><div class="nr">1</div><div><h2>Open source politiek</h2><p>Iedereen kan meelezen, meeschrijven en onze ideeën vrij gebruiken, zoals bij Wikipedia. Goede ideeën zijn van iedereen.</p></div></div>
   <div class="idee"><div class="nr">2</div><div><h2>Eerlijk over de rekening</h2><p>Bij elk plan zeggen we wat het kost, wie het betaalt en wat de sterkste tegenargumenten zijn. Eerst de rekening, dan investeren, dan de belasting omlaag.</p></div></div>
@@ -42,7 +56,7 @@ h1{margin:10px 0 6px;font-family:'Bricolage Grotesque',Inter,sans-serif;font-wei
   <div class="idee"><div class="nr">10</div><div><h2>Zorg die betaalbaar blijft</h2><p>Hulp bij de zorgpremie komt rechtstreeks en het eigen risico gaat niet omhoog. In het pakket zorg die bewezen werkt. Minder papierwerk, meer tijd voor zorg.</p></div></div>
 </div>
 <div class="voet">
-  <div><div style="font-size:13px;opacity:.85;margin-bottom:4px">Lees mee, geef kritiek en schrijf mee:</div><div class="url">glu-nl.github.io/programma</div></div>
-  <div class="klein">Platform voor open source politiek.<br>Voor nu en de volgende generatie.</div>
+  <div class="klein">Lees mee, reken na en schrijf mee</div>
+  <div class="voet-rij"><div class="url">glu-nl.github.io/programma</div><div class="platform">Platform voor open source politiek</div></div>
 </div>
 </div></body></html>
