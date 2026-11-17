@@ -72,7 +72,45 @@ wanneer het af is. De werkversie met de uitwerking staat op GitHub. {% endcommen
 <p><a href="{{ site.github_repo }}/commits/main/{{ page.path }}">Wijzigingsgeschiedenis</a> van dit dossier: wat er veranderde, wie het voorstelde en waarom. <a href="{{ site.github_repo }}/issues?q=is%3Aopen+label%3A%22dossier%3A{{ dossier.id }}%22">Open vragen</a> staan als issue met het label <code>dossier:{{ dossier.id }}</code>.</p>
 {%- endif %}
 </main>{% endif %}
-<footer class="site-footer">
+{% unless page.full %}<script>
+// Alleen op een telefoon: een lange pagina klapt per kop in, "In het kort" blijft open staan.
+// Zonder JavaScript en op een breed scherm staat alles gewoon open.
+(function () {
+  if (!window.matchMedia('(max-width: 640px)').matches) return;
+  var main = document.getElementById('inhoud');
+  var wortel = main.querySelector('article') || main;
+  var koppen = [].filter.call(wortel.children, function (e) { return e.tagName === 'H2' && e.id !== 'in-het-kort'; });
+  if (koppen.length < 2) return;
+  var vouwen = koppen.map(function (h) {
+    var d = document.createElement('details'), s = document.createElement('summary'), n;
+    d.className = 'vouw';
+    wortel.insertBefore(d, h);
+    s.appendChild(h);
+    d.appendChild(s);
+    while ((n = d.nextSibling) && !(n.nodeType === 1 && (n.tagName === 'H2' || n.tagName === 'HR' || n.className === 'ai-regel'))) d.appendChild(n);
+    return d;
+  });
+  if (vouwen.length > 3) {
+    var alles = document.createElement('button');
+    alles.type = 'button';
+    alles.className = 'vouw-alles';
+    alles.textContent = 'Alles uitklappen';
+    alles.addEventListener('click', function () {
+      vouwen.forEach(function (d) { d.open = true; });
+      alles.remove();
+    });
+    wortel.insertBefore(alles, vouwen[0]);
+  }
+  function naarAnker() {
+    var doel = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    var d = doel && doel.closest('details.vouw');
+    if (d && !d.open) { d.open = true; doel.scrollIntoView(); }
+  }
+  window.addEventListener('hashchange', naarAnker);
+  naarAnker();
+})();
+</script>
+{% endunless %}<footer class="site-footer">
   <div class="wrap-wide footer-row">
     <div class="footer-merk">
       <p class="naam">{% include logo.html donker=true w=36 h=24 %}Groen Liberaal Platform</p>

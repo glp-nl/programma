@@ -1,0 +1,26 @@
+---
+layout: default
+full: true
+---
+{%- comment %} Overzicht van alle punten, per thema, uit _data/punten.yml. De tabel in punten/README.md is voor wie op GitHub leest. {% endcomment -%}
+<section class="sectie">
+  <div class="wrap-wide">
+    <div class="sectie-kop"><div>
+      <p class="eyebrow">Het programma</p>
+      <h1 class="h2">Alle punten</h1>
+      <p class="inleiding">Per punt de hoofdlijn, de uitwerking, wat het kost en de sterkste tegenargumenten.</p>
+    </div></div>
+    {%- for t in site.data.punten.thema %}
+    <h2 class="thema-kop" id="{{ t.id }}"><a href="{{ '/themas/' | append: t.id | append: '/' | relative_url }}">{{ t.titel }}</a></h2>
+    <div class="raster-3">
+      {%- for p in t.punten %}
+      <a class="kaart lift" href="{{ '/punten/' | append: p.map | append: '/' | relative_url }}">
+        <p class="kaart-titel" style="font-size:24px">{{ p.titel }}</p>
+        <p class="breed">{{ p.zin | slice: 0 | upcase }}{{ p.zin | slice: 1, 600 }}</p>
+        <span class="verder">Lees verder</span>
+      </a>
+      {%- endfor %}
+    </div>
+    {%- endfor %}
+  </div>
+</section>

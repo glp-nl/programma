@@ -30,12 +30,12 @@ bento:
   <div class="paneel">
     <h2>Onze speerpunten</h2>
     <ul class="vinklijst">
-      <li>{{ vink }}<p style="margin:0"><strong>Werken loont.</strong> Geen toeslagen en minder belasting op werk.</p></li>
-      <li>{{ vink }}<p style="margin:0"><strong>Begroting op koers en toonaangevend in innovatie.</strong> Gezonde financiën en ruimte voor bedrijven die willen groeien.</p></li>
-      <li>{{ vink }}<p style="margin:0"><strong>Klimaat: de vervuiler betaalt.</strong> De opbrengst gaat terug naar huishoudens.</p></li>
-      <li>{{ vink }}<p style="margin:0"><strong>Grip op migratie.</strong> Werk als toegang en duidelijke regels voor wie wil blijven.</p></li>
-      <li>{{ vink }}<p style="margin:0"><strong>Sneller bouwen.</strong> Meer woningen; stikstof en stroomnet blokkeren het bouwen niet langer.</p></li>
-      <li>{{ vink }}<p style="margin:0"><strong>Betaalbare zorg.</strong> Zorg die betaalbaar blijft, met hulp dichtbij.</p></li>
+      <li>{{ vink }}<p style="margin:0"><strong>Werken loont.</strong><span class="breed"> Geen toeslagen en minder belasting op werk.</span></p></li>
+      <li>{{ vink }}<p style="margin:0"><strong>Begroting op koers en toonaangevend in innovatie.</strong><span class="breed"> Gezonde financiën en ruimte voor bedrijven die willen groeien.</span></p></li>
+      <li>{{ vink }}<p style="margin:0"><strong>Klimaat: de vervuiler betaalt.</strong><span class="breed"> De opbrengst gaat terug naar huishoudens.</span></p></li>
+      <li>{{ vink }}<p style="margin:0"><strong>Grip op migratie.</strong><span class="breed"> Werk als toegang en duidelijke regels voor wie wil blijven.</span></p></li>
+      <li>{{ vink }}<p style="margin:0"><strong>Sneller bouwen.</strong><span class="breed"> Meer woningen; stikstof en stroomnet blokkeren het bouwen niet langer.</span></p></li>
+      <li>{{ vink }}<p style="margin:0"><strong>Betaalbare zorg.</strong><span class="breed"> Zorg die betaalbaar blijft, met hulp dichtbij.</span></p></li>
     </ul>
     <a class="btn btn-tint" style="align-self:flex-start" href="#themas">Alle thema's</a>
   </div>
@@ -84,7 +84,7 @@ bento:
       <a class="kaart lift {{ stijl }}" href="{{ '/themas/' | append: t.id | append: '/' | relative_url }}">
         <div style="display:flex;flex-direction:column;gap:10px">
           <p class="kaart-titel">{{ t.titel }}</p>
-          <p>{{ t.zin }}</p>
+          <p class="breed">{{ t.zin }}</p>
         </div>
       </a>
       {%- endfor %}

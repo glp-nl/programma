@@ -15,6 +15,10 @@ defaults:
       type: publicaties
     values:
       layout: publicatie
+  - scope:
+      path: "punten/README.md"
+    values:
+      layout: punten
 plugins:
   - jekyll-readme-index
   - jekyll-relative-links

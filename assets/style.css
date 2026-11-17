@@ -99,6 +99,10 @@ a.kaart:hover { color: var(--inkt); }
 .kaart-groen p { color: var(--op-donker-zacht); }
 .kaart.kaart-groen .kaart-titel { color: var(--wit); }
 .kaart-tint { background: var(--tint); border-color: var(--tint); }
+.thema-kop { margin: 48px 0 16px; font-weight: 800; font-size: 26px; line-height: 1.15; letter-spacing: -.02em; }
+.sectie-kop + .thema-kop { margin-top: 0; }
+.thema-kop a { color: inherit; text-decoration: none; }
+.thema-kop a:hover { color: var(--zeegroen); }
 .raster-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--gap); }
 .raster-pub { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--gap); }
 
@@ -255,3 +259,51 @@ a.kaart:hover { color: var(--inkt); }
 .dl-knoppen { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto !important; padding-top: 8px; }
 .content .dl-knoppen a.btn { text-decoration: none; }
 .content .dl-knoppen a.btn-primair { color: var(--wit); }
+
+/* Telefoon: dezelfde pagina's, korter. De keuze gaat op schermbreedte, niet op het soort apparaat.
+   .breed is tekst die alleen op een breed scherm staat. Lange pagina's klappen per kop in (script in _layouts/default.html). */
+.content { overflow-wrap: break-word; }
+@media (max-width: 640px) {
+  .breed, .sectie-kop .inleiding, .band .inleiding, .stappen li > div > span, .raster-pub .kaart > p:not(.kaart-titel):not(.meta) { display: none; }
+
+  /* Kop: het menu op één regel, schuift opzij */
+  .header-row { gap: 0; padding-top: 6px; padding-bottom: 0; }
+  .brand { font-size: 17px; }
+  .menu { flex-wrap: nowrap; gap: 0; width: calc(100% + 2 * var(--gutter)); margin: 0 calc(-1 * var(--gutter)); padding: 0 28px 4px 6px; overflow-x: auto; scrollbar-width: none; -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); }
+  .menu::-webkit-scrollbar { display: none; }
+  .menu a { flex: none; padding: 0 10px; font-size: 14.5px; }
+  .menu .btn { display: none; }
+
+  /* Voorpagina */
+  .hero { padding-bottom: 40px; }
+  .hero-lead { font-size: 17px; }
+  .vinklijst { gap: 10px; }
+  .beloften { padding-bottom: 48px; }
+  .belofte { min-height: 0; padding: 22px; gap: 6px; }
+  .kaart.belofte .kaart-titel { font-size: 28px; }
+  .belofte p { font-size: 16px; }
+  .band { gap: 28px; }
+  .stappen li { align-items: center; padding: 12px 16px; gap: 14px; }
+  .stap-nr { width: 36px; height: 36px; font-size: 17px; }
+  .sectie-kop { margin-bottom: 20px; }
+  .thema-kop { margin: 32px 0 10px; font-size: 20px; }
+  .thema-kop + .raster-3 .kaart .verder { display: none; }
+  .bento { gap: 10px; }
+  .bento .kaart, .bento .groot { min-height: 0; padding: 16px 20px; }
+  .bento .kaart .kaart-titel, .bento .kaart.groot .kaart-titel { font-size: 20px; }
+  .raster-3 .kaart, .raster-pub .kaart { padding: 20px; }
+  .raster-3 .kaart:not(.belofte) .kaart-titel, .raster-pub .kaart-titel, .dl-raster .kaart-titel { font-size: 21px !important; }
+
+  /* Lange pagina's: elke kop is een uitklapper */
+  .content h1 { font-size: 1.9rem; }
+  .vouw { border-top: 1px solid var(--lijn-sterk); }
+  .vouw:last-of-type { border-bottom: 1px solid var(--lijn-sterk); }
+  .vouw > summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; padding: 8px 0; cursor: pointer; list-style: none; }
+  .vouw > summary::-webkit-details-marker { display: none; }
+  .vouw > summary::after { content: ""; flex: none; width: 9px; height: 9px; margin: 0 6px 4px; border-right: 2.5px solid var(--zeegroen); border-bottom: 2.5px solid var(--zeegroen); transform: rotate(45deg); }
+  .vouw[open] > summary::after { margin-bottom: -4px; transform: rotate(-135deg); }
+  .content .vouw > summary h2, .punt .vouw > summary h2#kritiek-en-tegenargumenten { margin: 0; padding: 0; border: 0; font-size: 1.15rem; line-height: 1.25; }
+  .vouw[open] { padding-bottom: 1rem; }
+  .punt .vouw > summary:has(#kritiek-en-tegenargumenten) ~ ul { background: var(--tint-2); border-radius: var(--r-kaart); padding: 20px 24px 20px 44px; border: 1px solid var(--lijn); }
+  .vouw-alles { min-height: var(--klik); margin: 1.5rem 0 .75rem; padding: 0 18px; border: 0; border-radius: var(--r-pil); background: var(--tint); color: var(--zeegroen-diep); font: 600 15px var(--font-tekst); cursor: pointer; }
+}
