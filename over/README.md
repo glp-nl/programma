@@ -6,6 +6,8 @@ Het Groen Liberaal Platform (GLP) maakt open source politiek. Het [programma](..
 
 Groen staat voor: de vervuiler betaalt en de opbrengst gaat terug naar huishoudens. Vrij staat voor de vrijheid om te werken, te ondernemen en je eigen keuzes te maken, met een overheid die dient in plaats van betuttelt. Eerlijk staat voor gezonde financiën en open kaart over wat iets kost en wat ertegen pleit.
 
+Een idee is geslaagd als een partij het overneemt en de bron noemt. Wat er met onze ideeën gebeurt, houden we bij op [Overgenomen](../overgenomen/README.md). Ook wij moeten ons bewijzen.
+
 <a id="ai"></a>
 
 ## AI en eigen oordeel

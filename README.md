@@ -20,7 +20,7 @@ Mensen weten zelf het beste wat goed is voor hun gezin, hun bedrijf en hun toeko
 
 Het Groen Liberaal Platform maakt open source politiek, voor nu en de volgende generatie. De term komt uit de softwarewereld. Daar is de broncode van een programma openbaar, zodat iedereen kan zien hoe het werkt, fouten kan melden en verbeteringen kan voorstellen. Wij doen dat met een politiek programma.
 
-Alles is openbaar, ook de rekensom en de kritiek. Iedereen kan een verbetering voorstellen en elke wijziging blijft zichtbaar. Het programma is een ideeënbank waar partijen vrij uit mogen putten, als ze de bron noemen. Zo zijn ideeën het meest waard.
+Alles is openbaar, ook de rekensom en de kritiek. Iedereen kan een verbetering voorstellen en elke wijziging blijft zichtbaar. Het programma is een ideeënbank waar partijen vrij uit mogen putten, als ze de bron noemen. Een idee is geslaagd als een partij het overneemt. Wat er met onze ideeën gebeurt, houden we bij op [Overgenomen](overgenomen/README.md).
 
 ## Het programma in 37 punten
 
