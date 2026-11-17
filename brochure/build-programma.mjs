@@ -85,7 +85,7 @@ delen.push({ id: 'bronnen', html: wit(`<p class="eyebrow">Achtergrond</p><h1 cla
   ${md(lees('achtergrond/bronnen.md').replace(/^# .+\n/, ''))}`) });
 delen.push({ id: 'achter', groen: true, html: groen(`
   <div style="margin-top:auto;display:flex;flex-direction:column;gap:22px;max-width:560px">
-    <p class="groot">Lees mee, geef kritiek en schrijf mee.</p>
+    <p class="groot">Lees mee, reken na en schrijf mee.</p>
     <p style="margin:0;font-size:17px;line-height:1.55">Dit programma is open. Iedereen kan voorstellen doen, en partijen mogen er vrij uit putten. De actuele versie, met de rekenhulp en alle bronnen, staat online.</p>
     <div class="url">glu-nl.github.io/programma</div>
     <div class="streep"></div>

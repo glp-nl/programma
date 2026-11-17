@@ -129,18 +129,23 @@ python3 rekenhulp.py --hypotheek
 | Mark en Fatima, hypotheek 320.000 | annuiteit uit 2026 | −2.510 | +1.030 | +1.370 | +1.200 |
 | Mark en Fatima, hypotheek 320.000 | annuiteit uit 2019 | −2.510 | +1.300 | +2.360 | +2.190 |
 | Mark en Fatima, hypotheek 320.000 | aflossingsvrij uit 2010 | −2.510 | +610 | +3.400 | +3.230 |
+| Mark en Fatima, hypotheek 320.000 | koopt in 2028, na de invoering | −2.510 | −690 | +1.110 | +940 |
 | Gezin, twee werkenden, hypotheek 360.000 | annuiteit uit 2026 | −2.790 | +1.960 | +2.220 | +2.050 |
 | Gezin, twee werkenden, hypotheek 360.000 | annuiteit uit 2019 | −2.790 | +2.320 | +3.520 | +3.340 |
 | Gezin, twee werkenden, hypotheek 360.000 | aflossingsvrij uit 2010 | −2.790 | +1.420 | +4.880 | +4.710 |
+| Gezin, twee werkenden, hypotheek 360.000 | koopt in 2028, na de invoering | −2.790 | −440 | +1.880 | +1.710 |
 | Eenverdiener, hypotheek 250.000 | annuiteit uit 2026 | −2.520 | +780 | +970 | +850 |
 | Eenverdiener, hypotheek 250.000 | annuiteit uit 2019 | −2.520 | +1.030 | +1.870 | +1.750 |
 | Eenverdiener, hypotheek 250.000 | aflossingsvrij uit 2010 | −2.520 | +410 | +2.820 | +2.700 |
+| Eenverdiener, hypotheek 250.000 | koopt in 2028, na de invoering | −2.520 | −870 | +740 | +620 |
 | Alleenstaand, hypotheek 250.000 | annuiteit uit 2026 | −3.240 | −200 | −280 | −370 |
 | Alleenstaand, hypotheek 250.000 | annuiteit uit 2019 | −3.240 | −30 | +490 | +390 |
 | Alleenstaand, hypotheek 250.000 | aflossingsvrij uit 2010 | −3.240 | −450 | +1.300 | +1.200 |
+| Alleenstaand, hypotheek 250.000 | koopt in 2028, na de invoering | −3.240 | −1.850 | −470 | −570 |
 | Gezin, hypotheek 770.000 | annuiteit uit 2026 | −10.990 | −3.110 | −3.210 | −3.460 |
 | Gezin, hypotheek 770.000 | annuiteit uit 2019 | −10.990 | −2.640 | −1.190 | −1.440 |
 | Gezin, hypotheek 770.000 | aflossingsvrij uit 2010 | −10.990 | −3.830 | +1.430 | +1.090 |
+| Gezin, hypotheek 770.000 | koopt in 2028, na de invoering | −10.990 | −7.330 | −3.730 | −3.980 |
 
 Per jaar, zonder overgangsgarantie en zonder btw op horeca, in prijzen van 2026. Rente als deel van de rente in 2026: annuiteit uit 2026: 66% in 2035, 36% in 2044; annuiteit uit 2019: 56% in 2035, 18% in 2044; aflossingsvrij uit 2010: 81% in 2035, 0% in 2044.
 
@@ -150,12 +155,14 @@ Per jaar, zonder overgangsgarantie en zonder btw op horeca, in prijzen van 2026.
 - de WOZ-waarde stijgt 3,8% per jaar, het gemiddelde van 2005 tot 2026: van 200.000 naar 438.000 euro ([CBS 37610](https://opendata.cbs.nl/ODataApi/OData/37610) en [CBS 85036NED](https://www.cbs.nl/nl-nl/cijfers/detail/85036NED)). Van 2019 tot 2026 was het 8% per jaar; dat trekken we niet door;
 - inflatie 2,3% per jaar, zoals in het schuldpad. Tarieven, kortingen en inkomens blijven in prijzen van 2026 gelijk; een vast rentebedrag wordt dus elk jaar minder waard;
 - de aftrek bij geen of een kleine eigenwoningschuld bouwt af zoals nu in de wet staat: ruim 71% in 2026, elk jaar 4,8 procentpunt minder, nul in 2041 ([Wijzer in geldzaken](https://www.wijzeringeldzaken.nl/actueel/veranderingen-in-2026-op-het-gebied-van-wonen/dit-verandert-er-in-2026-op-het-gebied-van-wonen.pdf));
-- renteaftrek hooguit dertig jaar; daardoor heeft een aflossingsvrije lening uit 2010 in 2044 ook zonder ons plan geen aftrek meer ([NOS](https://nos.nl/l/2614217), nieuwsbericht; primaire bron nog toevoegen);
+- renteaftrek hooguit dertig jaar; daardoor heeft een aflossingsvrije lening uit 2010 in 2044 ook zonder ons plan geen aftrek meer ([Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/nl/koopwoning/content/hypotheekrente-aftrekken));
 - bijna 40% van de hypotheekschuld is aflossingsvrij ([DNB, maart 2026](https://www.dnb.nl/algemeen-nieuws/persbericht-2026/verruiming-leennormen-voor-huizenkopers-onwenselijk/)); daarom staat dat profiel er apart bij.
 
 **Wat dit laat zien.** Met een gewone hypotheek die wordt afgelost, komt een gezin ook zonder aftrek op een plus uit. Een alleenstaande die net kocht, levert een paar honderd euro in. Een hypotheek van 770.000 euro kost ruim 3.000 euro per jaar. De voorbeelden in de hoofdtabel gaan uit van een annuïteit uit 2026: net gekocht, de voorzichtige aanname.
 
-**Wat er niet in zit.** Wie verhuist en bijleent, krijgt over het extra deel geen aftrek. Nieuwe kopers krijgen geen aftrek en zitten niet in de voorbeelden. De rente bij een renteherziening kan hoger of lager uitvallen. Het percentage van het forfait wordt elk jaar bijgesteld; volgt de bijtelling de huren (2,8% per jaar, [CBS 70675ned](https://opendata.cbs.nl/ODataApi/OData/70675ned)) in plaats van de WOZ-waarde, dan scheelt dat 100 tot 350 euro per jaar, zie de laatste kolom. Dit is een eigen rekensom die een econoom moet nalopen.
+**Wie na de invoering koopt.** Het laatste profiel in de tabel koopt in 2028 en krijgt vanaf de eerste dag geen aftrek en geen forfait. Het eerste jaar geldt nog het oude stelsel. Dan scheelt het een huishouden met een gewone hypotheek 3.700 tot 6.300 euro per jaar, en bij 770.000 euro 9.800 euro. Dat is meer dan de aftrek zelf, omdat een hoger belastbaar inkomen ook de huidige kortingen en het kindgebonden budget verlaagt. Na acht jaar is het door de aflossing en het nieuwe stelsel 400 tot 1.900 euro. In 2044 staan gezinnen op een plus en levert een alleenstaande nog ongeveer 500 euro in. De eerste jaren zijn voor nieuwe kopers dus het zwaarst.
+
+**Wat er niet in zit.** Wie verhuist en bijleent, krijgt over het extra deel geen aftrek. Het effect op de huizenprijzen zit er ook niet in; voor nieuwe kopers is dat juist het tegenwicht. De rente bij een renteherziening kan hoger of lager uitvallen. Het percentage van het forfait wordt elk jaar bijgesteld; volgt de bijtelling de huren (2,8% per jaar, [CBS 70675ned](https://opendata.cbs.nl/ODataApi/OData/70675ned)) in plaats van de WOZ-waarde, dan scheelt dat 100 tot 350 euro per jaar, zie de laatste kolom. Dit is een eigen rekensom die een econoom moet nalopen.
 
 ## Wat kost het voor heel Nederland?
 

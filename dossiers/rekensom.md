@@ -20,9 +20,9 @@ Zo loopt de schuld volgens het [schuldpad in de rekenhulp](../rekenhulp/README.m
 
 **Gevoeligheid in het middenscenario.** Bij een procentpunt minder groei vanaf 2028 komt de schuld op 51,4%, boven de grens. Bij een procentpunt hogere rente op nieuwe leningen zijn de rentelasten in 2035 ongeveer 26,8 in plaats van 21,5 miljard; dat verschil moet extra worden bezuinigd om het pad te halen.
 
-**Wat dit betekent.** De grens van 50% past in het middenscenario. Bij lagere groei of een tegenvallend pakket komt de schuld erboven; dan grijpt de schuldenrem in. Welke keuze dan voorligt, staat in [SAMENHANG.md](../SAMENHANG.md).
+**Wat dit betekent.** De grens van 50% past in het middenscenario. Bij lagere groei of een tegenvallend pakket komt de schuld erboven; dan grijpt de schuldenrem in. Welke keuze dan voorligt, staat in het werkdocument van de redactie.
 
-**Wat niet in de opgave zit.** De Miljoenennota raamt tot 2031. Daarna lopen zorg en AOW door de vergrijzing verder op: zonder nieuw beleid kan het tekort in 2040 [4,4% zijn]({MN}). Die oploop staat niet als opgave in punt 6. De hogere AOW-leeftijd en de zorgnorm in de tabel vangen een deel op; hoeveel, moet een doorrekening laten zien. Rente, groei en eenmalige uitgaven moet een econoom nalopen.
+**Wat niet in de opgave zit.** De Miljoenennota raamt tot 2031. Daarna lopen zorg en AOW door de vergrijzing verder op: zonder nieuw beleid kan het tekort in 2040 [4,4% zijn](https://www.rijksfinancien.nl/miljoenennota/2027). Die oploop staat niet als opgave in punt 6. De hogere AOW-leeftijd en de zorgnorm in de tabel vangen een deel op; hoeveel, moet een doorrekening laten zien. Rente, groei en eenmalige uitgaven moet een econoom nalopen.
 
 ## Wat ontbreekt
 

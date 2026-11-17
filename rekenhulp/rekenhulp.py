@@ -554,7 +554,9 @@ def hypotheek():
     ]
     profielen = [("annuiteit uit 2026", dict(hypotheek_start=2026)),
                  ("annuiteit uit 2019", dict(hypotheek_start=2019)),
-                 ("aflossingsvrij uit 2010", dict(hypotheek_start=2010, hypotheek_vorm="aflossingsvrij"))]
+                 ("aflossingsvrij uit 2010", dict(hypotheek_start=2010, hypotheek_vorm="aflossingsvrij")),
+                 ("koopt in 2028, na de invoering", dict(hypotheek_start=2028))]
+    nieuw = "koopt in 2028, na de invoering"   # nieuwe hypotheek: vanaf de eerste dag geen aftrek en geen forfait
 
     def e(x):
         v = int(round(x, -1))
@@ -572,8 +574,13 @@ def hypotheek():
         vast = glp_huishouden(h, GE)["netto"] - nu_huishouden(h)["netto"]
         for naam, prof in profielen:
             hp = replace(h, **prof)
-            print(f"| {h.naam} | {naam} | {e(vast)} | {e(verschil(hp, H['jaar_acht'], G8))} "
+            g8 = dict(G8, hra_rest=0.0) if naam == nieuw else G8
+            print(f"| {h.naam} | {naam} | {e(vast)} | {e(verschil(hp, H['jaar_acht'], g8))} "
                   f"| {e(verschil(hp, H['jaar_eind'], GE))} | {e(verschil(hp, H['jaar_eind'], GE, H['huur_groei']))} |")
+    print("\nWie in 2028 koopt, het eerste jaar: nog het oude stelsel, maar zonder aftrek en zonder forfait.")
+    for h in hs:
+        hj = hypotheek_in_jaar(replace(h, hypotheek_start=2028), 2028)
+        print(f"  {h.naam}: {e(nu_huishouden(hj, eigenwoning=0.0)['netto'] - nu_huishouden(hj)['netto'])}")
     print("\nRente als deel van de rente in 2026, in prijzen van 2026:")
     for naam, prof in profielen:
         hp = replace(hs[0], **prof)

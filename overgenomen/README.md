@@ -12,7 +12,7 @@ Het Groen Liberaal Platform maakt open source politiek. Partijen mogen vrij uit 
 | Afgesproken | Het idee staat in een coalitieakkoord of is door de Kamer aangenomen |
 | Ingevoerd | Het idee is wet of beleid geworden |
 
-Een idee hoeft niet letterlijk te worden overgenomen. Het telt als de kern herkenbaar is en de bron wordt genoemd, zoals de [licentie](../LICENSE) vraagt.
+Een idee hoeft niet letterlijk te worden overgenomen. Het telt als de kern herkenbaar is en de bron wordt genoemd, zoals de [licentie](https://creativecommons.org/licenses/by/4.0/deed.nl) vraagt.
 
 ## Stand
 

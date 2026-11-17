@@ -32,7 +32,7 @@ Volgens Estland zelf bespaart het systeem elk jaar meer dan 1.300 jaar aan werkt
 
 Nederland heeft geen gebrek aan computers. Het heeft te veel regelingen. Elke toeslag, aftrekpost en uitzondering heeft eigen voorwaarden en een eigen systeem. Wie zoiets automatiseert, automatiseert vooral de ingewikkeldheid.
 
-Daar komt het vertrouwen bij. Het toeslagensysteem selecteerde mensen op nationaliteit. De rechter [verbood het opsporingssysteem SyRI](https://www.accountant.nl/nieuws/2020/3/uwv-bekijkt-wettigheid-opsporingssystemen-voor-fraudeurs/) in 2020. Een overheid die digitaal wil werken, moet eerst laten zien dat ze zich aan regels houdt.
+Daar komt het vertrouwen bij. Het toeslagensysteem selecteerde mensen op nationaliteit. De rechter [verbood het opsporingssysteem SyRI](https://www.rijksoverheid.nl/ministeries/ministerie-van-sociale-zaken-en-werkgelegenheid/nieuws/2020/02/05/reactie-ministerie-van-sociale-zaken-en-werkgelegenheid-op-uitspraak-rechter-over-inzet-syri) in 2020. Een overheid die digitaal wil werken, moet eerst laten zien dat ze zich aan regels houdt.
 
 ## Wat wij willen
 
@@ -78,6 +78,6 @@ Een overheid die je gegevens kent, hoeft je niet lastig te vallen. Een overheid 
 - [e-Estonia: X-Road](https://e-estonia.com/service/interoperability-services/) – gegevensuitwisseling sinds 2001, gegevens één keer aanleveren, meer dan 1.345 jaar werktijd per jaar bespaard, open source
 - [RIA, Estse dienst voor informatiesystemen: Data Tracker](https://ria.ee/en/state-information-system/people-centred-data-exchange/data-tracker) – burgers zien op het portaal eesti.ee wat er met hun gegevens is gedaan
 - [Digital Iceland: Straumurinn](https://island.is/en/o/digital-iceland/straumurinn-x-road) – IJsland gebruikt dezelfde uitwisseling sinds 2018, samen met Estland en Finland
-- [Accountant.nl: rechter verbiedt SyRI](https://www.accountant.nl/nieuws/2020/3/uwv-bekijkt-wettigheid-opsporingssystemen-voor-fraudeurs/) – uitspraak van 2020; nieuwsbericht, primaire bron nog toevoegen
+- [Rijksoverheid: reactie op de uitspraak over SyRI](https://www.rijksoverheid.nl/ministeries/ministerie-van-sociale-zaken-en-werkgelegenheid/nieuws/2020/02/05/reactie-ministerie-van-sociale-zaken-en-werkgelegenheid-op-uitspraak-rechter-over-inzet-syri) – rechtbank Den Haag, 5 februari 2020, ECLI:NL:RBDHA:2020:865
 - [Algoritmeregister van de overheid](https://algoritmes.overheid.nl)
 - Groen Liberaal Platform, programma: punt 5 (Een kleinere overheid), punt 8 (Rechtsstaat en vrijheid), punt 24 (Digitale overheid en AI) en het dossier Uitvoering
