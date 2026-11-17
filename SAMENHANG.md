@@ -37,6 +37,15 @@ Knoppen, niet gekozen:
 
 Elke verzachting kost geld bij een middenscenario dat al circa 3 miljard tekortkomt. Hangt daarom samen met de tekortnorm hierboven: wie de aftrek spaart, moet zeggen waar 3 tot 7 miljard vandaan komt, of een hoger tekort accepteren.
 
+**Eenmanszaak of bv: het Estse model maakt de bv tot uitweg.** Opgemerkt op 17 november 2026, vraagt een keuze. Punt 1 belooft één regime voor werknemers en zelfstandigen. Punt 4 laat winst die in de bv blijft onbelast.
+
+- Wat al geregeld is: uitgekeerde winst wordt belast als werk, privé-uitgaven en leningen via de bv tellen als uitkering en beleggen in de bv telt als beleggen privé.
+- Wat ontbreekt: het programma noemt geen gebruikelijk loon voor de directeur en de buffer heet alleen "redelijk". Wie veel verdient en weinig nodig heeft, neemt een laag loon en laat de rest onbelast staan. Een eenmanszaak betaalt over dezelfde winst tot 49,5%. Punt 4 noemt dit onder de kritiek ("Uitstel zonder einde") en zegt dat de aansluiting tussen eenmanszaak, bv en holding nog niet is uitgewerkt.
+- In de tijd: de eerste jaren wordt de bv minder aantrekkelijk, want het lage vpb-tarief verdwijnt eerder. Zodra het Estse model er is, slaat het om.
+- Voorbeeld uit de rekenhulp (eigen aannames): twee zzp'ers met 150.000 en 100.000 euro winst, twee kinderen van 6 en 9, 28.000 euro hypotheekrente en een WOZ van 900.000 euro. Besteedbaar nu 176.759 euro, na acht jaar 170.833 (−2.177) en in het eindbeeld 162.764 (−6.891), zonder de latere stap naar twee schijven. Juist deze groep heeft dus een reden om naar een bv te kijken.
+- Kiezen: (a) het gebruikelijk loon blijft en de buffer krijgt een grens, bijvoorbeeld een jaaromzet of een vast bedrag, (b) een bv die vooral de arbeid van de eigenaar verkoopt, wordt belast als eenmanszaak, of (c) zo laten en eerlijk benoemen dat ondernemers met een bv belasting kunnen uitstellen. Voorstel: a, en de grens van de buffer voorleggen aan de fiscalist. Die vraag staat al open in het dossier Vermogen.
+- Raakt: punt 1, punt 4, dossier Vermogen en de vragen voor de jurist en de econoom in `toetsing/`.
+
 ## Besluiten 16 november 2026
 
 | Keuze | Besluit | Verwerkt |
