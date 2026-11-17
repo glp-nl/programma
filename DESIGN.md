@@ -57,7 +57,7 @@ Twee overlappende ringen. Op licht: diep zeegroen en zeegroen ([logo.svg](assets
 
 ## Toegankelijkheid
 
-Echte knoppen en links, `aria-pressed` op keuzeknoppen, `aria-live` op uitkomsten, een zichtbare focusrand in zeegroen, en alles werkt op 360px breed. Alleen de rekenhulp gebruikt een script: de korte op de voorpagina en de pagina met vrije invoer (`reken/`). Die pagina rekent alles in de browser uit en verstuurt niets. De rest van de site werkt zonder JavaScript.
+Echte knoppen en links, `aria-pressed` op keuzeknoppen, `aria-live` op uitkomsten, een zichtbare focusrand in zeegroen, en alles werkt op 360px breed. Alleen de rekenhulp op de voorpagina gebruikt een script. Die rekent alles in de browser uit en verstuurt niets. De rest van de site werkt zonder JavaScript.
 
 ## Brochure en pdf's
 

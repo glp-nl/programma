@@ -128,75 +128,221 @@ bento:
   </div>
 </section>
 
-<section id="reken" class="sectie">
-  <div class="wrap-wide reken">
-    <div>
+<section id="reken" class="sectie" aria-labelledby="rk-titel">
+  <div class="wrap-wide rk">
+    <div class="rk-kop">
       <p class="eyebrow">Rekenhulp</p>
-      <h2 class="h2">Reken het zelf uit.</h2>
-      <p class="inleiding">Wat betekent het programma voor jouw huishouden? We laten het eerlijk zien: bij de invoering en op termijn. De berekening is openbaar en na te rekenen.</p>
+      <h2 class="h2" id="rk-titel">Reken het zelf uit.</h2>
+      <p class="inleiding">Vul je eigen huishouden in en zie wat ons plan voor jou betekent. Alles wordt in je browser uitgerekend. We slaan niets op en sturen niets door.</p>
     </div>
-    <div class="paneel">
-      <div>
-        <h3>Kies je situatie</h3>
-        <p class="meta">Huishouden en bruto huishoudinkomen.</p>
+
+    <div class="reken rk-rij">
+      <form class="paneel" id="rk-form" novalidate>
+        <div>
+          <h3>Jouw huishouden</h3>
+          <p class="meta">Bedragen bruto per jaar, in euro's van nu.</p>
+        </div>
+
+        <fieldset>
+          <legend>Huishouden</legend>
+          <div class="pillen" data-keuze="partner">
+            <button type="button" class="pil" data-w="0" aria-pressed="false">Alleen</button>
+            <button type="button" class="pil" data-w="1" aria-pressed="true">Met partner</button>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Jouw inkomen</legend>
+          <div class="pillen" data-keuze="soort1">
+            <button type="button" class="pil" data-w="loon" aria-pressed="true">Loondienst</button>
+            <button type="button" class="pil" data-w="winst" aria-pressed="false">Zelfstandige</button>
+            <button type="button" class="pil" data-w="pensioen" aria-pressed="false">AOW en pensioen</button>
+          </div>
+          <div class="velden">
+            <label class="veld">Bruto per jaar<input type="number" id="rk-ink1" inputmode="numeric" min="0" max="1000000" step="1000" value="55000"></label>
+          </div>
+        </fieldset>
+
+        <fieldset id="rk-partner">
+          <legend>Inkomen van je partner</legend>
+          <div class="pillen" data-keuze="soort2">
+            <button type="button" class="pil" data-w="loon" aria-pressed="true">Loondienst</button>
+            <button type="button" class="pil" data-w="winst" aria-pressed="false">Zelfstandige</button>
+            <button type="button" class="pil" data-w="pensioen" aria-pressed="false">AOW en pensioen</button>
+          </div>
+          <div class="velden">
+            <label class="veld">Bruto per jaar <small>0 als je partner geen inkomen heeft</small><input type="number" id="rk-ink2" inputmode="numeric" min="0" max="1000000" step="1000" value="32000"></label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Kinderen</legend>
+          <div class="velden">
+            <label class="veld">Aantal kinderen tot 18 jaar<input type="number" id="rk-kinderen" inputmode="numeric" min="0" max="8" step="1" value="2"></label>
+          </div>
+          <div class="velden" id="rk-leeftijden"></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Wonen</legend>
+          <div class="pillen" data-keuze="wonen">
+            <button type="button" class="pil" data-w="huur" aria-pressed="false">Huur</button>
+            <button type="button" class="pil" data-w="koop" aria-pressed="true">Koop</button>
+          </div>
+          <div class="velden" id="rk-huur" hidden>
+            <label class="veld">Huurtoeslag per maand <small>0 als je die niet krijgt</small><input type="number" id="rk-huurtoeslag" inputmode="numeric" min="0" max="600" step="10" value="0"></label>
+          </div>
+          <div id="rk-koop">
+            <div class="velden">
+              <label class="veld">Hypotheekschuld<input type="number" id="rk-schuld" inputmode="numeric" min="0" max="3000000" step="5000" value="320000"></label>
+              <label class="veld">Rente in procenten<input type="number" id="rk-rente" inputmode="decimal" min="0" max="12" step="0.1" value="3.4"></label>
+              <label class="veld">WOZ-waarde<input type="number" id="rk-woz" inputmode="numeric" min="0" max="5000000" step="5000" value="450000"></label>
+              <label class="veld">Jaar van afsluiten<input type="number" id="rk-start" inputmode="numeric" min="1990" max="2026" step="1" value="2026"></label>
+            </div>
+            <div class="pillen" data-keuze="vorm" style="margin-top:12px">
+              <button type="button" class="pil" data-w="annuiteit" aria-pressed="true">Ik los af</button>
+              <button type="button" class="pil" data-w="aflossingsvrij" aria-pressed="false">Aflossingsvrij</button>
+            </div>
+          </div>
+        </fieldset>
+      </form>
+
+      <div class="paneel rk-uit" id="rk-uitkomst">
+        <div>
+          <h3>Wat het voor jou betekent</h3>
+          <p class="meta">Wat je overhoudt, vergeleken met de regels van nu.</p>
+        </div>
+        <div aria-live="polite" class="rk-live">
+          <p class="meta" id="rk-nu" style="font-weight:600;color:var(--tekst)">Vul je gegevens in.</p>
+          <div class="uitkomst" id="rk-acht">
+            <p class="kop">Met ons plan houd je per jaar</p>
+            <p class="bedrag">–</p>
+            <p class="noot" id="rk-acht-noot"></p>
+            <p class="noot" id="rk-uitleg"></p>
+          </div>
+          <p class="rk-later-kop">En daarna?</p>
+          <div class="rk-later" id="rk-later">
+            <p><strong>Als alle aftrekposten weg zijn</strong><span>De tijdelijke heffingen zijn dan ook vervallen.</span></p>
+            <p class="rk-later-bedrag">–</p>
+          </div>
+          <div class="rk-later" id="rk-twee">
+            <p><strong>Als daarna de belasting omlaag gaat</strong><span>Naar 35% en 45%. Alleen als het tekort onder de 1% zit.</span></p>
+            <p class="rk-later-bedrag">–</p>
+          </div>
+        </div>
       </div>
-      <fieldset>
-        <legend>Huishouden</legend>
-        <div class="pillen" id="hh">
-          {%- for h in site.data.rekenhulp.huishoudens %}
-          <button type="button" class="pil" data-i="{{ forloop.index0 }}" aria-pressed="{% if forloop.index0 == 2 %}true{% else %}false{% endif %}">{{ h }}</button>
-          {%- endfor %}
-        </div>
-      </fieldset>
-      <fieldset>
-        <legend>Bruto inkomen per jaar</legend>
-        <div class="pillen" id="ink">
-          {%- for x in site.data.rekenhulp.inkomens %}
-          <button type="button" class="pil" data-i="{{ forloop.index0 }}" aria-pressed="{% if forloop.index0 == 3 %}true{% else %}false{% endif %}">€ {{ x | divided_by: 1000 }}.000</button>
-          {%- endfor %}
-        </div>
-      </fieldset>
-      <div aria-live="polite" style="display:flex;flex-direction:column;gap:10px">
-        <p class="meta" id="r-label" style="font-weight:600;color:var(--tekst)">Kies een huishouden en een inkomen.</p>
-        <div class="uitkomsten">
-          <div class="uitkomst"><p class="kop">Bij invoering</p><p class="bedrag" id="r-start">–</p><p class="noot" id="r-start-noot"></p></div>
-          <div class="uitkomst termijn" id="r-lang"><p class="kop">Op termijn</p><p class="bedrag" id="r-lang-bedrag">–</p><p class="noot" id="r-lang-noot"></p></div>
-        </div>
-      </div>
-      <noscript><p class="meta">Zonder JavaScript: de hele tabel staat in <a href="{{ '/punten/01-belasting/' | relative_url }}">punt 1</a>.</p></noscript>
-      <p class="klein">Werkhypothese, indicatief: belasting, kortingen, toeslagen en kindregelingen samen, na acht jaar. Zonder hypotheekrenteaftrek en btw. Niet doorgerekend door het CPB. <a href="{{ '/reken/' | relative_url }}">Vul je eigen huishouden in</a>.</p>
+    </div>
+    <div class="rk-toelichting">
+      <noscript><p class="meta">Deze rekenhulp werkt met JavaScript. Zonder JavaScript staat de tabel per huishouden in <a href="{{ '/punten/01-belasting/' | relative_url }}">punt 1</a>.</p></noscript>
+      <p class="klein">Het eerste bedrag is de stand na acht jaar: het nieuwe stelsel is in jaar 3 en 4 ingevoerd en de hypotheekrenteaftrek is voor 40% afgebouwd. Werkhypothese, indicatief. Belasting, kortingen, toeslagen en kindregelingen samen, en bij een koophuis de aftrek en het eigenwoningforfait. Zonder btw op horeca, zonder kindtegoed en zonder overgangsgarantie. Niet doorgerekend door het CPB. De <a href="{{ '/rekenhulp/' | relative_url }}">technische uitleg</a> met alle aannames en bronnen staat apart, en de <a href="{{ site.github_repo }}/tree/main/rekenhulp">broncode</a> staat op GitHub.</p>
     </div>
   </div>
 </section>
 
+<a class="rk-balk" id="rk-balk" href="#rk-uitkomst" hidden><span>Met ons plan</span><strong id="rk-balk-bedrag">–</strong><span class="rk-balk-meer">Bekijk alles</span></a>
+
+<script src="{{ '/assets/rekenhulp.js' | relative_url }}"></script>
 <script>
 (function () {
-  var d = {{ site.data.rekenhulp | jsonify }};
-  var hh = 2, ink = 3;
-  function eur(v) { return Math.abs(v).toLocaleString('nl-NL'); }
-  function toon() {
-    var v = d.tabel[hh][ink];
-    var neg = v < 0, pos = v > 0;
-    document.getElementById('r-label').textContent = d.huishoudens[hh] + ', € ' + eur(d.inkomens[ink]) + ' bruto per jaar';
-    document.getElementById('r-start').textContent = neg ? 'Nooit minder' : (pos ? '+ € ' + eur(v) : '€ 0');
-    document.getElementById('r-start-noot').textContent = neg ? 'De overgangsgarantie past het verschil de eerste jaren automatisch bij.' : 'Per jaar, direct vanaf de invoering.';
-    document.getElementById('r-lang-bedrag').textContent = (pos ? '+ € ' : neg ? '− € ' : '€ ') + eur(v) + ' per jaar';
-    document.getElementById('r-lang-noot').textContent = neg ? 'Aftrekposten en toeslagen verdwijnen; daar staat een simpelere belasting tegenover. Dit verschil willen we nog verkleinen.' : 'Per jaar, ook na de overgangsperiode.';
-    document.getElementById('r-lang').className = 'uitkomst termijn' + (neg ? ' negatief' : '');
+  var model = {{ site.data.rekenmodel | jsonify }};
+  var m = GLPRekenhulp.maak(model);
+  var st = { partner: '1', soort1: 'loon', soort2: 'loon', wonen: 'koop', vorm: 'annuiteit' };
+  var el = function (id) { return document.getElementById(id); };
+  function getal(id, laag, hoog) {
+    var v = parseFloat(String(el(id).value).replace(',', '.'));
+    if (!isFinite(v)) v = 0;
+    return Math.min(Math.max(v, laag), hoog);
   }
-  function kies(id, zet) {
-    var knoppen = document.querySelectorAll('#' + id + ' .pil');
+  function eur(v) { return Math.round(Math.abs(v) / 10) * 10; }
+  function bedrag(v) {
+    var r = eur(v);
+    return (r === 0 ? '€ ' : v > 0 ? '+ € ' : '− € ') + r.toLocaleString('nl-NL');
+  }
+  function persoon(soort, bruto) {
+    if (soort === 'winst') return { winst: bruto, urencriterium: true };
+    if (soort === 'pensioen') return { pensioen: bruto, aow_leeftijd: true };
+    return { loon: bruto };
+  }
+  function leeftijden() {
+    var n = getal('rk-kinderen', 0, 8), vak = el('rk-leeftijden'), oud = vak.querySelectorAll('input'), i;
+    var waarden = [];
+    for (i = 0; i < oud.length; i++) waarden.push(oud[i].value);
+    var std = [6, 9, 12, 15, 3, 1, 10, 16];
+    vak.innerHTML = '';
+    for (i = 0; i < n; i++) {
+      var l = document.createElement('label');
+      l.className = 'veld';
+      l.textContent = 'Leeftijd kind ' + (i + 1);
+      var inp = document.createElement('input');
+      inp.type = 'number'; inp.min = 0; inp.max = 17; inp.step = 1; inp.inputMode = 'numeric';
+      inp.value = waarden[i] !== undefined ? waarden[i] : std[i];
+      inp.addEventListener('input', toon);
+      l.appendChild(inp); vak.appendChild(l);
+    }
+  }
+  function gewoon(v) {
+    var r = eur(v);
+    return r === 0 ? 'ongeveer evenveel' : '€ ' + r.toLocaleString('nl-NL') + (v > 0 ? ' meer' : ' minder');
+  }
+  function toon() {
+    var koop = st.wonen === 'koop', metPartner = st.partner === '1';
+    el('rk-partner').hidden = !metPartner;
+    el('rk-huur').hidden = koop;
+    el('rk-koop').hidden = !koop;
+    var personen = [persoon(st.soort1, getal('rk-ink1', 0, 1000000))];
+    if (metPartner) personen.push(persoon(st.soort2, getal('rk-ink2', 0, 1000000)));
+    var kinderen = [], inv = el('rk-leeftijden').querySelectorAll('input'), i;
+    for (i = 0; i < inv.length; i++) kinderen.push(Math.min(Math.max(parseInt(inv[i].value, 10) || 0, 0), 17));
+    var h = GLPRekenhulp.huishouden({
+      personen: personen, kinderen: kinderen,
+      hypotheekrente: koop ? getal('rk-schuld', 0, 3000000) * getal('rk-rente', 0, 12) / 100 : 0,
+      woz: koop ? getal('rk-woz', 0, 5000000) : 0,
+      huurtoeslag: koop ? 0 : getal('rk-huurtoeslag', 0, 600) * 12,
+      hypotheek_start: Math.round(getal('rk-start', 1990, 2026)), hypotheek_vorm: st.vorm
+    });
+    var u = m.bereken(h);
+    el('rk-nu').textContent = 'Je houdt nu ongeveer € ' + eur(u.nu).toLocaleString('nl-NL') + ' per jaar over.';
+    var min = function (v) { return eur(v) !== 0 && v < 0; };
+    el('rk-acht').className = 'uitkomst' + (min(u.acht) ? ' negatief' : '');
+    el('rk-acht').querySelector('.bedrag').textContent = gewoon(u.acht) + (eur(u.acht) === 0 ? '' : ' over');
+    el('rk-acht-noot').textContent = (eur(u.acht) === 0 ? '' : 'Dat is ' + gewoon(u.acht / 12) + ' per maand. ') + 'Vergeleken met de regels van nu, zodra ons belastingplan is ingevoerd.';
+    ['later', 'twee'].forEach(function (k) {
+      var rij = el('rk-' + k);
+      rij.className = 'rk-later' + (min(u[k]) ? ' negatief' : '');
+      rij.querySelector('.rk-later-bedrag').textContent = gewoon(u[k]);
+    });
+    el('rk-balk-bedrag').textContent = gewoon(u.acht) + ' per jaar';
+    el('rk-balk').className = 'rk-balk' + (min(u.acht) ? ' negatief' : '');
+    el('rk-uitleg').textContent = koop
+      ? 'Zo is het opgebouwd: het nieuwe stelsel ' + gewoon(u.acht_stelsel) + ', de afbouw van de hypotheekrenteaftrek ' + gewoon(u.acht_woning) + '.'
+      : '';
+  }
+  document.querySelectorAll('#rk-form [data-keuze]').forEach(function (groep) {
+    var knoppen = groep.querySelectorAll('.pil');
     knoppen.forEach(function (b) {
       b.addEventListener('click', function () {
         knoppen.forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
         b.setAttribute('aria-pressed', 'true');
-        zet(parseInt(b.getAttribute('data-i'), 10));
+        st[groep.getAttribute('data-keuze')] = b.getAttribute('data-w');
         toon();
       });
     });
+  });
+  document.querySelectorAll('#rk-form input').forEach(function (i) { i.addEventListener('input', toon); });
+  el('rk-kinderen').addEventListener('input', function () { leeftijden(); toon(); });
+  el('rk-form').addEventListener('submit', function (e) { e.preventDefault(); });
+  leeftijden(); toon();
+  // Alleen op een telefoon: een balk onderaan met het eerste bedrag, zolang het formulier in beeld is
+  // en de uitkomst nog niet. Op een breed scherm staat de uitkomst ernaast en blijft de balk verborgen.
+  if ('IntersectionObserver' in window) {
+    var inBeeld = { form: false, uit: false };
+    var kijk = function (doel, sleutel) {
+      new IntersectionObserver(function (r) {
+        inBeeld[sleutel] = r[0].isIntersecting;
+        el('rk-balk').hidden = !(inBeeld.form && !inBeeld.uit);
+      }).observe(doel);
+    };
+    kijk(el('rk-form'), 'form'); kijk(el('rk-uitkomst'), 'uit');
   }
-  kies('hh', function (i) { hh = i; });
-  kies('ink', function (i) { ink = i; });
-  toon();
 })();
 </script>
