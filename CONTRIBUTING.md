@@ -3,87 +3,92 @@
 
 # Meeschrijven aan het programma
 
-Iedereen mag meeschrijven aan het programma van het Groen Liberaal Platform: open source politiek. Elk punt van het programma staat in een eigen map onder [`punten/`](punten/README.md), met één bestand: `README.md`. Wil je iets aan de zorg veranderen, dan pas je alleen `punten/14-zorg/README.md` aan. Een voorstel doe je met een pull request: een voorgestelde wijziging in de tekst die anderen kunnen lezen, bespreken en goedkeuren. Een redactie beslist uiteindelijk wat erin komt.
+Iedereen mag meeschrijven aan het programma van het Groen Liberaal Platform. Je hoeft geen lid te zijn en je hoeft niets van techniek te weten. Een redactie beslist wat erin komt, en legt uit waarom.
 
-Alles wat je hier schrijft is openbaar: je voorstel, je reacties en je gebruikersnaam.
+Alles wat je schrijft is openbaar: je voorstel, je reacties en je gebruikersnaam.
 
-## De drie toetsstenen
+## Drie manieren om mee te doen
 
-Elk voorstel moet passen bij alle drie:
+| Wat je wilt | Wat je doet | Wat je nodig hebt |
+| --- | --- | --- |
+| Een fout, een betere bron of een idee melden | [Open een melding](https://github.com/GLU-NL/programma/issues/new/choose) en kies een sjabloon: betere bron, rekenfout, nieuw idee of vraag | Een gratis GitHub-account |
+| Zelf een tekst verbeteren | Klik onderaan een pagina op "Deze pagina verbeteren". GitHub maakt er een voorstel van | Een gratis GitHub-account |
+| Meekijken als econoom of jurist | Lees de [toetsvraag voor een econoom](toetsing/econoom.md) of de [toetsvraag voor een jurist](toetsing/jurist.md) | Vakkennis; een account hoeft niet |
 
-- **Groen:** het maakt Nederland niet vuiler, en liefst schoner.
-- **Vrij:** het geeft mensen en bedrijven meer vrijheid en verantwoordelijkheid, en de overheid niet meer taken zonder dat er een vervalt. Wil je dat de overheid ingrijpt, beantwoord dan de zeven vragen uit [punt 5](punten/05-kleinere-overheid/README.md).
-- **Eerlijk:** het zegt wat het kost, wie het betaalt en wat de tegenargumenten zijn.
+Schrijf in gewone taal. Zeg over welk punt het gaat, wat er anders moet en welke bron je hebt. Zoek je een plek om te beginnen, kijk dan naar meldingen met het label `goede eerste bijdrage`.
 
-## De spelregels
+## Waar een voorstel aan moet voldoen
 
-1. **Elke euro telt mee.** Kost of levert je voorstel geld op, pas dan ook de tabel in de rekensom aan ([punten/06-begroting-en-rekensom/README.md](punten/06-begroting-en-rekensom/README.md)). Een eigen schatting mag, maar schrijf er "eigen schatting" bij.
-2. **Feiten met een bron.** Elk cijfer en elk feit krijgt een link naar een betrouwbare bron, bij voorkeur de overheid, het CPB, het CBS, een planbureau of wetenschappelijk onderzoek. Primaire bron eerst, nieuws alleen als er niets anders is. Zet er een datum bij ("stand november 2026"). Officiële ramingen gaan voor eigen schattingen. Data in de repo alleen met een open licentie. Buitenlandse cijfers alleen ter controle. Hooguit één of twee bronlinks per alinea; de rest staat in de [bronnenbibliotheek](BRONNEN.md) en de [open data](data/README.md).
-3. **Tegenargumenten horen erbij.** Bij een nieuw of groter voorstel zet je de sterkste kritiek onder "Kritiek en tegenargumenten" in de map van dat punt.
-4. **Kort en uitgewerkt samen.** Elk punt heeft een deel "In het kort" en een deel "Uitwerking". Verandert de koers, pas dan allebei aan. Verandert de kern van een punt, pas dan ook de zin aan op de [voorpagina](README.md), in het [overzicht](punten/README.md) en in `_data/punten.yml` (de kaarten op de website).
-5. **Helder Nederlands.** Korte zinnen, gewone woorden. "In het kort" moet te lezen zijn voor iedereen; de uitwerking mag dieper gaan.
-6. **Juridisch houdbaar.** Een voorstel dat botst met de Grondwet, Europees recht of verdragen zeg je eerlijk, en je beschrijft de route om het te veranderen.
+Elk voorstel past bij alle drie de toetsstenen.
 
-## Een nieuw punt toevoegen
+- **Groen.** Het maakt Nederland niet vuiler, en liefst schoner.
+- **Vrij.** Het geeft mensen en bedrijven meer vrijheid en verantwoordelijkheid. Wil je dat de overheid ingrijpt, beantwoord dan de zeven vragen uit [punt 5](punten/05-kleinere-overheid/README.md).
+- **Eerlijk.** Het zegt wat het kost, wie het betaalt en wat de tegenargumenten zijn.
 
-Maak een nieuwe map in `punten/` met het volgende nummer, bijvoorbeeld `punten/21-cultuur/README.md`, en gebruik dezelfde opbouw als de andere punten: In het kort, Uitwerking, Kritiek en tegenargumenten. Zet het punt ook in de tabel op de voorpagina, in het overzicht en onder het juiste thema in `_data/punten.yml`.
+Daarnaast gelden vier regels.
 
-## Meedoen zonder programmeerkennis
+1. **Elke euro telt mee.** Kost of levert je voorstel geld op, dan hoort het in [de rekensom](punten/06-begroting-en-rekensom/README.md). Een eigen schatting mag, als je erbij zet dat het een eigen schatting is.
+2. **Feiten met een bron.** Elk cijfer krijgt een link naar een betrouwbare bron en een datum. Liefst de overheid, een planbureau, het CBS of wetenschappelijk onderzoek. Nieuws alleen als er niets anders is.
+3. **Tegenargumenten horen erbij.** Zet de sterkste kritiek erbij, ook als die je niet uitkomt.
+4. **Helder Nederlands.** Korte zinnen en gewone woorden.
 
-Je hebt alleen een gratis GitHub-account nodig.
+Botst een voorstel met de Grondwet, Europees recht of een verdrag, zeg dat er dan bij en beschrijf wat er moet veranderen.
 
-1. Ga naar [Issues](https://github.com/GLU-NL/programma/issues/new/choose) en kies een sjabloon: **Betere bron**, **Rekenfout**, **Nieuw idee of verbetering** of **Vraag**.
-2. Vul in over welk punt of dossier het gaat, wat er anders moet en welke bron je hebt. Gewone taal is genoeg.
-3. Klik op "Submit new issue". De redactie geeft het een label, zoals `dossier:zorg`, en reageert binnen vier weken.
-4. Komt je voorstel in het programma, dan zie je in de wijzigingsgeschiedenis wat er veranderde en waarom. Wordt het afgewezen, dan blijft het issue zichtbaar met de reden.
+## Wat er met je voorstel gebeurt
 
-Wil je zelf de tekst aanpassen? Klik onderaan elke pagina van de website op "Deze pagina verbeteren". GitHub maakt dan een voorstel (een pull request) voor je klaar. Zoek je een plek om te beginnen, kijk dan naar issues met het label `goede eerste bijdrage`. De labels staan in [`.github/labels.yml`](.github/labels.yml).
+De redactie reageert binnen vier weken, ook als het antwoord is dat iets langer duurt. Iedereen kan in de tussentijd reageren.
 
-## Zo doe je een voorstel
+| Soort voorstel | Voorbeeld | Wat er nodig is |
+| --- | --- | --- |
+| Correctie | Een fout, een verouderde bron, een onduidelijke zin | Eén goedkeuring van de redactie |
+| Uitwerking binnen de koers | Een punt beter onderbouwen, een dossier aanvullen | Twee goedkeuringen. Raakt het geld, dan is een daarvan van de rekenmeester |
+| Koerswijziging | Een andere kernzin, een nieuwe maatregel, een andere keuze in de rekensom | Eerst een melding met het label `koers`, minstens twee weken open voor reacties. Daarna besluit de redactie en schrijft ze op waarom |
 
-1. **Begin met een issue** als je een idee eerst wilt bespreken. Kies het sjabloon "Nieuw idee of verbetering", "Betere bron", "Rekenfout" of "Vraag".
-2. **Maak een pull request** met je wijziging. Kleine tekstwijzigingen doe je direct: open het bestand op GitHub en klik op het potloodje, of gebruik "Deze pagina verbeteren" onderaan elke pagina van de website.
-3. **Vul de checklist in** die bij elk pull request verschijnt.
-4. **Bespreking:** iedereen kan reageren. Houd het bij de inhoud.
-5. **Besluit:** zie hieronder.
+- **Komt je voorstel erin,** dan zie je in de geschiedenis wat er veranderde en waarom.
+- **Wordt het afgewezen,** dan blijft het zichtbaar, met de reden.
+- **Spreken twee voorstellen elkaar tegen,** dan legt de redactie ze naast elkaar en kiest ze met de drie toetsstenen.
 
 ## Wie beslist
 
-Het programma wordt beheerd zoals open-source software: voorstellen, bespreking, review, besluit en een vaste versie.
+- **De redactie** bewaakt de samenhang van het programma en voegt voorstellen samen.
+- **De rekenmeester** is het lid van de redactie dat de rekensom bewaakt.
+- **Vakreviewers** kennen een onderwerp, zoals zorg of migratie, en kijken mee bij voorstellen daarover.
 
-**Rollen**
-
-- **De redactie** bewaakt de samenhang van het programma en voegt voorstellen samen. Wie erin zit, staat in [`.github/CODEOWNERS`](.github/CODEOWNERS).
-- **De rekenmeester** is een lid van de redactie dat de rekensom bewaakt. Elk voorstel dat geld kost of oplevert, heeft zijn of haar goedkeuring nodig.
-- **Vakreviewers** kennen een thema, zoals zorg of migratie, en kijken mee bij voorstellen over dat thema.
-
-**Drie soorten voorstellen**
-
-| Soort | Voorbeeld | Wat er nodig is |
-| --- | --- | --- |
-| Correctie | Een fout, een verouderde bron, een onduidelijke zin | Eén goedkeuring van de redactie |
-| Uitwerking binnen de koers | Een punt beter onderbouwen, een dossier aanvullen | Twee goedkeuringen, waarvan die van de rekenmeester als het geld raakt |
-| Koerswijziging | Een andere kernzin, een nieuwe maatregel in "In het kort", een andere keuze in de rekensom | Eerst een issue met het label `koers`, minstens twee weken open voor reacties. Daarna besluit de redactie en schrijft ze in het issue waarom |
-
-Zolang er geen leden zijn, beslist de redactie over koerswijzigingen. Komen er leden, dan stemmen zij over koerswijzigingen; hoe precies, leggen we dan hier vast.
-
-**Tegenstrijdige voorstellen** legt de redactie naast elkaar in één issue. Ze kiest met de drie toetsstenen en de zeven vragen uit punt 5, en schrijft op waarom. Een afgewezen voorstel blijft zichtbaar, met de reden.
-
-**Samenhang.** Een voorstel komt pas in het programma als het past bij de rest: de rekensom klopt nog, de kernzinnen op de voorpagina, in het overzicht en in de kaarten zijn gelijk, en de voorbeelden in [Wat betekent dit voor jou?](voor-jou/README.md) kloppen nog. Wat te groot is voor een punt, komt in een [dossier](dossiers/README.md).
-
-**Reactietermijn.** De redactie reageert binnen vier weken op elk issue en elk pull request, ook als het antwoord is dat iets langer duurt.
-
-**Publicaties.** Naast het programma verschijnen [publicaties](publicaties/index.html) van vier soorten: analyse, opinie, beleidsvoorstel en achtergrond. Elk stuk heeft een auteur en een datum, en wijzigingen na publicatie staan onderaan ("Bijgewerkt op ...: ..."). Een opinie is herkenbaar als opinie; een analyse en een achtergrond blijven feitelijk. Geen publicatie zonder bronnen en geen cijfer zonder datum. Een stuk staat eerst als concept in `_publicaties/` (met `status: concept` en `published: false`). Het verschijnt pas op de site als de redactie de status op `gepubliceerd` zet en `published: false` weghaalt. Lokaal bekijken kan met `jekyll serve --unpublished`. Kommaregels en stijl volgen Onze Taal; zie [DESIGN.md](DESIGN.md).
-
-**Versies.** Het programma krijgt vaste versies, met een overzicht van wat er veranderd is en waarom. De pdf's horen bij een versie. Zo kan iedereen zien welke tekst op welk moment gold.
+Zolang er geen leden zijn, beslist de redactie over koerswijzigingen. Komen er leden, dan stemmen zij daarover. Hoe precies, leggen we dan hier vast.
 
 ## Gedrag
 
 - Op de inhoud, nooit op de persoon.
 - Geen beledigingen, discriminatie of persoonlijke gegevens van anderen.
-- Kritiek op andere partijen is prima, als die over hun standpunten gaat en eerlijk is.
+- Kritiek op partijen is prima, als die over hun standpunten gaat en eerlijk is.
 - De redactie kan reacties verbergen en deelnemers uitsluiten die zich hier niet aan houden.
 
 ## Licentie
 
-Door bij te dragen ga je ermee akkoord dat je bijdrage onder dezelfde licentie valt als de rest van de tekst: [Creative Commons Naamsvermelding 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl). Iedereen mag de tekst dus hergebruiken, mits de bron wordt genoemd.
+Wat je bijdraagt, valt onder dezelfde licentie als de rest van de tekst: [Creative Commons Naamsvermelding 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl). Iedereen mag de tekst hergebruiken, als de bron wordt genoemd.
+
+## Voor wie zelf de tekst aanpast
+
+Dit deel is voor wie rechtstreeks in de bestanden werkt.
+
+**Waar alles staat.** Elk punt heeft een eigen map onder [`punten/`](punten/README.md), met één bestand, `README.md`. Wil je iets aan de zorg veranderen, dan pas je alleen `punten/14-zorg/README.md` aan. Elk punt heeft drie delen: In het kort, Uitwerking en Kritiek en tegenargumenten.
+
+**Een voorstel indienen.** Open het bestand op GitHub, klik op het potloodje en dien je wijziging in als pull request. Vul de checklist in die dan verschijnt. Wil je een idee eerst bespreken, open dan een melding.
+
+**Samenhang.** Een wijziging komt pas in het programma als de rest nog klopt.
+
+- Verandert de koers van een punt, pas dan "In het kort" en "Uitwerking" allebei aan.
+- Verandert de kernzin, pas die dan ook aan op de [voorpagina](README.md), in het [overzicht](punten/README.md) en in `_data/punten.yml`, waar de kaarten op de website uit komen.
+- Kost of levert het geld op, pas dan de tabel in de rekensom aan.
+- Kijk of de voorbeelden in [Wat betekent dit voor jou?](voor-jou/README.md) nog kloppen.
+- Wat te groot is voor een punt, komt in een [dossier](dossiers/README.md).
+
+**Een nieuw punt.** Maak een map in `punten/` met het volgende nummer en gebruik de opbouw van de andere punten. Zet het punt ook op de voorpagina, in het overzicht en onder het juiste thema in `_data/punten.yml`.
+
+**Bronnen.** De volledige regels staan in de [bronnenbibliotheek](BRONNEN.md). Kort: de primaire bron eerst, een officiële raming boven een eigen schatting, hooguit één of twee links per alinea, en data in de repository alleen met een open licentie. Officiële cijfers staan als [open data](data/README.md) in de repository.
+
+**Publicaties.** Naast het programma verschijnen [publicaties](publicaties/index.html) van vier soorten: analyse, opinie, beleidsvoorstel en achtergrond. Een stuk staat eerst als concept in `_publicaties/`. Het verschijnt pas als de redactie de status op `gepubliceerd` zet. Elk stuk heeft een auteur, een datum en bronnen. Wijzigingen na publicatie staan onderaan.
+
+**Versies.** Het programma krijgt vaste versies, met een overzicht van wat er veranderd is en waarom. De pdf's horen bij een versie.
+
+**Wie er in de redactie zit** staat in [CODEOWNERS](https://github.com/GLU-NL/programma/blob/main/.github/CODEOWNERS). De labels voor meldingen staan in [labels.yml](https://github.com/GLU-NL/programma/blob/main/.github/labels.yml).
