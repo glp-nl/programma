@@ -2,7 +2,7 @@
 
 Het programma zegt wat we willen. Een dossier werkt uit hoe het moet werken. Wat te groot of te technisch is voor een punt, staat hier.
 
-Elk dossier heeft dezelfde opbouw: wat er nu in het programma staat, wat nog ontbreekt, en wanneer het dossier af is. Zo kan iedereen een stuk oppakken via een [pull request](../CONTRIBUTING.md).
+Elk dossier heeft dezelfde opbouw: wat er nu in het programma staat, wat nog ontbreekt, en wanneer het dossier af is. Zo kan iedereen een stuk oppakken via een [pull request](../CONTRIBUTING.md). Op deze site staat per dossier het vraagstuk. De werkversie, met de uitwerking en de alternatieven die we nog wegen, staat op GitHub.
 
 Alle dossiers samen staan ook in één [pdf](../assets/GLP-dossiers.pdf), om te delen met wie meedenkt.
 

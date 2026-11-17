@@ -34,6 +34,7 @@
       <a href="{{ '/#themas' | relative_url }}">Programma</a>
       <a href="{{ '/publicaties/' | relative_url }}"{% if page.url contains '/publicaties/' %} aria-current="page"{% endif %}>Publicaties</a>
       <a href="{{ '/punten/06-begroting-en-rekensom/' | relative_url }}"{% if page.url contains '06-begroting' %} aria-current="page"{% endif %}>Rekensom</a>
+      <a href="{{ '/downloads/' | relative_url }}"{% if page.url contains '/downloads/' %} aria-current="page"{% endif %}>Downloads</a>
       <a href="{{ '/CONTRIBUTING.html' | relative_url }}"{% if page.url contains 'CONTRIBUTING' %} aria-current="page"{% endif %}>Meeschrijven</a>
       <a class="btn btn-primair" href="{{ '/punten/' | relative_url }}">Lees het programma</a>
     </div>
@@ -50,7 +51,22 @@
 {%- if dossier %}
 <p class="balk">Levend document · laatst bijgewerkt {% assign bijgewerkt = site.data.bijgewerkt[page.path] %}{% if bijgewerkt %}{% include datum.html d=bijgewerkt %}{% else %}onbekend{% endif %} · <a href="{{ site.github_repo }}/issues?q=is%3Aopen+label%3A%22dossier%3A{{ dossier.id }}%22">Doe mee op GitHub</a></p>
 {%- endif %}
+{%- if dossier and site.dossiers_volledig != true %}
+{%- comment %} Op de site staat per dossier alleen het vraagstuk: wat er nu staat, wat ontbreekt, de open vragen en
+wanneer het af is. De werkversie met de uitwerking staat op GitHub. {% endcomment %}
+{%- assign toon = "wat-er-nu-staat,wat-ontbreekt,wat-er-nog-niet-in-zit,open-vragen,open-vraag-het-tempo-van-de-afbouw,keuzes,klaar-als" | split: "," %}
+{%- assign delen = content | split: "<h2" %}
+{{ delen[0] }}
+{%- for deel in delen offset: 1 %}
+  {%- assign kop = deel | split: '"' %}
+  {%- if toon contains kop[1] %}<h2{{ deel }}{% endif %}
+  {%- if kop[1] == "wat-er-nu-staat" %}
+<p class="werkversie"><a class="btn btn-tint" href="{{ site.github_repo }}/blob/main/{{ page.path }}">Lees de werkversie op GitHub</a> Daar staan de uitwerking, de cijfers en de alternatieven die we nog wegen.</p>
+  {%- endif %}
+{%- endfor %}
+{%- else %}
 {{ content }}
+{%- endif %}
 {%- if dossier %}
 <h2>Wijzigingsgeschiedenis en open vragen</h2>
 <p><a href="{{ site.github_repo }}/commits/main/{{ page.path }}">Wijzigingsgeschiedenis</a> van dit dossier: wat er veranderde, wie het voorstelde en waarom. <a href="{{ site.github_repo }}/issues?q=is%3Aopen+label%3A%22dossier%3A{{ dossier.id }}%22">Open vragen</a> staan als issue met het label <code>dossier:{{ dossier.id }}</code>.</p>

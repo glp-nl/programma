@@ -13,7 +13,6 @@ full: true
     <div class="raster-3">
       {%- for p in t.punten %}
       <a class="kaart lift" href="{{ '/punten/' | append: p.map | append: '/' | relative_url }}">
-        <p class="meta">Punt {{ p.nr }}</p>
         <p class="kaart-titel" style="font-size:24px">{{ p.titel }}</p>
         <p>{{ p.zin | slice: 0 | upcase }}{{ p.zin | slice: 1, 600 }}</p>
         <span class="verder">Lees verder</span>
