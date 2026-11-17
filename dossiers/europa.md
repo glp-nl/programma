@@ -32,8 +32,18 @@
 - Gezamenlijke defensie zonder gezamenlijke schulden: dat kan alleen als lidstaten zelf meer betalen. Nederland doet dat met de NAVO-norm op tijd ([punt 18](../punten/18-defensie-en-europa/README.md)).
 - Een Europese CO₂-prijs en zelf beslissen: de prijs is een bewuste uitzondering, omdat klimaat niet per land op te lossen is.
 
+**Als het Europese of internationale recht in de weg staat**
+
+Het programma kiest de eerste optie. Blijkt die juridisch niet haalbaar, dan is dit de terugvaloptie. Beide terugvalopties zijn eigen voorstellen die een jurist nog moet toetsen ([toetsvraag](../toetsing/jurist.md)).
+
+| Onderwerp | Eerste keuze | Als dat niet kan |
+| --- | --- | --- |
+| Cannabis ([punt 19](../punten/19-veiligheid-gemeenten-mobiliteit/README.md)) | Landelijk legaal voor volwassenen, met vergunde telers en accijns | Het experiment met de gesloten coffeeshopketen, nu in [tien gemeenten](https://www.rijksoverheid.nl/onderwerpen/experiment-gesloten-coffeeshopketen-wietexperiment/deelnemende-gemeenten), uitbreiden naar alle gemeenten die willen. De opbrengst in de rekensom is dan lager |
+| Welzijnslabel ([punt 27](../punten/27-dierenwelzijn/README.md)) | Verplicht op vlees, zuivel en eieren, ook voor import | Verplicht voor Nederlandse producten en vrijwillig voor import, met inzet op één Europees label. Nederlandse boeren dragen dan kosten die hun concurrenten niet hebben |
+
 ## Open vragen
 
+- Past uitbreiding van het cannabisexperiment zelf binnen de VN-drugsverdragen?
 - Welke bondgenoten delen welke eis, en wat vragen zij terug?
 - Wat is Nederland bereid te betalen voor een uitzonderingspositie op asiel?
 

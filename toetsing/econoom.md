@@ -32,7 +32,7 @@ Alles is na te rekenen met `python3 rekenhulp.py`, `--marginaal`, `--koopkracht`
 
 **3. Zorg** ([dossier Zorg](../dossiers/zorg.md))
 
-- Wij kiezen het demografiepad uit de ombuigingslijst van 2025: 7,3 miljard aan maatregelen in 2030. Die raming rekende nog met een verlaging van het eigen risico die niet doorgaat. Wij schatten dat het gat daardoor 4 tot 5 miljard kleiner is. Klopt dat?
+- Wij kiezen het demografiepad uit de ombuigingslijst van 2025: 7,3 miljard aan maatregelen in 2030. Die raming rekende nog met een verlaging van het eigen risico die niet doorgaat. Wij schatten dat het gat daardoor zakt naar ongeveer 2,5 tot 3,5 miljard, en dat onze maatregelen (2,8 tot 4 miljard na acht jaar) het dus ongeveer dekken. Dat is de aanname waar onze zorgnorm op rust. Klopt ze?
 - Besparingen in de Zvw helpen de begroting alleen als de premie niet meedaalt. Hoe moet dat in de rekensom staan?
 
 **4. Vermogen** ([punt 4](../punten/04-vermogen-en-winst/README.md), [dossier Vermogen](../dossiers/vermogen.md))
