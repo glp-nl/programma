@@ -68,6 +68,26 @@ Zorgverleners zijn [ongeveer 30% van hun tijd kwijt aan administratie](https://w
 
 Wat collectief verzekerd is, moet aantoonbaar werken en zijn geld waard zijn. Het levert pas laat op, omdat van veel bestaande behandelingen nog weinig bekend is over de kosteneffectiviteit (blz. 111). Na acht jaar naar eigen schatting 0,1 tot 0,2 miljard.
 
+**Hoe de grens werkt: het voorbeeld van afslankmedicijnen**
+
+Nieuwe middelen tegen ernstig overgewicht, zoals Wegovy en Mounjaro, werken en zijn duur. Het Zorginstituut [beoordeelt ze nu](https://nos.nl/l/2589374) op opname in het pakket (nieuwsbericht; het advies zelf voegen we toe zodra het er is). Wij zetten geen medicijn in het pakket op politiek verzoek en houden er ook geen uit. De grens beslist.
+
+De som is eenvoudig. Je neemt wat het middel per jaar extra kost, trekt daar de zorgkosten van af die het voorkomt en deelt de uitkomst door de gezonde levensjaren die het oplevert.
+
+| Rekenvoorbeeld, per patiënt per jaar | Geval A | Geval B |
+| --- | --- | --- |
+| Kosten van het middel | 2.400 euro | 2.400 euro |
+| Zorgkosten die het voorkomt | 600 euro | 600 euro |
+| Gewonnen gezonde levensjaren | 0,03 | 0,02 |
+| Kosten per gewonnen gezond levensjaar | 60.000 euro | 90.000 euro |
+| Onder de grens van 70.000 euro? | Ja, vergoed | Nee |
+
+De bedragen zijn verzonnen om de som te laten zien. In geval B komt het middel er pas in als de prijs daalt naar 2.000 euro per jaar. Zo geeft de grens de overheid een harde positie in de onderhandeling met de fabrikant: de prijs moet passen bij wat het middel oplevert.
+
+Wat dit voor overgewicht betekent. Het middel is er voor wie ernstig overgewicht heeft en daardoor ziek is of dreigt te worden, omdat daar de gezondheidswinst het grootst is. Het hoort samen te gaan met een leefstijlprogramma, dat buiten het eigen risico valt ([punt 30](../punten/30-sport-en-gezond-leven/README.md)). Voor de helft van de volwassenen die te zwaar is, blijft voorkomen de hoofdlijn.
+
+Kritiek. Artsen wijzen erop dat ernstig overgewicht een ziekte is en dat wachten op een lagere prijs patiënten jaren kost. Anderen vinden dat de gemeenschap niet hoort te betalen voor een middel dat mensen waarschijnlijk hun leven lang moeten gebruiken. En een rekensom per levensjaar hangt sterk af van aannames over hoe lang het effect aanhoudt.
+
 **Uit de begroting van VWS**
 
 | Nr. | Maatregel | 2030 | Structureel |
