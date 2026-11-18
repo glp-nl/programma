@@ -74,7 +74,8 @@ bento:
 </section>
 
 {%- assign gepubliceerd = site.publicaties | where: "status", "gepubliceerd" | sort: "datum" | reverse -%}
-{%- if gepubliceerd.size >= 3 %}
+{%- comment %} Het blok staat er altijd, zodat de link in het menu ergens op aansluit. Zonder gepubliceerde
+stukken toont het één regel en de knop; concepten verschijnen hier nooit. {% endcomment %}
 <section id="publicaties" class="sectie sectie-tint">
   <div class="wrap-wide">
     <div class="sectie-kop">
@@ -85,12 +86,15 @@ bento:
       </div>
       <a class="btn btn-primair" href="{{ '/publicaties/' | relative_url }}">Alle publicaties</a>
     </div>
+    {%- if gepubliceerd.size > 0 %}
     <div class="raster-pub">
       {%- for p in gepubliceerd limit: 3 %}{% include publicatie-kaart.html p=p %}{% endfor %}
     </div>
+    {%- else %}
+    <p class="inleiding">De eerste publicaties zijn in de maak. Ze verschijnen hier zodra de redactie ze heeft gelezen. De dossiers staan er al.</p>
+    {%- endif %}
   </div>
 </section>
-{%- endif %}
 
 <section id="dossiers" class="sectie sectie-wit">
   <div class="wrap-wide">
