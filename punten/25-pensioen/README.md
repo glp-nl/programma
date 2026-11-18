@@ -2,7 +2,7 @@
 
 > Over je pensioen wil je rust en geen nieuwe verrassingen. We maken de overgang naar het nieuwe stelsel af zonder nieuwe draai. Daarna krijg je meer keuzevrijheid.
 
-## In het kort
+## Wat we voorstellen
 
 - Je pensioen krijgt geen nieuwe draai. De overgang naar het nieuwe stelsel maken we af.
 - Daarna mag je kiezen: blijven in het fonds van je sector, of een eigen pensioenpot bij een andere aanbieder.

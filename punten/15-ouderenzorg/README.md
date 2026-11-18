@@ -2,7 +2,7 @@
 
 > Oud worden doe je het liefst in je eigen huis. We maken langer thuis wonen mogelijk, met meer techniek, minder papierwerk en een eigen bijdrage die sparen niet straft.
 
-## In het kort
+## Wat we voorstellen
 
 - Ouderen kunnen langer thuis wonen, met meer techniek en minder papierwerk.
 - Sparen wordt niet gestraft: het eigen huis en een flinke spaarbuffer tellen niet mee voor de eigen bijdrage, en er is een maximum per jaar.

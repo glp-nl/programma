@@ -1,8 +1,8 @@
 # Alle punten
 
-Elk punt van het programma heeft een eigen map met één bestand (`README.md`). Daarin staan altijd:
+Elk punt van het plan heeft een eigen map met één bestand (`README.md`). Daarin staan altijd:
 
-1. **In het kort:** de hoofdlijn.
+1. **Wat we voorstellen:** de hoofdlijn.
 2. **Uitwerking:** de onderbouwing, met cijfers, buitenlandse voorbeelden en bronnen.
 3. **Kritiek en tegenargumenten:** wat critici zeggen.
 
@@ -11,18 +11,18 @@ Wil je iets aanpassen? Open de map van dat punt en bewerk alleen dat bestand. Ko
 | # | Punt | In één zin |
 | --- | --- | --- |
 | 1 | [Belasting: eenvoudig en zonder toeslagen](01-belasting/README.md) | Je moet kunnen snappen wat je betaalt en wat je overhoudt. De drie tarieven blijven zoals ze zijn. Toeslagen, aftrekposten en terugvorderingen achteraf verdwijnen en er blijven drie kortingen en een kindbedrag over. |
-| 2 | [Toeslagen vervangen](02-toeslagen/README.md) | Niemand zou bang hoeven zijn om een dag extra te werken, uit vrees voor een brief waarin staat dat je een toeslag moet terugbetalen. Daarom vervangen we de toeslagen in acht jaar door vaste kortingen, een kindbedrag en kinderopvang die rechtstreeks wordt betaald. Wie meer werkt, houdt daar ook echt iets van over. |
+| 2 | [Toeslagen vervangen](02-toeslagen/README.md) | Niemand zou bang hoeven zijn om een dag extra te werken, uit vrees voor een brief waarin staat dat je een toeslag moet terugbetalen. Daarom stellen we voor de toeslagen in acht jaar te vervangen door vaste kortingen, een kindbedrag en kinderopvang die rechtstreeks wordt betaald. Wie meer werkt, houdt daar ook echt iets van over. |
 | 3 | [Werk en sociale zekerheid](03-werk/README.md) | Wie een baan verliest, wil vooral snel weer aan het werk. Aannemen wordt makkelijker, de WW is kort maar stevig en je krijgt direct hulp naar nieuw werk, zoals in Denemarken. |
 | 4 | [Vermogen en winst](04-vermogen-en-winst/README.md) | Wie een bedrijf opbouwt of spaart voor later, verdient een belasting die klopt met wat er echt is verdiend. Winst die in het bedrijf blijft, belasten we niet, zoals in Estland. Over vermogen betaal je over het rendement dat je echt hebt behaald. |
 | 5 | [Een kleinere overheid](05-kleinere-overheid/README.md) | De overheid is er voor mensen, niet andersom. We willen minder ministeries, minder inhuur en minder subsidies. Elke regel moet bewijzen dat hij werkt, anders stopt hij. |
-| 6 | [Begroting en rekensom](06-begroting-en-rekensom/README.md) | Wat we nu lenen, betaalt de volgende generatie terug. Het tekort wordt elk jaar kleiner, tot hooguit 1% van het bbp, zodat de staatsschuld daalt en onder de 50% van het bbp blijft. Hier staat de hele rekensom. |
+| 6 | [Begroting en doorrekening](06-begroting-en-rekensom/README.md) | Wat we nu lenen, betaalt de volgende generatie terug. Het tekort wordt elk jaar kleiner, tot hooguit 1% van het bbp, zodat de staatsschuld daalt en onder de 50% van het bbp blijft. Hier staat de hele rekensom. |
 | 7 | [Bestuur door vakmensen](07-bestuur/README.md) | Je wilt bestuurd worden door mensen die weten waar ze over praten. Ministers kiezen we op kennis en ervaring, de Tweede Kamer beslist. Op termijn is er één Kamer. |
 | 8 | [Rechtsstaat en vrijheid](08-rechtsstaat/README.md) | Een vergissing is geen fraude. De overheid houdt zich aan haar eigen regels, met onafhankelijke rechters, privacy als grondrecht en altijd een mens die meekijkt. |
 | 9 | [Migratie](09-migratie/README.md) | Wie vlucht voor oorlog of vervolging, is hier altijd welkom. Blijven verdien je door te werken, belasting te betalen en de taal te leren. Wie met werk of kennis iets toevoegt, komt via een puntensysteem. |
 | 10 | [Groen op de liberale manier](10-groen/README.md) | We willen een land doorgeven dat schoner is dan we het kregen. Wie vervuilt, betaalt. Wie vergroent, verdient. Kernenergie komt naast wind en zon. |
 | 11 | [Groene landbouw, stikstof en stroomnet](11-landbouw-stikstof-stroomnet/README.md) | Boeren zorgen voor ons eten en ons landschap en willen weten waar ze aan toe zijn. We betalen hen voor natuur, schoon water en een gezonde bodem, met de kennis van Wageningen en een akkoord naar Deens voorbeeld. |
 | 12 | [Techland: Nederland toonaangevend in innovatie](12-techland/README.md) | De banen van morgen ontstaan waar vandaag iets nieuws wordt bedacht. We bouwen door op onze wereldspelers, met groeigeld voor bedrijven die willen opschalen en een overheid die eerste klant durft te zijn. |
-| 13 | [Wonen](13-wonen/README.md) | Een eigen plek hoort binnen bereik te zijn, ook als je net begint. Dat begint met sneller en meer bouwen. De hypotheekrenteaftrek bouwen we langzaam af, zodat wie net kocht niet in één keer wordt geraakt. |
+| 13 | [Wonen](13-wonen/README.md) | Een eigen plek hoort binnen bereik te zijn, ook als je net begint. Dat begint met sneller en meer bouwen. Voorstel: de hypotheekrenteaftrek langzaam afbouwen, zodat wie net kocht niet in één keer wordt geraakt. |
 | 14 | [Zorg die betaalbaar blijft](14-zorg/README.md) | Als je ouders ouder worden, wil je zeker weten dat er goede zorg is en dat de premie betaalbaar blijft voor wie na hen komt. Daarom kiezen we voor zorg die bewezen werkt, hulp bij de premie zonder toeslag en een eigen risico dat niet omhooggaat. |
 | 15 | [Ouderenzorg](15-ouderenzorg/README.md) | Oud worden doe je het liefst in je eigen huis. We maken langer thuis wonen mogelijk, met meer techniek, minder papierwerk en een eigen bijdrage die sparen niet straft. |
 | 16 | [Onderwijs als fundament](16-onderwijs/README.md) | Een goede leraar maakt voor een kind het verschil. Leraar wordt weer een topberoep, zoals in Finland. Taal en rekenen gaan voor. |

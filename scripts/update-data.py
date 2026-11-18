@@ -29,7 +29,7 @@ BRONNEN = {
     "klimaat": "Tabellen_MJN_2026_12_INTEGRAAL_OVERZICHT_KLIMAAT.xlsx",
 }
 
-# Fiscale regelingen die de rekensom (punt 6) of het programma gebruikt, zoals ze in tabel 4.3.2 heten.
+# Fiscale regelingen die de rekensom (punt 6) of het plan gebruikt, zoals ze in tabel 4.3.2 heten.
 REGELINGEN = [
     "Hypotheekrenteaftrek",
     "Eigenwoningforfait",

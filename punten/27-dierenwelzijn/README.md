@@ -2,7 +2,7 @@
 
 > Dieren verdienen een goed leven en boeren verdienen duidelijkheid. Dat vraagt heldere normen voor 2040, een eerlijk label in de winkel en snelle innovatie in de stal.
 
-## In het kort
+## Wat we voorstellen
 
 - Concrete en meetbare normen voor een dierwaardige veehouderij in 2040, zodat boeren weten waar ze aan toe zijn.
 - Eén verplicht welzijnslabel op vlees, zuivel en eieren, ook voor import.

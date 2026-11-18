@@ -2,7 +2,7 @@
 
 > Je gegevens zijn van jou. Je geeft ze maar één keer, zoals in Estland. Je ziet zelf welke dienst ze heeft ingezien. Gebruikt de overheid AI, dan gelden strenge regels en beslist over mensen altijd een mens. Voor innovatie maken we ruimte.
 
-## In het kort
+## Wat we voorstellen
 
 - Je geeft je gegevens maar één keer, en je ziet zelf welke overheidsdienst ze heeft ingezien.
 - De overheid gebruikt AI alleen uitlegbaar, getoetst en geregistreerd; over mensen beslist altijd een mens.

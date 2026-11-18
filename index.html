@@ -16,12 +16,14 @@ bento:
   wereld: "s4 kaart-groen"
 ---
 {%- assign vink = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>' -%}
+<div class="hero-wrap">
+{% include polder-silhouet.svg %}
 <section class="wrap-wide hero">
   <div class="hero-tekst">
-    <p class="label">Open source denktank · concept 2026</p>
+    <p class="label">Open source denktank · plan v{{ site.data.versie.versie }}</p>
     <h1>Nederland weer op koers.</h1>
     <p class="slogan"><span>Groen.</span> <span>Vrij.</span> <span>Eerlijk.</span></p>
-    <p class="hero-lead">Een programma voor nu en de volgende generatie. Werken moet lonen, de vervuiler betaalt en de overheid zegt vooraf wat het kost en wie het betaalt. Iedereen kan meelezen en meeschrijven.</p>
+    <p class="hero-lead">Groen Liberaal Platform is een liberale denktank. We werken aan een samenhangend groen-liberaal plan voor Nederland, in de openbaarheid en met bronnen. Werken moet lonen, de vervuiler betaalt en de overheid zegt vooraf wat het kost en wie het betaalt. Iedereen kan meelezen en meeschrijven.</p>
     <div class="knoppen">
       <a class="btn btn-primair" href="#themas">Bekijk de thema's</a>
       <a class="btn btn-rand" href="#meeschrijven">Schrijf mee</a>
@@ -40,6 +42,7 @@ bento:
     <a class="btn btn-tint" style="align-self:flex-start" href="#themas">Alle thema's</a>
   </div>
 </section>
+</div>
 
 <section class="wrap-wide beloften" aria-labelledby="beloften">
   <h2 id="beloften" class="sr-only">Waar we voor staan</h2>
@@ -55,7 +58,7 @@ bento:
     <div>
       <p class="eyebrow">Open source politiek</p>
       <h2 class="h2">Politiek met open broncode. Iedereen schrijft mee.</h2>
-      <p class="inleiding">Het hele programma is openbaar, ook de rekensom. Iedereen kan een verbetering voorstellen en elke wijziging blijft zichtbaar: wat er veranderde, wie het voorstelde en waarom. Andere partijen mogen de ideeën vrij gebruiken, met bronvermelding.</p>
+      <p class="inleiding">Het hele plan is openbaar, ook de doorrekening. Iedereen kan een verbetering voorstellen en elke wijziging blijft zichtbaar: wat er veranderde, wie het voorstelde en waarom. Partijen mogen de ideeën vrij gebruiken, met bronvermelding.</p>
       <div class="knoppen" style="margin-top:8px">
         <a class="btn btn-wit" href="{{ site.github_repo }}">Bekijk op GitHub</a>
         <a class="btn btn-rand-wit" href="{{ '/downloads/' | relative_url }}">Download de brochure (pdf)</a>
@@ -67,28 +70,6 @@ bento:
       <li><span class="stap-nr">2</span><div><strong>Stel een verbetering voor</strong><span>Een betere bron, een rekenfout of een sterker idee: iedereen mag het aandragen.</span></div></li>
       <li><span class="stap-nr">3</span><div><strong>Zie elke wijziging</strong><span>Wat er veranderde, wie het voorstelde en waarom. Niets verdwijnt stilletjes.</span></div></li>
     </ol>
-  </div>
-</section>
-
-<section id="themas" class="sectie">
-  <div class="wrap-wide">
-    <div class="sectie-kop"><div>
-      <p class="eyebrow">Het programma</p>
-      <h2 class="h2">Tien thema's, één verhaal.</h2>
-      <p class="inleiding">Per punt de hoofdlijn, de uitwerking, wat het kost en de sterkste tegenargumenten.</p>
-    </div></div>
-    <div class="bento">
-      {%- for id in page.bento_volgorde %}
-      {%- assign t = site.data.punten.thema | where: "id", id | first %}
-      {%- assign stijl = page.bento[t.id] | default: 's4' %}
-      <a class="kaart lift {{ stijl }}" href="{{ '/themas/' | append: t.id | append: '/' | relative_url }}">
-        <div style="display:flex;flex-direction:column;gap:10px">
-          <p class="kaart-titel">{{ t.titel }}</p>
-          <p class="breed">{{ t.zin }}</p>
-        </div>
-      </a>
-      {%- endfor %}
-    </div>
   </div>
 </section>
 
@@ -111,6 +92,55 @@ bento:
 </section>
 {%- endif %}
 
+<section id="dossiers" class="sectie sectie-wit">
+  <div class="wrap-wide">
+    <div class="sectie-kop">
+      <div>
+        <p class="eyebrow">Dossiers</p>
+        <h2 class="h2">Waar we nog aan werken</h2>
+        <p class="inleiding">Levende documenten bij de grote vraagstukken: wat er nu staat, wat ontbreekt en welke vragen open zijn. Iedereen kan meedoen.</p>
+      </div>
+      <a class="btn btn-tint" href="{{ '/dossiers/' | relative_url }}">Alle dossiers</a>
+    </div>
+    <div class="raster-pub">
+      {%- for d in site.data.dossiers limit: 3 %}
+      {%- assign th = site.data.punten.thema | where: "id", d.thema | first %}
+      <a class="kaart lift" href="{{ '/dossiers/' | append: d.id | append: '.html' | relative_url }}">
+        <div class="labels"><span class="tag tag-thema">{{ th.titel }}</span></div>
+        <p class="kaart-titel" style="font-size:24px">{{ d.titel }}</p>
+        <p>{{ d.omschrijving }}</p>
+        <span class="verder">Lees het dossier</span>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="themas" class="sectie">
+  <div class="wrap-wide">
+    <div class="sectie-kop"><div>
+      <p class="eyebrow">Het plan</p>
+      <h2 class="h2">Tien thema's, één verhaal.</h2>
+      <p class="inleiding">Een samenhangend voorstel, open voor kritiek en verbetering. Per punt de hoofdlijn, de uitwerking, wat het kost en de sterkste tegenargumenten.</p>
+    </div>
+      {%- assign aantal_punten = 0 %}{% for t in site.data.punten.thema %}{% assign aantal_punten = aantal_punten | plus: t.punten.size %}{% endfor %}
+      <a class="btn btn-primair" href="{{ '/punten/' | relative_url }}">Alle {{ aantal_punten }} punten</a>
+    </div>
+    <div class="bento">
+      {%- for id in page.bento_volgorde %}
+      {%- assign t = site.data.punten.thema | where: "id", id | first %}
+      {%- assign stijl = page.bento[t.id] | default: 's4' %}
+      <a class="kaart lift {{ stijl }}" href="{{ '/themas/' | append: t.id | append: '/' | relative_url }}">
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <p class="kaart-titel">{{ t.titel }}</p>
+          <p class="breed">{{ t.zin }}</p>
+        </div>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
 <section id="rekensom" class="sectie sectie-wit">
   <div class="wrap-wide">
     <div class="sectie-kop">
@@ -118,13 +148,14 @@ bento:
         <p class="eyebrow">Gezonde financiën</p>
         <h2 class="h2">We geven de volgende generatie ruimte, geen schuld.</h2>
       </div>
-      <a class="btn btn-tint" href="{{ '/punten/06-begroting-en-rekensom/' | relative_url }}">Bekijk de hele rekensom</a>
+      <a class="btn btn-tint" href="{{ '/punten/06-begroting-en-rekensom/' | relative_url }}">Bekijk de hele doorrekening</a>
     </div>
     <div class="raster-3">
       <div class="kaart"><p class="cijfer">≤ 1%</p><p>Structureel tekort in gewone jaren. Elk jaar een kleine stap, geen harde klap in één keer.</p></div>
       <div class="kaart"><p class="cijfer">&lt; 50%</p><p>Staatsschuld als harde grens, vastgelegd in de wet. In een crisis bezuinigen we niet extra.</p></div>
       <div class="kaart"><p class="cijfer diep">→ 30%</p><p>Waar de schuld op lange termijn naartoe daalt, zonder extra bezuinigingen. Alleen discipline.</p></div>
     </div>
+    <p class="klein" style="margin-top:20px">Werkhypothese. Eigen berekening op basis van officiële bronnen, nog niet onafhankelijk doorgerekend. Reken mee via de <a href="#reken">rekenhulp</a> of <a href="{{ site.github_repo }}">GitHub</a>.</p>
   </div>
 </section>
 
@@ -254,6 +285,17 @@ bento:
 
 <a class="rk-balk" id="rk-balk" href="#rk-uitkomst" hidden><span>Met ons plan</span><strong id="rk-balk-bedrag">–</strong><span class="rk-balk-meer">Bekijk alles</span></a>
 
+<script>
+// Polder-silhouet in de hero: animaties pauzeren zodra de hero uit beeld is.
+(function () {
+  const p = document.querySelector('.hero-polder');
+  if (p && 'IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) =>
+      p.classList.toggle('polder-pauze', !e.isIntersecting)
+    ).observe(p);
+  }
+})();
+</script>
 <script src="{{ '/assets/rekenhulp.js' | relative_url }}"></script>
 <script>
 (function () {

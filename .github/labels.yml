@@ -3,7 +3,7 @@
 - { name: "bron", color: "DDEFEC", description: "Een betere of nieuwere bron" }
 - { name: "rekenfout", color: "FDF1E4", description: "Een bedrag of berekening klopt niet" }
 - { name: "idee", color: "0E6F6B", description: "Nieuw idee of verbetering" }
-- { name: "vraag", color: "EFF6F5", description: "Een vraag over het programma" }
+- { name: "vraag", color: "EFF6F5", description: "Een vraag over het plan" }
 - { name: "goede eerste bijdrage", color: "7FC4BB", description: "Geschikt om mee te beginnen" }
 - { name: "koers", color: "0A3A39", description: "Koerswijziging, minstens twee weken open" }
 - { name: "dossier:rekensom", color: "0E6F6B" }

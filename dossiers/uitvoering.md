@@ -4,11 +4,11 @@
 
 ## Wat er nu staat
 
-De overheid krimpt in beleid en overhead, de uitvoering wordt ontzien ([punt 5](../punten/05-kleinere-overheid/README.md)). Tegelijk voert het programma in acht jaar een nieuw belastingstelsel, vaste kortingen in plaats van toeslagen, een nieuw ontslagrecht, een migratiesysteem, één schuldeiser, landelijke zware jeugdzorg, een nieuwe box 3 en een CO₂-prijs in de landbouw in ([punt 20](../punten/20-invoering/README.md)).
+De overheid krimpt in beleid en overhead, de uitvoering wordt ontzien ([punt 5](../punten/05-kleinere-overheid/README.md)). Tegelijk voert het plan in acht jaar een nieuw belastingstelsel, vaste kortingen in plaats van toeslagen, een nieuw ontslagrecht, een migratiesysteem, één schuldeiser, landelijke zware jeugdzorg, een nieuwe box 3 en een CO₂-prijs in de landbouw in ([punt 20](../punten/20-invoering/README.md)).
 
-## Wat het programma per dienst vraagt
+## Wat het plan per dienst vraagt
 
-Werkversie, op basis van het programma zelf. Hoeveel mensen en geld elke verandering kost, kan alleen de dienst zelf zeggen, in een uitvoeringstoets.
+Werkversie, op basis van het plan zelf. Hoeveel mensen en geld elke verandering kost, kan alleen de dienst zelf zeggen, in een uitvoeringstoets.
 
 | Dienst | Wat erbij komt | Wat verdwijnt of eenvoudiger wordt | Risico |
 | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ AI maakt de uitvoering sneller waar het werk nu vastloopt. Het doet het voorbere
 8. **Geen vastzitten aan één leverancier:** open standaarden, gegevens in Europa, en vooraf geregeld hoe je overstapt.
 9. **Vervaldatum:** na vier jaar beoordeelt de Algemene Rekenkamer of het werkt ([punt 5](../punten/05-kleinere-overheid/README.md)).
 
-**Doel en meting.** Kortere doorlooptijden en minder achterstanden, elk jaar gemeten per dienst. Na vier jaar beoordeelt de Algemene Rekenkamer of het werkt, ook op fouten en discriminatie. Geld boeken we er niet voor in: de tijd gaat eerst naar de nieuwe taken uit het programma en het wegwerken van achterstanden.
+**Doel en meting.** Kortere doorlooptijden en minder achterstanden, elk jaar gemeten per dienst. Na vier jaar beoordeelt de Algemene Rekenkamer of het werkt, ook op fouten en discriminatie. Geld boeken we er niet voor in: de tijd gaat eerst naar de nieuwe taken uit het plan en het wegwerken van achterstanden.
 
 **Eerlijk.** De toeslagenaffaire liet zien wat er misgaat als een systeem over mensen beslist zonder toezicht. Een fout in een automatisch voorbereid dossier kan doorwerken in een besluit. En de overheid wordt afhankelijk van leveranciers; daarom open standaarden en een Europese cloud waar het kan ([punt 24](../punten/24-digitaal-en-ai/README.md)).
 

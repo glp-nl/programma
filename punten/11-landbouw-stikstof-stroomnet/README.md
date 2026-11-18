@@ -2,7 +2,7 @@
 
 > Boeren zorgen voor ons eten en ons landschap en willen weten waar ze aan toe zijn. We betalen hen voor natuur, schoon water en een gezonde bodem, met de kennis van Wageningen en een akkoord naar Deens voorbeeld.
 
-## In het kort
+## Wat we voorstellen
 
 - Boeren worden betaald voor natuur, schoon water en een gezonde bodem.
 - Wageningen als motor: de beste landbouwkennis ter wereld aan het werk voor boer en natuur. Meten per bedrijf in plaats van rekenmodellen.
@@ -25,7 +25,7 @@ Zonder oplossing voor stikstof en het volle stroomnet komen er geen woningen en 
   4. **Verhandelbare rechten** voor wie daarna nog boven de ondergrens zit. Bij elke overdracht vervalt een vast deel, zodat handel de uitstoot altijd verlaagt.
 
   Het kabinet stuurde op [3 november 2026](https://www.rijksoverheid.nl/actueel/nieuws/2026/11/03/kabinet-legt-stikstofaanpak-vast-en-zet-steun-voor-boeren-klaar) een wetsvoorstel naar de Kamer met doelen voor de uitstoot per sector en wil de ondergrens per 1 juli 2027 invoeren. Wij leggen het plafond per gebied vast en voegen de handel en het bouwen zonder uitstoot toe. De uitwerking staat in het [dossier Wonen](../../dossiers/wonen.md).
-- **Landbouwvrijstelling afbouwen.** Nu blijft de waardestijging van landbouwgrond bij verkoop onbelast, ook als die grond bouwgrond wordt. Dat kost 1,35 miljard per jaar, en volgens de evaluatie is de vrijstelling [doeltreffend noch doelmatig](https://edepot.wur.nl/653265). Wij bouwen haar gefaseerd af. Verkoop van grond voor natuur blijft vrijgesteld, zodat uitkoop voor natuur niet duurder wordt ([punt 6: Begroting en rekensom](../06-begroting-en-rekensom/README.md)).
+- **Landbouwvrijstelling afbouwen.** Nu blijft de waardestijging van landbouwgrond bij verkoop onbelast, ook als die grond bouwgrond wordt. Dat kost 1,35 miljard per jaar, en volgens de evaluatie is de vrijstelling [doeltreffend noch doelmatig](https://edepot.wur.nl/653265). Wij bouwen haar gefaseerd af. Verkoop van grond voor natuur blijft vrijgesteld, zodat uitkoop voor natuur niet duurder wordt ([punt 6: Begroting en doorrekening](../06-begroting-en-rekensom/README.md)).
 - **Juridisch houdbaar:** een oplossing werkt alleen met een [geborgd pakket dat de totale uitstoot echt verlaagt, anders strandt ze bij de rechter](https://www.nvde.nl/wp-content/uploads/2026/04/20260422-NVDE-Commissiedebat-Netcongestie-en-elektriciteitsnet.pdf).
 - **Eerlijk:** de Deense heffing ligt [ver onder het niveau voor de industrie](https://concito.dk/en/node/3719), en Nederland heeft veel meer vee per vierkante kilometer. Hier zal de prijs hoger en de krimp groter moeten zijn om hetzelfde te bereiken.
 

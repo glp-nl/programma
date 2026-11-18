@@ -2,7 +2,7 @@
 
 > Een concert, een boek of een avond in het theater hoort voor iedereen bereikbaar te zijn. De btw op kaartjes blijft laag en er is een kindtegoed voor sport en cultuur. Makers krijgen zekerheid en er komt één sterke publieke omroep.
 
-## In het kort
+## Wat we voorstellen
 
 - Cultuur blijft betaalbaar: kaartjes en boeken houden het lage btw-tarief van 9%, en wie geeft aan cultuur krijgt meer belastingvoordeel.
 - Zekerheid voor makers: subsidies voor minimaal vier jaar, en een vast deel voor kleine, nieuwe en experimentele cultuur.

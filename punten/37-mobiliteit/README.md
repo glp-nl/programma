@@ -2,7 +2,7 @@
 
 > Of je nu fietst, rijdt of de trein neemt, je wilt ergens kunnen komen en eerlijk betalen. Wie meer rijdt, vliegt of vervuilt, betaalt meer. Wie schoon of weinig reist, houdt over. De trein wordt de ruggengraat.
 
-## In het kort
+## Wat we voorstellen
 
 - Schiphol krijgt een harde norm voor geluid en uitstoot in plaats van een vast aantal vluchten. Stillere en schonere vliegtuigen mogen meer vliegen.
 - Betalen per kilometer in plaats van motorrijtuigenbelasting en aanschafbelasting. Gemiddeld niet duurder, wel eerlijker.

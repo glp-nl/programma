@@ -2,7 +2,7 @@
 
 > We kunnen niet alles in één keer repareren. Eerst zes prioriteiten, dan het nieuwe stelsel, daarna de belasting omlaag.
 
-## In het kort
+## Wat we voorstellen
 
 - Nederland is niet in één kabinetsperiode te repareren; dat vraagt tijd en een vaste volgorde.
 - Eerst zes prioriteiten: begroting op koers; werk moet lonen; bouwen; migratie; groen, stroom en innovatie; een kleinere, digitale overheid.
@@ -30,7 +30,7 @@ Nederland is niet in één kabinetsperiode te repareren. Wat in jaren is scheefg
 
 ### De volgorde in acht jaar
 
-De volgorde bepaalt of dit programma slaagt: eerst de begroting en de uitvoering op orde, dan de grote stelselwijziging, dan de belasting omlaag. Eén spelregel: nooit twee grote veranderingen tegelijk bij dezelfde dienst. Welke dienst wanneer wat doet, staat in het [dossier Uitvoering](../../dossiers/uitvoering.md).
+De volgorde bepaalt of dit plan slaagt: eerst de begroting en de uitvoering op orde, dan de grote stelselwijziging, dan de belasting omlaag. Eén spelregel: nooit twee grote veranderingen tegelijk bij dezelfde dienst. Welke dienst wanneer wat doet, staat in het [dossier Uitvoering](../../dossiers/uitvoering.md).
 
 1. **Jaar 1 en 2: fundament.** Vakkabinet met hoofdlijnenakkoord. Begrotingswet met een dalend tekortpad, uitgavenplafond en een groeinorm voor de zorg die de vergrijzing volgt. Vacaturestop bij de kernministeries en doorlichting van alle subsidies. CPB-doorrekening van het nieuwe belastingstelsel. Snellere vergunningen, minder bouwregels en meer bouwgrond voor woningen. Crisisaanpak stroomnet en een landbouwakkoord naar Deens voorbeeld. Nieuwe hypotheken krijgen geen hypotheekrenteaftrek meer. Eerste lezing van de grondwetswijzigingen.
 2. **Jaar 3 en 4: stelselwijziging.** Invoering van het nieuwe stelsel met de algemene korting, de werkkorting, de ouderkorting en het kindbedrag. Zorgtoeslag en kindgebonden budget gaan erin op. Kinderopvang rechtstreeks betaald. De afbouw van de hypotheekrenteaftrek op bestaande hypotheken begint, 2,5 procentpunt per jaar. Nieuw ontslagrecht en kortere, hogere WW. Puntensysteem voor arbeidsmigratie. Selectieve lerarenopleiding van start. Defensie op 2,8% van het bbp in 2030.
@@ -42,7 +42,7 @@ De volgorde bepaalt of dit programma slaagt: eerst de begroting en de uitvoering
 Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 - **Acht jaar is lang:** dit plan vraagt twee kabinetsperiodes en een stabiele meerderheid. De tweede helft komt er misschien nooit, en dan blijven alleen de lastige maatregelen over.
-- **Eerst de pijn, later de beloning:** de bezuinigingen komen vooraan, de lagere belasting achteraan. Dat maakt het programma politiek kwetsbaar.
+- **Eerst de pijn, later de beloning:** de bezuinigingen komen vooraan, de lagere belasting achteraan. Dat maakt het plan politiek kwetsbaar.
 - **Uitvoering:** Belastingdienst en Toeslagen moeten in een paar jaar een nieuw stelsel invoeren. Eerdere grote stelselwijzigingen liepen vertraging op of gingen mis.
 - **Vakkabinet:** ministers van buiten de politiek missen soms draagvlak in de Kamer, en critici vrezen dat politieke verantwoording vervaagt.
 - **Wat blijft staan als een kabinet valt?** Daarom leggen we het eerst in de wet vast: het tekortpad, de vervaldatum voor regels en het nieuwe stelsel. Wat afhangt van Europese afspraken of een grondwetswijziging, kan een volgend kabinet nog stilleggen.

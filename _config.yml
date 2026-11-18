@@ -19,6 +19,10 @@ defaults:
       path: "punten/README.md"
     values:
       layout: punten
+  - scope:
+      path: "CHANGELOG.md"
+    values:
+      permalink: /plan/wijzigingen/
 plugins:
   - jekyll-readme-index
   - jekyll-relative-links

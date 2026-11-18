@@ -14,7 +14,7 @@ layout: default
   <p class="samenvatting" style="margin-top:1.5rem">{{ page.samenvatting }}</p>
   {{ content }}
   {%- if page.punten.size > 0 %}
-  <h2>Gerelateerd in het programma</h2>
+  <h2>Gerelateerd in het plan</h2>
   <ul>
     {%- for nr in page.punten %}
     {%- for t in site.data.punten.thema %}{% for p in t.punten %}{% if p.nr == nr %}

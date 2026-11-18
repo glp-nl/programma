@@ -2,13 +2,15 @@
   <img src="assets/banner.svg" alt="Groen Liberaal Platform. Groen. Vrij. Eerlijk. Open source denktank, voor nu en de volgende generatie." width="100%">
 </p>
 
-**[Website](https://glu-nl.github.io/programma/)** · **[Waar we voor staan](kern/README.md)** · **[Alle punten](punten/README.md)** · **[Wat betekent dit voor jou?](voor-jou/README.md)** · **[Rekensom](punten/06-begroting-en-rekensom/README.md)** · **[Dossiers](dossiers/README.md)** · **[Downloads (pdf)](downloads/README.md)** · **[Meeschrijven](CONTRIBUTING.md)**
+**[Website](https://glu-nl.github.io/programma/)** · **[Waar we voor staan](kern/README.md)** · **[Alle punten](punten/README.md)** · **[Wat betekent dit voor jou?](voor-jou/README.md)** · **[Doorrekening](punten/06-begroting-en-rekensom/README.md)** · **[Dossiers](dossiers/README.md)** · **[Downloads (pdf)](downloads/README.md)** · **[Meeschrijven](CONTRIBUTING.md)**
 
 # Nederland weer op koers
 
+Groen Liberaal Platform is een liberale denktank. We werken aan een samenhangend groen-liberaal plan voor Nederland, in de openbaarheid en met bronnen.
+
 Mensen weten zelf het beste wat goed is voor hun gezin, hun bedrijf en hun toekomst. De overheid doet minder en doet dat goed. Economische vrijheid en zorg voor natuur en klimaat horen bij elkaar, want een gezond land is een voorwaarde voor welvaart.
 
-> **Status: concept.** Bedragen zijn indicatief en nog niet doorgerekend door het CPB.
+> **Het groen-liberale plan voor Nederland, v0.4 (november 2026).** Een samenhangend voorstel, open voor kritiek en verbetering. Bedragen zijn indicatief en nog niet doorgerekend door het CPB. Wat er per versie veranderde, staat in [CHANGELOG.md](CHANGELOG.md).
 
 ## Groen. Vrij. Eerlijk.
 
@@ -18,27 +20,27 @@ Mensen weten zelf het beste wat goed is voor hun gezin, hun bedrijf en hun toeko
 
 ## Open source politiek
 
-Het Groen Liberaal Platform maakt open source politiek, voor nu en de volgende generatie. De term komt uit de softwarewereld. Daar is de broncode van een programma openbaar, zodat iedereen kan zien hoe het werkt, fouten kan melden en verbeteringen kan voorstellen. Wij doen dat met een politiek programma.
+Het Groen Liberaal Platform maakt open source politiek, voor nu en de volgende generatie. De term komt uit de softwarewereld. Daar is de broncode van een programma openbaar, zodat iedereen kan zien hoe het werkt, fouten kan melden en verbeteringen kan voorstellen. Wij doen dat met een plan voor Nederland.
 
-Alles is openbaar, ook de rekensom en de kritiek. Iedereen kan een verbetering voorstellen en elke wijziging blijft zichtbaar. Het programma is een ideeënbank waar partijen vrij uit mogen putten, als ze de bron noemen. Een idee is geslaagd als een partij het overneemt. Wat er met onze ideeën gebeurt, houden we bij op [Overgenomen](overgenomen/README.md).
+Alles is openbaar, ook de rekensom en de kritiek. Iedereen kan een verbetering voorstellen en elke wijziging blijft zichtbaar. Het plan is een ideeënbank waar partijen vrij uit mogen putten, als ze de bron noemen. Een idee is geslaagd als een partij het overneemt. Wat er met onze ideeën gebeurt, houden we bij op [Overgenomen](overgenomen/README.md).
 
-## Het programma in 37 punten
+## Het plan in 37 punten
 
 | # | Punt | In één zin |
 | --- | --- | --- |
 | 1 | [Belasting: eenvoudig en zonder toeslagen](punten/01-belasting/README.md) | Je moet kunnen snappen wat je betaalt en wat je overhoudt. De drie tarieven blijven zoals ze zijn. Toeslagen, aftrekposten en terugvorderingen achteraf verdwijnen en er blijven drie kortingen en een kindbedrag over. |
-| 2 | [Toeslagen vervangen](punten/02-toeslagen/README.md) | Niemand zou bang hoeven zijn om een dag extra te werken, uit vrees voor een brief waarin staat dat je een toeslag moet terugbetalen. Daarom vervangen we de toeslagen in acht jaar door vaste kortingen, een kindbedrag en kinderopvang die rechtstreeks wordt betaald. Wie meer werkt, houdt daar ook echt iets van over. |
+| 2 | [Toeslagen vervangen](punten/02-toeslagen/README.md) | Niemand zou bang hoeven zijn om een dag extra te werken, uit vrees voor een brief waarin staat dat je een toeslag moet terugbetalen. Daarom stellen we voor de toeslagen in acht jaar te vervangen door vaste kortingen, een kindbedrag en kinderopvang die rechtstreeks wordt betaald. Wie meer werkt, houdt daar ook echt iets van over. |
 | 3 | [Werk en sociale zekerheid](punten/03-werk/README.md) | Wie een baan verliest, wil vooral snel weer aan het werk. Aannemen wordt makkelijker, de WW is kort maar stevig en je krijgt direct hulp naar nieuw werk, zoals in Denemarken. |
 | 4 | [Vermogen en winst](punten/04-vermogen-en-winst/README.md) | Wie een bedrijf opbouwt of spaart voor later, verdient een belasting die klopt met wat er echt is verdiend. Winst die in het bedrijf blijft, belasten we niet, zoals in Estland. Over vermogen betaal je over het rendement dat je echt hebt behaald. |
 | 5 | [Een kleinere overheid](punten/05-kleinere-overheid/README.md) | De overheid is er voor mensen, niet andersom. We willen minder ministeries, minder inhuur en minder subsidies. Elke regel moet bewijzen dat hij werkt, anders stopt hij. |
-| 6 | [Begroting en rekensom](punten/06-begroting-en-rekensom/README.md) | Wat we nu lenen, betaalt de volgende generatie terug. Het tekort wordt elk jaar kleiner, tot hooguit 1% van het bbp, zodat de staatsschuld daalt en onder de 50% van het bbp blijft. Hier staat de hele rekensom. |
+| 6 | [Begroting en doorrekening](punten/06-begroting-en-rekensom/README.md) | Wat we nu lenen, betaalt de volgende generatie terug. Het tekort wordt elk jaar kleiner, tot hooguit 1% van het bbp, zodat de staatsschuld daalt en onder de 50% van het bbp blijft. Hier staat de hele rekensom. |
 | 7 | [Bestuur door vakmensen](punten/07-bestuur/README.md) | Je wilt bestuurd worden door mensen die weten waar ze over praten. Ministers kiezen we op kennis en ervaring, de Tweede Kamer beslist. Op termijn is er één Kamer. |
 | 8 | [Rechtsstaat en vrijheid](punten/08-rechtsstaat/README.md) | Een vergissing is geen fraude. De overheid houdt zich aan haar eigen regels, met onafhankelijke rechters, privacy als grondrecht en altijd een mens die meekijkt. |
 | 9 | [Migratie](punten/09-migratie/README.md) | Wie vlucht voor oorlog of vervolging, is hier altijd welkom. Blijven verdien je door te werken, belasting te betalen en de taal te leren. Wie met werk of kennis iets toevoegt, komt via een puntensysteem. |
 | 10 | [Groen op de liberale manier](punten/10-groen/README.md) | We willen een land doorgeven dat schoner is dan we het kregen. Wie vervuilt, betaalt. Wie vergroent, verdient. Kernenergie komt naast wind en zon. |
 | 11 | [Groene landbouw, stikstof en stroomnet](punten/11-landbouw-stikstof-stroomnet/README.md) | Boeren zorgen voor ons eten en ons landschap en willen weten waar ze aan toe zijn. We betalen hen voor natuur, schoon water en een gezonde bodem, met de kennis van Wageningen en een akkoord naar Deens voorbeeld. |
 | 12 | [Techland: Nederland toonaangevend in innovatie](punten/12-techland/README.md) | De banen van morgen ontstaan waar vandaag iets nieuws wordt bedacht. We bouwen door op onze wereldspelers, met groeigeld voor bedrijven die willen opschalen en een overheid die eerste klant durft te zijn. |
-| 13 | [Wonen](punten/13-wonen/README.md) | Een eigen plek hoort binnen bereik te zijn, ook als je net begint. Dat begint met sneller en meer bouwen. De hypotheekrenteaftrek bouwen we langzaam af, zodat wie net kocht niet in één keer wordt geraakt. |
+| 13 | [Wonen](punten/13-wonen/README.md) | Een eigen plek hoort binnen bereik te zijn, ook als je net begint. Dat begint met sneller en meer bouwen. Voorstel: de hypotheekrenteaftrek langzaam afbouwen, zodat wie net kocht niet in één keer wordt geraakt. |
 | 14 | [Zorg die betaalbaar blijft](punten/14-zorg/README.md) | Als je ouders ouder worden, wil je zeker weten dat er goede zorg is en dat de premie betaalbaar blijft voor wie na hen komt. Daarom kiezen we voor zorg die bewezen werkt, hulp bij de premie zonder toeslag en een eigen risico dat niet omhooggaat. |
 | 15 | [Ouderenzorg](punten/15-ouderenzorg/README.md) | Oud worden doe je het liefst in je eigen huis. We maken langer thuis wonen mogelijk, met meer techniek, minder papierwerk en een eigen bijdrage die sparen niet straft. |
 | 16 | [Onderwijs als fundament](punten/16-onderwijs/README.md) | Een goede leraar maakt voor een kind het verschil. Leraar wordt weer een topberoep, zoals in Finland. Taal en rekenen gaan voor. |
@@ -70,7 +72,7 @@ Zeven voorbeelden, van starter tot boer: wat je als eerste merkt, wat je wint en
 
 ## Zo pakken we het aan
 
-Nederland is niet in één kabinetsperiode te repareren. We kiezen daarom zes prioriteiten voor de eerste vier jaar. De rest komt daarna, in een vaste volgorde.
+Nederland is niet in één kabinetsperiode te repareren. Het plan kiest daarom zes prioriteiten voor de eerste vier jaar van een kabinet dat het uitvoert. De rest komt daarna, in een vaste volgorde.
 
 1. **Begroting op koers.** Elk jaar een kleiner tekort, vastgelegd in de wet.
 2. **Werken loont.** Vaste kortingen in plaats van toeslagen, zonder terugvorderingen.
@@ -90,9 +92,9 @@ Meer in [punt 20: Invoering](punten/20-invoering/README.md).
 
 ## Eerlijk over de rekening
 
-De volgorde is eerst de rekening betalen, dan investeren en dan de belasting omlaag. Niet alles kan tegelijk en niet iedereen gaat er direct op vooruit. Wij beloven een volgorde en een eerlijke rekening, geen wonderen.
+De volgorde is eerst de rekening betalen, dan investeren en dan de belasting omlaag. Niet alles kan tegelijk en niet iedereen gaat er direct op vooruit. Ons voorstel is een volgorde en een eerlijke rekening, geen wonderen.
 
-De opgave is ongeveer 30 miljard euro per jaar. Dat is nodig om het tekort terug te brengen naar hooguit 1% van het bbp en de laatste stap naar de NAVO-norm te zetten. Ruim de helft komt uit het schrappen van belastingvoordelen. De rest komt uit een kleinere overheid en uit keuzes in voorzieningen. In het middenscenario daalt het tekort in acht jaar van 2,5% naar ongeveer 1,2%, net boven het doel. Dan zijn nog keuzes nodig, en meer als het tegenvalt. De hele som staat in [punt 6: Begroting en rekensom](punten/06-begroting-en-rekensom/README.md).
+De opgave is ongeveer 30 miljard euro per jaar. Dat is nodig om het tekort terug te brengen naar hooguit 1% van het bbp en de laatste stap naar de NAVO-norm te zetten. Ruim de helft komt uit het schrappen van belastingvoordelen. De rest komt uit een kleinere overheid en uit keuzes in voorzieningen. In het middenscenario daalt het tekort in acht jaar van 2,5% naar ongeveer 1,2%, net boven het doel. Dan zijn nog keuzes nodig, en meer als het tegenvalt. De hele som staat in [punt 6: Begroting en doorrekening](punten/06-begroting-en-rekensom/README.md).
 
 Bij elk punt staan de sterkste tegenargumenten. Buitenlandse voorbeelden gebruiken we als inspiratie en niet als bewijs. Wat in Denemarken, Zweden of Estland werkt, werkt hier niet vanzelf.
 
@@ -112,7 +114,7 @@ README.md                 Deze voorpagina op GitHub
 index.html                Voorpagina van de website, met de themakaarten
 punten/
   README.md               Overzicht van alle punten
-  01-belasting/README.md  Eén map per punt: in het kort, uitwerking, kritiek
+  01-belasting/README.md  Eén map per punt: wat we voorstellen, uitwerking, kritiek
   ...
   35-water-en-klimaatadaptatie/README.md
   36-europa/README.md
@@ -130,6 +132,8 @@ design/                   Het goedgekeurde ontwerp van de voorpagina (niet gepub
 brochure/                 Bron van "Waar we voor staan" en de scripts die de pdf's maken
 CONTRIBUTING.md           Spelregels voor meeschrijvers
 _data/punten.yml          Thema's en punten voor de kaarten op de website
+_data/versie.yml          Versie en datum van het plan (site, voettekst en pdf)
+CHANGELOG.md              Wat er per versie veranderde; op de site /plan/wijzigingen/
 _layouts/, _includes/     Opmaak van de website
 _config.yml               Instellingen van de website
 .github/                  Sjablonen en de automatische publicatie
@@ -146,5 +150,5 @@ De website [glu-nl.github.io/programma](https://glu-nl.github.io/programma/) wor
 
 ## Licentie
 
-- **Tekst** (programma, punten, pdf's): [Creative Commons Naamsvermelding 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl). Vrij te hergebruiken, met bronvermelding. Zie [LICENSE](https://github.com/GLU-NL/programma/blob/main/LICENSE).
+- **Tekst** (plan, punten, pdf's): [Creative Commons Naamsvermelding 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl). Vrij te hergebruiken, met bronvermelding. Zie [LICENSE](https://github.com/GLU-NL/programma/blob/main/LICENSE).
 - **Code van de website:** MIT. Zie [LICENSE-CODE](https://github.com/GLU-NL/programma/blob/main/LICENSE-CODE).

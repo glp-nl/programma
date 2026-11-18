@@ -4,7 +4,7 @@ type: opinie
 thema: overheid
 datum: 2026-11-17
 auteurs: ["De redactie"]
-samenvatting: "Een verkiezingsprogramma vraagt je om het te geloven. Groen Liberaal Platform maakt open source politiek: het hele programma, de rekensom en de tegenargumenten zijn openbaar, iedereen kan een verbetering voorstellen en partijen mogen de ideeën overnemen."
+samenvatting: "Een verkiezingsprogramma vraagt je om het te geloven. Groen Liberaal Platform maakt open source politiek: het hele plan, de rekensom en de tegenargumenten zijn openbaar, iedereen kan een verbetering voorstellen en partijen mogen de ideeën overnemen."
 punten: [5, 6, 34]
 status: concept
 published: false   # weghalen bij publicatie, samen met status: gepubliceerd
@@ -26,13 +26,13 @@ Dat is geen kwade wil. Het is hoe politieke programma's worden gemaakt: achter g
 
 De term komt uit de softwarewereld. Daar is de broncode van een programma openbaar. Iedereen kan zien hoe het werkt, een fout melden en een verbetering voorstellen. Zo zijn de grootste softwareprojecten ter wereld gebouwd.
 
-Wij doen dat met een politiek programma.
+Wij doen dat met een plan voor Nederland.
 
 - **Alles is openbaar.** Elk punt, de hele rekensom en bij elk punt de sterkste tegenargumenten.
 - **Je kunt het narekenen.** De rekenhulp waarmee we bedragen per huishouden uitrekenen, staat er als code bij.
 - **Elke wijziging blijft zichtbaar.** Wat er veranderde, wie het voorstelde en waarom.
 - **Iedereen kan een verbetering voorstellen.** Een redactie beoordeelt die op drie vragen: is het groen, vrij en eerlijk?
-- **Iedereen mag de ideeën gebruiken.** Ook andere partijen, als ze de bron noemen.
+- **Iedereen mag de ideeën gebruiken.** Ook partijen, als ze de bron noemen.
 
 ## Wat IJsland ons leert
 
@@ -50,7 +50,7 @@ Partijen kunnen de krenten uit de pap halen. Ze nemen de lagere belasting over e
 
 ## Reken het na
 
-Je hoeft ons niet te geloven. Lees [het programma]({{ '/punten/' | relative_url }}), bekijk [de rekensom]({{ '/punten/06-begroting-en-rekensom/' | relative_url }}) en zeg waar het niet klopt.
+Je hoeft ons niet te geloven. Lees [het plan]({{ '/punten/' | relative_url }}), bekijk [de rekensom]({{ '/punten/06-begroting-en-rekensom/' | relative_url }}) en zeg waar het niet klopt.
 
 ## Bronnen en verantwoording
 

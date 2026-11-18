@@ -2,12 +2,12 @@
 
 > De banen van morgen ontstaan waar vandaag iets nieuws wordt bedacht. We bouwen door op onze wereldspelers, met groeigeld voor bedrijven die willen opschalen en een overheid die eerste klant durft te zijn.
 
-## In het kort
+## Wat we voorstellen
 
 - Nederland heeft al wereldspelers in chips, kankeronderzoek, voedsel, logistiek en water. Wij bouwen daarop door: stroom, woningen en snelle vergunningen rond deze centra, toptalent dat welkom is, en groeigeld voor bedrijven die willen opschalen.
 - Nieuwe technologie mag sneller getest worden, en de overheid durft eerste klant te zijn.
 - Bedrijven die in Nederland onderzoek doen, houden hun belastingvoordeel. Wie weinig onderzoek in Nederland doet, krijgt minder. Dat geld gaat naar jonge bedrijven: zij kunnen hun korting voor onderzoek straks ook gebruiken als ze nog geen winst maken.
-- Op termijn gaat 3% van wat we verdienen naar onderzoek en ontwikkeling, vooral door bedrijven. Met publiek geld beloven we die 3% niet.
+- Op termijn gaat 3% van wat we verdienen naar onderzoek en ontwikkeling, vooral door bedrijven. Die 3% met publiek geld betalen is niet ons voorstel.
 
 ## Uitwerking
 

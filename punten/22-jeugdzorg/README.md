@@ -2,7 +2,7 @@
 
 > Een kind dat echt hulp nodig heeft, moet die ook krijgen. Lichte hulp gaat terug naar gezin, school en huisarts. De zware zorg regelt het Rijk landelijk en betaalt die goed.
 
-## In het kort
+## Wat we voorstellen
 
 - Lichte hulp hoort weer bij het gezin, de school, de huisarts en de wijk, niet bij jeugdzorg.
 - Het Rijk neemt de specialistische jeugdzorg over van de gemeenten en koopt die landelijk in.

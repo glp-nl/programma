@@ -4,7 +4,7 @@
 
 ## Wat er nu staat
 
-Tijdelijke bescherming, vast verblijf verdienen in vijf jaar, een puntensysteem voor arbeidsmigratie, strengere gezinsmigratie en op lange termijn een opt-out naar Deens voorbeeld ([punt 9](../punten/09-migratie/README.md)). Het programma noemt per maatregel of die nu kan of een wijziging van EU-recht vraagt.
+Tijdelijke bescherming, vast verblijf verdienen in vijf jaar, een puntensysteem voor arbeidsmigratie, strengere gezinsmigratie en op lange termijn een opt-out naar Deens voorbeeld ([punt 9](../punten/09-migratie/README.md)). Het plan noemt per maatregel of die nu kan of een wijziging van EU-recht vraagt.
 
 ## Werkversie: vier routes
 

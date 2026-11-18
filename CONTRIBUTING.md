@@ -1,9 +1,9 @@
 ---
 ---
 
-# Meeschrijven aan het programma
+# Meeschrijven aan het plan
 
-Iedereen mag meeschrijven aan het programma van het Groen Liberaal Platform. Je hoeft geen lid te zijn en je hoeft niets van techniek te weten. Een redactie beslist wat erin komt, en legt uit waarom.
+Iedereen mag meeschrijven aan het plan van het Groen Liberaal Platform. Je hoeft geen lid te zijn en je hoeft niets van techniek te weten. Een redactie beslist wat erin komt, en legt uit waarom.
 
 Alles wat je schrijft is openbaar: je voorstel, je reacties en je gebruikersnaam.
 
@@ -50,7 +50,7 @@ De redactie reageert binnen vier weken, ook als het antwoord is dat iets langer 
 
 ## Wie beslist
 
-- **De redactie** bewaakt de samenhang van het programma en voegt voorstellen samen.
+- **De redactie** bewaakt de samenhang van het plan en voegt voorstellen samen.
 - **De rekenmeester** is het lid van de redactie dat de rekensom bewaakt.
 - **Vakreviewers** kennen een onderwerp, zoals zorg of migratie, en kijken mee bij voorstellen daarover.
 
@@ -71,13 +71,13 @@ Wat je bijdraagt, valt onder dezelfde licentie als de rest van de tekst: [Creati
 
 Dit deel is voor wie rechtstreeks in de bestanden werkt.
 
-**Waar alles staat.** Elk punt heeft een eigen map onder [`punten/`](punten/README.md), met één bestand, `README.md`. Wil je iets aan de zorg veranderen, dan pas je alleen `punten/14-zorg/README.md` aan. Elk punt heeft drie delen: In het kort, Uitwerking en Kritiek en tegenargumenten.
+**Waar alles staat.** Elk punt heeft een eigen map onder [`punten/`](punten/README.md), met één bestand, `README.md`. Wil je iets aan de zorg veranderen, dan pas je alleen `punten/14-zorg/README.md` aan. Elk punt heeft drie delen: Wat we voorstellen, Uitwerking en Kritiek en tegenargumenten.
 
 **Een voorstel indienen.** Open het bestand op GitHub, klik op het potloodje en dien je wijziging in als pull request. Vul de checklist in die dan verschijnt. Wil je een idee eerst bespreken, open dan een melding.
 
-**Samenhang.** Een wijziging komt pas in het programma als de rest nog klopt.
+**Samenhang.** Een wijziging komt pas in het plan als de rest nog klopt.
 
-- Verandert de koers van een punt, pas dan "In het kort" en "Uitwerking" allebei aan.
+- Verandert de koers van een punt, pas dan "Wat we voorstellen" en "Uitwerking" allebei aan.
 - Verandert de kernzin, pas die dan ook aan op de [voorpagina](README.md), in het [overzicht](punten/README.md) en in `_data/punten.yml`, waar de kaarten op de website uit komen.
 - Kost of levert het geld op, pas dan de tabel in de rekensom aan.
 - Kijk of de voorbeelden in [Wat betekent dit voor jou?](voor-jou/README.md) nog kloppen.
@@ -87,8 +87,8 @@ Dit deel is voor wie rechtstreeks in de bestanden werkt.
 
 **Bronnen.** De volledige regels staan in de [bronnenbibliotheek](BRONNEN.md). Kort: de primaire bron eerst, een officiële raming boven een eigen schatting, hooguit één of twee links per alinea, en data in de repository alleen met een open licentie. Officiële cijfers staan als [open data](data/README.md) in de repository.
 
-**Publicaties.** Naast het programma verschijnen [publicaties](publicaties/index.html) van vier soorten: analyse, opinie, beleidsvoorstel en achtergrond. Een stuk staat eerst als concept in `_publicaties/`. Het verschijnt pas als de redactie de status op `gepubliceerd` zet. Elk stuk heeft een auteur, een datum en bronnen. Wijzigingen na publicatie staan onderaan.
+**Publicaties.** Naast het plan verschijnen [publicaties](publicaties/index.html) van vier soorten: analyse, opinie, beleidsvoorstel en achtergrond. Een stuk staat eerst als concept in `_publicaties/`. Het verschijnt pas als de redactie de status op `gepubliceerd` zet. Elk stuk heeft een auteur, een datum en bronnen. Wijzigingen na publicatie staan onderaan.
 
-**Versies.** Het programma krijgt vaste versies, met een overzicht van wat er veranderd is en waarom. De pdf's horen bij een versie.
+**Versies.** Het plan heeft vaste versies. Het versienummer staat in `_data/versie.yml` en wat er per versie veranderde in [CHANGELOG.md](CHANGELOG.md), met inhoud en tekst apart. De pdf's horen bij een versie.
 
 **Wie er in de redactie zit** staat in [CODEOWNERS](https://github.com/GLU-NL/programma/blob/main/.github/CODEOWNERS). De labels voor meldingen staan in [labels.yml](https://github.com/GLU-NL/programma/blob/main/.github/labels.yml).

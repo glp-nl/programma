@@ -2,7 +2,7 @@
 
 > Je energierekening moet je kunnen betalen, ook als we het klimaat serieus nemen. De vervuiler betaalt en het huishouden houdt over. De belasting op stroom gaat omlaag en de opbrengst van de CO₂-prijs gaat terug naar mensen.
 
-## In het kort
+## Wat we voorstellen
 
 - De belasting op stroom gaat verder omlaag; wie elektrisch kookt of verwarmt, gaat erop vooruit.
 - De opbrengst van de CO₂-prijs gaat terug naar huishoudens, via een hogere vaste korting op elke energierekening. Wie zuinig is, houdt over.

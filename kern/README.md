@@ -44,4 +44,4 @@ Hulp bij de zorgpremie komt rechtstreeks en het eigen risico gaat niet omhoog. I
 
 ---
 
-Lees het [hele programma](../punten/README.md), bekijk [de rekensom](../punten/06-begroting-en-rekensom/README.md) of [schrijf mee](../CONTRIBUTING.md).
+Lees het [hele plan](../punten/README.md), bekijk [de rekensom](../punten/06-begroting-en-rekensom/README.md) of [schrijf mee](../CONTRIBUTING.md).

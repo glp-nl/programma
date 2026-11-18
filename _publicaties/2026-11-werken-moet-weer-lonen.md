@@ -50,7 +50,7 @@ Voor de kinderopvang wil het kabinet vanaf 2029 de toeslag vervangen door direct
 
 Ons nieuwe belastingstelsel voeren we geleidelijk in. Wie daarin lager uitkomt, krijgt de eerste jaren het verschil automatisch bijgepast. Wat die overgangsregeling kost, staat in de rekensom. Hoe het per huishouden uitpakt, kun je narekenen in onze rekenhulp. In ons stelsel levert die extra dag voor het gezin hierboven zo'n 130 euro op, en bij een laag inkomen zo'n 90 euro. Daar staat ook [wat een extra werkdag nu en straks oplevert]({{ '/rekenhulp/#eén-dag-extra-werken-wat-levert-het-op' | relative_url }}).
 
-Wie dat betaalt? De overheid heeft zelf 124 fiscale regelingen doorgelicht en er [55 op minstens één punt negatief beoordeeld](https://zoek.officielebekendmakingen.nl/kst-1264163.pdf). Samen gaat daar zo'n 90 miljard euro in om. Dat bedrag kun je niet zomaar schrappen, maar het laat zien hoeveel ruimte er is. Regelingen die hun doel niet halen, herzien we of schaffen we af. De overheid wordt kleiner. En vervuiling wordt duurder, zodat werk goedkoper kan. Elke euro staat in onze rekensom (punt 6 van het programma), en iedereen kan die narekenen.
+Wie dat betaalt? De overheid heeft zelf 124 fiscale regelingen doorgelicht en er [55 op minstens één punt negatief beoordeeld](https://zoek.officielebekendmakingen.nl/kst-1264163.pdf). Samen gaat daar zo'n 90 miljard euro in om. Dat bedrag kun je niet zomaar schrappen, maar het laat zien hoeveel ruimte er is. Ons voorstel: regelingen die hun doel niet halen herzien of afschaffen. De overheid wordt kleiner. En vervuiling wordt duurder, zodat werk goedkoper kan. Elke euro staat in onze rekensom (punt 6 van het plan), en iedereen kan die narekenen.
 
 ## Is dat eerlijk?
 
@@ -77,4 +77,4 @@ Makkelijk wordt het niet. Er komt een overgang, zodat niemand er in één klap o
 - [Kamerbrief negatief beoordeelde fiscale regelingen (23 juni 2026)](https://zoek.officielebekendmakingen.nl/kst-1264163.pdf) – 55 van de 124 doorgelichte regelingen negatief, circa 90 miljard euro
 - [Belastingdienst: tarieven box 1 in 2026](https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen) – 49,5% vanaf 78.426 euro
 - [KVK: belastingtarieven en kortingen 2026](https://www.kvk.nl/geldzaken/belastingtarieven-2026/) – arbeidskorting bouwt vanaf 45.592 euro af met 6,51%, tot nul bij 132.920 euro
-- Groen Liberaal Platform, programma: punt 1 (Belasting), punt 2 (Toeslagen), punt 6 (Rekensom), punt 17 (AOW)
+- Groen Liberaal Platform, plan: punt 1 (Belasting), punt 2 (Toeslagen), punt 6 (Doorrekening), punt 17 (AOW)

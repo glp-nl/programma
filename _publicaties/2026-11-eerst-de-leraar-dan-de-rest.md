@@ -26,13 +26,13 @@ Wij willen van leraar weer een topberoep maken, in drie stappen.
 
 1. **Selectie.** De lerarenopleiding krijgt het Finse niveau als streefniveau, met toelatingstests die op geschiktheid toetsen. Dat begint direct.
 2. **Vertrouwen.** We schrappen administratie die niets bijdraagt aan het onderwijs. Verplichte rapportages worden getoetst op nut voordat ze blijven bestaan. Scholen en leraren krijgen meer ruimte om hun eigen onderwijs in te richten. Taal en rekenen komen voorop, want wie die basis niet heeft, kan niets anders leren. Ook dit begint direct en kost geen geld.
-3. **Tijd en salaris.** Minder lesuren en een salaris dat dichter bij het bedrijfsleven ligt. Dat kost naar onze eigen schatting 1 tot 3 miljard euro per jaar. Dat bedrag staat in de rekensom van het programma. Het geld komt eerst uit minder overhead bij schoolbesturen en het ministerie.
+3. **Tijd en salaris.** Minder lesuren en een salaris dat dichter bij het bedrijfsleven ligt. Dat kost naar onze eigen schatting 1 tot 3 miljard euro per jaar. Dat bedrag staat in de rekensom van het plan. Het geld komt eerst uit minder overhead bij schoolbesturen en het ministerie.
 
 ## Wanneer
 
 De derde stap volgt zodra het structurele tekort van de overheid onder de 1% zit. In ons middenscenario is dat na acht jaar nog net niet gehaald. Leraren moeten daar dus op wachten. Dat is geen leuk nieuws en we zeggen het erbij.
 
-Wij beloven geen salaris dat we niet kunnen betalen. Onderwijs is een kerntaak en krijgt voorrang zodra er ruimte is, vóór lagere belastingen.
+Wij stellen geen salaris voor dat niet te betalen is. Onderwijs is een kerntaak en krijgt voorrang zodra er ruimte is, vóór lagere belastingen.
 
 ## De sterkste tegenwerping
 
@@ -52,4 +52,4 @@ Wie wil dat leerlingen beter worden, moet beginnen bij degene die voor de klas s
 - [VO-raad over het OESO-rapport](https://vo-raad.nl/nieuws/oeso-goede-salarissen-en-toegankelijkheid-onderwijs-maar-personeelstekort-ongelijk-verdeeld) – salarissen boven het OESO-gemiddelde
 - [Finland Toolbox](https://toolbox.finland.fi/?p=757) – master en toelatingstests voor leraren in Finland
 - [Helsinki Times](https://www.helsinkitimes.fi/themes/themes/education/29247-finland-s-pisa-scores-fall-again-in-reading-and-maths.html) – dalende Finse PISA-scores
-- Groen Liberaal Platform, programma: punt 5 (Een kleinere overheid), punt 6 (Begroting en rekensom), punt 16 (Onderwijs als fundament)
+- Groen Liberaal Platform, plan: punt 5 (Een kleinere overheid), punt 6 (Begroting en doorrekening), punt 16 (Onderwijs als fundament)

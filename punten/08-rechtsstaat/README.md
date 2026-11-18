@@ -2,7 +2,7 @@
 
 > Een vergissing is geen fraude. De overheid houdt zich aan haar eigen regels, met onafhankelijke rechters, privacy als grondrecht en altijd een mens die meekijkt.
 
-## In het kort
+## Wat we voorstellen
 
 - Rechters zijn onafhankelijk en de overheid houdt zich aan haar eigen regels.
 - Je privacy is een grondrecht. De toeslagenaffaire mag zich niet herhalen.

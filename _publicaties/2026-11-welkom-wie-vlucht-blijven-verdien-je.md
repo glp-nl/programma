@@ -53,7 +53,7 @@ En onze routes zijn nog niet door een jurist getoetst. Dat hoort te gebeuren voo
 
 ## Helder voor iedereen
 
-Een land mag vragen dat wie blijft ook meedoet. En wie vlucht voor bommen, mag rekenen op een dak. Wie die twee uit elkaar houdt, kan allebei waarmaken. De uitwerking staat in [punt 9 van ons programma]({{ '/punten/09-migratie/' | relative_url }}).
+Een land mag vragen dat wie blijft ook meedoet. En wie vlucht voor bommen, mag rekenen op een dak. Wie die twee uit elkaar houdt, kan allebei waarmaken. De uitwerking staat in [punt 9 van ons plan]({{ '/punten/09-migratie/' | relative_url }}).
 
 ## Bronnen en verantwoording
 
@@ -62,4 +62,4 @@ Een land mag vragen dat wie blijft ook meedoet. En wie vlucht voor bommen, mag r
 - [Nederlands Juristenblad over de Asielnoodmaatregelenwet](https://www.njb.nl/wetgeving/wetsvoorstellen/asielnoodmaatregelenwet/) – de vergunning geldt drie jaar
 - [Universiteit Leiden: Denemarken als gidsland](https://www.universiteitleiden.nl/in-de-media/2025/12/denemarken-als-gidsland-voor-migratiebeleid-een-model-met-beperkingen) – de Deense uitzonderingspositie en haar grenzen
 - [VRT](https://www.vrt.be/vrtnws/nl/2024/09/18/nederland-asiel-migratie-europese-commissie/) en [NOS](https://nos.nl/l/2537599) – het Nederlandse verzoek van 2024 en het antwoord van de Europese Commissie; nieuwsberichten
-- Groen Liberaal Platform, programma: punt 9 (Migratie), het dossier Migratie en de toetsvraag voor een jurist
+- Groen Liberaal Platform, plan: punt 9 (Migratie), het dossier Migratie en de toetsvraag voor een jurist

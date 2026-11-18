@@ -2,7 +2,7 @@
 
 > Een idee is geslaagd als een partij het overneemt en de bron noemt. Hier houden we bij wat er met onze ideeën gebeurt.
 
-Het Groen Liberaal Platform maakt open source politiek. Partijen mogen vrij uit het [programma](../punten/README.md) putten. Mogen is nog geen doen. Daarom leggen we vast wat we als succes tellen, en houden we openbaar bij of het lukt.
+Het Groen Liberaal Platform maakt open source politiek. Partijen mogen vrij uit het [plan](../punten/README.md) putten. Mogen is nog geen doen. Daarom leggen we vast wat we als succes tellen, en houden we openbaar bij of het lukt.
 
 ## Wat telt
 
@@ -18,11 +18,11 @@ Een idee hoeft niet letterlijk te worden overgenomen. Het telt als de kern herke
 
 | Idee | Punt | Door wie | Waar | Datum | Stap |
 | --- | --- | --- | --- | --- | --- |
-| Nog niets. Het programma is nog niet openbaar. | | | | | |
+| Nog niets. Het plan is nog niet openbaar. | | | | | |
 
 ## Ook wij moeten ons bewijzen
 
-In ons programma moet elke regel, heffing en subsidie een meetbaar doel hebben en na vier jaar worden beoordeeld ([punt 5](../punten/05-kleinere-overheid/README.md)). Dat geldt ook voor onszelf. Vier jaar nadat het programma openbaar is, leggen we hier verantwoording af over wat er met onze ideeën is gebeurd.
+In ons plan moet elke regel, heffing en subsidie een meetbaar doel hebben en na vier jaar worden beoordeeld ([punt 5](../punten/05-kleinere-overheid/README.md)). Dat geldt ook voor onszelf. Vier jaar nadat het plan openbaar is, leggen we hier verantwoording af over wat er met onze ideeën is gebeurd.
 
 ## Een idee overnemen of melden
 

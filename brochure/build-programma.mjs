@@ -1,4 +1,5 @@
-// Maakt assets/GLP-programma-volledig.pdf: het hele programma in de huisstijl.
+// Maakt assets/GLP-Plan-voor-Nederland-vX.Y.pdf: het hele plan in de huisstijl. Versie en maand komen uit
+// _data/versie.yml. Een kopie op de oude naam (GLP-programma-volledig.pdf) houdt oude links werkend.
 // Bron: brochure/inleiding.md, README.md, _data/punten.yml, punten/*, voor-jou/ en achtergrond/bronnen.md.
 // Eenmalig: npm install. Chromium: npx playwright install chromium, of CHROME=/pad/naar/chrome.
 //
@@ -15,28 +16,32 @@ import path from 'path';
 
 const dir = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(dir, '..');
-const out = path.join(root, 'assets', 'GLP-programma-volledig.pdf');
 const lees = (p) => readFileSync(path.join(root, p), 'utf8');
-const datum = new Date().toLocaleDateString('nl-NL', { month: 'long', year: 'numeric' });
+const versie = yaml.load(lees('_data/versie.yml'));
+const datum = versie.maand;
+const titel = `Groen Liberaal Platform – Plan voor Nederland v${versie.versie} (${datum})`;
+const out = path.join(root, 'assets', `GLP-Plan-voor-Nederland-v${versie.versie}.pdf`);
+const oud = path.join(root, 'assets', 'GLP-programma-volledig.pdf');
 
 
-// "In het kort" wordt een kaart, "Kritiek en tegenargumenten" een grijs blok.
+// "Wat we voorstellen" wordt een kaart, "Kritiek en tegenargumenten" een grijs blok.
 function blokken(html) {
   return html.split(/(?=<h2)/).map((d) => {
-    if (/^<h2[^>]*>In het kort/.test(d)) return `<div class="kort">${d}</div>`;
+    if (/^<h2[^>]*>Wat we voorstellen/.test(d)) return `<div class="kort">${d}</div>`;
     if (/^<h2[^>]*>Kritiek/.test(d)) return `<div class="kritiek">${d}</div>`;
     return d;
   }).join('');
 }
 
-function punt(map, thema) {
+const statusNaam = yaml.load(readFileSync(path.join(root, '_data/status.yml'), 'utf8')).labels;
+function punt(map, thema, p = {}) {
   const tekst = lees(`punten/${map}/README.md`);
   const [, nr, titel] = tekst.match(/^# (\d+)\. (.+)$/m);
   const romp = tekst.replace(/^# .+\n/, '');
   const zin = romp.match(/^> (.+)$/m)?.[1] ?? '';
   const rest = romp.replace(/^> .+\n/m, '');
-  return `<div class="punt"><p class="eyebrow">${thema}</p><div class="punt-kop"><span class="nr">${nr}</span><div><h1>${titel}</h1><p class="zin">${marked.parseInline(zin)}</p></div></div>
-${blokken(md(rest))}</div>`;
+  return `<div class="punt"><p class="eyebrow">${thema}</p><div class="punt-kop"><span class="nr">${nr}</span><div><h1>${titel}</h1><p class="zin">${marked.parseInline(zin)}</p>${p.status ? `<p style="margin:6px 0 0;font-size:8.5pt;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--zeegroen)">Status: ${statusNaam[p.status].naam}</p>` : ''}</div></div>
+${blokken(md(rest))}${p.open_vragen?.length ? `<div style="border:1px dashed var(--lijn);border-radius:10px;padding:10px 14px;margin-top:10px;break-inside:avoid"><h2 style="margin:0 0 4px">Wat we nog niet weten</h2><ul>${p.open_vragen.map((q) => `<li>${q}</li>`).join('')}</ul></div>` : ''}</div>`;
 }
 
 const data = yaml.load(lees('_data/punten.yml'));
@@ -50,7 +55,7 @@ const essay = lees('brochure/inleiding.md');
 const noten = [...essay.matchAll(/^\[\^(\d+)\]: (.+)$/gm)].map(([, n, tekst]) => `<li value="${n}">${marked.parseInline(tekst)}</li>`);
 const intro = essay.replace(/^\[\^\d+\]: .+\n?/gm, '').replace(/\[\^(\d+)\]/g, '<sup>$1</sup>');
 const notenBlok = noten.length ? links(`<ol class="noten">${noten.join('')}</ol>`) : '';
-const leeswijzer = `<blockquote><p><strong>Zo lees je dit programma.</strong> Elk punt heeft dezelfde opbouw. Eerst de hoofdlijn in het kort, dan de uitwerking met cijfers en bronnen, en tot slot de kritiek en tegenargumenten. Punt 6 bevat de hele rekensom. Achterin staat wat het programma betekent voor zeven huishoudens. Dit is een concept. De bedragen zijn indicatief en nog niet doorgerekend door het CPB.</p></blockquote>`;
+const leeswijzer = `<blockquote><p><strong>Zo lees je dit plan.</strong> Elk punt heeft dezelfde opbouw. Eerst wat we voorstellen, dan de uitwerking met cijfers en bronnen, en tot slot de kritiek en tegenargumenten. Onder de titel staat de status: hoe ver het voorstel is uitgewerkt, niet hoe wenselijk het is. Punt 6 bevat de hele doorrekening. Achterin staat wat het plan betekent voor zeven huishoudens. Dit is versie ${versie.versie} van een werkhypothese. De bedragen zijn indicatief en nog niet doorgerekend door het CPB.</p></blockquote>`;
 
 
 // Onderdelen in volgorde. Groene pagina's krijgen geen paginanummer.
@@ -59,11 +64,13 @@ delen.push({ id: 'omslag', groen: true, html: groen(`
   <div style="margin-top:190px;display:flex;flex-direction:column;gap:26px">
     <h1>Nederland weer op koers.</h1>
     <div class="motto">Groen. Vrij. Eerlijk.</div>
+    <p style="margin:0;font-size:22px;line-height:1.35;font-weight:600;max-width:560px">Het groen-liberale plan voor Nederland</p>
+    <p style="margin:0;font-size:17px;line-height:1.5;max-width:560px">Een samenhangend voorstel, open voor kritiek en verbetering.</p>
   </div>
   <div style="margin-top:auto;display:flex;flex-direction:column;gap:16px">
     <div class="streep"></div>
     <p style="margin:0;font-size:18px;line-height:1.5;max-width:560px">${aantal} punten in ${data.thema.length} thema's. Per punt de hoofdlijn, de uitwerking en de sterkste tegenargumenten.</p>
-    <div class="klein">Concept, ${datum} · bedragen indicatief, niet doorgerekend door het CPB</div>
+    <div class="klein">Versie ${versie.versie}, ${datum} · werkhypothese: bedragen indicatief, niet doorgerekend door het CPB</div>
   </div>`, 'omslag') });
 delen.push({ id: 'intro', html: wit(`
   <p class="eyebrow">Open source politiek</p>
@@ -78,7 +85,7 @@ delen.push({ id: 'intro', html: wit(`
 delen.push({ id: 'inhoud', html: null });
 // Alle punten op nummer, met het thema klein boven elk punt.
 const alle = data.thema.flatMap((t) => t.punten.map((p) => ({ ...p, thema: t.titel }))).sort((x, y) => x.nr - y.nr);
-delen.push({ id: 'punten', punten: alle.map((p) => p.nr), html: wit(alle.map((p) => punt(p.map, p.thema)).join('\n')) });
+delen.push({ id: 'punten', punten: alle.map((p) => p.nr), html: wit(alle.map((p) => punt(p.map, p.thema, p)).join('\n')) });
 delen.push({ id: 'voor-jou', html: wit(`<p class="eyebrow">Zeven voorbeelden</p><h1 class="pagina-kop">Wat betekent dit voor jou?</h1>
   ${md(lees('voor-jou/README.md').replace(/^# .+\n/, ''))}`) });
 delen.push({ id: 'bronnen', html: wit(`<p class="eyebrow">Achtergrond</p><h1 class="pagina-kop">Bronnen</h1>
@@ -86,7 +93,7 @@ delen.push({ id: 'bronnen', html: wit(`<p class="eyebrow">Achtergrond</p><h1 cla
 delen.push({ id: 'achter', groen: true, html: groen(`
   <div style="margin-top:auto;display:flex;flex-direction:column;gap:22px;max-width:560px">
     <p class="groot">Lees mee, reken na en schrijf mee.</p>
-    <p style="margin:0;font-size:17px;line-height:1.55">Dit programma is open. Iedereen kan voorstellen doen, en partijen mogen er vrij uit putten. De actuele versie, met de rekenhulp en alle bronnen, staat online.</p>
+    <p style="margin:0;font-size:17px;line-height:1.55">Dit plan is open. Iedereen kan voorstellen doen, en partijen mogen er vrij uit putten. De actuele versie, met de rekenhulp en alle bronnen, staat online.</p>
     <div class="url">glu-nl.github.io/programma</div>
     <div class="streep"></div>
     <div class="klein">Tekst onder Creative Commons Naamsvermelding 4.0: vrij te hergebruiken, met bronvermelding.</div>
@@ -95,7 +102,7 @@ delen.push({ id: 'achter', groen: true, html: groen(`
 
 function inhoud(paginas) {
   const regel = (n, t, pg) => `<li><span class="n">${n}</span><span class="t">${t}</span><span class="pg">${pg ?? ''}</span></li>`;
-  return wit(`<p class="eyebrow">Inhoud</p><h1 class="pagina-kop">Het programma in ${aantal} punten</h1>
+  return wit(`<p class="eyebrow">Inhoud</p><h1 class="pagina-kop">Het plan in ${aantal} punten</h1>
   <div class="inhoud"><ol>${alle.map((p) => regel(`${p.nr}.`, `${p.titel}<small>${p.thema}</small>`, paginas[`punt-${p.nr}`])).join('')}</ol>
   <h3>Tot slot</h3><ol>${regel('', 'Wat betekent dit voor jou?', paginas['voor-jou'])}${regel('', 'Bronnen', paginas.bronnen)}</ol></div>`);
 }
@@ -130,13 +137,13 @@ await sluit();
 if (inh.pdf.getPageCount() !== 1) console.warn('Let op: de inhoud is langer dan één pagina, de nummers kloppen dan niet.');
 
 const doc = await PDFDocument.create();
-doc.setTitle('Groen Liberaal Platform: het volledige programma');
+doc.setTitle(titel);
 doc.setAuthor('Groen Liberaal Platform');
 doc.setCreator('Groen Liberaal Platform');
 doc.setProducer('Groen Liberaal Platform');
 const font = await doc.embedFont(StandardFonts.Helvetica);
 const grijs = rgb(...voetKleur);
-const voet = `Groen Liberaal Platform · Het volledige programma · concept ${datum}`;
+const voet = `Groen Liberaal Platform · Plan voor Nederland v${versie.versie} · ${datum}`;
 let nr = 0;
 for (const d of delen) {
   for (const p of await doc.copyPages(d.pdf, d.pdf.getPageIndices())) {
@@ -149,5 +156,7 @@ for (const d of delen) {
     p.drawText(s, { x: width - 56.7 - font.widthOfTextAtSize(s, 7.5), y: 28, size: 7.5, font, color: grijs });
   }
 }
-writeFileSync(out, await doc.save());
+const bytes = await doc.save();
+writeFileSync(out, bytes);
+writeFileSync(oud, bytes);
 console.log(`Klaar: ${path.relative(process.cwd(), out)} (${doc.getPageCount()} pagina's)`);

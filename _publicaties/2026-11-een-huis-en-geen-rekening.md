@@ -56,7 +56,7 @@ Onze bedragen komen uit een eigen, open rekenhulp. Het Centraal Planbureau heeft
 
 ## Een huis en geen rekening
 
-Wie nu jong is, vraagt niet om een nieuwe regeling. Die vraagt om een huis dat te betalen is, werk dat loont en een overheid die haar eigen rekening betaalt. Daar gaat [ons programma]({{ '/punten/13-wonen/' | relative_url }}) over. Lees mee en reken na.
+Wie nu jong is, vraagt niet om een nieuwe regeling. Die vraagt om een huis dat te betalen is, werk dat loont en een overheid die haar eigen rekening betaalt. Daar gaat [ons plan]({{ '/punten/13-wonen/' | relative_url }}) over. Lees mee en reken na.
 
 ## Bronnen en verantwoording
 
@@ -66,4 +66,4 @@ Wie nu jong is, vraagt niet om een nieuwe regeling. Die vraagt om een huis dat t
 - [Miljoenennota 2027](https://www.rijksfinancien.nl/miljoenennota/2027), bijlage 4 – de hypotheekrenteaftrek kost 12,1 miljard euro in 2027
 - [ESB: hogere belasting op woningen kan ongelijkheid in vermogen verminderen](https://esb.nu/hogere-belasting-op-woningen-kan-ongelijkheid-in-vermogen-verminderen/) – fiscale steun aan woningbezit drijft de prijzen op
 - [Taxence: effect van afbouw op de huizenprijzen](https://www.taxence.nl/?p=158029) – prijzen stijgen 1,6% per jaar in plaats van 2,7%
-- Groen Liberaal Platform, programma: punt 1 (Belasting), punt 2 (Toeslagen), punt 6 (Rekensom), punt 13 (Wonen)
+- Groen Liberaal Platform, plan: punt 1 (Belasting), punt 2 (Toeslagen), punt 6 (Doorrekening), punt 13 (Wonen)

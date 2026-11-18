@@ -2,11 +2,11 @@
 
 > Wie een bedrijf opbouwt of spaart voor later, verdient een belasting die klopt met wat er echt is verdiend. Winst die in het bedrijf blijft, belasten we niet, zoals in Estland. Over vermogen betaal je over het rendement dat je echt hebt behaald.
 
-## In het kort
+## Wat we voorstellen
 
 - Winst die in het bedrijf blijft, wordt niet belast (Ests model). Vermogen wordt belast op echt behaald rendement: rente, dividend en huur elk jaar, waardestijging pas als je verkoopt.
 - Beleggen via een bv wordt belast als beleggen privé, zodat de holding geen belastingroute meer is.
-- Geen belasting over winst op papier. De nieuwe box 3-wet van 2028 voeren we daarom niet in. Alleen boven 1 miljoen euro wordt de waardestijging elk jaar belast, zodat grote vermogens niet eindeloos uitstellen.
+- Geen belasting over winst op papier. Voorstel: de nieuwe box 3-wet van 2028 daarom niet invoeren. Alleen boven 1 miljoen euro wordt de waardestijging elk jaar belast, zodat grote vermogens niet eindeloos uitstellen.
 
 ## Uitwerking
 
@@ -24,7 +24,7 @@ Inkomen is inkomen: werk, winst en vermogen worden ongeveer gelijk belast, en ge
 - **Niet de wet van 2028.** De Tweede Kamer nam in februari 2026 een [wet aan die aandelen, obligaties en crypto elk jaar belast over de waardestijging](https://www.taxence.nl/nieuws/kamer-steunt-nieuwe-box-3-stelsel-maar-is-wel-kritisch/), ook als je niets verkoopt. Vastgoed en aandelen in startups worden in die wet pas bij verkoop belast. Twee systemen naast elkaar, en belasting over geld dat je niet hebt: dat voeren wij niet in. We gaan direct naar belasting bij verkoop, voor alles. Wat dat betekent voor spaarders en beleggers, staat in het [dossier Vermogen](../../dossiers/vermogen.md).
 - **Eerlijk:** de Belastingdienst heeft daar jaren voor nodig. Tot dan blijft het huidige overbruggingsstelsel, met de mogelijkheid om aan te tonen dat je minder rendement had. Het kabinet raamt dat uitstel van de wet [ongeveer 2,4 miljard per jaar](https://www.taxence.nl/nieuws/kamer-steunt-nieuwe-box-3-stelsel-maar-is-wel-kritisch/) kost. Ook daarna komt de opbrengst later binnen, omdat er pas bij verkoop wordt afgerekend ([punt 6](../06-begroting-en-rekensom/README.md)).
 - **Eigen huis** blijft buiten de vermogensbelasting; de aftrek verdwijnt ([punt 13: Wonen](../13-wonen/README.md)).
-- **Eerlijk:** het Estse model levert de schatkist in de eerste jaren minder op, omdat winst later wordt belast. Grote multinationals vallen bovendien onder de internationale minimumbelasting. Invoering kan daarom pas als het structurele tekort onder de 1% zit, en eerst voor het mkb. Het lage vpb-tarief en de mkb-winstvrijstelling boven 50.000 euro winst, die [volgens evaluaties weinig doelmatig zijn](https://www.taxence.nl/?p=146745), bouwen we eerder gefaseerd af; het Ests model komt daarvoor in de plaats ([punt 6: Begroting en rekensom](../06-begroting-en-rekensom/README.md)).
+- **Eerlijk:** het Estse model levert de schatkist in de eerste jaren minder op, omdat winst later wordt belast. Grote multinationals vallen bovendien onder de internationale minimumbelasting. Invoering kan daarom pas als het structurele tekort onder de 1% zit, en eerst voor het mkb. Het lage vpb-tarief en de mkb-winstvrijstelling boven 50.000 euro winst, die [volgens evaluaties weinig doelmatig zijn](https://www.taxence.nl/?p=146745), bouwen we eerder gefaseerd af; het Ests model komt daarvoor in de plaats ([punt 6: Begroting en doorrekening](../06-begroting-en-rekensom/README.md)).
 
 ## Kritiek en tegenargumenten
 

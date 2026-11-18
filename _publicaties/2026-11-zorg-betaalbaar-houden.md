@@ -47,7 +47,7 @@ Voor de geestelijke gezondheidszorg komt er geen extra geld. Verschuiven naar li
 
 ## Zorg waar je op kunt rekenen
 
-Zorg moet er zijn als je haar nodig hebt, ook over twintig jaar. Dat lukt alleen als we nu eerlijk zijn over wat zij kost. De uitwerking staat in [punt 14 van ons programma]({{ '/punten/14-zorg/' | relative_url }}).
+Zorg moet er zijn als je haar nodig hebt, ook over twintig jaar. Dat lukt alleen als we nu eerlijk zijn over wat zij kost. De uitwerking staat in [punt 14 van ons plan]({{ '/punten/14-zorg/' | relative_url }}).
 
 ## Bronnen en verantwoording
 
@@ -57,4 +57,4 @@ Zorg moet er zijn als je haar nodig hebt, ook over twintig jaar. Dat lukt alleen
 - [Rijksoverheid over het personeelstekort in de zorg](https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/werken-in-de-zorg/personeelstekort-in-zorg-en-welzijn-tegengaan) – ongeveer 30% van de tijd gaat naar administratie
 - [Skipr over het onderzoek van Vilans](https://www.skipr.nl/nieuws/vilans-spraakgestuurd-rapporteren-levert-kwartier-tijd-winst-op) – spraakgestuurd rapporteren scheelt een kwartier per dag
 - [Ministerie van Financiën, ombuigingslijst 2025](https://www.rijksfinancien.nl/sites/default/files/rapporten/ombuigingslijst/Ombuigingslijst-2025.pdf) – de maatregelen achter de 2,8 tot 4 miljard euro
-- Groen Liberaal Platform, programma: punt 14 (Zorg), punt 15 (Ouderenzorg) en het dossier Zorg
+- Groen Liberaal Platform, plan: punt 14 (Zorg), punt 15 (Ouderenzorg) en het dossier Zorg

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rekenhulp GLP: wat betekent het programma voor een huishouden?
+"""Rekenhulp GLP: wat betekent het plan voor een huishouden?
 
 Vergelijkt het besteedbaar inkomen per jaar:
   - nu (regels 2026),
@@ -51,8 +51,8 @@ GLP_OVERGANG = dict(
     grens_laag=38_883,      # ... tot 38.883 euro
     tarief=0.3756,          # tweede schijf, zoals nu
     korting=3_770,          # algemene korting per volwassene (vervangt ook de zorgtoeslag) ...
-    korting_afbouw=0.08,    # ... bouwt vanaf 30.000 euro met 8% af ...
-    korting_afbouw_vanaf=30_000,
+    korting_afbouw=0.085,   # ... bouwt vanaf 31.000 euro met 8,5% af (besluit 18 nov 2026, set 1 uit
+    korting_afbouw_vanaf=31_000,  # zoek_verdeling.py; was 8% vanaf 30.000) ...
     korting_afbouw_vloer=0, # ... tot nul, zoals de huidige algemene heffingskorting
     alleen_extra=800,       # wie alleen woont: 800 euro extra algemene korting, bouwt niet af; betaald uit
                             #     een lagere korting voor iedereen (4.000 naar 3.770), dus kostenneutraal
@@ -60,9 +60,9 @@ GLP_OVERGANG = dict(
                             #     maximale zorgtoeslag voor partners); wordt altijd uitbetaald, ook
                             #     aan een partner zonder inkomen
     werkkorting_pct=0.30,   # werkkorting: 30% van het arbeidsinkomen ...
-    werkkorting_max=5_400,  # ... tot maximaal 5.400 euro, zodat werkenden rond het minimumloon er niet op achteruitgaan ...
-    werkkorting_afbouw=0.07,       # ... en bouwt vanaf 45.000 euro met 7% af (besluit 16 nov 2026, variant e;
-    werkkorting_afbouw_vanaf=45_000,  # was 35.000), zodat modale werkenden er niet structureel op achteruitgaan
+    werkkorting_max=5_250,  # ... tot maximaal 5.250 euro (besluit 18 nov 2026, set 1; was 5.400) ...
+    werkkorting_afbouw=0.07,       # ... en bouwt vanaf 47.500 euro met 7% af (besluit 18 nov 2026, set 1; was 45.000
+    werkkorting_afbouw_vanaf=47_500,  # sinds variant e van 16 nov), zodat modale werkenden er niet structureel op achteruitgaan
     ondernemerskorting=1_000,  # zzp'er met urencriterium: 1.000 euro korting in plaats van de zelfstandigenaftrek
                                #     (besluit 16 nov 2026, variant e)
     toptarief_grens=80_000, # derde schijf boven 80.000 euro ...
@@ -84,6 +84,8 @@ GLP_OVERGANG = dict(
     ouderenkorting=1_200,   # aanname: kleinere ouderenkorting blijft, zodat AOW'ers er niet op achteruitgaan
     zorgbijdrage_grens=150_000,  # boven 150.000 euro: zorgbijdrage zonder maximum
     zorgbijdrage_pct=0.0485,     # zelfde percentage als de huidige bijdrage voor zelfstandigen
+    zorgbijdrage_max=5_000,      # hooguit 5.000 euro per persoon per jaar (besluit 18 nov 2026, set 1), zodat niet
+                                 #     een kleine groep de rekening draagt; bereikt bij ruim 253.000 euro
     hra_rest=1 - 6 * 0.025 / 0.3756,  # punt 13: bestaande hypotheken, vanaf jaar 3 aftrektarief 2,5 procentpunt per jaar lager;
                             #     na acht jaar is nog 60% over. Nieuwe hypotheken krijgen geen aftrek (niet in de voorbeelden)
     mkb_rest=0.5,           # punt 6: mkb-winstvrijstelling stap voor stap weg boven de grens ...
@@ -265,11 +267,13 @@ def nu_huishouden(h: Huishouden, eigenwoning=None):
     arb = [p.loon + p.winst for p in h.personen]
     iack_idx = min(range(len(h.personen)), key=lambda i: arb[i])
     bruto = belasting = toets = 0
+    per_persoon = []
     for i, p in enumerate(h.personen):
         b, t, ink = nu_persoon(p, jongste, alleen, hra if i == idx else 0, iack_recht=(i == iack_idx))
         bruto += b
         belasting += t
         toets += ink
+        per_persoon.append(t)
     # zorgtoeslag
     zt_max = P["zorgtoeslag_max_alleen"] if alleen else P["zorgtoeslag_max_partners"]
     zt = max(0, zt_max - P["zorgtoeslag_afbouw"] * max(0, toets - P["zorgtoeslag_drempel"]))
@@ -288,7 +292,7 @@ def nu_huishouden(h: Huishouden, eigenwoning=None):
     netto = bruto - belasting + zt + kgb + kb + h.huurtoeslag
     return dict(bruto=bruto, belasting=belasting, zorgtoeslag=zt, kgb=kgb, garantie=0,
                 kinderbijslag=kb, huurtoeslag=h.huurtoeslag, btw_extra=0,
-                kindtegoed=0, netto=netto)
+                kindtegoed=0, netto=netto, per_persoon=per_persoon)
 
 
 # ---------------------------------------------------------------------------
@@ -302,10 +306,12 @@ def glp_huishouden(h: Huishouden, G):
     idx = max(range(len(h.personen)), key=lambda i: h.personen[i].loon + h.personen[i].winst + h.personen[i].pensioen)
     ouder_idx = min(range(len(h.personen)), key=lambda i: h.personen[i].loon + h.personen[i].winst)
     bruto = belasting = 0
+    per_persoon = []
     for i, p in enumerate(h.personen):
         winst = p.winst
         if winst > 0:
-            # zelfstandigenaftrek weg; mkb-vrijstelling gefaseerd
+            # zelfstandigenaftrek weg; mkb-vrijstelling gefaseerd. De vrijstelling gaat volledig af, ook tegen het
+            # toptarief (besluit 18 nov 2026): geen aftrekbeperking tot 37,56% zoals in het huidige stelsel
             vrij = P["mkb_vrijstelling"] * (min(winst, G["mkb_klein_grens"])
                                             + G["mkb_rest"] * max(0, winst - G["mkb_klein_grens"]))
             winst -= vrij
@@ -326,13 +332,27 @@ def glp_huishouden(h: Huishouden, G):
             b -= min(ink, G["premiegrens"]) * G["aow_premie_gat"]
             b += G["aow_bijdrage"] * max(0, min(ink, G["premiegrens"]) - G["aow_bijdrage_vrij"])
         # extra bijdrage hoge inkomens via de zorg, niet via het tarief
-        b += max(0, p.loon + p.winst + p.pensioen + p.aow - G["zorgbijdrage_grens"]) * G["zorgbijdrage_pct"]
+        totaal_inkomen = p.loon + p.winst + p.pensioen + p.aow
+        if G.get("zorgbijdrage_treden"):
+            # alleen in zoek_verdeling.py: een trap [(grens, percentage), ...], oplopend. Niet in assets/rekenhulp.js.
+            treden = G["zorgbijdrage_treden"]
+            zb = sum(pct * max(0, min(totaal_inkomen, treden[k + 1][0] if k + 1 < len(treden) else float("inf")) - grens)
+                     for k, (grens, pct) in enumerate(treden))
+        else:
+            zb = max(0, totaal_inkomen - G["zorgbijdrage_grens"]) * G["zorgbijdrage_pct"]
+        if G.get("zorgbijdrage_max") is not None:
+            zb = min(zb, G["zorgbijdrage_max"])     # maximum per persoon per jaar; staat ook in assets/rekenhulp.js
+        b += zb
         heeft_recht_op_uitbetaling = (p.loon + p.winst + p.aow) > 0 or p.pensioen > 0
         arbeid = p.loon + p.winst
         werk = min(G["werkkorting_max"], G["werkkorting_pct"] * arbeid)
         if G.get("werkkorting_afbouw"):
             # optioneel: werkkorting bouwt af boven een inkomensgrens, zoals de huidige arbeidskorting
             werk = max(0, werk - G["werkkorting_afbouw"] * max(0, arbeid - G["werkkorting_afbouw_vanaf"]))
+        if G.get("werkkorting_afbouw2"):
+            # alleen voor de vergelijking in verdeling.py (variant B): een extra afbouw boven een tweede grens.
+            # Staat niet in de werkhypothese en niet in assets/rekenhulp.js.
+            werk = max(0, werk - G["werkkorting_afbouw2"] * max(0, arbeid - G["werkkorting_afbouw2_vanaf"]))
         jongste = min(h.kinderen) if h.kinderen else None
         if jongste is not None and jongste < 12 and arbeid > 0 and i == ouder_idx:
             if G.get("ouderkorting_pct"):
@@ -359,6 +379,7 @@ def glp_huishouden(h: Huishouden, G):
             t = max(t, -(G.get("korting_partner_kind", G["korting"]) if jonge_kinderen else G["zorgdeel"]))
         bruto += p.loon + p.winst + p.aow + p.pensioen
         belasting += t
+        per_persoon.append(t)
     kids = [k for k in h.kinderen if k < 18]
     kindbedrag = G["kindbedrag"] * len(kids) + G["kindbedrag_12plus"] * len([k for k in kids if k >= 12])
     if kids and len(h.personen) == 1:
@@ -379,7 +400,7 @@ def glp_huishouden(h: Huishouden, G):
         netto += garantie
     return dict(bruto=bruto, belasting=belasting, zorgtoeslag=0, kgb=kindbedrag, garantie=garantie,
                 kinderbijslag=kb, huurtoeslag=h.huurtoeslag, btw_extra=btw,
-                kindtegoed=kindtegoed, netto=netto)
+                kindtegoed=kindtegoed, netto=netto, per_persoon=per_persoon)
 
 
 # ---------------------------------------------------------------------------

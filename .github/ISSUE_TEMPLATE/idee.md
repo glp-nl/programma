@@ -1,6 +1,6 @@
 ---
 name: Nieuw idee of verbetering
-about: Een voorstel om het programma te verbeteren, eerst ter bespreking
+about: Een voorstel om het plan te verbeteren, eerst ter bespreking
 title: "Idee: "
 labels: idee
 ---
@@ -9,7 +9,7 @@ labels: idee
 
 ## Wat moet er anders?
 
-<!-- Verandert dit de koers, zoals een kernzin, "In het kort" of een keuze in de rekensom? Zeg dat dan; de redactie geeft het issue het label koers en laat het minstens twee weken open. -->
+<!-- Verandert dit de koers, zoals een kernzin, "Wat we voorstellen" of een keuze in de rekensom? Zeg dat dan; de redactie geeft het issue het label koers en laat het minstens twee weken open. -->
 
 ## Wat kost het of wat levert het op?
 

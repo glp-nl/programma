@@ -1,6 +1,6 @@
 # Bronnenbibliotheek
 
-Eén plek met de openbare bronnen waar het programma op steunt, per thema en per punt. Het is een werkinstrument voor schrijvers en controleurs. Het programma zelf citeert alleen wat een alinea nodig heeft; de volledige onderbouwing staat hier, in de [dossiers](dossiers/README.md) en in de map [data](data/README.md).
+Eén plek met de openbare bronnen waar het plan op steunt, per thema en per punt. Het is een werkinstrument voor schrijvers en controleurs. Het plan zelf citeert alleen wat een alinea nodig heeft; de volledige onderbouwing staat hier, in de [dossiers](dossiers/README.md) en in de map [data](data/README.md).
 
 Links gecontroleerd op 16 november 2026. Een paar sites (DNB, SVB, Raad van State, Clingendael) weren automatische controles; die zijn met de hand nagekeken.
 
@@ -12,9 +12,9 @@ Links gecontroleerd op 16 november 2026. Een paar sites (DNB, SVB, Raad van Stat
 4. **Officiële ramingen gaan voor eigen schattingen.** Waar we afwijken, zeggen we waarom.
 5. **Licenties:** data in de repo alleen met een open licentie (CC0, of CC-BY 4.0 met bronvermelding). Bij twijfel niet opnemen, alleen linken.
 6. **Buitenlandse cijfers** alleen ter controle of bij een bewezen werkwijze die we overnemen, niet als hoofdargument.
-7. **In de programmatekst** hooguit één of twee bronlinks per alinea.
+7. **In de tekst van het plan** hooguit één of twee bronlinks per alinea.
 
-## A. Begroting en rekensom
+## A. Begroting en doorrekening
 
 Voor [punt 6](punten/06-begroting-en-rekensom/README.md), [punt 20](punten/20-invoering/README.md) en alle kostenregels.
 

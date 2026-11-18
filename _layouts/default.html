@@ -31,12 +31,12 @@
   <nav class="wrap-wide header-row" aria-label="Hoofdmenu">
     <a class="brand" href="{{ '/' | relative_url }}">{% include logo.html %}<span>Groen Liberaal Platform</span></a>
     <div class="menu">
-      <a href="{{ '/#themas' | relative_url }}">Programma</a>
+      <a href="{{ '/#themas' | relative_url }}">Plan</a>
       <a href="{{ '/publicaties/' | relative_url }}"{% if page.url contains '/publicaties/' %} aria-current="page"{% endif %}>Publicaties</a>
       <a href="{{ '/#reken' | relative_url }}">Rekenhulp</a>
       <a href="{{ '/downloads/' | relative_url }}"{% if page.url contains '/downloads/' %} aria-current="page"{% endif %}>Downloads</a>
       <a href="{{ '/CONTRIBUTING.html' | relative_url }}"{% if page.url contains 'CONTRIBUTING' %} aria-current="page"{% endif %}>Meeschrijven</a>
-      <a class="btn btn-primair" href="{{ '/punten/' | relative_url }}">Lees het programma</a>
+      <a class="btn btn-primair" href="{{ '/punten/' | relative_url }}">Lees het plan</a>
     </div>
   </nav>
 </header>
@@ -44,6 +44,11 @@
 {%- if page.path contains 'dossiers/' and page.path != 'dossiers/README.md' -%}
   {%- assign dossier_id = page.path | remove: 'dossiers/' | remove: '.md' -%}
   {%- assign dossier = site.data.dossiers | where: "id", dossier_id | first -%}
+{%- endif -%}
+{%- assign punt = nil -%}
+{%- if page.path contains 'punten/' and page.path != 'punten/README.md' -%}
+  {%- assign punt_map = page.path | remove: 'punten/' | remove: '/README.md' -%}
+  {%- for t in site.data.punten.thema %}{% for p in t.punten %}{% if p.map == punt_map %}{% assign punt = p %}{% endif %}{% endfor %}{% endfor -%}
 {%- endif -%}
 {% if page.full %}<main id="inhoud">
 {{ content }}
@@ -64,6 +69,24 @@ wanneer het af is. De werkversie met de uitwerking staat op GitHub. {% endcommen
 <p class="werkversie"><a class="btn btn-tint" href="{{ site.github_repo }}/blob/main/{{ page.path }}">Lees de werkversie op GitHub</a> Daar staan de uitwerking, de cijfers en de alternatieven die we nog wegen.</p>
   {%- endif %}
 {%- endfor %}
+{%- elsif punt %}
+{%- comment %} Een punt: statuslabel boven de titel, en onder de kritiek de open vragen en de regel om mee te
+schrijven. Zonder status of open_vragen in _data/punten.yml blijven label en blok weg. {% endcomment %}
+{%- if punt.status %}
+<p class="status-rij"><span class="status status-{{ punt.status }}" title="{{ site.data.status.uitleg }}">{{ site.data.status.labels[punt.status].naam }}</span> <a href="{{ '/punten/#status' | relative_url }}">Wat betekent dit?</a></p>
+{%- endif %}
+{%- assign delen = content | split: '<hr' %}
+{%- assign n = delen.size | minus: 1 %}
+{%- if n < 1 %}{% assign n = 1 %}{% endif %}
+{%- for d in delen limit: n %}{% unless forloop.first %}<hr{% endunless %}{{ d }}{% endfor %}
+{%- if punt.open_vragen.size > 0 %}
+<section class="open-vragen" aria-labelledby="open-vragen">
+<h2 id="open-vragen">Wat we nog niet weten</h2>
+<ul>{% for v in punt.open_vragen %}<li>{{ v }}</li>{% endfor %}</ul>
+</section>
+{%- endif %}
+{% include meeschrijven.html %}
+{%- if delen.size > 1 %}<hr{{ delen | last }}{% endif %}
 {%- else %}
 {{ content }}
 {%- endif %}
@@ -73,13 +96,13 @@ wanneer het af is. De werkversie met de uitwerking staat op GitHub. {% endcommen
 {%- endif %}
 </main>{% endif %}
 {% unless page.full %}<script>
-// Alleen op een telefoon: een lange pagina klapt per kop in, "In het kort" blijft open staan.
+// Alleen op een telefoon: een lange pagina klapt per kop in, "Wat we voorstellen" blijft open staan.
 // Zonder JavaScript en op een breed scherm staat alles gewoon open.
 (function () {
   if (!window.matchMedia('(max-width: 640px)').matches) return;
   var main = document.getElementById('inhoud');
   var wortel = main.querySelector('article') || main;
-  var koppen = [].filter.call(wortel.children, function (e) { return e.tagName === 'H2' && e.id !== 'in-het-kort'; });
+  var koppen = [].filter.call(wortel.children, function (e) { return e.tagName === 'H2' && e.id !== 'wat-we-voorstellen'; });
   if (koppen.length < 2) return;
   var vouwen = koppen.map(function (h) {
     var d = document.createElement('details'), s = document.createElement('summary'), n;
@@ -87,7 +110,7 @@ wanneer het af is. De werkversie met de uitwerking staat op GitHub. {% endcommen
     wortel.insertBefore(d, h);
     s.appendChild(h);
     d.appendChild(s);
-    while ((n = d.nextSibling) && !(n.nodeType === 1 && (n.tagName === 'H2' || n.tagName === 'HR' || n.className === 'ai-regel'))) d.appendChild(n);
+    while ((n = d.nextSibling) && !(n.nodeType === 1 && (n.tagName === 'H2' || n.tagName === 'HR' || /ai-regel|open-vragen|meeschrijf/.test(n.className)))) d.appendChild(n);
     return d;
   });
   if (vouwen.length > 3) {
@@ -119,10 +142,12 @@ wanneer het af is. De werkversie met de uitwerking staat op GitHub. {% endcommen
     <div class="footer-links" aria-label="Meer">
       <a href="{{ '/punten/' | relative_url }}">Alle punten</a>
       <a href="{{ '/voor-jou/' | relative_url }}">Wat betekent dit voor jou?</a>
+      <a href="{{ '/waarom/' | relative_url }}">Waarom dit plan</a>
       <a href="{{ '/kern/' | relative_url }}">Waar we voor staan</a>
       <a href="{{ '/dossiers/' | relative_url }}">Dossiers</a>
       <a href="{{ '/overgenomen/' | relative_url }}">Overgenomen</a>
-      <a href="{{ '/punten/06-begroting-en-rekensom/' | relative_url }}">Rekensom</a>
+      <a href="{{ '/punten/06-begroting-en-rekensom/' | relative_url }}">Doorrekening</a>
+      <a href="{{ '/plan/wijzigingen/' | relative_url }}">Wijzigingen per versie</a>
       <a href="{{ '/rekenhulp/' | relative_url }}">Uitleg bij de rekenhulp</a>
       <a href="{{ '/BRONNEN.html' | relative_url }}">Bronnen</a>
       <a href="{{ '/downloads/' | relative_url }}">Downloads</a>
@@ -132,7 +157,7 @@ wanneer het af is. De werkversie met de uitwerking staat op GitHub. {% endcommen
       <a href="{{ site.github_repo }}/edit/main/{{ page.path }}">Deze pagina verbeteren</a>
       {%- endif %}
     </div>
-    <p class="footer-noot">Concept, november 2026. Bedragen zijn indicatief en niet doorgerekend door het CPB. Tekst onder <a href="https://creativecommons.org/licenses/by/4.0/deed.nl" style="color:#FFFFFF">CC BY 4.0</a>.</p>
+    <p class="footer-noot">Plan v{{ site.data.versie.versie }}, {{ site.data.versie.maand }}. Werkhypothese: bedragen zijn indicatief en niet doorgerekend door het CPB. Tekst onder <a href="https://creativecommons.org/licenses/by/4.0/deed.nl" style="color:#FFFFFF">CC BY 4.0</a>.</p>
   </div>
 </footer>
 </body>

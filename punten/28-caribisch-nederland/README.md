@@ -2,7 +2,7 @@
 
 > Wie op Bonaire, Sint Eustatius of Saba woont, is net zo goed Nederlander. Dat betekent een gelijke basis voor iedereen, een klimaatplan voor de eilanden en ruimte voor een eigen economie.
 
-## In het kort
+## Wat we voorstellen
 
 - Wie op de eilanden woont, krijgt een sociaal minimum dat past bij de prijzen daar.
 - Een klimaatplan voor Bonaire, Sint Eustatius en Saba, zoals de rechter eist.

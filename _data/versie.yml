@@ -1,0 +1,5 @@
+# Versie van het plan. Staat bij de titel, in de voettekst en op de pdf.
+# Nieuwe versie: nummer en datum hier aanpassen, CHANGELOG.md aanvullen en de pdf opnieuw bouwen.
+versie: "0.4"
+maand: "november 2026"
+datum: 2026-11-18

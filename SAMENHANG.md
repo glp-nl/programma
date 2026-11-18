@@ -1,6 +1,269 @@
 # Samenhang: open keuzes en controles
 
-Werkdocument van de redactie. Hier staat wat bij het bijwerken van het programma opviel en wat een keuze vraagt. Het programma zelf is niet aangepast waar een keuze nodig is.
+Werkdocument van de redactie. Hier staat wat bij het bijwerken van het plan opviel en wat een keuze vraagt. Het plan zelf is niet aangepast waar een keuze nodig is.
+
+## Opdrachten 18 november 2026
+
+Vier opdrachten: van programma naar plan, wie betaalt het stelsel, het stelsel eerlijker verdelen en het polder-silhouet. Niets is gecommit.
+
+### Overzicht
+
+| Opdracht | Gedaan | Wacht op de redactie | Niet gelukt of niet gedaan |
+| --- | --- | --- | --- |
+| 1. Van programma naar plan | Naam en koppen, toon, versie v0.4 met changelog en pagina `/plan/wijzigingen/`, voordeur, doorrekening, controle. Statuslabels, filter en het blok "Wat we nog niet weten" staan erin | Niets | Het blok publicaties op de voorpagina blijft verborgen: er is nog geen stuk gepubliceerd |
+| 2. Wie betaalt het stelsel (cijfers later gecorrigeerd, zie Besluit 18 november) | CBS-data opgehaald, `rekenhulp/verdeling.py` met `verdeling(G)`, varianten B, C en B+C, tabellen in `rekenhulp/README.md` | Vraag 2: de variantkeuze | Stap 4 (punt 1, punt 6, voor-jou, opiniestuk) niet uitgevoerd. De rekenhulppagina op de site is niet aangepast |
+| 3. Eerlijker verdelen | Stap 0, daarna op jouw akkoord de zoektocht (`zoek_verdeling.py`) en stap 5 met set 1 | Niets | Onder de strikte eisen is er geen geldige set; de gekozen set gebruikt een marge van 100 euro. De 55% en 58% marginale druk zijn niet gehaald |
+| 4. Polder-silhouet | Bestand, wrapper, CSS, pauze buiten beeld, controle op 1440 en 390 breed | Niets | Lighthouse en de opname in Chrome DevTools kon ik niet draaien; in plaats daarvan gemeten met een script (zie onder) |
+
+### Status per punt (opdracht 1, stap 3): goedgekeurd en ingevuld op 18 november
+
+Ingevuld in `_data/punten.yml` zoals in de tabel, met één aanpassing: bij punt 1 is de vraag wie het stelsel betaalt vervangen door de vraag of het verlies onder 80.000 euro kleiner kan. Label, filter en het blok "Wat we nog niet weten" staan op de site en in de pdf.
+
+De status zegt hoe ver een voorstel is uitgewerkt, niet hoe wenselijk het is. Voorstel: 21 uitgewerkt, 14 in onderzoek, 2 open vraag. Na akkoord vul ik `status` en `open_vragen` in `_data/punten.yml`; label, filter en het blok onder elk punt verschijnen dan vanzelf. De open vragen in de laatste kolom komen uit de kritiekblokken, dit bestand en de toetsvragen in `toetsing/`.
+
+| Punt | Voorgestelde status | Reden | Open vragen voor het blok |
+| --- | --- | --- | --- |
+| 1 Belasting | in-onderzoek | Opdracht 2 en 3 lopen; de rekenhulp is niet door een econoom getoetst | Wie betaalt het stelsel en moet dat anders? Hoe pakt de bijstand uit zonder zorgtoeslag? Hoe stellen we de afbouw af, nu de druk tot 62% oploopt? |
+| 2 Toeslagen | in-onderzoek | Hangt aan het stelsel van punt 1; maatregel voor opvangplekken ontbreekt (dit bestand) | Hoe komen er genoeg opvangplekken en medewerkers, en wat kost dat? |
+| 3 Werk | in-onderzoek | Dossier Werk heeft open vragen; drie vragen liggen bij de econoom | Wat doet een WW van 80% in de eerste maanden met de opbrengst? Wat kost een scholingsbudget per werkzoekende? Wat kost een verzekering voor het tweede ziektejaar? |
+| 4 Vermogen en winst | open-vraag | Het punt zegt zelf dat de aansluiting tussen eenmanszaak, bv en holding niet is uitgewerkt; de keuze staat open in dit bestand | Blijft het gebruikelijk loon en krijgt de buffer in de bv een grens? Is jaarlijks belasten boven 1 miljoen euro juridisch houdbaar? Wat kost de overstap in box 3? |
+| 5 Kleinere overheid | uitgewerkt | Toetsingskader en vervaldatum zijn uitgewerkt | Kan een wet automatisch vervallen na vijf jaar? |
+| 6 Begroting en doorrekening | in-onderzoek | 31 rijen zijn eigen schatting, circa 3 miljard staat open, de vergrijzing na 2031 ligt bij de econoom | Hoe sluit het gat van circa 3 miljard? Hoeveel loopt het tekort na 2031 op door de vergrijzing? Tellen rijen dubbel? |
+| 7 Bestuur | open-vraag | De rol van de Raad van State en de oppositie is volgens het punt zelf niet uitgewerkt | Adviseert de Raad van State alleen, of kan hij een wet tegenhouden? Welke grondwetswijzigingen zijn nodig voor één Kamer? |
+| 8 Rechtsstaat | uitgewerkt | Geen open vragen gevonden | |
+| 9 Migratie | in-onderzoek | Geen juridische toets van het hele model; de terugkeerhub wacht op de rechter | Houden de vier routes stand binnen EU-recht en EVRM? Keurt de rechter een terugkeerhub goed? Mag de klok van vijf jaar twee jaar stilstaan? |
+| 10 Groen | in-onderzoek | Dossier CO₂-prijs: de formule ligt bij de econoom | Reageert de automatische prijsstijging te hard of te zacht? |
+| 11 Landbouw, stikstof, stroomnet | uitgewerkt | Geen open vragen in het kritiekblok | |
+| 12 Techland | uitgewerkt | Uitgewerkt in zes onderdelen | Hoeveel levert de begrenzing van de innovatiebox op? |
+| 13 Wonen | in-onderzoek | Open keuzes over de hypotheekrenteaftrek in dit bestand; eigen drempels moeten langs een jurist | Geldt het vervallen forfait ook zonder hypotheek? Mag de provincie ingrijpen bij 80% in twee jaar? Kloppen de aannames over aflossen? |
+| 14 Zorg | in-onderzoek | Dossier Zorg; de dekking van het demografiepad ligt bij de econoom | Dekken de maatregelen het demografiepad? Hoe telt een besparing in de Zvw mee als de premie daalt? |
+| 15 Ouderenzorg | uitgewerkt | | |
+| 16 Onderwijs | uitgewerkt | | |
+| 17 AOW | uitgewerkt | | |
+| 18 Defensie en Europa | uitgewerkt | NAVO-tempo is besloten op 15 november | |
+| 19 Veiligheid, gemeenten | in-onderzoek | Legalisering van cannabis ligt als vraag bij de jurist | Kan landelijke legalisering binnen de VN-verdragen en het Europese recht? |
+| 20 Invoering | uitgewerkt | Volgorde en spelregel staan vast | Wat vraagt elke verandering per dienst aan mensen en geld? |
+| 21 Armoede en schulden | uitgewerkt | | Wie beheert het overzicht van schulden en wie stelt de regeling vast? |
+| 22 Jeugdzorg | uitgewerkt | | |
+| 23 Cultuur en media | uitgewerkt | | |
+| 24 Digitale overheid en AI | uitgewerkt | Kader van drie niveaus uitgewerkt | Past het kader bij de AVG en de Europese AI-verordening? |
+| 25 Pensioen | uitgewerkt | | |
+| 26 Energierekening | in-onderzoek | De terugsluis hangt aan het dossier CO₂-prijs; de voorbeeldtabel heeft verzonnen getallen | Hoeveel krijgt een huishouden terug bij welke CO₂-prijs? |
+| 27 Dierenwelzijn | in-onderzoek | Het verplichte label voor import ligt bij de jurist | Mag Nederland het label verplichten voor producten uit andere landen? |
+| 28 Caribisch Nederland | uitgewerkt | | Wat kost het klimaatplan voor de eilanden? |
+| 29 Ontwikkelingshulp | in-onderzoek | Terugkeer via visa ligt bij de jurist | Kan Nederland strengere visumregels alleen invoeren? |
+| 30 Sport en gezond leven | uitgewerkt | | |
+| 31 Buitenland | uitgewerkt | | |
+| 32 Mbo en hoger onderwijs | uitgewerkt | | |
+| 33 Justitie | uitgewerkt | | |
+| 34 Democratie | uitgewerkt | | |
+| 35 Water | in-onderzoek | Onderdeel van het dossier Wonen (waar bouwen) | |
+| 36 Europa | in-onderzoek | Dossier Europa; verdragswijziging ligt bij de jurist | Vragen rode kaart, vervaldatum en opt-out alle drie een verdragswijziging? |
+| 37 Mobiliteit | uitgewerkt | | |
+
+Twijfelgevallen: 11 (onze eigen lezing als tegenstander noemt de stapeling voor de boer, maar dat is geen kritiek van buiten), 20 (zonder uitvoeringstoets) en 35 (ik vond geen eigen open vraag in het punt).
+
+### Vraag 2: welke variant (opdracht 2)
+
+Uitkomst van `python3 rekenhulp/verdeling.py`, structureel, eigen schatting op CBS 83931NED. Volledige tabellen in `rekenhulp/README.md`.
+
+- Het stelsel kost in dit model 7,4 miljard per jaar: 9,4 miljard aan winsten en 2,0 miljard aan verliezen.
+- De winst landt onderaan: 61% in de klasse tot 30.000 euro, 21% tussen 30.000 en 50.000 euro.
+- Van de verliezen valt 44% boven 200.000 euro (97.800 personen) en 15% tussen 80.000 en 200.000 euro. Ook onder 80.000 euro zijn er verliezen, samen 41%: vooral mensen zonder kinderen die niet alleen wonen en dus de extra korting voor alleenstaanden missen. Dat zijn paren tussen 50.000 en 80.000 euro en volwassenen die bij anderen inwonen, met een uitkering of een laag loon.
+
+| Variant | Omslagpunt werknemer | Omslagpunt zzp'er | Aandeel 200k+ in de rekening | Aandeel 80k-200k | Hoogste marginale druk | Netto kosten, mld |
+| --- | --- | --- | --- | --- | --- | --- |
+| Huidig | 172.000 | 160.000 | 44% | 15% | 62% | 7,4 |
+| B, 4% extra afbouw en zorgbijdrage 2,5% (even duur als nu) | 93.000 | 101.000 | 25% | 31% | 66% | 7,5 |
+| C, mkb-winstvrijstelling blijft | 172.000 | 264.000 | 41% | 14% | 62% | 8,1 |
+| B+C, 2% extra afbouw en zorgbijdrage 2,5% | 102.000 | 534.000 | 23% | 24% | 64% | 8,3 |
+
+- **B is alleen een vergelijking.** Elke B-variant brengt de druk voor ouders op 64 of 66% en is volgens de regel uit de opdracht afgekeurd. De werkhypothese zelf zit met 62% ook boven de 60%.
+- **C haalt het doel niet.** De omslagpunten liggen nu 12.000 euro uit elkaar. Met C wordt dat 92.000 euro, in het voordeel van de zzp'er, en het kost 0,6 miljard.
+- **De vraag:** huidig houden, of C? Mijn advies is huidig houden en eerst de vraag over de mkb-winstvrijstelling hieronder beantwoorden, want die bepaalt de uitkomst voor zzp'ers meer dan C.
+
+### Vraag 3: opdracht 3 stopt bij stap 0
+
+`python3 rekenhulp/verdeling.py --validatie`. Beide beslisregels zeggen nee.
+
+1. **De top draagt niet de helft.** Werknemers boven 200.000 euro (66.400 personen, 595 miljoen) en zzp'ers boven 150.000 euro (48.600 personen, 225 miljoen) dragen samen 820 miljoen, 41% van alle verliezen. Het zijn 115.000 mensen, niet 90.000.
+2. **Het stelsel kost geen 4 miljard.** Dit model geeft 7,4 miljard, het landelijke model 8,3 en de rij in punt 6 is 7,5 tot 8,5. De 4 miljard uit de opdracht is de stand van 15 november.
+
+| Groep en inkomensklasse | Personen | Gemiddelde verandering | Verliezen (mln) | Aandeel in alle verliezen |
+| --- | --- | --- | --- | --- |
+| Werknemer, 300.000 en meer | 25.700 | −17.170 | −442 | 22% |
+| Werknemer, 50.000 tot 80.000 | 2.065.500 | +270 | −260 | 13% |
+| Uitkering, tot 30.000 | 911.900 | +90 | −229 | 12% |
+| Werknemer, 200.000 tot 300.000 | 40.700 | −3.780 | −154 | 8% |
+| Werknemer, tot 30.000 | 1.528.300 | +1.450 | −121 | 6% |
+| Zzp'er, 300.000 en meer | 5.800 | −19.210 | −112 | 6% |
+| Werknemer, 30.000 tot 50.000 | 2.488.400 | +490 | −103 | 5% |
+| Werknemer, 80.000 tot 100.000 | 516.400 | +120 | −96 | 5% |
+| Werknemer, 100.000 tot 150.000 | 358.600 | +100 | −80 | 4% |
+| Zzp'er, 200.000 tot 300.000 | 13.600 | −5.500 | −75 | 4% |
+| Werknemer, 150.000 tot 200.000 | 76.100 | −360 | −42 | 2% |
+| Alle andere groepen samen | | | −264 | 13% |
+| **Totaal** | 12.997.200 | +570 | −1.978 | 100% |
+
+| Groep | Personen | Totaal (mln) | Winsten (mln) | Verliezen (mln) | Aandeel in alle verliezen |
+| --- | --- | --- | --- | --- | --- |
+| Werknemer | 7.099.700 | +3.468 | +4.765 | −1.298 | 66% |
+| Zzp'er | 1.077.700 | +1.273 | +1.550 | −276 | 14% |
+| Dga | 283.600 | +59 | +134 | −75 | 4% |
+| Uitkering | 1.189.100 | +250 | +491 | −241 | 12% |
+| Pensioen | 3.347.100 | +2.386 | +2.474 | −87 | 4% |
+
+Wat dit zegt: de groep uit het vermoeden is de grootste enkele betaler, maar geen meerderheid. Opvallend zijn de uitkeringen tot 30.000 euro (12%), waar de bijstand niet goed in het model zit, en werknemers tussen 50.000 en 80.000 euro (13%): paren zonder kinderen en volwassenen die bij anderen inwonen. Let op: ruim 350 miljoen van de verliezen onder 80.000 euro hangt aan mijn aanname dat 20% van de volwassenen inwoont en de extra korting voor alleenstaanden niet krijgt.
+
+Wat ik van je nodig heb:
+
+- Geldt opdracht 3 nog, met 7,4 tot 8,3 miljard als startpunt in plaats van 4? Eis 1 wordt dan "goedkoper dan de rij in punt 6".
+- De knoppen passen niet op de werkhypothese. De opdracht zoekt met een algemene korting van 4.000 tot 4.700 euro en een afbouw vanaf 70.000 tot 100.000 euro. De werkhypothese heeft 3.770 euro met afbouw vanaf 30.000 euro, een werkkorting die afbouwt vanaf 45.000 euro en drie tarieven in plaats van één basistarief. Wil je zoeken rond de werkhypothese, of is een ander ontwerp bedoeld?
+- Eis 3 (hooguit 58% voor een ouder) haalt de werkhypothese zelf niet: 62%.
+
+### Opdracht 3 vervolg: de zoektocht (18 november, na jouw akkoord)
+
+Uitgevoerd met de vier bijstellingen die je goedkeurde. `python3 rekenhulp/zoek_verdeling.py`, volledige uitkomst in `rekenhulp/README.md`.
+
+- **Strikte eisen: geen geldige set.** Van de 14.580 punten besparen er 12.761 geld, en alle 12.761 schenden eis 5. Elke knop die geld bespaart, raakt een voorbeeldhuishouden dat nu net op een plus staat of al inlevert. De dichtstbijzijnde ongeldige set bespaart 0,4 miljard en strandt op drie huishoudens, met hooguit 200 euro per jaar.
+- **Met een marge van 100 euro per jaar: wel.** Dat is de grens die de rekenhulp al gebruikt voor "gelijk gebleven". Dan zijn er 54 geldige punten.
+
+| Set | Wat verandert | Besparing knoppen | Smaak 1: alles naar de top | Smaak 2: helft naar het tekort |
+| --- | --- | --- | --- | --- |
+| 1 | Afbouw algemene korting vanaf 31.000 euro met 8,5%; werkkorting maximaal 5.250 euro, afbouw vanaf 47.500 euro | 0,5 mld | Zorgbijdrage hooguit 5.000 euro per persoon. Verlies top 421 miljoen (was 820). Stelsel 0,04 mld goedkoper | Zorgbijdrage 4%. Verlies top 680 miljoen. Stelsel 0,3 mld goedkoper |
+| 2 | Als set 1, plus algemene korting 3.735 euro en afbouw werkkorting 6,5% | 0,5 mld | Als set 1 | Als set 1 |
+| 3 | Afbouw algemene korting 8,5%; werkkorting maximaal 5.250 euro, afbouw vanaf 50.000 euro | 0,4 mld | Zorgbijdrage 3%. Verlies top 516 miljoen. Strandt op eis 6: omslagpunt zzp'er 21.000 euro onder dat van de werknemer | Zorgbijdrage 4%. Verlies top 680 miljoen. Stelsel 0,2 mld goedkoper |
+
+- **Middeninkomens, eerlijk gezegd:** in set 1 gaan inkomens tussen 50.000 en 80.000 euro er gemiddeld 310 euro per jaar op vooruit, tegen 350 in de werkhypothese. Tot 30.000 euro is het 1.070 tegen 1.110.
+- **Wat de marge kost:** een paar voorbeelden zakken verder. In set 1 gaat een paar zonder kinderen met 200.000 euro van −160 naar −230 en tweeverdieners met kinderen met 200.000 euro van −190 naar −260.
+- **Geen set haalt 55% en 58%.** De marginale druk blijft 56% en 62%, zoals nu.
+- **Mijn advies: set 1, smaak 1.** Minder knoppen dan set 2, voldoet aan alle eisen en halveert de bijdrage van de top zonder het tekort te vergroten. Het maximum van 5.000 euro wordt bereikt bij 253.000 euro.
+
+### Besluit 18 november: set 1, alles naar de top, marge 100 euro. Doorgevoerd
+
+| Knop | Was | Nu |
+| --- | --- | --- |
+| Afbouw algemene korting | vanaf 30.000 euro, 8% | vanaf 31.000 euro, 8,5% |
+| Werkkorting maximum | 5.400 euro | 5.250 euro |
+| Afbouw werkkorting | vanaf 45.000 euro | vanaf 47.500 euro |
+| Zorgbijdrage boven 150.000 euro | 4,85% zonder maximum | 4,85%, hooguit 5.000 euro per persoon per jaar |
+
+Verwerkt in: `rekenhulp.py`, `assets/rekenhulp.js` en `_data/rekenmodel.json` (400 huishoudens gelijk, 31 van 31 validaties), punt 1 (kortingen, beide tabellen met kolommen tot 300.000 euro, alinea "Wie betaalt het stelsel?"), punt 3, punt 6 (rij nieuw belastingstelsel), punt 14, voor-jou (Thomas en Noor 3.500 in plaats van 3.400), `toetsing/econoom.md`, alle tabellen uit scripts in `rekenhulp/README.md` en het dossier Koopkracht, changelog en pdf.
+
+Nagelopen en ongewijzigd: de 30, 90, 110 en 130 euro per extra werkdag in de opiniestukken kloppen nog. "Werken moet weer lonen" heeft geen zin over hogere inkomens die moest veranderen. De marginale druk blijft 56% en 62%.
+
+Niet ververst: `rekenhulp/GEVOELIGHEID.md` (rekent nog met werkkorting 5.400) en de vaste bedragen in de lopende tekst van het dossier Koopkracht.
+
+**Correctie op mijn eerdere cijfers.** De eerste versie van `verdeling.py` nam aan dat 20% van de volwassenen bij anderen inwoont. Het CBS geeft de plaats in het huishouden per inkomensklasse (83931NED): tussen 50.000 en 100.000 euro is dat 4%. Met de echte cijfers:
+
+| | Eerder gemeld | Gecorrigeerd |
+| --- | --- | --- |
+| Kosten stelsel, werkhypothese 16 november | 7,4 mld | 8,0 mld, gelijk aan het landelijke model |
+| Aandeel van de top in de verliezen, 16 november | 41% | 46% |
+| Mensen onder 80.000 euro met verlies, 16 november | 2,45 mln, gemiddeld 330 euro | 2,18 mln, gemiddeld 290 euro |
+| Na het besluit: kosten | | 8,0 mld (0,04 goedkoper) |
+| Na het besluit: verlies van de top | | 418 miljoen (was 817), 29% van alle verliezen |
+| Na het besluit: onder 80.000 euro met verlies | | 2,27 mln, gemiddeld 320 euro; 0,62 mln daarvan minder dan 100 euro |
+
+De zoektocht is opnieuw gedraaid met de gecorrigeerde mix en geeft dezelfde set 1; de gekozen set voldoet aan alle eisen met de marge van 100 euro. De toets van opdracht 3 (top draagt meer dan de helft) blijft nee: 46%.
+
+**De ruim 2 miljoen onder 80.000 euro.** Wie het zijn, na het besluit:
+
+| Groep | Personen | Gemiddeld verlies per jaar |
+| --- | --- | --- |
+| Werknemers in een paar zonder kinderen | 0,88 mln | 310 euro |
+| Werknemers die bij anderen inwonen | 0,31 mln | 490 euro |
+| Uitkering, inwonend | 0,14 mln | 820 euro |
+| Uitkering, in een paar | 0,11 mln | 500 euro |
+| Alleenstaande werknemers | 0,22 mln | 160 euro |
+| Pensioen, in een paar | 0,19 mln | 140 euro |
+
+Oorzaak bij de werkenden: boven ongeveer 47.500 euro is de werkkorting lager dan de arbeidskorting nu, en wie niet alleen woont, krijgt de 800 euro extra niet. Set 1 heeft dit iets verergerd (728 miljoen in plaats van 624); dat is de prijs van de lagere bijdrage van de top. Wat ik heb doorgerekend:
+
+- De extra korting voor alleenstaanden verkleinen en de algemene korting verhogen: verschuift het verlies naar alleenstaanden en uitkeringen (alleenstaande met 25.000 euro van +120 naar −20). Afgeraden.
+- Algemene korting 100 euro hoger voor iedereen: kost 1,1 miljard en er blijven 1,5 miljoen mensen met meer dan 100 euro verlies.
+- Inwonenden de helft van de extra korting geven: kost 0,8 miljard.
+- Geen van deze is goedkoop. Het antwoord dat al in het plan zit: de eerste stap van de belastingverlaging is een hogere werkkorting, en die komt precies bij deze groep terecht. De overgangsgarantie dekt de eerste jaren.
+- De uitkeringen blijven onzeker: de bijstand is een nettobedrag en zit niet goed in het model.
+
+### Essay "Nederland eet zijn toekomst op"
+
+De eerste versie staat als pagina op `/waarom/` (`waarom/README.md`), met een link op Over en in de voettekst. De werktitels zijn uit de koppen gehaald en "programma" is "plan" geworden. De inleiding van de pdf (`brochure/inleiding.md`) is niet vervangen. Besluit 18 november: de korte versie blijft, aangevuld met een deel over open source politiek. De tweede, langere versie is niet gebruikt.
+
+### Voorvertoning voor Cloudflare
+
+`../glp-voorvertoning/` en `../glp-voorvertoning.zip` zijn opnieuw gebouwd: zonder `/programma` in de paden, met de concept-publicaties, zonder de losse markdown-bestanden, met `_headers` en `robots.txt` die zoekmachines weren.
+
+### Conflicten en afwijkingen
+
+- **Denktank, geen partij.** Besluit 18 november: de formulering blijft weg, zoals op 15 november besloten. De alinea op Over uit opdracht 1 (geen partij, geen kandidaten, geen verkiezingen) is weer geschrapt. De zin "Groen Liberaal Platform is een liberale denktank" op de voorpagina en in de README staat er nog.
+- **37 punten, niet 40.** De opdracht noemt 40 punten.
+- **Het kopje heette "In het kort", niet "Wat we doen".** Ik heb het kopje boven de vinkjes hernoemd naar "Wat we voorstellen", in alle 37 punten, de CSS, de pdf en de sjablonen.
+- **Er is geen pagina `/programma/`.** Dat is alleen het pad van de site op GitHub en dat blijft. Het plan staat op `/punten/`. Nieuw: `/plan/` stuurt door naar `/punten/` en `/plan/wijzigingen/` toont `CHANGELOG.md`.
+- **Punt 6 heet nu "Begroting en doorrekening"** en het dossier "Doorrekening". De mappen en adressen zijn niet veranderd.
+- **Pdf.** De nieuwe naam is `assets/GLP-Plan-voor-Nederland-v0.4.pdf`. `assets/GLP-programma-volledig.pdf` is een kopie, zodat oude links werken.
+- **Versie.** v0.4, november 2026, zoals de opdracht voorstelt. Eerdere versies hadden geen nummer; de changelog begint bij het verschil met de pdf van 15 november.
+- **Kernzinnen.** Alleen punt 2 en punt 13 zijn omgezet naar een voorstel. Andere kernzinnen in de wij-vorm ("We pakken misdaadgeld af", "Ministers kiezen we op kennis", "We steunen Oekraïne") staan nu onder het kopje "Wat we voorstellen" en heb ik gelaten. Zeg het als je ze allemaal omgezet wilt.
+- **Marginale druk.** Punt 1 noemt 62% voor ouders tussen 80.000 en 100.000 euro, `toetsing/econoom.md` noemt 60% tussen 80.000 en 120.000 euro. Het model geeft 62%. Niet aangepast.
+- **Mkb-winstvrijstelling in de rekenhulp. Besluit 18 november: 49,5% blijft.** In het GLP-stelsel gaat de vrijstelling volledig af, ook tegen het toptarief; nu telt ze in de hoogste schijf tegen 37,56%. Redenen: eenvoud, en het omslagpunt van de zzp'er (160.000 euro) blijft dicht bij dat van de werknemer (172.000 euro). Op termijn scheelt het hooguit ongeveer 760 euro per jaar per zzp'er met een hoge winst; ruw 0,2 tot 0,3 miljard per jaar na acht jaar, niet doorgerekend. Vastgelegd in punt 1, punt 6, de rekenhulp-README en als vraag aan de econoom. De rekenhulp zelf is niet gewijzigd.
+- **Variant B.** De opdracht vraagt een afbouw van de kortingen vanaf 80.000 euro "in plaats van pas hoger". In de werkhypothese zijn de kortingen daar al grotendeels weg. Ik heb B doorgerekend als extra afbouw van de werkkorting boven 80.000 euro.
+- **Aantal zzp'ers.** `landelijk.py` rekent de extra werkkorting voor 530.000 ondernemers. Het CBS telt 1,08 miljoen zelfstandige ondernemers. `verdeling.py` geeft ze allemaal het urencriterium; de waarheid ligt ertussen.
+- **Mobiele padding.** De opdracht noemt 64px als oorspronkelijke waarde. Op een telefoon was het 40px; die waarde staat er nu.
+- **Algemene regel voor iconen.** `svg[aria-hidden]` in `style.css` maakt van elke verborgen svg een lijntekening. Voor het silhouet is dat uitgezet, anders kregen alle vlakken een dikke rand.
+
+### Controle opdracht 1
+
+Aangepaste regels per pagina (`git diff --numstat`, toegevoegd en verwijderd):
+
+| Pagina | Toegevoegd | Verwijderd |
+| --- | --- | --- |
+| 37 punten samen (meeste in punt 6: 13) | 78 | 76 |
+| 11 publicaties samen | 25 | 25 |
+| Dossiers | 15 | 15 |
+| README.md | 17 | 13 |
+| index.html (ook volgorde, dossiers en silhouet) | 68 | 26 |
+| CONTRIBUTING.md | 8 | 8 |
+| toetsing | 6 | 6 |
+| downloads, punten/README.md | 5 elk | 5 elk |
+| over | 4 | 2 |
+| overgenomen, BRONNEN.md, _data/punten.yml | 3 elk | 3 elk |
+| kern, voor-jou, publicaties/index.html | 1 elk | 1 elk |
+
+Partijwoorden, gevonden en gemeld:
+
+| Woord | Vindplaats | Gedaan |
+| --- | --- | --- |
+| kiezer, kiezers | punt 7:20, 17:25, 19:15, 20:29, 34:3 tot 17, 35:9, 36:36, 37:26; README.md:64 en 89; `_data/punten.yml`:38 en 59; opiniestuk Politiek die je kunt narekenen:21 | Gelaten: gaat over het referendum en over kiezers in het algemeen |
+| lid, leden, stemmen | CONTRIBUTING.md:6, 54 en 57; Politiek die je kunt narekenen:47 | Gelaten en gemeld: "Komen er leden, dan stemmen zij" past bij een vereniging of partij. Jouw keuze |
+| coalitie | overgenomen:12 (coalitieakkoord als mijlpaal), punt 31:13 (het huidige akkoord) | Gelaten |
+| verkiezingsprogramma | overgenomen:11; Politiek die je kunt narekenen:7 en 17 | Gelaten: gaat over partijen, niet over GLP |
+| partij over GLP zelf | punt 9 ("voor een liberale partij") | Herschreven naar "voor liberalen" |
+| "andere partijen" | index.html, over, Politiek die je kunt narekenen:35 | "Andere" geschrapt: GLP is geen partij |
+| fractie, stem op, lid worden van GLP | Niet gevonden | |
+| onafhankelijk over GLP zelf | over ("een kleine, onafhankelijke denktank") | Geschrapt. Alle andere vindplaatsen gaan over rechters, toetsen en evaluaties |
+
+Checklist pdf en site, na een nieuwe bouw van beide:
+
+- [x] Alle 37 punten aanwezig in pdf en op de site, in nummervolgorde, tien thema's.
+- [x] Bedragen gelijk: 59 van 59 rijen uit de tabellen van punt 6 en 78 van 78 bedragen uit punt 1 staan gelijk in pdf en site.
+- [x] Versie: pdf-titel "Groen Liberaal Platform – Plan voor Nederland v0.4 (november 2026)", voettekst op elke pagina, site in kop van het plan en in de voettekst.
+- [x] Statuslabels: 37 punten met status op de site en in de pdf (21 uitgewerkt, 14 in onderzoek, 2 open vraag), 21 punten met open vragen.
+- [x] Geen "Wat we doen", "In het kort", "wij voeren in", "we schaffen af" of "Rekensom" in de pdf. "Programma" komt nog voor in Deltaprogramma, leefstijlprogramma, het software-voorbeeld en de webadressen. Op de site staan de oude woorden alleen in de changelog.
+- [x] Links: 2.911 interne links op de gebouwde site, nul kapot. Het oude pdf-adres werkt.
+- [x] Opmaak pdf: 115 pagina's, inhoudsopgave op één pagina, geen waarschuwingen van het bouwscript. Niet elke pagina met het oog nagelopen.
+- [x] Rekenhulp: 31 van 31 validaties, 400 huishoudens gelijk tussen Python en de browser.
+
+### Controle opdracht 4
+
+Gemeten met een script in Chromium op de lokaal gebouwde site, niet met Lighthouse of DevTools.
+
+- 1440 breed: silhouet zichtbaar op 14% dekking, knoppen en de speerpuntenkaart staan erboven, geen horizontale schuifbalk.
+- 390 breed: silhouet verborgen, onderste padding 40px, geen lege ruimte.
+- Vijf seconden met de processor vier keer vertraagd: 60 beelden per seconde, geen lange taken.
+- Buiten beeld: klasse `polder-pauze` staat aan en er loopt geen animatie.
+- Minder beweging: nul animaties.
+- Geen extra netwerkverzoek voor het silhouet. Niet in de pdf: die wordt uit de markdown gebouwd.
+- De ids in het bestand hebben het voorvoegsel `polder-`. Vijf klassen in het bestand hebben geen regel (`polder-pik`, `polder-fiets`, `polder-dein`); die delen staan stil, zoals bedoeld.
 
 ## Voor de interne discussie
 

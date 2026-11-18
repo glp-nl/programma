@@ -47,11 +47,11 @@ Een Nederlandse prijs boven de Europese kan productie naar het buitenland duwen 
 
 Nederland alleen verandert de temperatuur op aarde nauwelijks. Dat geldt voor elk land afzonderlijk. Het werkt alleen als iedereen meedoet, en technologie die andere landen overnemen doet meer dan een paar procent extra besparing hier.
 
-En 2030 beloven we niet. Wel dat we het gat zo klein mogelijk maken en dat elke euro zichtbaar is.
+En 2030 zeggen we niet toe. Wel dat het plan het gat zo klein mogelijk maakt en dat elke euro zichtbaar is.
 
 ## Schoner doorgeven dan we het kregen
 
-Een land dat schoon is, is een land waar het goed wonen en ondernemen is. Dat bereik je met eerlijke prijzen en ruimte voor wie het beter doet. De uitwerking staat in [punt 10 van ons programma]({{ '/punten/10-groen/' | relative_url }}).
+Een land dat schoon is, is een land waar het goed wonen en ondernemen is. Dat bereik je met eerlijke prijzen en ruimte voor wie het beter doet. De uitwerking staat in [punt 10 van ons plan]({{ '/punten/10-groen/' | relative_url }}).
 
 ## Bronnen en verantwoording
 
@@ -60,4 +60,4 @@ Een land dat schoon is, is een land waar het goed wonen en ondernemen is. Dat be
 - [Planbureau voor de Leefomgeving, Klimaat- en Energieverkenning 2025](https://www.pbl.nl/publicaties/klimaat-en-energieverkenning-2025) – kans op het doel van 2030 kleiner dan 5%
 - [NOS](https://nos.nl/l/2585258) – ruim 21 miljard euro in het Klimaat- en energiefonds; nieuwsbericht
 - [Eerste Kamer, toezegging over transparantere verantwoording](https://www.eerstekamer.nl/toezegging/transparantere_verantwoording) – het oordeel van de Algemene Rekenkamer
-- Groen Liberaal Platform, programma: punt 10 (Groen op de liberale manier), punt 26 (Energierekening) en het dossier CO₂-prijs
+- Groen Liberaal Platform, plan: punt 10 (Groen op de liberale manier), punt 26 (Energierekening) en het dossier CO₂-prijs

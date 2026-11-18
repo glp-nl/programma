@@ -2,7 +2,7 @@
 
 > Droge voeten zijn in Nederland nooit vanzelfsprekend geweest. Daarom bepalen water en bodem waar we bouwen, krijgt het Deltaprogramma voorrang en gaan de waterschappen op in de provincies.
 
-## In het kort
+## Wat we voorstellen
 
 - Water en bodem bepalen waar we bouwen: niet meer in de diepste polders of uiterwaarden.
 - Het Deltaprogramma krijgt voorrang: dijken, zoetwater en ruimte voor de rivier.
@@ -10,7 +10,7 @@
 
 ## Uitwerking
 
-Nederland ligt grotendeels onder de zeespiegel; veiligheid tegen water is een kerntaak van de overheid. De kosten lopen op: [de waterschapsbelastingen verdubbelen naar verwachting tot 2050](https://www.binnenlandsbestuur.nl/financien/belastingen-waterschappen-verdubbelen-tot-2050). Het [Deltaprogramma](https://www.rijksfinancien.nl/index%2Ephp/memorie-van-toelichting/2026/OWB/J) is het programma waarin Rijk, provincies, gemeenten en waterschappen samen werken aan veiligheid en zoetwater.
+Nederland ligt grotendeels onder de zeespiegel; veiligheid tegen water is een kerntaak van de overheid. De kosten lopen op: [de waterschapsbelastingen verdubbelen naar verwachting tot 2050](https://www.binnenlandsbestuur.nl/financien/belastingen-waterschappen-verdubbelen-tot-2050). Het [Deltaprogramma](https://www.rijksfinancien.nl/index%2Ephp/memorie-van-toelichting/2026/OWB/J) is het plan waarin Rijk, provincies, gemeenten en waterschappen samen werken aan veiligheid en zoetwater.
 
 **Onze lijn: veilig en droog, met minder bestuurslagen.**
 

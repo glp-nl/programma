@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "plan": "node build-programma.mjs",
     "programma": "node build-programma.mjs",
     "kern": "node build-kern.mjs",
     "dossiers": "node build-dossiers.mjs"

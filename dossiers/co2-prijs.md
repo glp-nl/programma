@@ -26,7 +26,7 @@
 
 - Wat de landbouw betaalt, gaat terug naar boeren die omschakelen, innoveren of vrijwillig stoppen. Een deel daarvan is het innovatiefonds voor dierenwelzijn ([punt 27](../punten/27-dierenwelzijn/README.md)).
 - Wat huishoudens via het Europese systeem voor gebouwen en vervoer betalen, gaat terug via de vaste korting op de energierekening ([punt 26](../punten/26-energierekening/README.md)).
-- Elke opbrengst wordt één keer verdeeld ([dossier Rekensom](rekensom.md)).
+- Elke opbrengst wordt één keer verdeeld ([dossier Doorrekening](rekensom.md)).
 
 ## Open vragen
 

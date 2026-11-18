@@ -2,7 +2,7 @@
 
 > Je wilt bestuurd worden door mensen die weten waar ze over praten. Ministers kiezen we op kennis en ervaring, de Tweede Kamer beslist. Op termijn is er één Kamer.
 
-## In het kort
+## Wat we voorstellen
 
 - Ministers worden gekozen op kennis en ervaring, niet op partijloopbaan.
 - Kabinet en ambtenaren maken de wetten, de Tweede Kamer beslist.
@@ -30,4 +30,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-[← Begroting en rekensom](../06-begroting-en-rekensom/README.md) · [Alle punten](../README.md) · [Rechtsstaat en vrijheid →](../08-rechtsstaat/README.md)
+[← Begroting en doorrekening](../06-begroting-en-rekensom/README.md) · [Alle punten](../README.md) · [Rechtsstaat en vrijheid →](../08-rechtsstaat/README.md)

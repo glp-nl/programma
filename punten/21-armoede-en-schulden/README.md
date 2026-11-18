@@ -2,7 +2,7 @@
 
 > Een schuld mag je leven niet overnemen. Een kleine schuld blijft klein, je krijgt binnen vier weken hulp en de overheid jaagt niemand dieper de put in. Werk blijft de beste weg uit armoede.
 
-## In het kort
+## Wat we voorstellen
 
 - De vaste kortingen en het kindbedrag zijn de basis: geen toeslagen meer die je achteraf moet terugbetalen.
 - De overheid int als één schuldeiser, stopt met boetes op boetes en blijft altijd van de beslagvrije voet af.

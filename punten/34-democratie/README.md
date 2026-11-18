@@ -2,7 +2,7 @@
 
 > Over grote veranderingen die je moeilijk terugdraait, hoort de kiezer het laatste woord te hebben. Die leggen we aan je voor. Verder geen nieuwe bestuurslagen of ingewikkelde systemen.
 
-## In het kort
+## Wat we voorstellen
 
 - Grote, moeilijk terug te draaien veranderingen gaan via een referendum naar de kiezer: één Kamer, een EU-opt-out, nieuwe verdragen die macht overdragen aan Brussel, en het opheffen van de waterschappen.
 - Wij steunen het bindend correctief referendum in de Grondwet.
@@ -14,7 +14,7 @@ Wie zegt dat bestuur anders moet, moet de kiezer ook vragen of hij dat wil. Tege
 
 **Onze lijn: de kiezer heeft het laatste woord over grote veranderingen, zonder extra bureaucratie.**
 
-- **Referendum over grote veranderingen.** Voorstellen uit dit programma die het bestuur of de positie van Nederland fundamenteel veranderen, leggen we voor aan de kiezer. Dat geldt voor één Kamer ([punt 7: Bestuur door vakmensen](../07-bestuur/README.md)), een uitzonderingspositie in de EU ([punt 9: Migratie](../09-migratie/README.md)), nieuwe verdragen die bevoegdheden overdragen aan Brussel, en het opgaan van de waterschappen in de provincies ([punt 35: Water en klimaatadaptatie](../35-water-en-klimaatadaptatie/README.md)). Net als in 2005 bij de Europese grondwet regelen we zo'n referendum per onderwerp in een eigen wet.
+- **Referendum over grote veranderingen.** Voorstellen uit dit plan die het bestuur of de positie van Nederland fundamenteel veranderen, leggen we voor aan de kiezer. Dat geldt voor één Kamer ([punt 7: Bestuur door vakmensen](../07-bestuur/README.md)), een uitzonderingspositie in de EU ([punt 9: Migratie](../09-migratie/README.md)), nieuwe verdragen die bevoegdheden overdragen aan Brussel, en het opgaan van de waterschappen in de provincies ([punt 35: Water en klimaatadaptatie](../35-water-en-klimaatadaptatie/README.md)). Net als in 2005 bij de Europese grondwet regelen we zo'n referendum per onderwerp in een eigen wet.
 - **Bindend correctief referendum.** De grondwetswijziging hiervoor ligt in [tweede lezing bij de Eerste Kamer](https://www.eerstekamer.nl/wetsvoorstel/36468_initiatiefvoorstel_beckerman). Wij steunen die, met een hoge drempel zodat het een noodrem blijft en geen dagelijks instrument. De Kiesraad stelt de vraag op en bewaakt de neutrale voorlichting. Grondrechten gaan niet op de stembus.
 - **Kiesstelsel blijft.** Het huidige stelsel is eenvoudig en iedere stem telt even zwaar. Wij voegen er geen districten of extra lagen aan toe.
 - **Verkiezingen beschermen.** Buitenlandse beïnvloedingscampagnes, nepaccounts en heimelijke financiering pakken we aan, niet de inhoud van meningen ([punt 8](../08-rechtsstaat/README.md)).

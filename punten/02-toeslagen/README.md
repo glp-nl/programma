@@ -1,8 +1,8 @@
 # 2. Toeslagen vervangen
 
-> Niemand zou bang hoeven zijn om een dag extra te werken, uit vrees voor een brief waarin staat dat je een toeslag moet terugbetalen. Daarom vervangen we de toeslagen in acht jaar door vaste kortingen, een kindbedrag en kinderopvang die rechtstreeks wordt betaald. Wie meer werkt, houdt daar ook echt iets van over.
+> Niemand zou bang hoeven zijn om een dag extra te werken, uit vrees voor een brief waarin staat dat je een toeslag moet terugbetalen. Daarom stellen we voor de toeslagen in acht jaar te vervangen door vaste kortingen, een kindbedrag en kinderopvang die rechtstreeks wordt betaald. Wie meer werkt, houdt daar ook echt iets van over.
 
-## In het kort
+## Wat we voorstellen
 
 - Je krijgt geen toeslag meer die je later moet terugbetalen. In acht jaar komen daar vaste kortingen, een kindbedrag en rechtstreeks betaalde kinderopvang voor in de plaats.
 

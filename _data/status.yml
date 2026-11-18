@@ -1,0 +1,10 @@
+# Labels voor de status per punt. De status zelf staat per punt in _data/punten.yml (status en open_vragen).
+uitleg: "De status zegt hoe ver een voorstel beleidsmatig is uitgewerkt. Hij zegt niets over hoe wenselijk het is of hoe stevig we erachter staan. Ook een uitgewerkt voorstel staat open voor discussie en kritiek."
+volgorde: [uitgewerkt, in-onderzoek, open-vraag]
+labels:
+  uitgewerkt:
+    naam: "Uitgewerkt"
+  in-onderzoek:
+    naam: "In onderzoek"
+  open-vraag:
+    naam: "Open vraag"

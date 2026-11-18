@@ -2,7 +2,7 @@
 
 > Bij een ramp of een oorlog helpen we, omdat het dan om mensenlevens gaat. Verder wordt ontwikkelingshulp fors minder, met alleen nog noodhulp en opvang in de regio. Terugkeer regelen we via handel en visa.
 
-## In het kort
+## Wat we voorstellen
 
 - Ontwikkelingshulp gaat naar 0,2% van wat we verdienen.
 - Alleen nog noodhulp bij rampen en oorlog, en opvang van vluchtelingen in de regio.

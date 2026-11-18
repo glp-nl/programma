@@ -2,7 +2,7 @@
 
 > Wie vlucht voor oorlog of vervolging, is hier altijd welkom. Blijven verdien je door te werken, belasting te betalen en de taal te leren. Wie met werk of kennis iets toevoegt, komt via een puntensysteem.
 
-## In het kort
+## Wat we voorstellen
 
 - Wie vlucht voor oorlog of vervolging is altijd welkom.
 - Aanvragen uit veilige landen wijzen we af. Wie iets toevoegt met werk of kennis, komt via een puntensysteem.
@@ -41,7 +41,7 @@ Wij willen gezinsmigratie van buiten de EU terugbrengen tot het minimum. Een vol
 - **Gezin verdient mee:** nareizigers volgen dezelfde route van vijf jaar werk, taal en geen ernstig misdrijf. Hun verblijf hangt af van dat van de hoofdaanvrager.
 - **Huwelijksmigratie fors beperken.** Wie een partner van buiten de EU wil laten overkomen, moet die zelf kunnen onderhouden. Eisen: een hogere leeftijdsgrens voor beide partners naar Deens voorbeeld (daar [24 jaar](https://www.dailysabah.com/turkey/2019/07/11/eu-court-rules-against-denmark-in-turkish-couples-reunification-case/amp)), een stevige inkomenseis, een taalexamen vóór aankomst en de eerste vijf jaar geen recht op uitkeringen. De Europese richtlijn staat nu een leeftijdsgrens tot 21 jaar toe; hoger kan pas met een opt-out.
 - **Gedwongen huwelijken en huwelijken met minderjarigen** worden niet erkend en leveren nooit een verblijfsrecht op.
-- **Eerlijk:** de grens ligt bij de rechter in Straatsburg. Die oordeelde dat Denemarken te ver ging met [drie jaar wachten op gezinshereniging](https://www.boom.nl/media/42/m_p_23.02_geertsema.pdf), terwijl twee jaar in Zweden wel mocht. Ook met een opt-out is "nooit" dus niet haalbaar. De regels raken bovendien Nederlanders die met iemand van buiten de EU trouwen; voor een liberale partij is dat een inperking van eigen keuzevrijheid die we alleen rechtvaardigen met de eis dat je je gezin zelf onderhoudt. Critici wijzen erop dat gezinnen gescheiden houden de integratie van wie al hier is juist kan vertragen.
+- **Eerlijk:** de grens ligt bij de rechter in Straatsburg. Die oordeelde dat Denemarken te ver ging met [drie jaar wachten op gezinshereniging](https://www.boom.nl/media/42/m_p_23.02_geertsema.pdf), terwijl twee jaar in Zweden wel mocht. Ook met een opt-out is "nooit" dus niet haalbaar. De regels raken bovendien Nederlanders die met iemand van buiten de EU trouwen; voor liberalen is dat een inperking van eigen keuzevrijheid die we alleen rechtvaardigen met de eis dat je je gezin zelf onderhoudt. Critici wijzen erop dat gezinnen gescheiden houden de integratie van wie al hier is juist kan vertragen.
 
 * **Uitzondering voor wie hier komt werken:** wie via het puntensysteem een werkvergunning krijgt, mag partner en kinderen meenemen. Hij onderhoudt ze zelf, en de partner mag direct werken. Het gezin volgt dezelfde route van vijf jaar. Zo blijft Nederland aantrekkelijk voor het talent dat het techland nodig heeft ([punt 12: Techland](../12-techland/README.md)), zonder dat de strenge regels voor huwelijksmigratie worden uitgehold.
 
@@ -74,7 +74,7 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 - **Migratie:** een deel van het beleid (uitzetten bij gevaar in het herkomstland, een hogere leeftijdsgrens voor partners, de opt-out) hangt af van Europese regels en kost jaren. Critici vinden vijf jaar onzekerheid en strenge gezinsregels slecht voor de integratie; voorstanders vinden dat blijven een inspanning mag vragen. Werkgevers wijzen bovendien op arbeidstekorten en vergrijzing.
 - **Uitvoering:** een puntensysteem, herbeoordelingen bij elke verlenging en de toets na vijf jaar vragen veel van de IND, die nu al achterstanden heeft. Dat schuurt met een kleinere overheid ([punt 5](../05-kleinere-overheid/README.md)).
 - **Terugkeerhub:** mensenrechtenorganisaties maken zich zorgen over de behandeling in het ontvangende land, en de Europese rechters kunnen het model afkeuren, zoals eerder gebeurde met het Italiaanse plan in Albanië. De advocaat-generaal bij het Hof van Justitie vond dat plan [in april 2026 in principe verenigbaar met EU-recht](https://www.thestar.com.my/news/world/2026/04/23/italy039s-contested-deal-to-send-migrants-to-albania-gets-legal-lifeline), mits de rechten volledig beschermd zijn. De aantallen zijn voorlopig klein en de kosten per persoon mogelijk hoog. Daarom maken we er geen pijler van en boeken we er geen besparing op.
-- **Juridische toets:** het programma noemt de grenzen van het EU-recht en het EVRM, maar een onafhankelijke juridische toets van het hele model is er nog niet.
+- **Juridische toets:** het plan noemt de grenzen van het EU-recht en het EVRM, maar een onafhankelijke juridische toets van het hele model is er nog niet.
 
 ---
 

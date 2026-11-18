@@ -2,7 +2,7 @@
 
 > Zeven voorbeelden van mensen in Nederland: wat ze als eerste merken, wat ze winnen en wat ze inleveren.
 
-Het programma verandert veel tegelijk, maar niet alles in één keer ([punt 20: Invoering](../punten/20-invoering/README.md)). Hieronder staan zeven voorbeelden. De mensen zijn verzonnen; de maatregelen komen uit het programma.
+Het plan verandert veel tegelijk, maar niet alles in één keer ([punt 20: Invoering](../punten/20-invoering/README.md)). Hieronder staan zeven voorbeelden. De mensen zijn verzonnen; de maatregelen komen uit het plan.
 
 Eerlijk vooraf: de bedragen zijn nog niet doorgerekend door het CPB. Wat hier staat, is de richting, niet een exacte uitkomst. Wil je zelf rekenen, met deze voorbeelden of met je eigen situatie? Gebruik dan de [rekenhulp](../rekenhulp/README.md). Wel geldt voor iedereen een koopkrachtgrens: tijdens de overgang gaat geen huishouden er in één jaar meer dan enkele procenten op achteruit ([punt 2: Toeslagen vervangen](../punten/02-toeslagen/README.md)).
 
@@ -30,7 +30,7 @@ Eerlijk vooraf: de bedragen zijn nog niet doorgerekend door het CPB. Wat hier st
 
 - **Wat ze als eerste merken:** de werkbonus voor allebei, en de kinderopvang wordt rechtstreeks aan de opvang betaald, zonder toeslag en zonder gedoe.
 - **Wat ze winnen:** er worden meer woningen gebouwd, dus als ze groter of kleiner willen wonen, is er weer iets te koop. Verhuizen ze, dan nemen ze hun hypotheek met de oude regel mee ([punt 13: Wonen](../punten/13-wonen/README.md)). Hun beleggingen worden pas belast bij verkoop ([punt 4: Vermogen en winst](../punten/04-vermogen-en-winst/README.md)). Hun kinderen kunnen later belastingvrij sparen voor een eerste huis.
-- **Wat ze inleveren:** de hypotheekrenteaftrek op hun bestaande hypotheek daalt vanaf jaar 3, in vijftien jaar. Na acht jaar houden ze ongeveer 3.400 euro per jaar minder over, bijna 3% van hun netto-inkomen. Ongeveer 2.500 daarvan is de aftrek, de rest het nieuwe stelsel en de btw op uit eten.
+- **Wat ze inleveren:** de hypotheekrenteaftrek op hun bestaande hypotheek daalt vanaf jaar 3, in vijftien jaar. Na acht jaar houden ze ongeveer 3.500 euro per jaar minder over, bijna 3% van hun netto-inkomen. Ongeveer 2.500 daarvan is de aftrek, de rest het nieuwe stelsel en de btw op uit eten.
 - **Eerlijk:** zij leveren van alle voorbeelden het meest in. De aftrek zat al in de prijs die ze voor hun huis betaalden; die ging naar de vorige eigenaar. Als de begroting op orde is, gaat de belasting naar twee schijven van 35% en 45%. Dan houden ze ongeveer 3.800 euro per jaar meer over, ruim de helft van wat ze nu inleveren.
 
 ## De zzp'er

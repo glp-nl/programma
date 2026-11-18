@@ -2,7 +2,7 @@
 
 > We willen een land doorgeven dat schoner is dan we het kregen. Wie vervuilt, betaalt. Wie vergroent, verdient. Kernenergie komt naast wind en zon.
 
-## In het kort
+## Wat we voorstellen
 
 - Wie vervuilt, betaalt. Wie vergroent, verdient.
 - Eén eerlijke prijs op uitstoot, ook in de landbouw. Huishoudens krijgen de opbrengst terug via een lagere energierekening; wat de landbouw betaalt, gaat terug naar boeren die omschakelen.
@@ -28,7 +28,7 @@
 
 **Meetbare doelen.** Groen zonder getal is geen beleid. Volgens het PBL is de [kans dat Nederland het wettelijke doel van 55% minder uitstoot in 2030 haalt kleiner dan 5%](https://www.pbl.nl/publicaties/klimaat-en-energieverkenning-2025); er is [13 tot 22 megaton extra reductie nodig](https://www.pbl.nl/node/9824) om het met redelijke zekerheid te halen. Wij kiezen voor:
 
-- **Het wettelijke doel blijft:** 55% minder uitstoot in 2030 ten opzichte van 1990, en klimaatneutraal in 2050. Wij beloven niet dat 2030 nog lukt, wel dat we het gat zo klein mogelijk maken.
+- **Het wettelijke doel blijft:** 55% minder uitstoot in 2030 ten opzichte van 1990, en klimaatneutraal in 2050. Dat 2030 nog lukt, zeggen we niet toe. Het plan maakt het gat wel zo klein mogelijk.
 - **Een vast pad per jaar.** De wet krijgt een jaarlijks reductiepad. Elk jaar toetst het PBL in de Klimaat- en Energieverkenning of Nederland op schema ligt.
 - **Een automatische knop: de CO₂-prijs.** Ligt Nederland achter op het pad, dan stijgt de CO₂-prijs volgens een vooraf bekende formule. Ligt Nederland voor, dan stijgt hij minder. Zo stuurt de markt, niet een stapel nieuwe regels, en weten bedrijven en boeren jaren vooruit waar ze aan toe zijn.
 - **Energie besparen telt mee.** Het PBL wijst erop dat [beleid te weinig gericht is op energiebesparing](https://www.pbl.nl/actueel/nieuws/kans-op-halen-klimaatdoel-2030-heel-erg-klein-stevig-structureel-extra-beleid-nodig). Wij meten ook het energieverbruik, met als doel de Europese besparingsafspraak te halen.
@@ -52,7 +52,7 @@ Het Klimaat- en energiefonds (tot 2026 het Klimaatfonds) bevat [nog ruim 21 milj
 
 - **Meten in plaats van rekenen:** Wageningen ontwikkelt meetsystemen per bedrijf, zodat een boer die schoner werkt daar ook ruimte en geld voor krijgt, in plaats van te worden afgerekend op een landelijk rekenmodel.
 - **Proefboerderijen en praktijknetwerken** waar boeren samen met onderzoekers nieuwe stallen, voer en teeltmethoden testen.
-- **Geen bezuiniging op deze kennis:** [vanaf 2028 krijgt WUR 80 miljoen euro minder voor onderwijs en onderzoek](https://www.wur.nl/en/news/executive-board-submits-cost-cutting-plans-participatory-council); de helft daarvan [raakt het toegepaste onderzoek van Wageningen Research](https://zoek.officielebekendmakingen.nl/ah-tk-20242025-2658.pdf). Die korting draaien wij terug, betaald uit het budget voor onderzoek en ontwikkeling ([punt 6: Begroting en rekensom](../06-begroting-en-rekensom/README.md)).
+- **Geen bezuiniging op deze kennis:** [vanaf 2028 krijgt WUR 80 miljoen euro minder voor onderwijs en onderzoek](https://www.wur.nl/en/news/executive-board-submits-cost-cutting-plans-participatory-council); de helft daarvan [raakt het toegepaste onderzoek van Wageningen Research](https://zoek.officielebekendmakingen.nl/ah-tk-20242025-2658.pdf). Die korting draaien wij terug, betaald uit het budget voor onderzoek en ontwikkeling ([punt 6: Begroting en doorrekening](../06-begroting-en-rekensom/README.md)).
 - **Eerlijk:** kennis lost het probleem niet alleen op. Ook met de beste techniek zal de veestapel in sommige gebieden kleiner moeten worden; wij doen dat vrijwillig en met een eerlijke prijs, niet met onteigening.
 
 ## Kritiek en tegenargumenten

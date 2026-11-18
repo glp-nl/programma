@@ -66,4 +66,4 @@ Wie een betere bron heeft of een fout ziet, kan die melden. De som is van iedere
 
 - [Miljoenennota 2027](https://www.rijksfinancien.nl/miljoenennota/2027), tabel 2 – tekort van 2,3% in 2026 en 2,9% in 2027, schuld 49,6% in 2031 zonder nieuw beleid
 - [De Nederlandsche Bank, position paper over het begrotingsbeleid](https://dnb.nl/media/h22jkun2/position-paper-dnb-tweede-kamer-economische-vooruitzichten-en-het-begrotingsbeleid.pdf) – het advies om het tekort terug te brengen tot 2%
-- Groen Liberaal Platform, programma: punt 6 (Begroting en rekensom) en het dossier Rekensom
+- Groen Liberaal Platform, plan: punt 6 (Begroting en doorrekening) en het dossier Doorrekening

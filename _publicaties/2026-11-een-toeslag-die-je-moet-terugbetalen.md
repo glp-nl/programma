@@ -57,11 +57,11 @@ In de eerste jaren krijgt wie lager uitkomt het verschil automatisch bijgepast. 
 
 ## Weten wat je krijgt
 
-Hulp die je achteraf moet terugbetalen, geeft geen zekerheid. Een bedrag dat vaststaat wel. Hoe het voor jouw huishouden uitpakt, kun je narekenen met [onze rekenhulp]({{ '/#reken' | relative_url }}). De uitwerking staat in [punt 2 van ons programma]({{ '/punten/02-toeslagen/' | relative_url }}).
+Hulp die je achteraf moet terugbetalen, geeft geen zekerheid. Een bedrag dat vaststaat wel. Hoe het voor jouw huishouden uitpakt, kun je narekenen met [onze rekenhulp]({{ '/#reken' | relative_url }}). De uitwerking staat in [punt 2 van ons plan]({{ '/punten/02-toeslagen/' | relative_url }}).
 
 ## Bronnen en verantwoording
 
 *Geschreven met hulp van AI. Inhoud en standpunt: de redactie. [Zo werken we]({{ '/over/#ai' | relative_url }}). De bedragen voor ons eigen stelsel komen uit de rekenhulp en zijn niet doorgerekend door het Centraal Planbureau.*
 
 - [Dienst Toeslagen, Stand van de uitvoering 2025](https://zoek.officielebekendmakingen.nl/blg-1218248.pdf) – 21,2 miljard euro aan zes miljoen huishoudens; hoge terugvorderingen na definitieve toekenning per toeslag (zorgtoeslag, huurtoeslag en kindgebonden budget over 2023, kinderopvangtoeslag over 2022); financiële onzekerheid door voorschotten; niet-gebruik uit angst voor terugvorderingen
-- Groen Liberaal Platform, programma: punt 1 (Belasting), punt 2 (Toeslagen vervangen), punt 6 (Rekensom)
+- Groen Liberaal Platform, plan: punt 1 (Belasting), punt 2 (Toeslagen vervangen), punt 6 (Doorrekening)

@@ -48,7 +48,7 @@ De 3% halen we niet met publiek geld. Meer geld voor universiteiten komt pas als
 
 ## Bouwen op wat er is
 
-Nederland hoeft geen nieuw Silicon Valley te verzinnen. Het moet zorgen dat een bedrijf dat hier begint, hier ook groot kan worden. De uitwerking staat in [punt 12 van ons programma]({{ '/punten/12-techland/' | relative_url }}).
+Nederland hoeft geen nieuw Silicon Valley te verzinnen. Het moet zorgen dat een bedrijf dat hier begint, hier ook groot kan worden. De uitwerking staat in [punt 12 van ons plan]({{ '/punten/12-techland/' | relative_url }}).
 
 ## Bronnen en verantwoording
 
@@ -59,4 +59,4 @@ Nederland hoeft geen nieuw Silicon Valley te verzinnen. Het moet zorgen dat een 
 - [IO+](https://ioplus.nl/nl/posts/nederlandse-high-techsector-is-veruit-de-grootste-private-investeerder-in-rd-) – onderzoek leunt op enkele grote bedrijven
 - [Taxlive](https://www.taxlive.nl/nl/documenten/nieuws/grote-bedrijven-vrezen-versobering-innovatiebox/) – driekwart van de innovatiebox gaat naar tien bedrijven
 - [Rijksoverheid: start van de Nationale Investeringsinstelling](https://www.rijksoverheid.nl/actueel/nieuws/2026/09/25/kabinet-en-private-financierders-geven-startschot-nationale-investeringsinstelling)
-- Groen Liberaal Platform, programma: punt 12 (Techland), punt 11 (stroomnet) en punt 4 (Vermogen en winst)
+- Groen Liberaal Platform, plan: punt 12 (Techland), punt 11 (stroomnet) en punt 4 (Vermogen en winst)

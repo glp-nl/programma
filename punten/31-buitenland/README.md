@@ -2,7 +2,7 @@
 
 > Wat er in de wereld gebeurt, merk je ook hier. We steunen Oekraïne tot een rechtvaardige vrede, nemen het internationaal recht als maatstaf en doen zaken met China zonder naïef te zijn.
 
-## In het kort
+## Wat we voorstellen
 
 - Oekraïne krijgt steun tot een rechtvaardige vrede, betaald binnen de defensiebegroting.
 - In het Midden-Oosten is het internationaal recht de maatstaf voor alle partijen; wij steunen een tweestatenoplossing.

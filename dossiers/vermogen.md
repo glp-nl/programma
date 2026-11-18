@@ -71,7 +71,7 @@ Een algemene opbouwrekening, zoals de ISA in het Verenigd Koninkrijk, helpt voor
 
 Een starter die tien jaar 30.000 euro belegt, betaalt bij verkoop voor zijn eerste huis geen 9.500 euro belasting, maar niets.
 
-Eerlijk: dit is naast het kindtegoed en de werkbonus de derde nieuwe regeling in het programma. Steun aan kopers kan de prijzen opdrijven; de grenzen houden dat beperkt, en bouwen blijft de echte oplossing.
+Eerlijk: dit is naast het kindtegoed en de werkbonus de derde nieuwe regeling in het plan. Steun aan kopers kan de prijzen opdrijven; de grenzen houden dat beperkt, en bouwen blijft de echte oplossing.
 
 ## Wat het kost
 

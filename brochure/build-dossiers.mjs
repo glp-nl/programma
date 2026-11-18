@@ -40,7 +40,7 @@ const delen = [
   </div>
   <div style="margin-top:auto;display:flex;flex-direction:column;gap:16px">
     <div class="streep"></div>
-    <p style="margin:0;font-size:18px;line-height:1.5;max-width:560px">${rijen.length} dossiers. Per dossier wat er in het programma staat, wat nog ontbreekt en wanneer het af is.</p>
+    <p style="margin:0;font-size:18px;line-height:1.5;max-width:560px">${rijen.length} dossiers. Per dossier wat er in het plan staat, wat nog ontbreekt en wanneer het af is.</p>
     <div class="klein">Werkdocument, ${datum} · bedragen indicatief, niet doorgerekend door het CPB</div>
     <div class="klein">${aiRegel}</div>
   </div>`) },

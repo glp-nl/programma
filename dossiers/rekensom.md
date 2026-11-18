@@ -1,4 +1,4 @@
-# Dossier: Rekensom
+# Dossier: Doorrekening
 
 > Elke maatregel apart, elke euro één keer, en elk jaar zichtbaar.
 

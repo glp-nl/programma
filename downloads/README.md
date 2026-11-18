@@ -1,13 +1,13 @@
 # Downloads
 
-Het hele programma staat op deze site en is altijd actueel. Wil je het delen, printen of offline lezen, dan staan hier de pdf's.
+Het hele plan staat op deze site en is altijd actueel. Wil je het delen, printen of offline lezen, dan staan hier de pdf's.
 
 <div class="dl-raster">
 <div class="kaart">
-<p class="eyebrow">Het programma</p>
-<p class="kaart-titel">Het volledige programma</p>
+<p class="eyebrow">Het plan</p>
+<p class="kaart-titel">Het groen-liberale plan voor Nederland</p>
 <p>Alle 37 punten, met de uitwerking, de bronnen en de kritiek. Om offline te lezen of te printen.</p>
-<p class="dl-knoppen"><a class="btn btn-primair" href="../assets/GLP-programma-volledig.pdf">Download het programma</a></p>
+<p class="dl-knoppen"><a class="btn btn-primair" href="../assets/GLP-Plan-voor-Nederland-v{{ site.data.versie.versie }}.pdf">Download het plan (v{{ site.data.versie.versie }}, {{ site.data.versie.maand }})</a></p>
 </div>
 <div class="kaart">
 <p class="eyebrow">Eén pagina</p>
@@ -17,4 +17,4 @@ Het hele programma staat op deze site en is altijd actueel. Wil je het delen, pr
 </div>
 </div>
 
-De pdf's maken we opnieuw na elke grote wijziging. Wijkt een pdf af van de site, dan geldt de site.
+De pdf's maken we opnieuw bij elke nieuwe versie. Wat er per versie veranderde, staat bij de [wijzigingen](../CHANGELOG.md). Wijkt een pdf af van de site, dan geldt de site.

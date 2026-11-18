@@ -1,0 +1,289 @@
+{
+ "bron": "rekenhulp/zoek_verdeling.py",
+ "werkhypothese_kosten_mld": 8.022,
+ "werkhypothese_verlies_top_mln": -817,
+ "raster": {
+  "grof": 14580,
+  "fijn": 5184
+ },
+ "knoppen": {
+  "korting": [
+   3500,
+   3600,
+   3700,
+   3770
+  ],
+  "korting_afbouw_vanaf": [
+   28000,
+   30000,
+   32000
+  ],
+  "korting_afbouw": [
+   0.07,
+   0.08,
+   0.09
+  ],
+  "werkkorting_max": [
+   5000,
+   5100,
+   5200,
+   5300,
+   5400
+  ],
+  "werkkorting_afbouw_vanaf": [
+   40000,
+   45000,
+   50000
+  ],
+  "werkkorting_afbouw": [
+   0.06,
+   0.07,
+   0.08
+  ],
+  "toptarief_grens": [
+   75000,
+   80000,
+   85000
+  ],
+  "mkb_rest": [
+   0.0,
+   0.5,
+   1.0
+  ]
+ },
+ "sets": [
+  {
+   "set": 1,
+   "smaak": "alles naar de top",
+   "geldig": true,
+   "knoppen": {
+    "korting": 3770,
+    "korting_afbouw_vanaf": 31000,
+    "korting_afbouw": 0.085,
+    "werkkorting_max": 5250,
+    "werkkorting_afbouw_vanaf": 47500,
+    "werkkorting_afbouw": 0.07,
+    "toptarief_grens": 80000,
+    "mkb_rest": 0.5
+   },
+   "gewijzigd": {
+    "korting_afbouw_vanaf": 31000,
+    "korting_afbouw": 0.085,
+    "werkkorting_max": 5250,
+    "werkkorting_afbouw_vanaf": 47500
+   },
+   "zorgbijdrage": {
+    "naam": "4,85%, hooguit 5.000 euro",
+    "zorgbijdrage_pct": 0.0485,
+    "zorgbijdrage_max": 5000
+   },
+   "kosten_mld": 7.983,
+   "besparing_knoppen_mld": 0.482,
+   "verlies_top_mln": -418,
+   "omslagpunt_werknemer": 172000,
+   "omslagpunt_zzp": 160000,
+   "marginale_druk": {
+    "alleenstaande": 0.565,
+    "ouder": 0.625
+   },
+   "geschonden": []
+  },
+  {
+   "set": 1,
+   "smaak": "helft naar de top, helft naar het tekort",
+   "geldig": true,
+   "knoppen": {
+    "korting": 3770,
+    "korting_afbouw_vanaf": 31000,
+    "korting_afbouw": 0.085,
+    "werkkorting_max": 5250,
+    "werkkorting_afbouw_vanaf": 47500,
+    "werkkorting_afbouw": 0.07,
+    "toptarief_grens": 80000,
+    "mkb_rest": 0.5
+   },
+   "gewijzigd": {
+    "korting_afbouw_vanaf": 31000,
+    "korting_afbouw": 0.085,
+    "werkkorting_max": 5250,
+    "werkkorting_afbouw_vanaf": 47500
+   },
+   "zorgbijdrage": {
+    "naam": "4%",
+    "zorgbijdrage_pct": 0.04
+   },
+   "kosten_mld": 7.712,
+   "besparing_knoppen_mld": 0.482,
+   "verlies_top_mln": -678,
+   "omslagpunt_werknemer": 176000,
+   "omslagpunt_zzp": 162000,
+   "marginale_druk": {
+    "alleenstaande": 0.565,
+    "ouder": 0.625
+   },
+   "geschonden": []
+  },
+  {
+   "set": 2,
+   "smaak": "alles naar de top",
+   "geldig": true,
+   "knoppen": {
+    "korting": 3735,
+    "korting_afbouw_vanaf": 31000,
+    "korting_afbouw": 0.085,
+    "werkkorting_max": 5250,
+    "werkkorting_afbouw_vanaf": 47500,
+    "werkkorting_afbouw": 0.065,
+    "toptarief_grens": 80000,
+    "mkb_rest": 0.5
+   },
+   "gewijzigd": {
+    "korting": 3735,
+    "korting_afbouw_vanaf": 31000,
+    "korting_afbouw": 0.085,
+    "werkkorting_max": 5250,
+    "werkkorting_afbouw_vanaf": 47500,
+    "werkkorting_afbouw": 0.065
+   },
+   "zorgbijdrage": {
+    "naam": "4,85%, hooguit 5.000 euro",
+    "zorgbijdrage_pct": 0.0485,
+    "zorgbijdrage_max": 5000
+   },
+   "kosten_mld": 8.004,
+   "besparing_knoppen_mld": 0.46,
+   "verlies_top_mln": -418,
+   "omslagpunt_werknemer": 172000,
+   "omslagpunt_zzp": 160000,
+   "marginale_druk": {
+    "alleenstaande": 0.56,
+    "ouder": 0.62
+   },
+   "geschonden": []
+  },
+  {
+   "set": 2,
+   "smaak": "helft naar de top, helft naar het tekort",
+   "geldig": true,
+   "knoppen": {
+    "korting": 3735,
+    "korting_afbouw_vanaf": 31000,
+    "korting_afbouw": 0.085,
+    "werkkorting_max": 5250,
+    "werkkorting_afbouw_vanaf": 47500,
+    "werkkorting_afbouw": 0.065,
+    "toptarief_grens": 80000,
+    "mkb_rest": 0.5
+   },
+   "gewijzigd": {
+    "korting": 3735,
+    "korting_afbouw_vanaf": 31000,
+    "korting_afbouw": 0.085,
+    "werkkorting_max": 5250,
+    "werkkorting_afbouw_vanaf": 47500,
+    "werkkorting_afbouw": 0.065
+   },
+   "zorgbijdrage": {
+    "naam": "4%",
+    "zorgbijdrage_pct": 0.04
+   },
+   "kosten_mld": 7.734,
+   "besparing_knoppen_mld": 0.46,
+   "verlies_top_mln": -678,
+   "omslagpunt_werknemer": 176000,
+   "omslagpunt_zzp": 162000,
+   "marginale_druk": {
+    "alleenstaande": 0.56,
+    "ouder": 0.62
+   },
+   "geschonden": []
+  },
+  {
+   "set": 3,
+   "smaak": "alles naar de top",
+   "geldig": false,
+   "knoppen": {
+    "korting": 3770,
+    "korting_afbouw_vanaf": 30000,
+    "korting_afbouw": 0.085,
+    "werkkorting_max": 5250,
+    "werkkorting_afbouw_vanaf": 50000,
+    "werkkorting_afbouw": 0.07,
+    "toptarief_grens": 80000,
+    "mkb_rest": 0.5
+   },
+   "gewijzigd": {
+    "korting_afbouw": 0.085,
+    "werkkorting_max": 5250,
+    "werkkorting_afbouw_vanaf": 50000
+   },
+   "zorgbijdrage": {
+    "naam": "3%",
+    "zorgbijdrage_pct": 0.03
+   },
+   "kosten_mld": 7.999,
+   "besparing_knoppen_mld": 0.397,
+   "verlies_top_mln": -513,
+   "omslagpunt_werknemer": 185000,
+   "omslagpunt_zzp": 164000,
+   "marginale_druk": {
+    "alleenstaande": 0.565,
+    "ouder": 0.625
+   },
+   "geschonden": [
+    {
+     "eis": "6",
+     "wat": "omslagpunt zzp'er 164000 tegen werknemer 185000"
+    }
+   ]
+  },
+  {
+   "set": 3,
+   "smaak": "helft naar de top, helft naar het tekort",
+   "geldig": true,
+   "knoppen": {
+    "korting": 3770,
+    "korting_afbouw_vanaf": 30000,
+    "korting_afbouw": 0.085,
+    "werkkorting_max": 5250,
+    "werkkorting_afbouw_vanaf": 50000,
+    "werkkorting_afbouw": 0.07,
+    "toptarief_grens": 80000,
+    "mkb_rest": 0.5
+   },
+   "gewijzigd": {
+    "korting_afbouw": 0.085,
+    "werkkorting_max": 5250,
+    "werkkorting_afbouw_vanaf": 50000
+   },
+   "zorgbijdrage": {
+    "naam": "4%",
+    "zorgbijdrage_pct": 0.04
+   },
+   "kosten_mld": 7.797,
+   "besparing_knoppen_mld": 0.397,
+   "verlies_top_mln": -678,
+   "omslagpunt_werknemer": 176000,
+   "omslagpunt_zzp": 162000,
+   "marginale_druk": {
+    "alleenstaande": 0.565,
+    "ouder": 0.625
+   },
+   "geschonden": []
+  }
+ ],
+ "marge_euro": 100.0,
+ "gekozen": {
+  "knoppen": {
+   "korting_afbouw": 0.085,
+   "korting_afbouw_vanaf": 31000,
+   "werkkorting_max": 5250,
+   "werkkorting_afbouw_vanaf": 47500,
+   "zorgbijdrage_max": 5000
+  },
+  "geldig": true,
+  "kosten_mld": 7.983,
+  "verlies_top_mln": -418,
+  "geschonden": []
+ }
+}

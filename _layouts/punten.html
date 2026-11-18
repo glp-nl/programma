@@ -6,21 +6,63 @@ full: true
 <section class="sectie">
   <div class="wrap-wide">
     <div class="sectie-kop"><div>
-      <p class="eyebrow">Het programma</p>
-      <h1 class="h2">Alle punten</h1>
-      <p class="inleiding">Per punt de hoofdlijn, de uitwerking, wat het kost en de sterkste tegenargumenten.</p>
+      <p class="eyebrow">Het plan · v{{ site.data.versie.versie }}, {{ site.data.versie.maand }}</p>
+      <h1 class="h2">Het groen-liberale plan voor Nederland</h1>
+      <p class="inleiding">Een samenhangend voorstel, open voor kritiek en verbetering. Per punt de hoofdlijn, de uitwerking, wat het kost en de sterkste tegenargumenten.</p>
+      <p class="meta"><a href="{{ '/plan/wijzigingen/' | relative_url }}">Wat er per versie veranderde</a> · <a href="{{ '/downloads/' | relative_url }}">Download als pdf</a></p>
+      {% include meeschrijven.html %}
     </div></div>
+    {%- assign met_status = false %}
+    {%- for t in site.data.punten.thema %}{% for p in t.punten %}{% if p.status %}{% assign met_status = true %}{% endif %}{% endfor %}{% endfor %}
+    {%- if met_status %}
+    <div id="status" class="status-filter">
+      <div class="filters" id="statusfilter" hidden>
+        <button type="button" class="pil" data-s="" aria-pressed="true">Alle punten</button>
+        {%- for s in site.data.status.volgorde %}
+        <button type="button" class="pil" data-s="{{ s }}" aria-pressed="false">{{ site.data.status.labels[s].naam }}</button>
+        {%- endfor %}
+      </div>
+      <p class="meta">{{ site.data.status.uitleg }}</p>
+    </div>
+    {%- endif %}
     {%- for t in site.data.punten.thema %}
+    <div class="thema-blok">
     <h2 class="thema-kop" id="{{ t.id }}"><a href="{{ '/themas/' | append: t.id | append: '/' | relative_url }}">{{ t.titel }}</a></h2>
     <div class="raster-3">
       {%- for p in t.punten %}
-      <a class="kaart lift" href="{{ '/punten/' | append: p.map | append: '/' | relative_url }}">
+      <a class="kaart lift" href="{{ '/punten/' | append: p.map | append: '/' | relative_url }}"{% if p.status %} data-status="{{ p.status }}"{% endif %}>
+        {%- if p.status %}<span class="status status-{{ p.status }}" title="{{ site.data.status.uitleg }}">{{ site.data.status.labels[p.status].naam }}</span>{% endif %}
         <p class="kaart-titel" style="font-size:24px">{{ p.titel }}</p>
         <p class="breed">{{ p.zin | slice: 0 | upcase }}{{ p.zin | slice: 1, 600 }}</p>
         <span class="verder">Lees verder</span>
       </a>
       {%- endfor %}
     </div>
+    </div>
     {%- endfor %}
   </div>
 </section>
+<script>
+// Filter op status. Zonder JavaScript blijven alle punten zichtbaar.
+(function () {
+  var f = document.getElementById('statusfilter');
+  if (!f) return;
+  f.hidden = false;
+  var knoppen = f.querySelectorAll('.pil');
+  knoppen.forEach(function (b) {
+    b.addEventListener('click', function () {
+      knoppen.forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+      b.setAttribute('aria-pressed', 'true');
+      var s = b.getAttribute('data-s');
+      document.querySelectorAll('.thema-blok').forEach(function (blok) {
+        var zichtbaar = 0;
+        blok.querySelectorAll('.kaart').forEach(function (k) {
+          var ok = !s || k.getAttribute('data-status') === s;
+          k.hidden = !ok; if (ok) zichtbaar++;
+        });
+        blok.hidden = zichtbaar === 0;
+      });
+    });
+  });
+})();
+</script>

@@ -2,7 +2,7 @@
 
 > De overheid is er voor mensen, niet andersom. We willen minder ministeries, minder inhuur en minder subsidies. Elke regel moet bewijzen dat hij werkt, anders stopt hij.
 
-## In het kort
+## Wat we voorstellen
 
 - We willen minder ministeries, beleidsambtenaren, externe inhuur en subsidies. De mensen die het werk doen, zoals bij politie en Belastingdienst, ontzien we.
 - Regels moeten zich bewijzen, anders stoppen ze: elke nieuwe regel, heffing en subsidie heeft een meetbaar doel en vervalt na vijf jaar, tenzij het nut is bewezen. Fiscale regelingen krijgen tien jaar, zodat bedrijven kunnen plannen, met een toets na vijf jaar.
@@ -12,7 +12,7 @@
 
 **Wanneer grijpt de overheid in?**
 
-Vrijheid is het uitgangspunt. Wie wil dat de overheid ingrijpt, moet dat uitleggen, niet wie dat niet wil. Elk voorstel in dit programma, en elk voorstel van meeschrijvers, moet daarom vooraf zeven vragen beantwoorden:
+Vrijheid is het uitgangspunt. Wie wil dat de overheid ingrijpt, moet dat uitleggen, niet wie dat niet wil. Elk voorstel in dit plan, en elk voorstel van meeschrijvers, moet daarom vooraf zeven vragen beantwoorden:
 
 1. **Is er aantoonbare schade voor anderen,** nu of voor de volgende generatie? Schade aan jezelf is meestal je eigen keuze.
 2. **Lost het zich niet vanzelf op?** Kunnen mensen, bedrijven of de samenleving het zelf regelen, dan doet de overheid niets.
@@ -51,9 +51,9 @@ Waar het kader schuurt, zeggen we dat, zoals bij de gezinsmigratie.
 Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 - **Krimp van de overheid:** forse inkrimping kan de uitvoering raken (zie de problemen bij UWV, Belastingdienst, IND en rechtspraak), en het is lastig te bepalen wat beleid is en wat uitvoering. Bezuinigingen op zorg en sociale zekerheid zijn politiek het moeilijkst, maar daar zit het meeste geld.
-- **Kleiner en toch meer hervormen:** dit programma voert tegelijk een nieuw belastingstelsel, een migratiesysteem, één schuldeiser, landelijke jeugdzorg en een CO₂-prijs in. Critici vrezen dat de overheid krimpt voordat ze dat kan uitvoeren.
-- **Liberaal of sturend?** Een CO₂-prijs, een suikerheffing, een verplicht label en een beurs die van je studiekeuze afhangt, sturen allemaal gedrag. Critici van rechts vinden dat veel overheid voor een liberaal programma; critici van links vinden een prijs te zwak waar een verbod sneller werkt.
+- **Kleiner en toch meer hervormen:** dit plan voert tegelijk een nieuw belastingstelsel, een migratiesysteem, één schuldeiser, landelijke jeugdzorg en een CO₂-prijs in. Critici vrezen dat de overheid krimpt voordat ze dat kan uitvoeren.
+- **Liberaal of sturend?** Een CO₂-prijs, een suikerheffing, een verplicht label en een beurs die van je studiekeuze afhangt, sturen allemaal gedrag. Critici van rechts vinden dat veel overheid voor een liberaal plan; critici van links vinden een prijs te zwak waar een verbod sneller werkt.
 
 ---
 
-[← Vermogen en winst](../04-vermogen-en-winst/README.md) · [Alle punten](../README.md) · [Begroting en rekensom →](../06-begroting-en-rekensom/README.md)
+[← Vermogen en winst](../04-vermogen-en-winst/README.md) · [Alle punten](../README.md) · [Begroting en doorrekening →](../06-begroting-en-rekensom/README.md)

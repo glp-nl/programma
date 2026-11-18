@@ -1,6 +1,6 @@
 # Levende dossiers: titel, thema (id uit punten.yml), korte omschrijving en GitHub-label.
 - id: rekensom
-  titel: "Rekensom"
+  titel: "Doorrekening"
   thema: overheid
   omschrijving: "Elke maatregel apart, elke euro één keer, elk jaar zichtbaar."
 - id: zorg
@@ -38,4 +38,4 @@
 - id: uitvoering
   titel: "Uitvoering"
   thema: overheid
-  omschrijving: "Wat het programma per dienst vraagt, en in welke volgorde."
+  omschrijving: "Wat het plan per dienst vraagt, en in welke volgorde."

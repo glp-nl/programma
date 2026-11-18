@@ -2,7 +2,7 @@
 
 > Wie slachtoffer wordt, wil dat de dader snel en zeker wordt gestraft. Snelrecht wordt de regel, er komen genoeg cellen en gedetineerden werken en betalen mee.
 
-## In het kort
+## Wat we voorstellen
 
 - Snelrecht wordt de regel bij eenvoudige zaken, met meer rechters en officieren van justitie.
 - Het celtekort lossen we op: meer cellen, tweepersoonscellen waar het veilig kan, en niemand meer eerder vrij door ruimtegebrek.

@@ -6,7 +6,7 @@
 
 De zorg groeit mee met de vergrijzing, niet harder ([punt 14](../punten/14-zorg/README.md) en [punt 15](../punten/15-ouderenzorg/README.md)). Dat is het demografiepad uit de [ombuigingslijst 2025](https://www.rijksfinancien.nl/sites/default/files/rapporten/ombuigingslijst/Ombuigingslijst-2025.pdf) (blz. 100 en 101): de uitgaven groeien mee met vergrijzing, inflatie en de lonen in de zorg. Daarvoor was in 2030 circa 7,3 miljard nodig: 2,3 in de Wlz en 5,0 in de Zvw. Het strengere bbp-pad, waarbij de zorg niet harder groeit dan de economie, vroeg 10,3 miljard; daarvoor kiezen we bewust niet.
 
-Het programma gebruikt nu deze maatregelen uit die lijst ([punt 6](../punten/06-begroting-en-rekensom/README.md)):
+Het plan gebruikt nu deze maatregelen uit die lijst ([punt 6](../punten/06-begroting-en-rekensom/README.md)):
 
 | Groep | Nummers in de lijst | Structureel |
 | --- | --- | --- |
@@ -104,7 +104,7 @@ Schrappen (maatregel 34 en 35) zou 0,9 miljard opleveren, maar dan verliezen men
 
 ## Wat dit betekent
 
-Wat het programma al noemt, levert na acht jaar 2,8 tot 4 miljard op. Het gat naar het demografiepad is na correctie voor het eigen risico ongeveer 2,5 tot 3,5 miljard. Dat dekt elkaar dus ongeveer. Daarnaast is er een buffer van circa 0,35 miljard. De opleidingsbudgetten uit de begroting van VWS (circa 0,17 miljard) kunnen er nog bij.
+Wat het plan al noemt, levert na acht jaar 2,8 tot 4 miljard op. Het gat naar het demografiepad is na correctie voor het eigen risico ongeveer 2,5 tot 3,5 miljard. Dat dekt elkaar dus ongeveer. Daarnaast is er een buffer van circa 0,35 miljard. De opleidingsbudgetten uit de begroting van VWS (circa 0,17 miljard) kunnen er nog bij.
 
 Let op: de lijst waarschuwt dat maatregelen elkaar kunnen overlappen, bijvoorbeeld de zorgakkoorden en de doelmatigheidsmaatregelen. En de besparingen in de Zvw tellen alleen als de premie niet meedaalt. Dit is dus een ordegrootte, geen sluitende som.
 

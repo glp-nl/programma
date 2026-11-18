@@ -34,7 +34,7 @@
 
 **Als het Europese of internationale recht in de weg staat**
 
-Het programma kiest de eerste optie. Blijkt die juridisch niet haalbaar, dan is dit de terugvaloptie. Beide terugvalopties zijn eigen voorstellen die een jurist nog moet toetsen ([toetsvraag](../toetsing/jurist.md)).
+Het plan kiest de eerste optie. Blijkt die juridisch niet haalbaar, dan is dit de terugvaloptie. Beide terugvalopties zijn eigen voorstellen die een jurist nog moet toetsen ([toetsvraag](../toetsing/jurist.md)).
 
 | Onderwerp | Eerste keuze | Als dat niet kan |
 | --- | --- | --- |

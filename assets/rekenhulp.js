@@ -155,7 +155,9 @@
           b -= min(ink, G.premiegrens) * G.aow_premie_gat;
           b += G.aow_bijdrage * max(0, min(ink, G.premiegrens) - G.aow_bijdrage_vrij);
         }
-        b += max(0, som(p) - G.zorgbijdrage_grens) * G.zorgbijdrage_pct;
+        var zb = max(0, som(p) - G.zorgbijdrage_grens) * G.zorgbijdrage_pct;
+        if (G.zorgbijdrage_max !== undefined && G.zorgbijdrage_max !== null) zb = min(zb, G.zorgbijdrage_max);  // maximum per persoon
+        b += zb;
         var recht = (p.loon + p.winst + p.aow) > 0 || p.pensioen > 0;
         var arbeid = p.loon + p.winst;
         var werk = min(G.werkkorting_max, G.werkkorting_pct * arbeid);

@@ -2,7 +2,7 @@
 
 > Een vak leren is net zo veel waard als studeren. Het mbo wordt gelijkwaardig en de basisbeurs blijft voor het mbo en voor studies waar Nederland mensen voor tekortkomt. Voor de rest wordt het lenen.
 
-## In het kort
+## Wat we voorstellen
 
 - Het mbo is gelijkwaardig aan hbo en wo; bedrijven betalen mee aan leerbanen.
 - De basisbeurs blijft voor het mbo en voor tekortstudies zoals techniek, zorg en onderwijs.
@@ -29,7 +29,7 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 - **Toegankelijkheid:** critici vrezen dat jongeren uit gezinnen met weinig geld minder gaan studeren als ze moeten lenen. De aanvullende beurs voor lage inkomens blijft daarom bestaan.
 - **Wie bepaalt wat een tekortstudie is?** De arbeidsmarkt verandert sneller dan een lijst. Een student die nu begint, studeert pas over vier tot zes jaar af.
-- **Liberaal of sturend?** De overheid die via de beurs studiekeuzes stuurt, past niet vanzelf bij een liberaal programma. Studies met maatschappelijke waarde maar zonder tekort op de arbeidsmarkt vallen erbuiten.
+- **Liberaal of sturend?** De overheid die via de beurs studiekeuzes stuurt, past niet vanzelf bij een liberaal plan. Studies met maatschappelijke waarde maar zonder tekort op de arbeidsmarkt vallen erbuiten.
 - **Weer een wijziging:** het stelsel is sinds 2015 twee keer omgegooid. Studenten en ouders willen vooral zekerheid.
 
 ---

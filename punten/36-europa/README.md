@@ -2,7 +2,7 @@
 
 > Europa is er voor wat we samen beter kunnen, niet voor alles. We werken samen waar Europa ons sterker maakt en beslissen zelf over al het andere. Geen gezamenlijke schulden en geen Europese belastingen.
 
-## In het kort
+## Wat we voorstellen
 
 - Samen in Europa voor de interne markt, vrijhandel, de CO₂-prijs, defensie en de buitengrenzen.
 - Zelf beslissen over al het andere: geen gezamenlijke schulden, geen Europese belastingen en een EU-begroting die niet groeit.
