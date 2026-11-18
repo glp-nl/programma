@@ -31,10 +31,10 @@
   <nav class="wrap-wide header-row" aria-label="Hoofdmenu">
     <a class="brand" href="{{ '/' | relative_url }}">{% include logo.html %}<span>Groen Liberaal Platform</span></a>
     <div class="menu">
+      <a href="{{ '/waarom/' | relative_url }}"{% if page.url contains '/waarom/' %} aria-current="page"{% endif %}>Waarom</a>
       <a href="{{ '/#themas' | relative_url }}">Plan</a>
       <a href="{{ '/publicaties/' | relative_url }}"{% if page.url contains '/publicaties/' %} aria-current="page"{% endif %}>Publicaties</a>
       <a href="{{ '/#reken' | relative_url }}">Rekenhulp</a>
-      <a href="{{ '/downloads/' | relative_url }}"{% if page.url contains '/downloads/' %} aria-current="page"{% endif %}>Downloads</a>
       <a href="{{ '/CONTRIBUTING.html' | relative_url }}"{% if page.url contains 'CONTRIBUTING' %} aria-current="page"{% endif %}>Meeschrijven</a>
       <a class="btn btn-primair" href="{{ '/punten/' | relative_url }}">Lees het plan</a>
     </div>
@@ -139,24 +139,38 @@ schrijven. Zonder status of open_vragen in _data/punten.yml blijven label en blo
       <p class="naam">{% include logo.html donker=true w=36 h=24 %}Groen Liberaal Platform</p>
       <p>Groen. Vrij. Eerlijk. Voor nu en de volgende generatie.</p>
     </div>
-    <div class="footer-links" aria-label="Meer">
-      <a href="{{ '/punten/' | relative_url }}">Alle punten</a>
-      <a href="{{ '/voor-jou/' | relative_url }}">Wat betekent dit voor jou?</a>
-      <a href="{{ '/waarom/' | relative_url }}">Waarom dit plan</a>
-      <a href="{{ '/kern/' | relative_url }}">Waar we voor staan</a>
-      <a href="{{ '/dossiers/' | relative_url }}">Dossiers</a>
-      <a href="{{ '/overgenomen/' | relative_url }}">Overgenomen</a>
-      <a href="{{ '/punten/06-begroting-en-rekensom/' | relative_url }}">Doorrekening</a>
-      <a href="{{ '/plan/wijzigingen/' | relative_url }}">Wijzigingen per versie</a>
-      <a href="{{ '/rekenhulp/' | relative_url }}">Uitleg bij de rekenhulp</a>
-      <a href="{{ '/BRONNEN.html' | relative_url }}">Bronnen</a>
-      <a href="{{ '/downloads/' | relative_url }}">Downloads</a>
-      <a href="{{ '/over/#ai' | relative_url }}">AI en eigen oordeel</a>
-      <a href="{{ '/feed.xml' | relative_url }}">Feed met publicaties</a>
-      {%- if page.path %}
-      <a href="{{ site.github_repo }}/edit/main/{{ page.path }}">Deze pagina verbeteren</a>
-      {%- endif %}
-    </div>
+    <nav class="footer-links" aria-label="Alle pagina's">
+      <div>
+        <p class="footer-kop">Het plan</p>
+        <a href="{{ '/punten/' | relative_url }}">Alle punten</a>
+        <a href="{{ '/punten/06-begroting-en-rekensom/' | relative_url }}">Doorrekening</a>
+        <a href="{{ '/voor-jou/' | relative_url }}">Wat betekent dit voor jou?</a>
+        <a href="{{ '/plan/wijzigingen/' | relative_url }}">Wijzigingen per versie</a>
+        <a href="{{ '/downloads/' | relative_url }}">Downloads</a>
+      </div>
+      <div>
+        <p class="footer-kop">Onderbouwing</p>
+        <a href="{{ '/dossiers/' | relative_url }}">Dossiers</a>
+        <a href="{{ '/BRONNEN.html' | relative_url }}">Bronnen</a>
+        <a href="{{ '/rekenhulp/' | relative_url }}">Uitleg bij de rekenhulp</a>
+        <a href="{{ '/feed.xml' | relative_url }}">Feed met publicaties</a>
+      </div>
+      <div>
+        <p class="footer-kop">Over het GLP</p>
+        <a href="{{ '/waarom/' | relative_url }}">Waarom dit plan</a>
+        <a href="{{ '/kern/' | relative_url }}">Waar we voor staan</a>
+        <a href="{{ '/over/' | relative_url }}">Over ons</a>
+        <a href="{{ '/overgenomen/' | relative_url }}">Overgenomen</a>
+      </div>
+      <div>
+        <p class="footer-kop">Meedoen</p>
+        <a href="{{ '/CONTRIBUTING.html' | relative_url }}">Meeschrijven</a>
+        {%- if page.path %}
+        <a href="{{ site.github_repo }}/edit/main/{{ page.path }}">Deze pagina verbeteren</a>
+        {%- endif %}
+        <a href="{{ site.github_repo }}">GitHub</a>
+      </div>
+    </nav>
     <p class="footer-noot">Plan v{{ site.data.versie.versie }}, {{ site.data.versie.maand }}. Werkhypothese: bedragen zijn indicatief en niet doorgerekend door het CPB. Tekst onder <a href="https://creativecommons.org/licenses/by/4.0/deed.nl" style="color:#FFFFFF">CC BY 4.0</a>.</p>
   </div>
 </footer>

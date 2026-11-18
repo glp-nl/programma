@@ -205,7 +205,12 @@ a.kaart:hover { color: var(--inkt); }
 .footer-merk { display: flex; flex-direction: column; gap: 8px; }
 .footer-merk .naam { margin: 0; display: flex; align-items: center; gap: 10px; font-family: var(--font-kop); font-weight: 800; font-size: 20px; color: var(--wit); }
 .footer-merk p { margin: 0; font-size: 15px; }
-.footer-links { display: flex; flex-wrap: wrap; gap: 4px 16px; max-width: 520px; font-size: 14px; }
+.footer-row { flex-direction: column; gap: 32px; }
+.footer-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 28px 32px; width: 100%; font-size: 15px; }
+.footer-links > div { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+.footer-links a { display: inline-flex; align-items: center; min-height: 32px; text-decoration: none; }
+.footer-links a:hover { text-decoration: underline; }
+.footer-kop { margin: 0 0 4px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--op-donker-muted); }
 .footer-links a { color: var(--wit); }
 .footer-links a:hover { color: var(--op-donker-zacht); }
 .footer-noot { margin: 0; max-width: 460px; font-size: 13.5px; line-height: 1.6; color: var(--op-donker-muted); }
@@ -342,3 +347,8 @@ svg.hero-polder {
   .hero-wrap > section { padding-bottom: 40px; }  /* de waarde die de hero op een telefoon al had */
 }
 @media print { .hero-polder { display: none; } }
+
+/* Rekenhulp: het verschil per maand als hoofdgetal, het percentage ernaast, en bij een min de reden */
+.uitkomst .bedrag .rk-pct { font-size: .62em; font-weight: 700; letter-spacing: 0; white-space: nowrap; opacity: .85; }
+.uitkomst .rk-waarom { margin-top: 4px; padding-top: 10px; border-top: 1px solid var(--negatief-rand); font-size: 14.5px; color: var(--inkt); }
+.rk-later-bedrag { max-width: 46%; }

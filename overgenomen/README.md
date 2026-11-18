@@ -2,7 +2,7 @@
 
 > Een idee is geslaagd als een partij het overneemt en de bron noemt. Hier houden we bij wat er met onze ideeën gebeurt.
 
-Het Groen Liberaal Platform maakt open source politiek. Partijen mogen vrij uit het [plan](../punten/README.md) putten. Mogen is nog geen doen. Daarom leggen we vast wat we als succes tellen, en houden we openbaar bij of het lukt.
+Het Groen Liberaal Platform werkt open source. Partijen mogen vrij uit het [plan](../punten/README.md) putten. Mogen is nog geen doen. Daarom leggen we vast wat we als succes tellen, en houden we openbaar bij of het lukt.
 
 ## Wat telt
 

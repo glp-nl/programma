@@ -174,6 +174,7 @@ bento:
     <div class="knoppen">
       <a class="btn btn-tint" href="{{ '/punten/01-belasting/' | relative_url }}">Zo werkt de belasting</a>
       <a class="btn btn-tint" href="{{ '/punten/02-toeslagen/' | relative_url }}">Zo verdwijnen de toeslagen</a>
+      <a class="btn btn-tint" href="{{ '/voor-jou/' | relative_url }}">Wat betekent dit voor jou? Zeven voorbeelden</a>
     </div>
     <div class="rk-kop">
       <h3 class="kaart-titel">Reken het zelf uit</h3>
@@ -259,14 +260,15 @@ bento:
         <div aria-live="polite" class="rk-live">
           <p class="meta" id="rk-nu" style="font-weight:600;color:var(--tekst)">Vul je gegevens in.</p>
           <div class="uitkomst" id="rk-acht">
-            <p class="kop">Met ons plan houd je per jaar</p>
+            <p class="kop">Met ons plan houd je per maand</p>
             <p class="bedrag">–</p>
             <p class="noot" id="rk-acht-noot"></p>
             <p class="noot" id="rk-uitleg"></p>
+            <p class="noot rk-waarom" id="rk-waarom" hidden></p>
           </div>
           <p class="rk-later-kop">En daarna?</p>
           <div class="rk-later" id="rk-later">
-            <p><strong>Als alle aftrekposten weg zijn</strong><span>De tijdelijke heffingen zijn dan ook vervallen.</span></p>
+            <p><strong>Als alle aftrekposten weg zijn</strong><span>De tijdelijke heffingen zijn dan ook vervallen. Per maand, vergeleken met nu.</span></p>
             <p class="rk-later-bedrag">–</p>
           </div>
           <div class="rk-later" id="rk-twee">
@@ -278,7 +280,7 @@ bento:
     </div>
     <div class="rk-toelichting">
       <noscript><p class="meta">Deze rekenhulp werkt met JavaScript. Zonder JavaScript staat de tabel per huishouden in <a href="{{ '/punten/01-belasting/' | relative_url }}">punt 1</a>.</p></noscript>
-      <p class="klein">Het eerste bedrag is de stand na acht jaar: het nieuwe stelsel is in jaar 3 en 4 ingevoerd en de hypotheekrenteaftrek is voor 40% afgebouwd. Werkhypothese, indicatief. Belasting, kortingen, toeslagen en kindregelingen samen, en bij een koophuis de aftrek en het eigenwoningforfait. Zonder btw op horeca, zonder kindtegoed en zonder overgangsgarantie. Niet doorgerekend door het CPB. De <a href="{{ '/rekenhulp/' | relative_url }}">technische uitleg</a> met alle aannames en bronnen staat apart, en de <a href="{{ site.github_repo }}/tree/main/rekenhulp">broncode</a> staat op GitHub.</p>
+      <p class="klein">Bedragen per maand zijn afgerond op vijf euro; het percentage is het verschil met wat je nu per jaar overhoudt. Het eerste bedrag is de stand na acht jaar: het nieuwe stelsel is in jaar 3 en 4 ingevoerd en de hypotheekrenteaftrek is voor 40% afgebouwd. Werkhypothese, indicatief. Belasting, kortingen, toeslagen en kindregelingen samen, en bij een koophuis de aftrek en het eigenwoningforfait. Zonder btw op horeca, zonder kindtegoed en zonder overgangsgarantie. Niet doorgerekend door het CPB. De <a href="{{ '/rekenhulp/' | relative_url }}">technische uitleg</a> met alle aannames en bronnen staat apart, en de <a href="{{ site.github_repo }}/tree/main/rekenhulp">broncode</a> staat op GitHub.</p>
     </div>
   </div>
 </section>
@@ -335,6 +337,17 @@ bento:
       l.appendChild(inp); vak.appendChild(l);
     }
   }
+  // Per maand, afgerond op vijf euro, met het verschil in procenten van wat je nu overhoudt.
+  function maand(v) { return Math.round(Math.abs(v) / 12 / 5) * 5; }
+  function procent(v, nu) {
+    if (!nu) return '';
+    var p = Math.round(Math.abs(v) / nu * 1000) / 10;
+    return (v > 0 ? '+' : '−') + p.toLocaleString('nl-NL', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + '%';
+  }
+  function perMaand(v, nu, metPct) {
+    if (eur(v) === 0 || maand(v) === 0) return 'ongeveer evenveel';
+    return '€ ' + maand(v).toLocaleString('nl-NL') + (v > 0 ? ' meer' : ' minder') + (metPct ? ' (' + procent(v, nu) + ')' : '');
+  }
   function gewoon(v) {
     var r = eur(v);
     return r === 0 ? 'ongeveer evenveel' : '€ ' + r.toLocaleString('nl-NL') + (v > 0 ? ' meer' : ' minder');
@@ -356,21 +369,46 @@ bento:
       hypotheek_start: Math.round(getal('rk-start', 1990, 2026)), hypotheek_vorm: st.vorm
     });
     var u = m.bereken(h);
-    el('rk-nu').textContent = 'Je houdt nu ongeveer € ' + eur(u.nu).toLocaleString('nl-NL') + ' per jaar over.';
+    el('rk-nu').textContent = 'Je houdt nu ongeveer € ' + (Math.round(u.nu / 12 / 10) * 10).toLocaleString('nl-NL') + ' per maand over (€ ' + eur(u.nu).toLocaleString('nl-NL') + ' per jaar).';
     var min = function (v) { return eur(v) !== 0 && v < 0; };
     el('rk-acht').className = 'uitkomst' + (min(u.acht) ? ' negatief' : '');
-    el('rk-acht').querySelector('.bedrag').textContent = gewoon(u.acht) + (eur(u.acht) === 0 ? '' : ' over');
-    el('rk-acht-noot').textContent = (eur(u.acht) === 0 ? '' : 'Dat is ' + gewoon(u.acht / 12) + ' per maand. ') + 'Vergeleken met de regels van nu, zodra ons belastingplan is ingevoerd.';
+    var gelijk = eur(u.acht) === 0 || maand(u.acht) === 0;
+    var hoofd = el('rk-acht').querySelector('.bedrag');
+    hoofd.textContent = gelijk ? 'ongeveer evenveel' : '€ ' + maand(u.acht).toLocaleString('nl-NL') + (u.acht > 0 ? ' meer over ' : ' minder over ');
+    if (!gelijk) { var pct = document.createElement('span'); pct.className = 'rk-pct'; pct.textContent = '(' + procent(u.acht, u.nu) + ')'; hoofd.appendChild(pct); }
+    el('rk-acht-noot').textContent = (gelijk ? '' : 'Dat is ' + gewoon(u.acht) + ' per jaar. ') + 'Vergeleken met de regels van nu, zodra ons belastingplan is ingevoerd.';
     ['later', 'twee'].forEach(function (k) {
       var rij = el('rk-' + k);
       rij.className = 'rk-later' + (min(u[k]) ? ' negatief' : '');
-      rij.querySelector('.rk-later-bedrag').textContent = gewoon(u[k]);
+      rij.querySelector('.rk-later-bedrag').textContent = perMaand(u[k], u.nu, true);
     });
-    el('rk-balk-bedrag').textContent = gewoon(u.acht) + ' per jaar';
+    el('rk-balk-bedrag').textContent = perMaand(u.acht, u.nu, true) + (gelijk ? '' : ' per maand');
     el('rk-balk').className = 'rk-balk' + (min(u.acht) ? ' negatief' : '');
     el('rk-uitleg').textContent = koop
-      ? 'Zo is het opgebouwd: het nieuwe stelsel ' + gewoon(u.acht_stelsel) + ', de afbouw van de hypotheekrenteaftrek ' + gewoon(u.acht_woning) + '.'
+      ? 'Zo is het opgebouwd, per jaar: het nieuwe stelsel ' + gewoon(u.acht_stelsel) + ', de afbouw van de hypotheekrenteaftrek ' + gewoon(u.acht_woning) + '.'
       : '';
+    // Bij een min: meteen de reden en hoe het verder gaat.
+    var waarom = el('rk-waarom');
+    waarom.hidden = !min(u.acht);
+    if (min(u.acht)) {
+      // de tijdelijke zorgbijdrage boven de grens, per persoon, met het maximum uit het model
+      var A = model.stadia.acht, zorg = 0;
+      personen.forEach(function (q) {
+        var ink = (q.loon || 0) + (q.winst || 0) + (q.pensioen || 0);
+        var zb = Math.max(0, ink - A.zorgbijdrage_grens) * A.zorgbijdrage_pct;
+        zorg += (A.zorgbijdrage_max !== undefined && A.zorgbijdrage_max !== null) ? Math.min(zb, A.zorgbijdrage_max) : zb;
+      });
+      var reden = koop && u.acht_woning < 0 && u.acht_woning <= u.acht_stelsel
+        ? 'Het grootste deel komt door de afbouw van de hypotheekrenteaftrek.'
+        : zorg > 0 && zorg >= -u.acht_stelsel / 2
+          ? 'Dat komt vooral door de tijdelijke zorgbijdrage boven € ' + A.zorgbijdrage_grens.toLocaleString('nl-NL') + ', die na acht jaar vervalt.'
+          : 'Dat komt door het nieuwe stelsel: de kortingen vallen bij jouw huishouden lager uit dan de kortingen en toeslagen van nu.';
+      var garantie = u.acht_stelsel < 0 ? ' De eerste jaren past de overgangsgarantie een verlies door het nieuwe stelsel bij; dit is de stand daarna.' : '';
+      var vervolg = eur(u.twee) > 0 && u.twee > 0
+        ? ' Gaat de belasting daarna omlaag, dan houd je ' + perMaand(u.twee, u.nu, false) + ' per maand over dan nu.'
+        : u.twee > u.acht ? ' Gaat de belasting daarna omlaag, dan wordt het verschil kleiner: ' + perMaand(u.twee, u.nu, false) + ' per maand.' : '';
+      waarom.textContent = reden + garantie + vervolg;
+    }
   }
   document.querySelectorAll('#rk-form [data-keuze]').forEach(function (groep) {
     var knoppen = groep.querySelectorAll('.pil');

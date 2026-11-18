@@ -32,7 +32,7 @@ Groen en zuinig lijken twee verschillende onderwerpen. Voor ons horen ze bij elk
 
 ## Open source politiek
 
-Het vertrouwen in de politiek groeit niet van mooiere beloftes. Het groeit als iedereen kan narekenen wat er staat. Daarom maakt het Groen Liberaal Platform open source politiek. De term komt uit de softwarewereld. Daar is de broncode van een programma openbaar, zodat iedereen kan zien hoe het werkt, fouten kan melden en verbeteringen kan voorstellen.
+Het vertrouwen in de politiek groeit niet van mooiere beloftes. Het groeit als iedereen kan narekenen wat er staat. Daarom werkt het Groen Liberaal Platform open source. De term komt uit de softwarewereld. Daar is de broncode van een programma openbaar, zodat iedereen kan zien hoe het werkt, fouten kan melden en verbeteringen kan voorstellen.
 
 Wij doen dat met een plan voor Nederland. Alles is openbaar, ook de rekensom en de kritiek. Iedereen kan een verbetering voorstellen en elke wijziging blijft zichtbaar. Het plan is een ideeënbank waar partijen vrij uit mogen putten, als ze de bron noemen. Een idee is geslaagd als een partij het overneemt. Dat houden we openbaar bij. Het plan is ook niet af. Lees mee, reken na en schrijf mee.
 

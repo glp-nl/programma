@@ -4,7 +4,7 @@
 
 ## Open source politiek
 
-Iedereen kan meelezen, meeschrijven en onze ideeën vrij gebruiken, zoals bij Wikipedia. Goede ideeën zijn van iedereen. We zijn een platform voor open source politiek.
+Iedereen kan meelezen, meeschrijven en onze ideeën vrij gebruiken, zoals bij Wikipedia. Goede ideeën zijn van iedereen. We zijn een denktank die open source werkt.
 
 ## Eerlijk over de rekening
 

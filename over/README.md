@@ -2,7 +2,7 @@
 
 > Groen. Vrij. Eerlijk. Een open source denktank, voor nu en de volgende generatie.
 
-Het Groen Liberaal Platform (GLP) maakt open source politiek. Het [plan](../punten/README.md) is openbaar, ook [de rekensom](../punten/06-begroting-en-rekensom/README.md). Iedereen kan meelezen en [meeschrijven](../CONTRIBUTING.md), en partijen mogen de ideeën vrij gebruiken, met bronvermelding. Waarom we dit doen, staat in [Nederland eet zijn toekomst op](../waarom/README.md).
+Het Groen Liberaal Platform (GLP) is een denktank die open source werkt. Het [plan](../punten/README.md) is openbaar, ook [de rekensom](../punten/06-begroting-en-rekensom/README.md). Iedereen kan meelezen en [meeschrijven](../CONTRIBUTING.md), en partijen mogen de ideeën vrij gebruiken, met bronvermelding. Waarom we dit doen, staat in [Nederland eet zijn toekomst op](../waarom/README.md).
 
 Groen staat voor: de vervuiler betaalt en de opbrengst gaat terug naar huishoudens. Vrij staat voor de vrijheid om te werken, te ondernemen en je eigen keuzes te maken, met een overheid die dient in plaats van betuttelt. Eerlijk staat voor gezonde financiën en open kaart over wat iets kost en wat ertegen pleit.
 

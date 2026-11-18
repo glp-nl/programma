@@ -4,7 +4,7 @@
 
 ## Wie wij zijn
 
-Het Groen Liberaal Platform (GLP) maakt open source politiek. Ons plan is open: iedereen kan meelezen en meeschrijven, en partijen mogen er vrij uit putten. We willen eerlijk zijn over wat onze plannen kosten. Daarom staat bij elk plan een bedrag, en daarom vragen we iemand van buiten om die bedragen te toetsen.
+Het Groen Liberaal Platform (GLP) is een denktank die open source werkt. Ons plan is open: iedereen kan meelezen en meeschrijven, en partijen mogen er vrij uit putten. We willen eerlijk zijn over wat onze plannen kosten. Daarom staat bij elk plan een bedrag, en daarom vragen we iemand van buiten om die bedragen te toetsen.
 
 Bijna alle bedragen zijn een orde van grootte of een eigen schatting. Een CPB-doorrekening is er niet. We vragen geen volledige doorrekening, wel een oordeel: klopt de orde van grootte, wat missen we, en waar rekenen we ons rijk?
 

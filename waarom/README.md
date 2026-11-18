@@ -48,7 +48,7 @@ Belastingverlaging moet volgen uit aantoonbare financiële ruimte, niet uit poli
 
 ## Open source politiek
 
-Wie om vertrouwen vraagt, moet zich laten controleren. Daarom maakt het Groen Liberaal Platform open source politiek. De term komt uit de softwarewereld. Daar is de broncode openbaar, zodat iedereen kan zien hoe iets werkt, fouten kan melden en verbeteringen kan voorstellen.
+Wie om vertrouwen vraagt, moet zich laten controleren. Daarom werkt het Groen Liberaal Platform open source. De term komt uit de softwarewereld. Daar is de broncode openbaar, zodat iedereen kan zien hoe iets werkt, fouten kan melden en verbeteringen kan voorstellen.
 
 Wij doen dat met een plan voor Nederland. Alles is openbaar, van de voorstellen en de doorrekening tot de bronnen en de sterkste tegenargumenten. Bij elk voorstel staat wat het kost, waar we van uitgaan en wat we nog niet weten. Iedereen kan [meelezen en een verbetering voorstellen](../CONTRIBUTING.md), en elke wijziging blijft zichtbaar.
 
