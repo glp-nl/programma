@@ -74,6 +74,23 @@ bento:
   </div>
 </section>
 
+<section id="rekensom" class="sectie sectie-tint">
+  <div class="wrap-wide">
+    <div class="sectie-kop">
+      <div>
+        <p class="eyebrow">Ons doel: gezonde financiën</p>
+        <h2 class="h2">We geven de volgende generatie ruimte, geen schuld.</h2>
+      </div>
+      <a class="btn btn-tint" href="{{ '/punten/06-begroting-en-rekensom/' | relative_url }}">Bekijk de hele doorrekening</a>
+    </div>
+    <div class="raster-3">
+      <div class="kaart"><p class="cijfer">≤ 1%</p><p>Structureel tekort in gewone jaren. Elk jaar een kleine stap, geen harde klap in één keer.</p></div>
+      <div class="kaart"><p class="cijfer">&lt; 50%</p><p>Staatsschuld als harde grens, vastgelegd in de wet. In een crisis bezuinigen we niet extra.</p></div>
+      <div class="kaart"><p class="cijfer diep">→ 30%</p><p>Waar de schuld op lange termijn naartoe daalt, zonder extra bezuinigingen. Alleen discipline.</p></div>
+    </div>
+  </div>
+</section>
+
 <section id="reken" class="sectie" aria-labelledby="rk-titel">
   <div class="wrap-wide rk">
     <div class="rk-kop">
@@ -197,24 +214,7 @@ bento:
     </div>
     <div class="rk-toelichting">
       <noscript><p class="meta">Deze rekenhulp werkt met JavaScript. Zonder JavaScript staat de tabel per huishouden in <a href="{{ '/punten/01-belasting/' | relative_url }}">punt 1</a>.</p></noscript>
-      <p class="klein">Bedragen per maand zijn afgerond op vijf euro; het percentage is het verschil met wat je nu per jaar overhoudt. Het eerste bedrag is de stand na acht jaar: het nieuwe stelsel is in jaar 3 en 4 ingevoerd en de hypotheekrenteaftrek is voor 40% afgebouwd. Werkhypothese, indicatief. Belasting, kortingen, toeslagen en kindregelingen samen, en bij een koophuis de aftrek en het eigenwoningforfait. Zonder btw op horeca, zonder kindtegoed en zonder overgangsgarantie. Niet doorgerekend door het CPB. De <a href="{{ '/rekenhulp/' | relative_url }}">technische uitleg</a> met alle aannames en bronnen staat apart, en de <a href="{{ site.github_repo }}/tree/main/rekenhulp">broncode</a> staat op GitHub.</p>
-    </div>
-  </div>
-</section>
-
-<section id="rekensom" class="sectie sectie-wit">
-  <div class="wrap-wide">
-    <div class="sectie-kop">
-      <div>
-        <p class="eyebrow">Ons doel: gezonde financiën</p>
-        <h2 class="h2">We geven de volgende generatie ruimte, geen schuld.</h2>
-      </div>
-      <a class="btn btn-tint" href="{{ '/punten/06-begroting-en-rekensom/' | relative_url }}">Bekijk de hele doorrekening</a>
-    </div>
-    <div class="raster-3">
-      <div class="kaart"><p class="cijfer">≤ 1%</p><p>Structureel tekort in gewone jaren. Elk jaar een kleine stap, geen harde klap in één keer.</p></div>
-      <div class="kaart"><p class="cijfer">&lt; 50%</p><p>Staatsschuld als harde grens, vastgelegd in de wet. In een crisis bezuinigen we niet extra.</p></div>
-      <div class="kaart"><p class="cijfer diep">→ 30%</p><p>Waar de schuld op lange termijn naartoe daalt, zonder extra bezuinigingen. Alleen discipline.</p></div>
+      <p class="klein">Bedragen per maand zijn afgerond op vijf euro; het percentage is het verschil met wat je nu per jaar overhoudt. Het eerste bedrag is de stand na acht jaar: het nieuwe stelsel is in jaar 3 en 4 ingevoerd en de hypotheekrenteaftrek is voor 40% afgebouwd. Werkhypothese, indicatief. Belasting, kortingen, toeslagen en kindregelingen samen, en bij een koophuis de aftrek en het eigenwoningforfait. Zonder btw op horeca, zonder kindtegoed en zonder overgangsgarantie. Wat je overhoudt is je bruto inkomen min belasting, plus kinderbijslag, toeslagen en het voordeel van de hypotheekrenteaftrek. Pensioenpremie, zorgpremie en woonlasten gaan er niet af; daardoor ligt het bedrag dicht bij je bruto inkomen. Niet doorgerekend door het CPB. De <a href="{{ '/rekenhulp/' | relative_url }}">technische uitleg</a> met alle aannames en bronnen staat apart, en de <a href="{{ site.github_repo }}/tree/main/rekenhulp">broncode</a> staat op GitHub.</p>
     </div>
   </div>
 </section>
@@ -236,29 +236,6 @@ bento:
       <li><span class="stap-nr">2</span><div><strong>Stel een verbetering voor</strong><span>Een betere bron, een rekenfout of een sterker idee: iedereen mag het aandragen.</span></div></li>
       <li><span class="stap-nr">3</span><div><strong>Zie elke wijziging</strong><span>Wat er veranderde, wie het voorstelde en waarom. Niets verdwijnt stilletjes.</span></div></li>
     </ol>
-  </div>
-</section>
-
-{%- assign gepubliceerd = site.publicaties | where: "status", "gepubliceerd" | sort: "datum" | reverse -%}
-{%- comment %} Het blok staat er altijd, zodat de link in het menu ergens op aansluit. Zonder gepubliceerde
-stukken toont het één regel en de knop; concepten verschijnen hier nooit. {% endcomment %}
-<section id="publicaties" class="sectie sectie-tint">
-  <div class="wrap-wide">
-    <div class="sectie-kop">
-      <div>
-        <p class="eyebrow">Publicaties en inzichten</p>
-        <h2 class="h2">Hoe we denken, onderzoeken en meepraten</h2>
-        <p class="inleiding">Analyses, opinies, beleidsvoorstellen en achtergrond. Altijd met bronnen, en eerlijk over wat we nog niet weten.</p>
-      </div>
-      <a class="btn btn-primair" href="{{ '/publicaties/' | relative_url }}">Alle publicaties</a>
-    </div>
-    {%- if gepubliceerd.size > 0 %}
-    <div class="raster-pub">
-      {%- for p in gepubliceerd limit: 3 %}{% include publicatie-kaart.html p=p %}{% endfor %}
-    </div>
-    {%- else %}
-    <p class="inleiding">De eerste publicaties zijn in de maak. Ze verschijnen hier zodra de redactie ze heeft gelezen. De dossiers staan er al.</p>
-    {%- endif %}
   </div>
 </section>
 
@@ -285,6 +262,26 @@ stukken toont het één regel en de knop; concepten verschijnen hier nooit. {% e
     </div>
   </div>
 </section>
+
+{%- assign gepubliceerd = site.publicaties | where: "status", "gepubliceerd" | sort: "datum" | reverse -%}
+{%- comment %} Het blok verschijnt pas bij drie gepubliceerde stukken; een leeg blok oogt onaf. Het menu wijst naar /publicaties/, niet naar dit blok. Concepten verschijnen hier nooit. {% endcomment %}
+{%- if gepubliceerd.size >= 3 %}
+<section id="publicaties" class="sectie sectie-tint">
+  <div class="wrap-wide">
+    <div class="sectie-kop">
+      <div>
+        <p class="eyebrow">Publicaties en inzichten</p>
+        <h2 class="h2">Hoe we denken, onderzoeken en meepraten</h2>
+        <p class="inleiding">Analyses, opinies, beleidsvoorstellen en achtergrond. Altijd met bronnen, en eerlijk over wat we nog niet weten.</p>
+      </div>
+      <a class="btn btn-primair" href="{{ '/publicaties/' | relative_url }}">Alle publicaties</a>
+    </div>
+    <div class="raster-pub">
+      {%- for p in gepubliceerd limit: 3 %}{% include publicatie-kaart.html p=p %}{% endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}
 
 <a class="rk-balk" id="rk-balk" href="#rk-uitkomst" hidden><span>Met ons plan</span><strong id="rk-balk-bedrag">–</strong><span class="rk-balk-meer">Bekijk alles</span></a>
 <script src="{{ '/assets/rekenhulp.js' | relative_url }}"></script>
