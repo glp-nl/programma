@@ -40,7 +40,7 @@ Voor [punt 6](punten/06-begroting-en-rekensom/README.md), het [dossier Uitvoerin
 
 ## C. Klimaat, energie, landbouw en water
 
-Voor [punt 10](punten/10-groen/README.md), [11](punten/11-landbouw-stikstof-stroomnet/README.md), [26](punten/26-energierekening/README.md), [35](punten/35-water-en-klimaatadaptatie/README.md) en [37](punten/37-mobiliteit/README.md).
+Voor [punt 10](punten/10-groen/README.md), [11](punten/11-landbouw-stikstof-stroomnet/README.md), [24](punten/24-energierekening/README.md), [29](punten/29-water-en-klimaatadaptatie/README.md) en [31](punten/31-mobiliteit/README.md).
 
 | Bron | Wat het is | Soort |
 | --- | --- | --- |
@@ -54,7 +54,7 @@ Voor [punt 10](punten/10-groen/README.md), [11](punten/11-landbouw-stikstof-stro
 
 ## D. Zorg en gezondheid
 
-Voor [punt 14](punten/14-zorg/README.md), [15](punten/15-ouderenzorg/README.md), [22](punten/22-jeugdzorg/README.md) en [30](punten/30-sport-en-gezond-leven/README.md).
+Voor [punt 14](punten/14-zorg/README.md), [15](punten/15-ouderenzorg/README.md), [21](punten/21-jeugdzorg/README.md) en [27](punten/27-sport-en-gezond-leven/README.md).
 
 | Bron | Wat het is | Soort |
 | --- | --- | --- |
@@ -66,7 +66,7 @@ Voor [punt 14](punten/14-zorg/README.md), [15](punten/15-ouderenzorg/README.md),
 
 ## E. Werk, inkomen en armoede
 
-Voor [punt 1 tot 4](punten/01-belasting/README.md), [17](punten/17-aow-en-pensioen/README.md) en [21](punten/21-armoede-en-schulden/README.md).
+Voor [punt 1 tot 4](punten/01-belasting/README.md), [17](punten/17-aow-en-pensioen/README.md) en [20](punten/20-armoede-en-schulden/README.md).
 
 | Bron | Wat het is | Soort |
 | --- | --- | --- |
@@ -77,7 +77,7 @@ Voor [punt 1 tot 4](punten/01-belasting/README.md), [17](punten/17-aow-en-pensio
 
 ## F. Migratie en integratie
 
-Voor [punt 9](punten/09-migratie/README.md) en [punt 29](punten/29-ontwikkelingshulp/README.md).
+Voor [punt 9](punten/09-migratie/README.md) en [punt 26](punten/26-ontwikkelingshulp/README.md).
 
 | Bron | Wat het is | Soort |
 | --- | --- | --- |
@@ -91,7 +91,7 @@ Voor [punt 9](punten/09-migratie/README.md) en [punt 29](punten/29-ontwikkelings
 
 ## G. Wonen en mobiliteit
 
-Voor [punt 13](punten/13-wonen/README.md) en [punt 37](punten/37-mobiliteit/README.md).
+Voor [punt 13](punten/13-wonen/README.md) en [punt 31](punten/31-mobiliteit/README.md).
 
 | Bron | Wat het is | Soort |
 | --- | --- | --- |
@@ -103,7 +103,7 @@ Voor [punt 13](punten/13-wonen/README.md) en [punt 37](punten/37-mobiliteit/READ
 
 ## H. Onderwijs, innovatie en cultuur
 
-Voor [punt 12](punten/12-techland/README.md), [16](punten/16-onderwijs/README.md), [23](punten/23-cultuur-en-media/README.md) en [32](punten/32-mbo-en-hoger-onderwijs/README.md).
+Voor [punt 12](punten/12-techland/README.md), [16](punten/16-onderwijs/README.md), [22](punten/22-cultuur-en-media/README.md) en [28](punten/28-mbo-en-hoger-onderwijs/README.md).
 
 | Bron | Wat het is | Soort |
 | --- | --- | --- |
@@ -113,7 +113,7 @@ Voor [punt 12](punten/12-techland/README.md), [16](punten/16-onderwijs/README.md
 
 ## I. Veiligheid, rechtsstaat en bestuur
 
-Voor [punt 5](punten/05-kleinere-overheid/README.md), [7](punten/07-bestuur/README.md), [8](punten/08-rechtsstaat/README.md), [19](punten/19-veiligheid-gemeenten-mobiliteit/README.md) en [24](punten/24-digitaal-en-ai/README.md).
+Voor [punt 5](punten/05-kleinere-overheid/README.md), [7](punten/07-bestuur/README.md), [8](punten/08-rechtsstaat/README.md), [19](punten/19-veiligheid-gemeenten-mobiliteit/README.md) en [23](punten/23-digitaal-en-ai/README.md).
 
 | Bron | Wat het is | Soort |
 | --- | --- | --- |
@@ -135,7 +135,7 @@ Voor [punt 5](punten/05-kleinere-overheid/README.md), [7](punten/07-bestuur/READ
 
 ## K. Europa en buitenland
 
-Voor [punt 18](punten/18-defensie-en-europa/README.md), [29](punten/29-ontwikkelingshulp/README.md) en [36](punten/36-europa/README.md).
+Voor [punt 18](punten/18-defensie-en-europa/README.md), [26](punten/26-ontwikkelingshulp/README.md) en [30](punten/30-europa/README.md).
 
 | Bron | Wat het is | Soort |
 | --- | --- | --- |

@@ -5,7 +5,7 @@ thema: overheid
 datum: 2026-11-16
 auteurs: ["Redactie Groen Liberaal Platform"]
 samenvatting: "Tekort, schuld, uitgaven, defensie en de lange termijn: wat de begroting voor 2027 zegt. Zonder nieuw beleid loopt de schuld op tot net onder de 50% in 2031, en daarna verder."
-punten: [6, 18, 20]
+punten: [6, 18]
 status: concept
 published: false   # weghalen bij publicatie, samen met status: gepubliceerd
 ---

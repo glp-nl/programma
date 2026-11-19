@@ -24,7 +24,7 @@ We bouwen op onze wereldspelers in chips, zorg, voedsel en water. Groeigeld voor
 
 ## Klimaat zonder subsidieloket
 
-De vervuiler betaalt en wie schoner werkt, verdient. De klimaatdoelen blijven, met kernenergie, wind en zon en een sneller stroomnet ([punt 10](../punten/10-groen/README.md) en [punt 26](../punten/26-energierekening/README.md)).
+De vervuiler betaalt en wie schoner werkt, verdient. De klimaatdoelen blijven, met kernenergie, wind en zon en een sneller stroomnet ([punt 10](../punten/10-groen/README.md) en [punt 24](../punten/24-energierekening/README.md)).
 
 ## Een eigen huis binnen bereik
 
@@ -32,7 +32,7 @@ Sneller en meer bouwen, met minder regels. Starters bouwen belastingvrij eigen g
 
 ## Een overheid die zich bewijst
 
-Vrijheid is het uitgangspunt. Elke regel moet werken en te handhaven zijn, anders stopt hij. Ministers gekozen op kennis. Diensten die digitaal gewoon werken ([punt 5](../punten/05-kleinere-overheid/README.md) en [punt 24](../punten/24-digitaal-en-ai/README.md)).
+Vrijheid is het uitgangspunt. Elke regel moet werken en te handhaven zijn, anders stopt hij. Ministers gekozen op kennis. Diensten die digitaal gewoon werken ([punt 5](../punten/05-kleinere-overheid/README.md) en [punt 23](../punten/23-digitaal-en-ai/README.md)).
 
 ## Grip op asiel
 

@@ -5,7 +5,7 @@ thema: groen
 datum: 2026-11-16
 auteurs: ["Redactie Groen Liberaal Platform"]
 samenvatting: "Ruim 21 miljard euro in het fonds, maar wat bereikt het? Wat bekend is, wat niet, en hoe het beter kan."
-punten: [10, 11, 6]
+punten: [10, 24, 6]
 status: concept
 published: false   # weghalen bij publicatie, samen met status: gepubliceerd
 ---
@@ -28,7 +28,7 @@ Het Groen Liberaal Platform houdt het fonds, maar laat het presteren ([punt 10](
 
 - Geld alleen definitief toekennen met een kosten-batenanalyse en een openbare prijs per vermeden ton CO₂. Wat te duur is, krijgt geen geld.
 - Elke maatregel loopt hooguit vijf jaar en wordt dan getoetst: bewijzen of stoppen.
-- Geld dat niet is toegekend of de toets niet haalt, gaat eerst naar het stroomnet, waar de verduurzaming nu op vastloopt ([punt 26]({{ '/punten/26-energierekening/' | relative_url }})). De rest gaat naar het tekort. Kernenergie blijft gereserveerd.
+- Geld dat niet is toegekend of de toets niet haalt, gaat eerst naar het stroomnet, waar de verduurzaming nu op vastloopt ([punt 24]({{ '/punten/24-energierekening/' | relative_url }})). De rest gaat naar het tekort. Kernenergie blijft gereserveerd.
 - Geen greep uit de pot voor andere doelen.
 - Elk jaar één tabel met al het klimaatgeld, de vermeden CO₂ en de kosten per ton.
 - Hooguit een vijfde voor nieuwe klimaattechnologie, met minstens de helft eigen geld van bedrijven en geld in stappen met mijlpalen.

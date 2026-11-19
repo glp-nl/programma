@@ -37,7 +37,7 @@ Aannames: in prijzen van 2026; de hypotheek is in 2026 afgesloten en wordt in de
 - **De lagere belasting daarna.** De opbrengst van de aftrek gaat eerst naar het tekort en pas later terug via lagere tarieven. Hoeveel en wanneer, hangt af van de begroting.
 - **Huur en huizenprijzen.** Afbouw van de aftrek remt de huizenprijzen; wat dat doet met de woonlasten, zit niet in het model.
 - **Zorg.** Eigen bijdragen naar inkomen voor wijkverpleging, Wmo en dagbesteding ([dossier Zorg](zorg.md)).
-- **Energie.** De CO₂-prijs en de korting op de energierekening heffen elkaar gemiddeld op, maar niet per huishouden ([punt 26](../punten/26-energierekening/README.md)).
+- **Energie.** De CO₂-prijs en de korting op de energierekening heffen elkaar gemiddeld op, maar niet per huishouden ([punt 24](../punten/24-energierekening/README.md)).
 - **Uitkeringen.** De bijstand is een nettobedrag; hoe die meebeweegt, zit nog niet goed in het model.
 - **De marginale druk** staat apart in de [rekenhulp](../rekenhulp/README.md#marginale-druk).
 

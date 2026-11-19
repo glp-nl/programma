@@ -5,7 +5,7 @@ thema: innovatie
 datum: 2026-11-17
 auteurs: ["De redactie"]
 samenvatting: "In Estland geef je de overheid je gegevens één keer en zie je zelf welke dienst ze heeft ingezien. Groen Liberaal Platform wil dat ook in Nederland, met strenge regels voor AI en een mens die beslist. Digitaal waar het kan, menselijk waar het moet."
-punten: [5, 8, 24]
+punten: [5, 8, 23]
 status: concept
 published: false   # weghalen bij publicatie, samen met status: gepubliceerd
 # De AI-regel staat al in de verantwoording onderaan de tekst.
@@ -69,7 +69,7 @@ Sommigen willen na de toeslagenaffaire helemaal geen algoritmes meer bij de over
 
 ## Digitaal waar het kan, menselijk waar het moet
 
-Een overheid die je gegevens kent, hoeft je niet lastig te vallen. Een overheid die laat zien wat ze ermee doet, verdient vertrouwen. Daar gaat [punt 24 van ons plan]({{ '/punten/24-digitaal-en-ai/' | relative_url }}) over. Lees mee en zeg waar het beter kan.
+Een overheid die je gegevens kent, hoeft je niet lastig te vallen. Een overheid die laat zien wat ze ermee doet, verdient vertrouwen. Daar gaat [punt 24 van ons plan]({{ '/punten/23-digitaal-en-ai/' | relative_url }}) over. Lees mee en zeg waar het beter kan.
 
 ## Bronnen en verantwoording
 
@@ -80,4 +80,4 @@ Een overheid die je gegevens kent, hoeft je niet lastig te vallen. Een overheid 
 - [Digital Iceland: Straumurinn](https://island.is/en/o/digital-iceland/straumurinn-x-road) – IJsland gebruikt dezelfde uitwisseling sinds 2018, samen met Estland en Finland
 - [Rijksoverheid: reactie op de uitspraak over SyRI](https://www.rijksoverheid.nl/ministeries/ministerie-van-sociale-zaken-en-werkgelegenheid/nieuws/2020/02/05/reactie-ministerie-van-sociale-zaken-en-werkgelegenheid-op-uitspraak-rechter-over-inzet-syri) – rechtbank Den Haag, 5 februari 2020, ECLI:NL:RBDHA:2020:865
 - [Algoritmeregister van de overheid](https://algoritmes.overheid.nl)
-- Groen Liberaal Platform, plan: punt 5 (Een kleinere overheid), punt 8 (Rechtsstaat en vrijheid), punt 24 (Digitale overheid en AI) en het dossier Uitvoering
+- Groen Liberaal Platform, plan: punt 5 (Een kleinere overheid), punt 8 (Rechtsstaat en vrijheid), punt 23 (Digitale overheid en AI) en het dossier Uitvoering

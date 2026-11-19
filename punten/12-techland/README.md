@@ -22,7 +22,7 @@ Innovatie is hoe we ons verdienvermogen, onze zorg en het klimaatprobleem tegeli
 **2. Talent**
 
 - Kennismigranten in deze sectoren krijgen binnen twee weken een besluit ([punt 9](../09-migratie/README.md)). De belastingregeling voor kennismigranten blijft, in de vorm die nu geldt.
-- Een basisbeurs en meer opleidingsplekken voor techniek en zorg ([punt 32](../32-mbo-en-hoger-onderwijs/README.md)).
+- Een basisbeurs en meer opleidingsplekken voor techniek en zorg ([punt 28](../28-mbo-en-hoger-onderwijs/README.md)).
 - Promovendi en onderzoekers krijgen langere en betere contracten, zodra het structurele tekort onder de 1% zit ([punt 6](../06-begroting-en-rekensom/README.md)).
 
 **3. Groeigeld**
@@ -40,7 +40,7 @@ Innovatie is hoe we ons verdienvermogen, onze zorg en het klimaatprobleem tegeli
 
 **5. Sneller testen en beslissen**
 
-- Proeftuinen voor AI, medische innovatie en voedsel, waar bedrijven onder toezicht nieuwe technologie mogen testen ([punt 24](../24-digitaal-en-ai/README.md)).
+- Proeftuinen voor AI, medische innovatie en voedsel, waar bedrijven onder toezicht nieuwe technologie mogen testen ([punt 23](../23-digitaal-en-ai/README.md)).
 - Snellere toetsing van klinische studies, zodat patiënten eerder toegang krijgen tot nieuwe behandelingen.
 - Geen besluit binnen de termijn betekent: de vergunning is verleend. Niet bij veiligheid, onomkeerbare schade aan het milieu of defensie.
 

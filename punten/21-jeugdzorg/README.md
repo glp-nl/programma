@@ -1,4 +1,4 @@
-# 22. Jeugdzorg
+# 21. Jeugdzorg
 
 > Een kind dat echt hulp nodig heeft, moet die ook krijgen. Lichte hulp gaat terug naar gezin, school en huisarts. De zware zorg regelt het Rijk landelijk en betaalt die goed.
 
@@ -33,4 +33,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-[← Armoede en schulden](../21-armoede-en-schulden/README.md) · [Alle punten](../README.md) · [Cultuur en media →](../23-cultuur-en-media/README.md)
+[← Armoede en schulden](../20-armoede-en-schulden/README.md) · [Alle punten](../README.md) · [Cultuur en media →](../22-cultuur-en-media/README.md)

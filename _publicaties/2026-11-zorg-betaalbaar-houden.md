@@ -5,7 +5,7 @@ thema: zorg
 datum: 2026-11-17
 auteurs: ["De redactie"]
 samenvatting: "De zorg wordt duurder omdat we ouder worden. Dat hoef je niet weg te bezuinigen, maar je moet het wel eerlijk verdelen. Groen Liberaal Platform laat de zorg meegroeien met de vergrijzing, houdt het eigen risico gelijk en vergoedt alleen zorg die bewezen werkt."
-punten: [14, 15, 30]
+punten: [14, 15, 27]
 status: concept
 published: false   # weghalen bij publicatie, samen met status: gepubliceerd
 # De AI-regel staat al in de verantwoording onderaan de tekst.

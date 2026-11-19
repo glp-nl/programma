@@ -66,4 +66,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-[← Defensie en buitenland](../18-defensie-en-europa/README.md) · [Alle punten](../README.md) · [Armoede en schulden →](../21-armoede-en-schulden/README.md)
+[← Defensie en buitenland](../18-defensie-en-europa/README.md) · [Alle punten](../README.md) · [Armoede en schulden →](../20-armoede-en-schulden/README.md)

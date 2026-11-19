@@ -1,4 +1,4 @@
-# 28. Caribisch Nederland
+# 25. Caribisch Nederland
 
 > Wie op Bonaire, Sint Eustatius of Saba woont, is net zo goed Nederlander. Dat betekent een gelijke basis voor iedereen, een klimaatplan voor de eilanden en ruimte voor een eigen economie.
 
@@ -31,4 +31,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-[← Energie en stroomnet](../26-energierekening/README.md) · [Alle punten](../README.md) · [Ontwikkelingshulp →](../29-ontwikkelingshulp/README.md)
+[← Energie en stroomnet](../24-energierekening/README.md) · [Alle punten](../README.md) · [Ontwikkelingshulp →](../26-ontwikkelingshulp/README.md)

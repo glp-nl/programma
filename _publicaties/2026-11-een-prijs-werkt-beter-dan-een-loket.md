@@ -5,7 +5,7 @@ thema: groen
 datum: 2026-11-17
 auteurs: ["De redactie"]
 samenvatting: "Nederland haalt zijn klimaatdoel voor 2030 vrijwel zeker niet, en aan geld ligt het niet. Groen Liberaal Platform kiest voor één eerlijke prijs op uitstoot, met de opbrengst terug naar huishoudens, en klimaatgeld dat aantoonbaar werkt."
-punten: [10, 11, 26]
+punten: [10, 11, 24]
 status: concept
 published: false   # weghalen bij publicatie, samen met status: gepubliceerd
 # De AI-regel staat al in de verantwoording onderaan de tekst.
@@ -60,4 +60,4 @@ Een land dat schoon is, is een land waar het goed wonen en ondernemen is. Dat be
 - [Planbureau voor de Leefomgeving, Klimaat- en Energieverkenning 2025](https://www.pbl.nl/publicaties/klimaat-en-energieverkenning-2025) – kans op het doel van 2030 kleiner dan 5%
 - [NOS](https://nos.nl/l/2585258) – ruim 21 miljard euro in het Klimaat- en energiefonds; nieuwsbericht
 - [Eerste Kamer, toezegging over transparantere verantwoording](https://www.eerstekamer.nl/toezegging/transparantere_verantwoording) – het oordeel van de Algemene Rekenkamer
-- Groen Liberaal Platform, plan: punt 10 (Groen op de liberale manier), punt 26 (Energierekening) en het dossier CO₂-prijs
+- Groen Liberaal Platform, plan: punt 10 (Groen op de liberale manier), punt 24 (Energie en stroomnet) en het dossier CO₂-prijs

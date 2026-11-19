@@ -14,7 +14,7 @@
 
 ## Uitwerking
 
-Zonder oplossing voor stikstof komen er geen woningen, geen stroomkabels en geen techbedrijven bij ([punt 26: Energie en stroomnet](../26-energierekening/README.md)). Wij kiezen voor een prijs op uitstoot en een akkoord met de sector, naar Deens voorbeeld.
+Zonder oplossing voor stikstof komen er geen woningen, geen stroomkabels en geen techbedrijven bij ([punt 24: Energie en stroomnet](../24-energierekening/README.md)). Wij kiezen voor een prijs op uitstoot en een akkoord met de sector, naar Deens voorbeeld.
 
 - **Voorbeeld Denemarken:** regering, boeren, industrie, vakbonden en natuurorganisaties sloten samen een akkoord. Vanaf 2030 betalen boeren [ruim 16 euro per ton CO₂-equivalent, oplopend naar ruim 40 euro in 2035, en 15% van de landbouwgrond wordt natuur](https://nos.nl/l/2544968). Ook de rechts-liberale boerenpartij Venstre steunt het.
 - **Wat wij overnemen:** een oplopende prijs op broeikasgassen in de landbouw, lang van tevoren aangekondigd. De opbrengst gaat terug naar boeren die innoveren, omschakelen of vrijwillig stoppen. Geen gedwongen onteigening.

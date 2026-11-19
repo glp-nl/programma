@@ -5,7 +5,7 @@ thema: overheid
 datum: 2026-11-17
 auteurs: ["De redactie"]
 samenvatting: "Een verkiezingsprogramma vraagt je om het te geloven. Groen Liberaal Platform maakt open source politiek: het hele plan, de rekensom en de tegenargumenten zijn openbaar, iedereen kan een verbetering voorstellen en partijen mogen de ideeën overnemen."
-punten: [5, 6, 34]
+punten: [5, 6, 7]
 status: concept
 published: false   # weghalen bij publicatie, samen met status: gepubliceerd
 # De AI-regel staat al in de verantwoording onderaan de tekst.

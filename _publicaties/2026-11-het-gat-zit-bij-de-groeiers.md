@@ -5,7 +5,7 @@ thema: innovatie
 datum: 2026-11-17
 auteurs: ["De redactie"]
 samenvatting: "Nederland heeft wereldspelers in chips, voedsel en water. Wat ontbreekt, zijn de bedrijven die het over tien jaar worden. Groen Liberaal Platform regelt stroom, woningen en groeigeld voor wie wil opschalen, zonder nieuwe subsidiepot."
-punten: [4, 11, 12]
+punten: [4, 24, 12]
 status: concept
 published: false   # weghalen bij publicatie, samen met status: gepubliceerd
 # De AI-regel staat al in de verantwoording onderaan de tekst.
@@ -59,4 +59,4 @@ Nederland hoeft geen nieuw Silicon Valley te verzinnen. Het moet zorgen dat een 
 - [IO+](https://ioplus.nl/nl/posts/nederlandse-high-techsector-is-veruit-de-grootste-private-investeerder-in-rd-) – onderzoek leunt op enkele grote bedrijven
 - [Taxlive](https://www.taxlive.nl/nl/documenten/nieuws/grote-bedrijven-vrezen-versobering-innovatiebox/) – driekwart van de innovatiebox gaat naar tien bedrijven
 - [Rijksoverheid: start van de Nationale Investeringsinstelling](https://www.rijksoverheid.nl/actueel/nieuws/2026/09/25/kabinet-en-private-financierders-geven-startschot-nationale-investeringsinstelling)
-- Groen Liberaal Platform, plan: punt 12 (Techland), punt 11 (stroomnet) en punt 4 (Vermogen en winst)
+- Groen Liberaal Platform, plan: punt 12 (Techland), punt 24 (stroomnet) en punt 4 (Vermogen en winst)

@@ -1,4 +1,4 @@
-# 32. Mbo, hoger onderwijs en studiefinanciering
+# 28. Mbo, hoger onderwijs en studiefinanciering
 
 > Een vak leren is net zo veel waard als studeren. Het mbo wordt gelijkwaardig en de basisbeurs blijft voor het mbo en voor studies waar Nederland mensen voor tekortkomt. Voor de rest wordt het lenen.
 
@@ -34,4 +34,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-[← Sport en gezond leven](../30-sport-en-gezond-leven/README.md) · [Alle punten](../README.md) · [Water en klimaatadaptatie →](../35-water-en-klimaatadaptatie/README.md)
+[← Sport en gezond leven](../27-sport-en-gezond-leven/README.md) · [Alle punten](../README.md) · [Water en klimaatadaptatie →](../29-water-en-klimaatadaptatie/README.md)

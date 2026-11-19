@@ -4,7 +4,7 @@
 
 ## Wat er nu staat
 
-[Punt 36](../punten/36-europa/README.md) kiest: samen waar het moet, zelf waar het kan. Een deel daarvan kan direct, een deel vraagt een verdragswijziging en dus unanimiteit. Een volgorde voor de onderhandelingen ontbreekt nog.
+[Punt 30](../punten/30-europa/README.md) kiest: samen waar het moet, zelf waar het kan. Een deel daarvan kan direct, een deel vraagt een verdragswijziging en dus unanimiteit. Een volgorde voor de onderhandelingen ontbreekt nog.
 
 ## Werkversie
 
@@ -50,7 +50,7 @@ Het plan kiest de eerste optie. Blijkt die juridisch niet haalbaar, dan is dit d
 ## Klaar als
 
 - Per eis staat welke lidstaten meedoen en wat het Nederland kost.
-- Punt 36 verwijst naar de volgorde.
+- Punt 30 verwijst naar de volgorde.
 
 ---
 

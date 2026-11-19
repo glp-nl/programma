@@ -84,7 +84,7 @@ De som is eenvoudig. Je neemt wat het middel per jaar extra kost, trekt daar de 
 
 De bedragen zijn verzonnen om de som te laten zien. In geval B komt het middel er pas in als de prijs daalt naar 2.000 euro per jaar. Zo geeft de grens de overheid een harde positie in de onderhandeling met de fabrikant: de prijs moet passen bij wat het middel oplevert.
 
-Wat dit voor overgewicht betekent. Het middel is er voor wie ernstig overgewicht heeft en daardoor ziek is of dreigt te worden, omdat daar de gezondheidswinst het grootst is. Het hoort samen te gaan met een leefstijlprogramma, dat buiten het eigen risico valt ([punt 30](../punten/30-sport-en-gezond-leven/README.md)). Voor de helft van de volwassenen die te zwaar is, blijft voorkomen de hoofdlijn.
+Wat dit voor overgewicht betekent. Het middel is er voor wie ernstig overgewicht heeft en daardoor ziek is of dreigt te worden, omdat daar de gezondheidswinst het grootst is. Het hoort samen te gaan met een leefstijlprogramma, dat buiten het eigen risico valt ([punt 27](../punten/27-sport-en-gezond-leven/README.md)). Voor de helft van de volwassenen die te zwaar is, blijft voorkomen de hoofdlijn.
 
 Kritiek. Artsen wijzen erop dat ernstig overgewicht een ziekte is en dat wachten op een lagere prijs patiënten jaren kost. Anderen vinden dat de gemeenschap niet hoort te betalen voor een middel dat mensen waarschijnlijk hun leven lang moeten gebruiken. En een rekensom per levensjaar hangt sterk af van aannames over hoe lang het effect aanhoudt.
 

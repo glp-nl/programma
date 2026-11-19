@@ -14,28 +14,29 @@ Vergeleken met de pdf van 15 november 2026. Gereconstrueerd uit de wijzigingsges
 - **Doorrekening (punt 6).** Het startpunt is de Miljoenennota 2027. De opgave is 29 tot 31 miljard per jaar, was 36 tot 39. Het nieuwe belastingstelsel kost 7,5 tot 8,5 miljard per jaar, was 4 tot 5. In het middenscenario staat na acht jaar circa 3 miljard open, was circa 6.
 - **Hypotheekrenteaftrek (punt 6 en 13).** Het eigenwoningforfait verdwijnt in hetzelfde tempo als de aftrek en staat nu in de doorrekening: 6 tot 7 miljard, was 6,5 tot 8.
 - **Begroting (punt 6).** Nieuw: in een recessie staat het tekortpad maximaal twee jaar stil, het geld voor stroomnet, defensie en woningbouw is beschermd en de schuld daalt op lange termijn richting 30% van het bbp.
-- **Prioriteiten (punt 20).** Zes in plaats van vijf: bouwen is de derde.
+- **Prioriteiten (dossier Uitvoering).** Zes in plaats van vijf: bouwen is de derde.
 - **Regels die zich bewijzen (punt 5 en 12).** Fiscale regelingen krijgen tien jaar met een toets na vijf jaar.
 - **Drugs (punt 19).** Uitgewerkt: xtc en andere harddrugs blijven verboden, nieuwe medicijnen komen na goedkeuring snel bij patiënten en elke vijf jaar toetsen deskundigen de lijsten. Cannabis legaal en gereguleerd stond er al.
 - **Ouderenzorg (punt 15).** Het eigen huis en een spaarbuffer tellen niet mee voor de eigen bijdrage en er komt een maximum per jaar.
-- **Cultuur (punt 23).** Subsidies voor minimaal vier jaar en een vast deel voor kleine en nieuwe makers.
+- **Cultuur (punt 22).** Subsidies voor minimaal vier jaar en een vast deel voor kleine en nieuwe makers.
 - **Klimaat (punt 10).** Klimaatgeld gaat alleen naar wat aantoonbaar werkt, met een openbare prijs per vermeden ton CO₂.
-- **Digitale overheid (punt 24).** AI bij uitkeringen en toeslagen om fouten te voorkomen en georganiseerde fraude aan te pakken.
+- **Digitale overheid (punt 23).** AI bij uitkeringen en toeslagen om fouten te voorkomen en georganiseerde fraude aan te pakken.
 - **Toeslagen en onderwijs (punt 2 en 16).** Bedragen van de toeslagen bijgewerkt en de route naar het leraarschap aangevuld.
 
 ### Tekst en vorm
 
-- Het plan heeft **31 punten in plaats van 37**. De voorstellen zelf zijn niet veranderd; punten die hetzelfde onderwerp deelden, staan nu bij elkaar. De nummers van de overige punten zijn gelijk gebleven.
-  - Pensioen (25) staat bij AOW (17), nu "AOW en pensioen".
-  - Democratie en referendum (34) staat bij bestuur (7), nu "Bestuur en democratie".
-  - Justitie en gevangenissen (33) staat bij veiligheid (19), nu "Veiligheid en justitie".
-  - Buitenland (31) staat bij defensie (18), nu "Defensie en buitenland". Wat daar over Europa stond, staat in punt 36.
-  - Dierenwelzijn (27) staat bij landbouw (11), nu "Groene landbouw, stikstof en dierenwelzijn".
-  - Het stroomnet en de noodvoorraad Groningengas staan nu in punt 26, "Energie en stroomnet" (was punt 11).
-  - Gemeenten staan nu in punt 5 en mobiliteit alleen nog in punt 37 (was punt 19).
-  - Invoering in acht jaar (20) is geen punt meer. De prioriteiten en de volgorde staan in het dossier Uitvoering.
-  - Telefoons in de klas en de minimumleeftijd voor sociale media staan nu in punt 16 (was punt 30).
-  - Het rekenvoorbeeld bij de CO₂-prijs staat in het dossier CO₂-prijs (was punt 26).
+- Het plan heeft **31 punten in plaats van 37**, genummerd van 1 tot 31. De voorstellen zelf zijn niet veranderd; punten die hetzelfde onderwerp deelden, staan nu bij elkaar. Punt 1 tot en met 19 hebben hun nummer gehouden.
+  - Pensioen (was 25) staat bij AOW, nu punt 17 "AOW en pensioen".
+  - Democratie en referendum (was 34) staat bij bestuur, nu punt 7 "Bestuur en democratie".
+  - Justitie en gevangenissen (was 33) staat bij veiligheid, nu punt 19 "Veiligheid en justitie".
+  - Buitenland (was 31) staat bij defensie, nu punt 18 "Defensie en buitenland". Wat daar over Europa stond, staat in punt 30.
+  - Dierenwelzijn (was 27) staat bij landbouw, nu punt 11 "Groene landbouw, stikstof en dierenwelzijn".
+  - Het stroomnet en de noodvoorraad Groningengas staan nu in punt 24, "Energie en stroomnet" (was punt 11).
+  - Gemeenten staan nu in punt 5 en mobiliteit alleen nog in punt 31 (was punt 19).
+  - Invoering in acht jaar (was 20) is geen punt meer. De prioriteiten en de volgorde staan in het dossier Uitvoering.
+  - Telefoons in de klas en de minimumleeftijd voor sociale media staan nu in punt 16 (was punt 27, Sport en gezond leven).
+  - Het rekenvoorbeeld bij de CO₂-prijs staat in het dossier CO₂-prijs (was punt 24).
+  - Nieuwe nummers: Armoede en schulden 20 (was 21), Jeugdzorg 21 (was 22), Cultuur en media 22 (was 23), Digitale overheid en AI 23 (was 24), Energie en stroomnet 24 (was 26), Caribisch Nederland 25 (was 28), Ontwikkelingshulp 26 (was 29), Sport en gezond leven 27 (was 30), Mbo en hoger onderwijs 28 (was 32), Water 29 (was 35), Europa 30 (was 36), Mobiliteit 31 (was 37).
 - Het silhouet onder aan de voorpagina is weg.
 - Het programma heet nu **het plan**: "Het groen-liberale plan voor Nederland. Een samenhangend voorstel, open voor kritiek en verbetering." De voorstellen zelf zijn daarbij niet veranderd.
 - Het kopje "In het kort" bij elk punt heet "Wat we voorstellen". "Rekensom" heet in koppen en menu "Doorrekening".

@@ -1,4 +1,4 @@
-# 30. Sport en gezond leven
+# 27. Sport en gezond leven
 
 > Elk kind moet kunnen sporten, zwemmen of muziek maken, wat de ouders ook verdienen. Er komt een kindtegoed en bewegen is gratis voor elk inkomen. Een suikerheffing op frisdrank betaalt mee.
 
@@ -17,7 +17,7 @@ Ongeveer de helft van de volwassenen heeft overgewicht, en [ernstig overgewicht 
 
 **Onze lijn: gezond leven makkelijk en goedkoop maken, beginnen bij kinderen, en ingrijpen waar de markt de burger tegenwerkt.**
 
-- **Eén kindtegoed voor sport en cultuur.** Elk kind van 4 tot 18 jaar krijgt 150 euro per jaar om te besteden bij een sportvereniging, zwemles, dansschool, muziekschool, theater of museum. Het geld volgt het kind. De vereniging of instelling declareert, ouders hoeven niets aan te vragen. Dit is de enige nieuwe regeling in dit punt; zie ook [punt 23: Cultuur en media](../23-cultuur-en-media/README.md).
+- **Eén kindtegoed voor sport en cultuur.** Elk kind van 4 tot 18 jaar krijgt 150 euro per jaar om te besteden bij een sportvereniging, zwemles, dansschool, muziekschool, theater of museum. Het geld volgt het kind. De vereniging of instelling declareert, ouders hoeven niets aan te vragen. Dit is de enige nieuwe regeling in dit punt; zie ook [punt 22: Cultuur en media](../22-cultuur-en-media/README.md).
 - **Elke dag bewegen op school.** Basisscholen geven meer gymles door een vakleerkracht, en schoolpleinen en sportvelden blijven na schooltijd open voor de buurt ([punt 16: Onderwijs als fundament](../16-onderwijs/README.md)).
 - **Werkgever betaalt sport onbelast.** Een werkgever mag een sportabonnement of sportlessen belastingvrij vergoeden, net zoals nu al kan met de fiets van de zaak. Gezonde werknemers zijn minder ziek, dus de werkgever heeft er zelf baat bij.
 - **Leefstijlprogramma's gratis.** Een beweegprogramma via de huisarts of een programma om te stoppen met roken valt buiten het eigen risico. Dat houden we zo en huisartsen verwijzen er vaker naar. Het helpt juist mensen met een laag inkomen, die vaker overgewicht hebben; er is geen abonnement of sportschool voor nodig.
@@ -42,4 +42,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-[← Ontwikkelingshulp](../29-ontwikkelingshulp/README.md) · [Alle punten](../README.md) · [Mbo, hoger onderwijs en studiefinanciering →](../32-mbo-en-hoger-onderwijs/README.md)
+[← Ontwikkelingshulp](../26-ontwikkelingshulp/README.md) · [Alle punten](../README.md) · [Mbo, hoger onderwijs en studiefinanciering →](../28-mbo-en-hoger-onderwijs/README.md)

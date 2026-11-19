@@ -4,7 +4,7 @@
 
 ## Wat er nu staat
 
-Snellere vergunningen, minder regels, meer grond, 100.000 woningen per jaar waarvan twee derde betaalbaar, en de hypotheekrenteaftrek in vaste stappen afgebouwd ([punt 13](../punten/13-wonen/README.md)). Water en bodem bepalen waar we bouwen ([punt 35](../punten/35-water-en-klimaatadaptatie/README.md)). Stikstof en het stroomnet remmen de bouw ([punt 11](../punten/11-landbouw-stikstof-stroomnet/README.md) en [punt 26](../punten/26-energierekening/README.md)).
+Snellere vergunningen, minder regels, meer grond, 100.000 woningen per jaar waarvan twee derde betaalbaar, en de hypotheekrenteaftrek in vaste stappen afgebouwd ([punt 13](../punten/13-wonen/README.md)). Water en bodem bepalen waar we bouwen ([punt 29](../punten/29-water-en-klimaatadaptatie/README.md)). Stikstof en het stroomnet remmen de bouw ([punt 11](../punten/11-landbouw-stikstof-stroomnet/README.md) en [punt 24](../punten/24-energierekening/README.md)).
 
 ## Werkversie: aantallen en rollen
 
@@ -80,7 +80,7 @@ Vraag voor ons: kan Nederland een landelijke set bouwzones krijgen, waarbinnen e
 | Procedures | Hoeveel bezwaarrondes, en binnen welke termijn beslist de rechter? |
 | Capaciteit | Zijn er genoeg bouwvakkers, materialen en aansluitingen op net en riool? |
 | Stikstof | Hoe hoog wordt de ondergrens, en houdt de aanpak stand bij de rechter? Zie de werkversie |
-| Water en net | Hoe passen woningbouw en de beperkingen uit punt 11 en 35 samen? |
+| Water en net | Hoe passen woningbouw en de beperkingen uit punt 11 en 29 samen? |
 | Hypotheekrenteaftrek | De aftrek valt buiten de overgangsgarantie en daalt in vaste stappen. Is dat genoeg voor recente kopers met een hoge hypotheek? |
 
 ## Open vraag: het tempo van de afbouw

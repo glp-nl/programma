@@ -1,4 +1,4 @@
-# 35. Water en klimaatadaptatie
+# 29. Water en klimaatadaptatie
 
 > Droge voeten zijn in Nederland nooit vanzelfsprekend geweest. Daarom bepalen water en bodem waar we bouwen, krijgt het Deltaprogramma voorrang en gaan de waterschappen op in de provincies.
 
@@ -32,4 +32,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-[← Mbo, hoger onderwijs en studiefinanciering](../32-mbo-en-hoger-onderwijs/README.md) · [Alle punten](../README.md) · [Europa →](../36-europa/README.md)
+[← Mbo, hoger onderwijs en studiefinanciering](../28-mbo-en-hoger-onderwijs/README.md) · [Alle punten](../README.md) · [Europa →](../30-europa/README.md)

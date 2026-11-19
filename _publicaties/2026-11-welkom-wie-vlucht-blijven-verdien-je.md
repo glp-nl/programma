@@ -5,7 +5,7 @@ thema: migratie
 datum: 2026-11-17
 auteurs: ["De redactie"]
 samenvatting: "Bescherming bieden aan wie vlucht voor oorlog en bepalen wie hier blijft, zijn twee verschillende dingen. Groen Liberaal Platform houdt ze uit elkaar: altijd plek voor wie vlucht, en vast verblijf voor wie werkt, belasting betaalt en de taal leert."
-punten: [9, 29, 36]
+punten: [9, 26, 30]
 status: concept
 published: false   # weghalen bij publicatie, samen met status: gepubliceerd
 # De AI-regel staat al in de verantwoording onderaan de tekst.

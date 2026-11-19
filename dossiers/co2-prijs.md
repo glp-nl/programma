@@ -25,7 +25,7 @@
 **Waar de opbrengst heen gaat**
 
 - Wat de landbouw betaalt, gaat terug naar boeren die omschakelen, innoveren of vrijwillig stoppen. Een deel daarvan is het innovatiefonds voor dierenwelzijn ([punt 11](../punten/11-landbouw-stikstof-stroomnet/README.md)).
-- Wat huishoudens via het Europese systeem voor gebouwen en vervoer betalen, gaat terug via de vaste korting op de energierekening ([punt 26](../punten/26-energierekening/README.md)).
+- Wat huishoudens via het Europese systeem voor gebouwen en vervoer betalen, gaat terug via de vaste korting op de energierekening ([punt 24](../punten/24-energierekening/README.md)).
 - Elke opbrengst wordt één keer verdeeld ([dossier Doorrekening](rekensom.md)).
 
 **Wat een huishouden terugkrijgt**
@@ -48,7 +48,7 @@ Iedereen krijgt hetzelfde bedrag terug, hoeveel je ook verbruikt. De getallen hi
 ## Klaar als
 
 - De formule is doorgerekend door het PBL of een onafhankelijk econoom.
-- Punt 10, 11 en 26 verwijzen ernaar.
+- Punt 10, 11 en 24 verwijzen ernaar.
 - De tabel met wat een huishouden terugkrijgt echte bedragen heeft.
 
 ---

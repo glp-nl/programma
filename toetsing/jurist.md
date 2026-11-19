@@ -29,12 +29,12 @@ We vragen geen volledig advies, wel een oordeel per onderwerp: houdbaar, houdbaa
 - Welke grondwetswijzigingen zijn nodig om de Eerste Kamer af te schaffen?
 - Toetsing van wetten aan de Grondwet door de rechter: wat moet daarvoor veranderen, en is dat genoeg tegenwicht?
 
-**4. Europa** ([punt 36](../punten/36-europa/README.md), [dossier Europa](../dossiers/europa.md))
+**4. Europa** ([punt 30](../punten/30-europa/README.md), [dossier Europa](../dossiers/europa.md))
 
 - Klopt het dat een rode kaart voor nationale parlementen, een vervaldatum voor EU-regels en een opt-out op asiel alle drie een verdragswijziging vragen?
-- Strengere visumregels voor landen die niet meewerken aan terugkeer: kan Nederland dat alleen, of alleen samen met de EU ([punt 29](../punten/29-ontwikkelingshulp/README.md))?
+- Strengere visumregels voor landen die niet meewerken aan terugkeer: kan Nederland dat alleen, of alleen samen met de EU ([punt 26](../punten/26-ontwikkelingshulp/README.md))?
 
-**5. AI in de uitvoering** ([punt 24](../punten/24-digitaal-en-ai/README.md), [dossier Uitvoering](../dossiers/uitvoering.md))
+**5. AI in de uitvoering** ([punt 23](../punten/23-digitaal-en-ai/README.md), [dossier Uitvoering](../dossiers/uitvoering.md))
 
 - Past ons kader met drie niveaus bij de AVG, vooral het verbod op besluiten die alleen geautomatiseerd zijn, en bij de Europese AI-verordening?
 

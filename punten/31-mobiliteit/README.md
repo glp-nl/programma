@@ -1,4 +1,4 @@
-# 37. Mobiliteit: betalen naar gebruik
+# 31. Mobiliteit: betalen naar gebruik
 
 > Of je nu fietst, rijdt of de trein neemt, je wilt ergens kunnen komen en eerlijk betalen. Wie meer rijdt, vliegt of vervuilt, betaalt meer. Wie schoon of weinig reist, houdt over. De trein wordt de ruggengraat.
 
@@ -18,7 +18,7 @@ Eerst onderhoud van wegen, spoor en bruggen, dan nieuwe aanleg.
 - Nu geldt een maximum van [478.000 vluchten per jaar, waarvan 27.000 's nachts](https://nos.nl/l/2633074). Economen wijzen erop dat zo'n vast maximum geen prikkel geeft voor schonere of stillere toestellen, en dat het beleid [tegenstrijdig is](https://esb.nu/beperking-vluchten-en-stimulering-transfers-is-ondoelmatig-schipholbeleid/): de overheid begrenst vluchten, maar houdt voordelen voor overstappers in stand.
 - Wij kiezen een harde norm per jaar voor geluid, stikstof en CO₂, die stap voor stap daalt. Binnen die norm bepalen schonere en stillere toestellen hoeveel er gevlogen kan worden.
 - De voordelen voor overstappers, lagere havengelden en de vrijstelling van de vliegbelasting, verdwijnen. Elke reiziger betaalt zijn eigen uitstoot.
-- De vliegbelasting naar afstand blijft; vanaf 2027 gaat die voor lange vluchten [van ongeveer 30 naar ruim 70 euro](https://www.consultancy.nl/nieuws/69746/vliegtaks-en-krimp-van-schiphol-kosten-nederlandse-economie-miljarden). Op termijn liever een Europese prijs op vliegen, zodat reizigers niet uitwijken naar Düsseldorf of Brussel ([punt 36](../36-europa/README.md)).
+- De vliegbelasting naar afstand blijft; vanaf 2027 gaat die voor lange vluchten [van ongeveer 30 naar ruim 70 euro](https://www.consultancy.nl/nieuws/69746/vliegtaks-en-krimp-van-schiphol-kosten-nederlandse-economie-miljarden). Op termijn liever een Europese prijs op vliegen, zodat reizigers niet uitwijken naar Düsseldorf of Brussel ([punt 30](../30-europa/README.md)).
 
 **De auto: betalen per kilometer**
 
@@ -43,7 +43,7 @@ Eerst onderhoud van wegen, spoor en bruggen, dan nieuwe aanleg.
 
 **Slim laden**
 
-- Wie zijn elektrische auto laadt als er veel stroom is, of stroom teruglevert, betaalt minder netkosten ([punt 26](../26-energierekening/README.md) en [punt 26](../26-energierekening/README.md)).
+- Wie zijn elektrische auto laadt als er veel stroom is, of stroom teruglevert, betaalt minder netkosten ([punt 24](../24-energierekening/README.md) en [punt 24](../24-energierekening/README.md)).
 - Laadpalen worden standaard slim: ze kunnen sturen op het moment van laden. Snellaadpunten langs snelwegen en in wijken legt vooral de markt aan, met snelle vergunningen.
 - Geen nieuwe subsidie: het voordeel zit in lagere netkosten en minder dure netuitbreiding.
 
@@ -60,4 +60,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-[← Europa](../36-europa/README.md) · [Alle punten](../README.md)
+[← Europa](../30-europa/README.md) · [Alle punten](../README.md)

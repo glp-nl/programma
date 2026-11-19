@@ -1,4 +1,4 @@
-# 29. Ontwikkelingshulp
+# 26. Ontwikkelingshulp
 
 > Bij een ramp of een oorlog helpen we, omdat het dan om mensenlevens gaat. Verder wordt ontwikkelingshulp fors minder, met alleen nog noodhulp en opvang in de regio. Terugkeer regelen we via handel en visa.
 
@@ -20,7 +20,7 @@ Nederland besteedt nu [0,55% van het bruto nationaal inkomen aan ontwikkelingshu
 - **Noodhulp naar behoefte.** Wie honger heeft of voor oorlog vlucht, krijgt hulp, ook als de eigen regering niet meewerkt. Noodhulp is nooit een drukmiddel.
 - **Afspraken over terugkeer via handel en visa.** Landen die meewerken aan de terugkeer van hun eigen inwoners, krijgen voorrang bij handelsafspraken en makkelijker visa voor hun burgers. Wie niet meewerkt, krijgt strengere visumregels, samen met andere EU-landen. Voor wie niet terug kan naar het eigen land, steunen we onder voorwaarden een terugkeerhub ([punt 9: Migratie](../09-migratie/README.md)).
 - **Handel in plaats van hulp.** Nederland zet in op eerlijke handel en investeringen door bedrijven; dat doet meer voor welvaart dan subsidies.
-- **Klimaat via handel en investeringen.** Klimaatsteun aan andere landen loopt voortaan via handel, investeringen door bedrijven en noodhulp bij klimaatrampen, niet via langlopende subsidieprojecten. Nederlandse kennis van water, landbouw en energie is daarbij ons sterkste exportproduct ([punt 12](../12-techland/README.md) en [punt 35](../35-water-en-klimaatadaptatie/README.md)).
+- **Klimaat via handel en investeringen.** Klimaatsteun aan andere landen loopt voortaan via handel, investeringen door bedrijven en noodhulp bij klimaatrampen, niet via langlopende subsidieprojecten. Nederlandse kennis van water, landbouw en energie is daarbij ons sterkste exportproduct ([punt 12](../12-techland/README.md) en [punt 29](../29-water-en-klimaatadaptatie/README.md)).
 - **Asielopvang niet meer meetellen.** Kosten van asielopvang in Nederland tellen niet meer mee als ontwikkelingshulp; dat maakt het budget eerlijk zichtbaar.
 
 **Wat het kost:** dit levert 1 tot 2 miljard per jaar op ten opzichte van nu (eigen schatting).
@@ -36,4 +36,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-[← Caribisch Nederland](../28-caribisch-nederland/README.md) · [Alle punten](../README.md) · [Sport en gezond leven →](../30-sport-en-gezond-leven/README.md)
+[← Caribisch Nederland](../25-caribisch-nederland/README.md) · [Alle punten](../README.md) · [Sport en gezond leven →](../27-sport-en-gezond-leven/README.md)

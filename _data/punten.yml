@@ -46,8 +46,8 @@ thema:
         titel: "AOW en pensioen"
         zin: "Op je AOW en je pensioen moet je kunnen rekenen, nu en over dertig jaar. De AOW-leeftijd volgt de levensverwachting en er komen vaste regels in plaats van politieke ruzie, zoals in Zweden. De overgang naar het nieuwe pensioenstelsel maken we af; daarna krijg je meer keuzevrijheid."
         status: uitgewerkt
-      - nr: 21
-        map: 21-armoede-en-schulden
+      - nr: 20
+        map: 20-armoede-en-schulden
         titel: "Armoede en schulden"
         zin: "Een schuld mag je leven niet overnemen. Een kleine schuld blijft klein, je krijgt binnen vier weken hulp en de overheid jaagt niemand dieper de put in. Werk blijft de beste weg uit armoede."
         status: uitgewerkt
@@ -128,15 +128,15 @@ thema:
         status: in-onderzoek
         open_vragen:
           - "Mag Nederland het label verplichten voor producten uit andere landen?"
-      - nr: 26
-        map: 26-energierekening
+      - nr: 24
+        map: 24-energierekening
         titel: "Energie en stroomnet"
         zin: "Je energierekening moet je kunnen betalen, ook als we het klimaat serieus nemen. De vervuiler betaalt en het huishouden houdt over. De belasting op stroom gaat omlaag en de opbrengst van de CO₂-prijs gaat terug naar mensen. Het volle stroomnet breiden we twee keer zo snel uit."
         status: in-onderzoek
         open_vragen:
           - "Hoeveel krijgt een huishouden terug bij welke CO₂-prijs?"
-      - nr: 35
-        map: 35-water-en-klimaatadaptatie
+      - nr: 29
+        map: 29-water-en-klimaatadaptatie
         titel: "Water en klimaatadaptatie"
         zin: "Droge voeten zijn in Nederland nooit vanzelfsprekend geweest. Daarom bepalen water en bodem waar we bouwen, krijgt het Deltaprogramma voorrang en gaan de waterschappen op in de provincies."
         status: in-onderzoek
@@ -151,8 +151,8 @@ thema:
         status: uitgewerkt
         open_vragen:
           - "Hoeveel levert de begrenzing van de innovatiebox op?"
-      - nr: 24
-        map: 24-digitaal-en-ai
+      - nr: 23
+        map: 23-digitaal-en-ai
         titel: "Digitale overheid en AI"
         zin: "Je gegevens zijn van jou. Je geeft ze maar één keer, zoals in Estland. Je ziet zelf welke dienst ze heeft ingezien. Gebruikt de overheid AI, dan gelden strenge regels en beslist over mensen altijd een mens. Voor innovatie maken we ruimte."
         status: uitgewerkt
@@ -167,13 +167,13 @@ thema:
         titel: "Onderwijs als fundament"
         zin: "Een goede leraar maakt voor een kind het verschil. Leraar wordt weer een topberoep, zoals in Finland. Taal en rekenen gaan voor."
         status: uitgewerkt
-      - nr: 23
-        map: 23-cultuur-en-media
+      - nr: 22
+        map: 22-cultuur-en-media
         titel: "Cultuur en media"
         zin: "Een concert, een boek of een avond in het theater hoort voor iedereen bereikbaar te zijn. De btw op kaartjes blijft laag en er is een kindtegoed voor sport en cultuur. Makers krijgen zekerheid en er komt één sterke publieke omroep."
         status: uitgewerkt
-      - nr: 32
-        map: 32-mbo-en-hoger-onderwijs
+      - nr: 28
+        map: 28-mbo-en-hoger-onderwijs
         titel: "Mbo, hoger onderwijs en studiefinanciering"
         zin: "Een vak leren is net zo veel waard als studeren. Het mbo wordt gelijkwaardig en de basisbeurs blijft voor het mbo en voor studies waar Nederland mensen voor tekortkomt. Voor de rest wordt het lenen."
         status: uitgewerkt
@@ -190,8 +190,8 @@ thema:
           - "Geldt het vervallen forfait ook zonder hypotheek?"
           - "Mag de provincie ingrijpen bij 80% in twee jaar?"
           - "Kloppen de aannames over aflossen?"
-      - nr: 37
-        map: 37-mobiliteit
+      - nr: 31
+        map: 31-mobiliteit
         titel: "Mobiliteit: betalen naar gebruik"
         zin: "Of je nu fietst, rijdt of de trein neemt, je wilt ergens kunnen komen en eerlijk betalen. Wie meer rijdt, vliegt of vervuilt, betaalt meer. Wie schoon of weinig reist, houdt over. De trein wordt de ruggengraat."
         status: uitgewerkt
@@ -212,13 +212,13 @@ thema:
         titel: "Ouderenzorg"
         zin: "Oud worden doe je het liefst in je eigen huis. We maken langer thuis wonen mogelijk, met meer techniek, minder papierwerk en een eigen bijdrage die sparen niet straft."
         status: uitgewerkt
-      - nr: 22
-        map: 22-jeugdzorg
+      - nr: 21
+        map: 21-jeugdzorg
         titel: "Jeugdzorg"
         zin: "Een kind dat echt hulp nodig heeft, moet die ook krijgen. Lichte hulp gaat terug naar gezin, school en huisarts. De zware zorg regelt het Rijk landelijk en betaalt die goed."
         status: uitgewerkt
-      - nr: 30
-        map: 30-sport-en-gezond-leven
+      - nr: 27
+        map: 27-sport-en-gezond-leven
         titel: "Sport en gezond leven"
         zin: "Elk kind moet kunnen sporten, zwemmen of muziek maken, wat de ouders ook verdienen. Er komt een kindtegoed en bewegen is gratis voor elk inkomen. Een suikerheffing op frisdrank betaalt mee."
         status: uitgewerkt
@@ -231,22 +231,22 @@ thema:
         titel: "Defensie en buitenland"
         zin: "Vrijheid en veiligheid zijn niet vanzelfsprekend, en wat er in de wereld gebeurt, merk je ook hier. Defensie groeit naar de NAVO-norm, betaald uit de begroting en niet met schulden. We steunen Oekraïne tot een rechtvaardige vrede, nemen het internationaal recht als maatstaf en doen zaken met China zonder naïef te zijn."
         status: uitgewerkt
-      - nr: 28
-        map: 28-caribisch-nederland
+      - nr: 25
+        map: 25-caribisch-nederland
         titel: "Caribisch Nederland"
         zin: "Wie op Bonaire, Sint Eustatius of Saba woont, is net zo goed Nederlander. Dat betekent een gelijke basis voor iedereen, een klimaatplan voor de eilanden en ruimte voor een eigen economie."
         status: uitgewerkt
         open_vragen:
           - "Wat kost het klimaatplan voor de eilanden?"
-      - nr: 29
-        map: 29-ontwikkelingshulp
+      - nr: 26
+        map: 26-ontwikkelingshulp
         titel: "Ontwikkelingshulp"
         zin: "Bij een ramp of een oorlog helpen we, omdat het dan om mensenlevens gaat. Verder wordt ontwikkelingshulp fors minder, met alleen nog noodhulp en opvang in de regio. Terugkeer regelen we via handel en visa."
         status: in-onderzoek
         open_vragen:
           - "Kan Nederland strengere visumregels alleen invoeren?"
-      - nr: 36
-        map: 36-europa
+      - nr: 30
+        map: 30-europa
         titel: "Europa: samen waar het moet, zelf waar het kan"
         zin: "Europa is er voor wat we samen beter kunnen, niet voor alles. We werken samen waar Europa ons sterker maakt en beslissen zelf over al het andere. Geen gezamenlijke schulden en geen Europese belastingen."
         status: in-onderzoek

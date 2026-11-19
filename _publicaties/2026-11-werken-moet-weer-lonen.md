@@ -77,4 +77,4 @@ Makkelijk wordt het niet. Er komt een overgang, zodat niemand er in één klap o
 - [Kamerbrief negatief beoordeelde fiscale regelingen (23 juni 2026)](https://zoek.officielebekendmakingen.nl/kst-1264163.pdf) – 55 van de 124 doorgelichte regelingen negatief, circa 90 miljard euro
 - [Belastingdienst: tarieven box 1 in 2026](https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen) – 49,5% vanaf 78.426 euro
 - [KVK: belastingtarieven en kortingen 2026](https://www.kvk.nl/geldzaken/belastingtarieven-2026/) – arbeidskorting bouwt vanaf 45.592 euro af met 6,51%, tot nul bij 132.920 euro
-- Groen Liberaal Platform, plan: punt 1 (Belasting), punt 2 (Toeslagen), punt 6 (Doorrekening), punt 17 (AOW)
+- Groen Liberaal Platform, plan: punt 1 (Belasting), punt 2 (Toeslagen), punt 6 (Doorrekening), punt 17 (AOW en pensioen)

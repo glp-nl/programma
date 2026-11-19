@@ -5,7 +5,7 @@ thema: overheid
 datum: 2026-11-17
 auteurs: ["De redactie"]
 samenvatting: "De overheid geeft meer uit dan er binnenkomt en door de vergrijzing wordt dat erger. Groen Liberaal Platform brengt het tekort elk jaar omlaag en zegt erbij wie dat betaalt. Ook waar onze eigen som nog niet sluit."
-punten: [1, 6, 20]
+punten: [1, 6]
 status: concept
 published: false   # weghalen bij publicatie, samen met status: gepubliceerd
 # De AI-regel staat al in de verantwoording onderaan de tekst.

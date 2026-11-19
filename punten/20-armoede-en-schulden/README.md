@@ -1,4 +1,4 @@
-# 21. Armoede en schulden
+# 20. Armoede en schulden
 
 > Een schuld mag je leven niet overnemen. Een kleine schuld blijft klein, je krijgt binnen vier weken hulp en de overheid jaagt niemand dieper de put in. Werk blijft de beste weg uit armoede.
 
@@ -35,4 +35,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-[← Veiligheid en justitie](../19-veiligheid-gemeenten-mobiliteit/README.md) · [Alle punten](../README.md) · [Jeugdzorg →](../22-jeugdzorg/README.md)
+[← Veiligheid en justitie](../19-veiligheid-gemeenten-mobiliteit/README.md) · [Alle punten](../README.md) · [Jeugdzorg →](../21-jeugdzorg/README.md)

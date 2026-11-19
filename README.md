@@ -47,18 +47,18 @@ Alles is openbaar, ook de rekensom en de kritiek. Iedereen kan een verbetering v
 | 17 | [AOW en pensioen](punten/17-aow-en-pensioen/README.md) | Op je AOW en je pensioen moet je kunnen rekenen, nu en over dertig jaar. De AOW-leeftijd volgt de levensverwachting en er komen vaste regels in plaats van politieke ruzie, zoals in Zweden. De overgang naar het nieuwe pensioenstelsel maken we af; daarna krijg je meer keuzevrijheid. |
 | 18 | [Defensie en buitenland](punten/18-defensie-en-europa/README.md) | Vrijheid en veiligheid zijn niet vanzelfsprekend, en wat er in de wereld gebeurt, merk je ook hier. Defensie groeit naar de NAVO-norm, betaald uit de begroting en niet met schulden. We steunen Oekraïne tot een rechtvaardige vrede, nemen het internationaal recht als maatstaf en doen zaken met China zonder naïef te zijn. |
 | 19 | [Veiligheid en justitie](punten/19-veiligheid-gemeenten-mobiliteit/README.md) | In je eigen straat hoor je je veilig te voelen, en wie slachtoffer wordt, wil dat de dader snel en zeker wordt gestraft. We pakken misdaadgeld af, maken snelrecht de regel en zorgen voor genoeg cellen. Cannabis wordt legaal en gereguleerd, zodat de criminele achterdeur dichtgaat. |
-| 21 | [Armoede en schulden](punten/21-armoede-en-schulden/README.md) | Een schuld mag je leven niet overnemen. Een kleine schuld blijft klein, je krijgt binnen vier weken hulp en de overheid jaagt niemand dieper de put in. Werk blijft de beste weg uit armoede. |
-| 22 | [Jeugdzorg](punten/22-jeugdzorg/README.md) | Een kind dat echt hulp nodig heeft, moet die ook krijgen. Lichte hulp gaat terug naar gezin, school en huisarts. De zware zorg regelt het Rijk landelijk en betaalt die goed. |
-| 23 | [Cultuur en media](punten/23-cultuur-en-media/README.md) | Een concert, een boek of een avond in het theater hoort voor iedereen bereikbaar te zijn. De btw op kaartjes blijft laag en er is een kindtegoed voor sport en cultuur. Makers krijgen zekerheid en er komt één sterke publieke omroep. |
-| 24 | [Digitale overheid en AI](punten/24-digitaal-en-ai/README.md) | Je gegevens zijn van jou. Je geeft ze maar één keer, zoals in Estland. Je ziet zelf welke dienst ze heeft ingezien. Gebruikt de overheid AI, dan gelden strenge regels en beslist over mensen altijd een mens. Voor innovatie maken we ruimte. |
-| 26 | [Energie en stroomnet](punten/26-energierekening/README.md) | Je energierekening moet je kunnen betalen, ook als we het klimaat serieus nemen. De vervuiler betaalt en het huishouden houdt over. De belasting op stroom gaat omlaag en de opbrengst van de CO₂-prijs gaat terug naar mensen. Het volle stroomnet breiden we twee keer zo snel uit. |
-| 28 | [Caribisch Nederland](punten/28-caribisch-nederland/README.md) | Wie op Bonaire, Sint Eustatius of Saba woont, is net zo goed Nederlander. Dat betekent een gelijke basis voor iedereen, een klimaatplan voor de eilanden en ruimte voor een eigen economie. |
-| 29 | [Ontwikkelingshulp](punten/29-ontwikkelingshulp/README.md) | Bij een ramp of een oorlog helpen we, omdat het dan om mensenlevens gaat. Verder wordt ontwikkelingshulp fors minder, met alleen nog noodhulp en opvang in de regio. Terugkeer regelen we via handel en visa. |
-| 30 | [Sport en gezond leven](punten/30-sport-en-gezond-leven/README.md) | Elk kind moet kunnen sporten, zwemmen of muziek maken, wat de ouders ook verdienen. Er komt een kindtegoed en bewegen is gratis voor elk inkomen. Een suikerheffing op frisdrank betaalt mee. |
-| 32 | [Mbo, hoger onderwijs en studiefinanciering](punten/32-mbo-en-hoger-onderwijs/README.md) | Een vak leren is net zo veel waard als studeren. Het mbo wordt gelijkwaardig en de basisbeurs blijft voor het mbo en voor studies waar Nederland mensen voor tekortkomt. Voor de rest wordt het lenen. |
-| 35 | [Water en klimaatadaptatie](punten/35-water-en-klimaatadaptatie/README.md) | Droge voeten zijn in Nederland nooit vanzelfsprekend geweest. Daarom bepalen water en bodem waar we bouwen, krijgt het Deltaprogramma voorrang en gaan de waterschappen op in de provincies. |
-| 36 | [Europa: samen waar het moet, zelf waar het kan](punten/36-europa/README.md) | Europa is er voor wat we samen beter kunnen, niet voor alles. We werken samen waar Europa ons sterker maakt en beslissen zelf over al het andere. Geen gezamenlijke schulden en geen Europese belastingen. |
-| 37 | [Mobiliteit: betalen naar gebruik](punten/37-mobiliteit/README.md) | Of je nu fietst, rijdt of de trein neemt, je wilt ergens kunnen komen en eerlijk betalen. Wie meer rijdt, vliegt of vervuilt, betaalt meer. Wie schoon of weinig reist, houdt over. De trein wordt de ruggengraat. |
+| 20 | [Armoede en schulden](punten/20-armoede-en-schulden/README.md) | Een schuld mag je leven niet overnemen. Een kleine schuld blijft klein, je krijgt binnen vier weken hulp en de overheid jaagt niemand dieper de put in. Werk blijft de beste weg uit armoede. |
+| 21 | [Jeugdzorg](punten/21-jeugdzorg/README.md) | Een kind dat echt hulp nodig heeft, moet die ook krijgen. Lichte hulp gaat terug naar gezin, school en huisarts. De zware zorg regelt het Rijk landelijk en betaalt die goed. |
+| 22 | [Cultuur en media](punten/22-cultuur-en-media/README.md) | Een concert, een boek of een avond in het theater hoort voor iedereen bereikbaar te zijn. De btw op kaartjes blijft laag en er is een kindtegoed voor sport en cultuur. Makers krijgen zekerheid en er komt één sterke publieke omroep. |
+| 23 | [Digitale overheid en AI](punten/23-digitaal-en-ai/README.md) | Je gegevens zijn van jou. Je geeft ze maar één keer, zoals in Estland. Je ziet zelf welke dienst ze heeft ingezien. Gebruikt de overheid AI, dan gelden strenge regels en beslist over mensen altijd een mens. Voor innovatie maken we ruimte. |
+| 24 | [Energie en stroomnet](punten/24-energierekening/README.md) | Je energierekening moet je kunnen betalen, ook als we het klimaat serieus nemen. De vervuiler betaalt en het huishouden houdt over. De belasting op stroom gaat omlaag en de opbrengst van de CO₂-prijs gaat terug naar mensen. Het volle stroomnet breiden we twee keer zo snel uit. |
+| 25 | [Caribisch Nederland](punten/25-caribisch-nederland/README.md) | Wie op Bonaire, Sint Eustatius of Saba woont, is net zo goed Nederlander. Dat betekent een gelijke basis voor iedereen, een klimaatplan voor de eilanden en ruimte voor een eigen economie. |
+| 26 | [Ontwikkelingshulp](punten/26-ontwikkelingshulp/README.md) | Bij een ramp of een oorlog helpen we, omdat het dan om mensenlevens gaat. Verder wordt ontwikkelingshulp fors minder, met alleen nog noodhulp en opvang in de regio. Terugkeer regelen we via handel en visa. |
+| 27 | [Sport en gezond leven](punten/27-sport-en-gezond-leven/README.md) | Elk kind moet kunnen sporten, zwemmen of muziek maken, wat de ouders ook verdienen. Er komt een kindtegoed en bewegen is gratis voor elk inkomen. Een suikerheffing op frisdrank betaalt mee. |
+| 28 | [Mbo, hoger onderwijs en studiefinanciering](punten/28-mbo-en-hoger-onderwijs/README.md) | Een vak leren is net zo veel waard als studeren. Het mbo wordt gelijkwaardig en de basisbeurs blijft voor het mbo en voor studies waar Nederland mensen voor tekortkomt. Voor de rest wordt het lenen. |
+| 29 | [Water en klimaatadaptatie](punten/29-water-en-klimaatadaptatie/README.md) | Droge voeten zijn in Nederland nooit vanzelfsprekend geweest. Daarom bepalen water en bodem waar we bouwen, krijgt het Deltaprogramma voorrang en gaan de waterschappen op in de provincies. |
+| 30 | [Europa: samen waar het moet, zelf waar het kan](punten/30-europa/README.md) | Europa is er voor wat we samen beter kunnen, niet voor alles. We werken samen waar Europa ons sterker maakt en beslissen zelf over al het andere. Geen gezamenlijke schulden en geen Europese belastingen. |
+| 31 | [Mobiliteit: betalen naar gebruik](punten/31-mobiliteit/README.md) | Of je nu fietst, rijdt of de trein neemt, je wilt ergens kunnen komen en eerlijk betalen. Wie meer rijdt, vliegt of vervuilt, betaalt meer. Wie schoon of weinig reist, houdt over. De trein wordt de ruggengraat. |
 
 ## Wat betekent dit voor jou?
 
@@ -66,7 +66,7 @@ Zeven voorbeelden, van starter tot boer: wat je als eerste merkt, wat je wint en
 
 ## Zo pakken we het aan
 
-Nederland is niet in één kabinetsperiode te repareren. Het plan kiest daarom zes prioriteiten voor de eerste vier jaar van een kabinet dat het uitvoert. De rest komt daarna, in een vaste volgorde.
+Nederland is niet in één kabinetsperiode te repareren. Het plan kiest daarom zes prioriteiten voor de eerste vier jaar van een kabinet dat het uitvoert. De rest komt daarna, in een vaste volgorde. Dit is de volgorde van uitvoeren; waar we voor staan, ook in de zorg, staat in [Waar we voor staan](kern/README.md).
 
 1. **Begroting op koers.** Elk jaar een kleiner tekort, vastgelegd in de wet.
 2. **Werken loont.** Vaste kortingen in plaats van toeslagen, zonder terugvorderingen.
@@ -110,8 +110,8 @@ punten/
   README.md               Overzicht van alle punten
   01-belasting/README.md  Eén map per punt: wat we voorstellen, uitwerking, kritiek
   ...
-  35-water-en-klimaatadaptatie/README.md
-  36-europa/README.md
+  30-europa/README.md
+  31-mobiliteit/README.md
 voor-jou/README.md        Wat betekent dit voor jou? Zeven voorbeelden
 achtergrond/bronnen.md    Bronnen die op meerdere plekken terugkomen
 downloads/README.md       De pdf's om te delen of te printen

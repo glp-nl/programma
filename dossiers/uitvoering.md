@@ -8,7 +8,7 @@ De overheid krimpt in beleid en overhead, de uitvoering wordt ontzien ([punt 5](
 
 ## Prioriteiten: eerst dit, dan de rest
 
-Nederland is niet in één kabinetsperiode te repareren. Wat in jaren is scheefgegroeid, vraagt tijd. Daarom zeggen we vooraf wat we eerst doen, en wat daarna komt.
+Nederland is niet in één kabinetsperiode te repareren. Wat in jaren is scheefgegroeid, vraagt tijd. Daarom zeggen we vooraf wat we eerst doen, en wat daarna komt. Dit is de volgorde van uitvoeren, niet de lijst van wat we belangrijk vinden: de speerpunten, waaronder betaalbare zorg, staan in [Waar we voor staan](../kern/README.md).
 
 **Eerst dit, in de eerste kabinetsperiode:**
 
@@ -16,8 +16,8 @@ Nederland is niet in één kabinetsperiode te repareren. Wat in jaren is scheefg
 2. **Werk moet lonen.** Drie kortingen en een kindbedrag; de toeslagen worden vervangen ([punt 1](../punten/01-belasting/README.md) en [punt 2](../punten/02-toeslagen/README.md)).
 3. **Bouwen.** De wooncrisis raakt iedereen. Snellere vergunningen, minder bouwregels en meer bouwgrond, met 100.000 woningen per jaar als doel. Het geld voor woningbouw blijft staan, ook als de begroting tegenvalt ([punt 13](../punten/13-wonen/README.md) en [dossier Wonen](wonen.md)).
 4. **Migratie.** Tijdelijke bescherming, de route van vijf jaar, een puntensysteem en strengere gezinsmigratie, binnen het huidige recht ([punt 9](../punten/09-migratie/README.md)).
-5. **Groen, stroom en innovatie.** Het stroomnet uitbreiden, een landbouwakkoord met Wageningen en de CO₂-prijs vastleggen ([punt 10](../punten/10-groen/README.md), [punt 11](../punten/11-landbouw-stikstof-stroomnet/README.md) en [punt 26](../punten/26-energierekening/README.md)). Met stroom, woningen en snelle vergunningen rond de centra van wereldniveau krijgen groeiende bedrijven ruimte ([punt 12](../punten/12-techland/README.md)).
-6. **Een kleinere, digitale overheid.** Een kabinet van vakmensen, minder ministeries en alle subsidies doorgelicht ([punt 5](../punten/05-kleinere-overheid/README.md) en [punt 7](../punten/07-bestuur/README.md)). De overheid gaat digitaal werken naar Ests voorbeeld, eerst waar het de uitvoering het meest helpt ([punt 24](../punten/24-digitaal-en-ai/README.md)).
+5. **Groen, stroom en innovatie.** Het stroomnet uitbreiden, een landbouwakkoord met Wageningen en de CO₂-prijs vastleggen ([punt 10](../punten/10-groen/README.md), [punt 11](../punten/11-landbouw-stikstof-stroomnet/README.md) en [punt 24](../punten/24-energierekening/README.md)). Met stroom, woningen en snelle vergunningen rond de centra van wereldniveau krijgen groeiende bedrijven ruimte ([punt 12](../punten/12-techland/README.md)).
+6. **Een kleinere, digitale overheid.** Een kabinet van vakmensen, minder ministeries en alle subsidies doorgelicht ([punt 5](../punten/05-kleinere-overheid/README.md) en [punt 7](../punten/07-bestuur/README.md)). De overheid gaat digitaal werken naar Ests voorbeeld, eerst waar het de uitvoering het meest helpt ([punt 23](../punten/23-digitaal-en-ai/README.md)).
 
 **Daarna, in een tweede kabinetsperiode of later:** één Kamer, een uitzonderingspositie in de EU, de rest van de hypotheekrenteaftrek op bestaande hypotheken weg, één publieke omroep, de zware jeugdzorg naar het Rijk, de waterschappen naar de provincies, en defensie naar 3,5%. Grote veranderingen in het bestuur leggen we eerst voor aan de kiezer ([punt 7](../punten/07-bestuur/README.md)).
 
@@ -56,7 +56,7 @@ Werkversie, op basis van het plan zelf. Hoeveel mensen en geld elke verandering 
 
 ## AI in de uitvoering
 
-AI maakt de uitvoering sneller waar het werk nu vastloopt. Het doet het voorbereidende werk, en de ambtenaar krijgt tijd voor het besluit en voor maatwerk. Dezelfde regels als in [punt 24](../punten/24-digitaal-en-ai/README.md): besluiten over mensen neemt altijd een mens, elk algoritme dat meebeslist staat in het algoritmeregister en wordt vooraf getoetst op discriminatie, en gegevens blijven in Europa.
+AI maakt de uitvoering sneller waar het werk nu vastloopt. Het doet het voorbereidende werk, en de ambtenaar krijgt tijd voor het besluit en voor maatwerk. Dezelfde regels als in [punt 23](../punten/23-digitaal-en-ai/README.md): besluiten over mensen neemt altijd een mens, elk algoritme dat meebeslist staat in het algoritmeregister en wordt vooraf getoetst op discriminatie, en gegevens blijven in Europa.
 
 | Dienst | Waar AI helpt | Wat een mens blijft doen |
 | --- | --- | --- |
@@ -89,7 +89,7 @@ AI maakt de uitvoering sneller waar het werk nu vastloopt. Het doet het voorbere
 
 **Doel en meting.** Kortere doorlooptijden en minder achterstanden, elk jaar gemeten per dienst. Na vier jaar beoordeelt de Algemene Rekenkamer of het werkt, ook op fouten en discriminatie. Geld boeken we er niet voor in: de tijd gaat eerst naar de nieuwe taken uit het plan en het wegwerken van achterstanden.
 
-**Eerlijk.** De toeslagenaffaire liet zien wat er misgaat als een systeem over mensen beslist zonder toezicht. Een fout in een automatisch voorbereid dossier kan doorwerken in een besluit. En de overheid wordt afhankelijk van leveranciers; daarom open standaarden en een Europese cloud waar het kan ([punt 24](../punten/24-digitaal-en-ai/README.md)).
+**Eerlijk.** De toeslagenaffaire liet zien wat er misgaat als een systeem over mensen beslist zonder toezicht. Een fout in een automatisch voorbereid dossier kan doorwerken in een besluit. En de overheid wordt afhankelijk van leveranciers; daarom open standaarden en een Europese cloud waar het kan ([punt 23](../punten/23-digitaal-en-ai/README.md)).
 
 ## Handhaving per plan
 
@@ -97,7 +97,7 @@ Bij veel plannen is de eerste vraag: hoe controleer je dat? Het vaste patroon ([
 
 | Plan | De vraag | Ons antwoord | Waar het moeilijk blijft |
 | --- | --- | --- | --- |
-| Kilometerprijs ([punt 37](../punten/37-mobiliteit/README.md)) | Hoe weet je hoeveel iemand rijdt zonder ritten te volgen? | De kilometerstand, die de RDW al registreert, of een meting in de auto zelf. Knoeien met de teller is al strafbaar | Een grote invoering; daarom eerst vrachtwagens |
+| Kilometerprijs ([punt 31](../punten/31-mobiliteit/README.md)) | Hoe weet je hoeveel iemand rijdt zonder ritten te volgen? | De kilometerstand, die de RDW al registreert, of een meting in de auto zelf. Knoeien met de teller is al strafbaar | Een grote invoering; daarom eerst vrachtwagens |
 | Box 3 bij verkoop ([punt 4](../punten/04-vermogen-en-winst/README.md)) | Hoe ken je aankoop, verkoop en dividend? | Banken en brokers geven het door aan de Belastingdienst, zoals ze nu al saldi doorgeven | De aankoopprijs van bezit dat mensen al jaren hebben, en fondsen in het buitenland |
 | Beleggen via een bv ([punt 4](../punten/04-vermogen-en-winst/README.md)) | Wat is onderneming, wat is belegging? | Een vaste toets in de wet, in de aangifte voor de vennootschapsbelasting | Grensgevallen, zoals verhuurd vastgoed |
 | Minimumleeftijd sociale media ([punt 16](../punten/16-onderwijs/README.md)) | Hoe controleer je leeftijd? | De platforms zijn verantwoordelijk, onder Europese regels met boetes, met een leeftijdscontrole die de privacy beschermt | Jongeren omzeilen het; in Australië gebruikt een meerderheid het nog |
@@ -108,8 +108,8 @@ Bij veel plannen is de eerste vraag: hoe controleer je dat? Het vaste patroon ([
 | Buitenlandse financiering ([punt 8](../punten/08-rechtsstaat/README.md)) | Duizenden organisaties volgen? | Alleen organisaties met een concreet risico, met toetsing door de rechter | Waar ligt de grens van concreet risico? |
 | Werkgevers van arbeidsmigranten ([punt 9](../punten/09-migratie/README.md)) | Misbruik voorkomen? | Een openbaar register, controle door IND en Arbeidsinspectie, en een tijdelijk verbod op aannemen | Capaciteit bij de Arbeidsinspectie |
 | Cannabis ([punt 19](../punten/19-veiligheid-gemeenten-mobiliteit/README.md)) | De illegale markt? | Vergunde telers, een gevolgd product van teler tot winkel, en een accijns die niet te hoog is | In Canada is de illegale markt na zes jaar nog ongeveer 40% |
-| Suikerheffing ([punt 30](../punten/30-sport-en-gezond-leven/README.md)) | Bij wie? | Bij de fabrikant, via de bestaande verbruiksbelasting op frisdrank | Weinig |
-| Norm voor Schiphol ([punt 37](../punten/37-mobiliteit/README.md)) | Wie meet? | De Inspectie Leefomgeving en Transport, met meetpunten zoals nu | De norm moet hard zijn en dalen |
+| Suikerheffing ([punt 27](../punten/27-sport-en-gezond-leven/README.md)) | Bij wie? | Bij de fabrikant, via de bestaande verbruiksbelasting op frisdrank | Weinig |
+| Norm voor Schiphol ([punt 31](../punten/31-mobiliteit/README.md)) | Wie meet? | De Inspectie Leefomgeving en Transport, met meetpunten zoals nu | De norm moet hard zijn en dalen |
 | Stroomcapaciteit teruggeven ([punt 11](../punten/11-landbouw-stikstof-stroomnet/README.md)) | Hoe weet je dat het niet wordt gebruikt? | De netbeheerder ziet het verbruik in de meterdata | Bedrijven met groeiplannen |
 | Eigen bijdragen in de zorg ([punt 15](../punten/15-ouderenzorg/README.md)) | Hoe ken je het inkomen? | De Belastingdienst levert het, zoals nu al bij de eigen bijdrage voor langdurige zorg | Weinig |
 
