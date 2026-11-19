@@ -2,8 +2,6 @@
 
 > De rekening van politieke ambities wordt doorgeschoven. Het is tijd voor een andere liberale koers.
 
-## Een ongemakkelijke waarheid
-
 Nederland is bezig zijn eigen toekomst op te eten.
 
 We willen betere zorg, hogere inkomens, meer veiligheid, een schonere economie en betere publieke voorzieningen. We willen tegelijkertijd lagere lasten, meer koopkracht en een overheid die alles voor iedereen regelt. De politiek doet alsof die ambities moeiteloos samengaan. Maar achter iedere belofte schuilt een rekening. En steeds vaker wordt die rekening doorgeschoven naar mensen die vandaag nog geen invloed hebben op de keuzes die voor hen worden gemaakt.
