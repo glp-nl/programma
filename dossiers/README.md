@@ -19,7 +19,7 @@ Wil je als econoom of jurist meekijken? Lees dan de [toetsvraag voor een econoom
 | [Koopkracht](koopkracht.md) | Wat houdt een huishouden over, met huur, hypotheek en btw erbij? Werkversie. | [1](../punten/01-belasting/README.md), [2](../punten/02-toeslagen/README.md) |
 | [CO₂-prijs](co2-prijs.md) | De formule waarmee de prijs vanzelf stijgt als Nederland achterloopt. Werkversie. | [10](../punten/10-groen/README.md), [11](../punten/11-landbouw-stikstof-stroomnet/README.md) |
 | [Europa](europa.md) | Wat we per se willen, wat we graag willen en waar we op toegeven. Werkversie. | [36](../punten/36-europa/README.md) |
-| [Uitvoering](uitvoering.md) | Wat het plan per dienst vraagt, en in welke volgorde. | [5](../punten/05-kleinere-overheid/README.md), [20](../punten/20-invoering/README.md) |
+| [Uitvoering](uitvoering.md) | Wat het plan per dienst vraagt, en in welke volgorde. | [5](../punten/05-kleinere-overheid/README.md) |
 
 ---
 

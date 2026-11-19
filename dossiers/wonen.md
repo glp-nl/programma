@@ -4,7 +4,7 @@
 
 ## Wat er nu staat
 
-Snellere vergunningen, minder regels, meer grond, 100.000 woningen per jaar waarvan twee derde betaalbaar, en de hypotheekrenteaftrek in vaste stappen afgebouwd ([punt 13](../punten/13-wonen/README.md)). Water en bodem bepalen waar we bouwen ([punt 35](../punten/35-water-en-klimaatadaptatie/README.md)). Stikstof en het stroomnet remmen de bouw ([punt 11](../punten/11-landbouw-stikstof-stroomnet/README.md)).
+Snellere vergunningen, minder regels, meer grond, 100.000 woningen per jaar waarvan twee derde betaalbaar, en de hypotheekrenteaftrek in vaste stappen afgebouwd ([punt 13](../punten/13-wonen/README.md)). Water en bodem bepalen waar we bouwen ([punt 35](../punten/35-water-en-klimaatadaptatie/README.md)). Stikstof en het stroomnet remmen de bouw ([punt 11](../punten/11-landbouw-stikstof-stroomnet/README.md) en [punt 26](../punten/26-energierekening/README.md)).
 
 ## Werkversie: aantallen en rollen
 

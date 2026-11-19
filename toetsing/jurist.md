@@ -49,7 +49,7 @@ We vragen geen volledig advies, wel een oordeel per onderwerp: houdbaar, houdbaa
 
 Beide zijn eigen voorstellen, niet uit een bron.
 
-**8. Cannabis en het welzijnslabel** ([punt 19](../punten/19-veiligheid-gemeenten-mobiliteit/README.md), [punt 27](../punten/27-dierenwelzijn/README.md))
+**8. Cannabis en het welzijnslabel** ([punt 19](../punten/19-veiligheid-gemeenten-mobiliteit/README.md), [punt 11](../punten/11-landbouw-stikstof-stroomnet/README.md))
 
 - Kan Nederland cannabis voor volwassenen landelijk legaliseren, met vergunde telers en accijns, binnen de VN-drugsverdragen en het Europese recht? Wat is er nodig om dat mogelijk te maken?
 - Mag Nederland een welzijnslabel verplichten op vlees, zuivel en eieren uit andere EU-landen en van buiten de EU? Wat is er nodig om dat mogelijk te maken?

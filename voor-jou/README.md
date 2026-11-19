@@ -2,7 +2,7 @@
 
 > Zeven voorbeelden van mensen in Nederland: wat ze als eerste merken, wat ze winnen en wat ze inleveren.
 
-Het plan verandert veel tegelijk, maar niet alles in één keer ([punt 20: Invoering](../punten/20-invoering/README.md)). Hieronder staan zeven voorbeelden. De mensen zijn verzonnen; de maatregelen komen uit het plan.
+Het plan verandert veel tegelijk, maar niet alles in één keer ([dossier Uitvoering](../dossiers/uitvoering.md)). Hieronder staan zeven voorbeelden. De mensen zijn verzonnen; de maatregelen komen uit het plan.
 
 Eerlijk vooraf: de bedragen zijn nog niet doorgerekend door het CPB. Wat hier staat, is de richting, niet een exacte uitkomst. Wil je zelf rekenen, met deze voorbeelden of met je eigen situatie? Gebruik dan de [rekenhulp](../rekenhulp/README.md). Wel geldt voor iedereen een koopkrachtgrens: tijdens de overgang gaat geen huishouden er in één jaar meer dan enkele procenten op achteruit ([punt 2: Toeslagen vervangen](../punten/02-toeslagen/README.md)).
 
@@ -12,7 +12,7 @@ Eerlijk vooraf: de bedragen zijn nog niet doorgerekend door het CPB. Wat hier st
 
 - **Wat ze als eerste merkt:** een werkbonus in jaar 1 en 2, en geen kleine terugvorderingen van toeslagen meer.
 - **Wat ze wint:** een eenvoudige belasting met een algemene korting en een werkkorting, waardoor ze ongeveer evenveel belasting betaalt als nu; elk extra uur werken levert netto meer op, want ze verliest geen toeslag. Er worden meer woningen gebouwd, en voor haar eerste huis kan ze belastingvrij sparen of beleggen op een opbouwrekening ([punt 13: Wonen](../punten/13-wonen/README.md)). Met de trein en de fiets reist ze beter: vaker treinen en snelfietsroutes naar het werk ([punt 37: Mobiliteit](../punten/37-mobiliteit/README.md)). Het eigen risico gaat niet omhoog.
-- **Wat ze inlevert:** de AOW-leeftijd stijgt één op één mee met de levensverwachting, dus ze werkt later langer door ([punt 17: AOW](../punten/17-aow-en-pensioen/README.md)). Uit eten gaat naar 21% btw.
+- **Wat ze inlevert:** de AOW-leeftijd stijgt één op één mee met de levensverwachting, dus ze werkt later langer door ([punt 17: AOW en pensioen](../punten/17-aow-en-pensioen/README.md)). Uit eten gaat naar 21% btw.
 - **Eerlijk:** de huurtoeslag verdwijnt het langzaamst, in het tempo waarin er woningen bijkomen. Tot die tijd kan iemand met een lage huur en veel huurtoeslag er tijdelijk iets op achteruitgaan.
 
 ## Het gezin
@@ -38,7 +38,7 @@ Eerlijk vooraf: de bedragen zijn nog niet doorgerekend door het CPB. Wat hier st
 *Daan (41) is zelfstandig ICT-consultant.*
 
 - **Wat hij als eerste merkt:** een eenvoudiger aangifte, die op één A4 past.
-- **Wat hij wint:** een eenvoudiger stelsel, minder regels en de vrijheid om vrijwillig mee te doen met het pensioenfonds van zijn sector ([punt 25: Pensioen](../punten/25-pensioen/README.md)). Werkt hij met een bv, dan wordt winst die in het bedrijf blijft niet belast ([punt 4: Vermogen en winst](../punten/04-vermogen-en-winst/README.md)). Begint hij een eigen techbedrijf, dan kan hij werknemers aandelen geven die pas bij verkoop worden belast, en zijn korting voor onderzoek gebruiken, ook als hij nog geen winst maakt ([punt 12: Techland](../punten/12-techland/README.md)).
+- **Wat hij wint:** een eenvoudiger stelsel, minder regels en de vrijheid om vrijwillig mee te doen met het pensioenfonds van zijn sector ([punt 17: AOW en pensioen](../punten/17-aow-en-pensioen/README.md)). Werkt hij met een bv, dan wordt winst die in het bedrijf blijft niet belast ([punt 4: Vermogen en winst](../punten/04-vermogen-en-winst/README.md)). Begint hij een eigen techbedrijf, dan kan hij werknemers aandelen geven die pas bij verkoop worden belast, en zijn korting voor onderzoek gebruiken, ook als hij nog geen winst maakt ([punt 12: Techland](../punten/12-techland/README.md)).
 - **Wat hij inlevert:** aftrekposten verdwijnen, ook de zelfstandigenaftrek. Die is al [afgebouwd naar 1.200 euro in 2026](https://www.mkbservicedesk.nl/nieuws/ondernemersnieuws/prinsjesdag-2026-dit-zijn-de-belangrijkste-plannen-voor-ondernemers) en wordt door de overheid zelf als [negatief beoordeeld](https://zoek.officielebekendmakingen.nl/blg-1264164.pdf). De mkb-winstvrijstelling blijft over de eerste 50.000 euro winst bestaan; daarboven verdwijnt hij stap voor stap. Daar staan de werkkorting en 1.000 euro extra werkkorting voor zelfstandigen tegenover ([punt 1: Belasting: eenvoudig en zonder toeslagen](../punten/01-belasting/README.md)).
 - **Eerlijk:** of Daan erop vooruitgaat, hangt af van zijn inkomen en hoeveel hij nu aftrekt. Dat moet de doorrekening laten zien.
 
@@ -48,14 +48,14 @@ Eerlijk vooraf: de bedragen zijn nog niet doorgerekend door het CPB. Wat hier st
 
 - **Wat hij als eerste merkt:** niets in de portemonnee. De btw op boodschappen gaat niet omhoog en het eigen risico ook niet.
 - **Wat hij wint:** zekerheid, want de AOW daalt nooit. Ouderenzorg wordt zo ingericht dat hij langer thuis kan wonen ([punt 15: Ouderenzorg](../punten/15-ouderenzorg/README.md)).
-- **Wat hij inlevert:** de AOW stijgt minder hard als het geld tekortschiet ([punt 17: AOW](../punten/17-aow-en-pensioen/README.md)). De zorgtoeslag gaat op in de algemene korting. Uit eten en hotels worden duurder.
+- **Wat hij inlevert:** de AOW stijgt minder hard als het geld tekortschiet ([punt 17: AOW en pensioen](../punten/17-aow-en-pensioen/README.md)). De zorgtoeslag gaat op in de algemene korting. Uit eten en hotels worden duurder.
 - **Eerlijk:** Wil betaalt een kleine AOW-bijdrage over zijn inkomen boven 30.000 euro en krijgt een kleinere ouderenkorting naast de algemene korting. Per saldo houdt Wil ongeveer evenveel over als nu. Wie alleen AOW heeft, levert ongeveer 100 euro per jaar in.
 
 ## De boer
 
 *Gerrit (52) heeft een melkveebedrijf.*
 
-- **Wat hij als eerste merkt:** een landbouwakkoord naar Deens voorbeeld, zonder gedwongen onteigening, en duidelijke regels voor 2040 ([punt 11: Groene landbouw](../punten/11-landbouw-stikstof-stroomnet/README.md) en [punt 27: Dierenwelzijn](../punten/27-dierenwelzijn/README.md)).
+- **Wat hij als eerste merkt:** een landbouwakkoord naar Deens voorbeeld, zonder gedwongen onteigening, en duidelijke regels voor 2040 ([punt 11: Groene landbouw, stikstof en dierenwelzijn](../punten/11-landbouw-stikstof-stroomnet/README.md)).
 - **Wat hij wint:** hij wordt betaald voor natuur, schoon water en een gezonde bodem. Zijn uitstoot wordt gemeten op zijn eigen bedrijf in plaats van uitgerekend met modellen, met kennis uit Wageningen. Wie goed scoort, krijgt minder controles.
 - **Wat hij inlevert:** er komt een prijs op uitstoot, ook in de landbouw. Die is lang van tevoren bekend en de opbrengst gaat terug naar boeren die omschakelen ([punt 10: Groen](../punten/10-groen/README.md)).
 - **Eerlijk:** ook met de beste techniek zal de veestapel in sommige gebieden kleiner worden. En wie op het platteland veel rijdt, kan met de kilometerprijs duurder uit zijn, al krijgt wie geen alternatief heeft korting ([punt 37: Mobiliteit](../punten/37-mobiliteit/README.md)).

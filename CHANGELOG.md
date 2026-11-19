@@ -25,6 +25,18 @@ Vergeleken met de pdf van 15 november 2026. Gereconstrueerd uit de wijzigingsges
 
 ### Tekst en vorm
 
+- Het plan heeft **31 punten in plaats van 37**. De voorstellen zelf zijn niet veranderd; punten die hetzelfde onderwerp deelden, staan nu bij elkaar. De nummers van de overige punten zijn gelijk gebleven.
+  - Pensioen (25) staat bij AOW (17), nu "AOW en pensioen".
+  - Democratie en referendum (34) staat bij bestuur (7), nu "Bestuur en democratie".
+  - Justitie en gevangenissen (33) staat bij veiligheid (19), nu "Veiligheid en justitie".
+  - Buitenland (31) staat bij defensie (18), nu "Defensie en buitenland". Wat daar over Europa stond, staat in punt 36.
+  - Dierenwelzijn (27) staat bij landbouw (11), nu "Groene landbouw, stikstof en dierenwelzijn".
+  - Het stroomnet en de noodvoorraad Groningengas staan nu in punt 26, "Energie en stroomnet" (was punt 11).
+  - Gemeenten staan nu in punt 5 en mobiliteit alleen nog in punt 37 (was punt 19).
+  - Invoering in acht jaar (20) is geen punt meer. De prioriteiten en de volgorde staan in het dossier Uitvoering.
+  - Telefoons in de klas en de minimumleeftijd voor sociale media staan nu in punt 16 (was punt 30).
+  - Het rekenvoorbeeld bij de CO₂-prijs staat in het dossier CO₂-prijs (was punt 26).
+- Het silhouet onder aan de voorpagina is weg.
 - Het programma heet nu **het plan**: "Het groen-liberale plan voor Nederland. Een samenhangend voorstel, open voor kritiek en verbetering." De voorstellen zelf zijn daarbij niet veranderd.
 - Het kopje "In het kort" bij elk punt heet "Wat we voorstellen". "Rekensom" heet in koppen en menu "Doorrekening".
 - Het plan heeft een versienummer, op de site en in de pdf.

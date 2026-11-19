@@ -7,7 +7,6 @@
 - Je geeft je gegevens maar één keer, en je ziet zelf welke overheidsdienst ze heeft ingezien.
 - De overheid gebruikt AI alleen uitlegbaar, getoetst en geregistreerd; over mensen beslist altijd een mens.
 - Gevoelige overheidsdata staat in een Europese cloud.
-- Innovatie stimuleren: proeftuinen, de overheid als eerste klant en rekenkracht voor start-ups.
 - AI bij uitkeringen en toeslagen voorkomt fouten voordat ze schade doen, zodat niemand jaren later een hoge rekening krijgt en mensen krijgen waar ze recht op hebben. Georganiseerde fraude pakken we hard aan. Een computer beslist nooit alleen, afkomst telt nooit mee en elk systeem wordt elk jaar getoetst.
 
 ## Uitwerking
@@ -21,7 +20,7 @@ Estland doet bijna alles met de overheid digitaal, met één veilige uitwisselin
 - **Drie niveaus in de uitvoering.** Ondersteunend werk, zoals samenvatten en vertalen, mag meteen. Dossiers voorbereiden mag na een toets vooraf, met een steekproef door een mens. Adviezen die meetellen in een besluit over iemand, pas als de regels eenvoudiger zijn en als code vastliggen. Elke toepassing heeft een stopknop als de fouten te hoog worden. Het hele kader staat in het [dossier Uitvoering](../../dossiers/uitvoering.md).
 - **Ook deze regels moeten zich bewijzen.** Doel: minder onterechte besluiten en minder bezwaarzaken door algoritmes. Na vier jaar beoordeelt de Algemene Rekenkamer of dat lukt; zo niet, dan worden de extra regels aangepast of geschrapt ([punt 5: Een kleinere overheid](../05-kleinere-overheid/README.md)).
 - **Europese cloud voor gevoelige data.** Gegevens van burgers en kritieke systemen staan bij Europese aanbieders. Soevereiniteit wordt [een leidend principe bij digitale inkoop](https://www.eerstekamer.nl/nonav/behandeling/20260710/brief_regering_reactie_op_verzoek/document3/f=/vn0kchmgwryz.pdf); open standaarden en open source waar het kan.
-- **Innovatie stimuleren.** Voor bedrijven geldt de Europese regel, niets extra. Er komen proeftuinen waar bedrijven AI mogen testen onder toezicht, de overheid koopt als eerste klant innovatieve oplossingen in, en start-ups krijgen toegang tot rekenkracht bij universiteiten. Dit hoort bij [punt 12: Techland](../12-techland/README.md).
+- **Bedrijven.** Voor bedrijven geldt de Europese regel, niets extra. Proeftuinen, de overheid als eerste klant en rekenkracht voor start-ups staan in [punt 12: Techland](../12-techland/README.md).
 - **Digitaal, niet verplicht.** Wie niet digitaal kan, houdt een loket en een telefoonnummer met een mens.
 
 **AI bij uitkeringen en toeslagen**
@@ -58,4 +57,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-[← Cultuur en media](../23-cultuur-en-media/README.md) · [Alle punten](../README.md) · [Pensioen →](../25-pensioen/README.md)
+[← Cultuur en media](../23-cultuur-en-media/README.md) · [Alle punten](../README.md) · [Energie en stroomnet →](../26-energierekening/README.md)

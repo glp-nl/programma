@@ -39,7 +39,7 @@ Het plan kiest de eerste optie. Blijkt die juridisch niet haalbaar, dan is dit d
 | Onderwerp | Eerste keuze | Als dat niet kan |
 | --- | --- | --- |
 | Cannabis ([punt 19](../punten/19-veiligheid-gemeenten-mobiliteit/README.md)) | Landelijk legaal voor volwassenen, met vergunde telers en accijns | Het experiment met de gesloten coffeeshopketen, nu in [tien gemeenten](https://www.rijksoverheid.nl/onderwerpen/experiment-gesloten-coffeeshopketen-wietexperiment/deelnemende-gemeenten), uitbreiden naar alle gemeenten die willen. De opbrengst in de rekensom is dan lager |
-| Welzijnslabel ([punt 27](../punten/27-dierenwelzijn/README.md)) | Verplicht op vlees, zuivel en eieren, ook voor import | Verplicht voor Nederlandse producten en vrijwillig voor import, met inzet op één Europees label. Nederlandse boeren dragen dan kosten die hun concurrenten niet hebben |
+| Welzijnslabel ([punt 11](../punten/11-landbouw-stikstof-stroomnet/README.md)) | Verplicht op vlees, zuivel en eieren, ook voor import | Verplicht voor Nederlandse producten en vrijwillig voor import, met inzet op één Europees label. Nederlandse boeren dragen dan kosten die hun concurrenten niet hebben |
 
 ## Open vragen
 

@@ -11,6 +11,8 @@
 
 ## Uitwerking
 
+Eerst onderhoud van wegen, spoor en bruggen, dan nieuwe aanleg.
+
 **Schiphol: een norm in plaats van een plafond**
 
 - Nu geldt een maximum van [478.000 vluchten per jaar, waarvan 27.000 's nachts](https://nos.nl/l/2633074). Economen wijzen erop dat zo'n vast maximum geen prikkel geeft voor schonere of stillere toestellen, en dat het beleid [tegenstrijdig is](https://esb.nu/beperking-vluchten-en-stimulering-transfers-is-ondoelmatig-schipholbeleid/): de overheid begrenst vluchten, maar houdt voordelen voor overstappers in stand.
@@ -23,7 +25,7 @@
 - De motorrijtuigenbelasting en de aanschafbelasting (bpm) maken plaats voor een prijs per kilometer. De schatkist krijgt in totaal hetzelfde binnen. Wie weinig rijdt, gaat erop vooruit; wie veel rijdt, betaalt meer.
 - **De spits spreiden.** Rijden in de spits wordt iets duurder, erbuiten goedkoper. Wie eerder of later reist of thuiswerkt, houdt geld over. Zo benutten we de wegen beter in plaats van nieuwe rijstroken aan te leggen. Korting of ontheffing voor wie geen keuze heeft: zorgverleners, ploegendiensten en het platteland zonder openbaar vervoer. Werkgevers en scholen vragen we hun begintijden te spreiden, zonder verplichting.
 - **Privacy:** de berekening gebeurt in de auto of via de kilometerstand. De overheid ziet geen ritten.
-- **Eerlijk:** dit is een grote verandering die tijd kost. Eerst vrachtwagens, met de vrachtwagenheffing, daarna personenauto's, in stappen die vooraf bekend zijn. Waar nodig leggen we het voor aan de kiezer ([punt 34](../34-democratie/README.md)).
+- **Eerlijk:** dit is een grote verandering die tijd kost. Eerst vrachtwagens, met de vrachtwagenheffing, daarna personenauto's, in stappen die vooraf bekend zijn. Waar nodig leggen we het voor aan de kiezer ([punt 7](../07-bestuur/README.md)).
 
 **De trein als ruggengraat**
 
@@ -41,7 +43,7 @@
 
 **Slim laden**
 
-- Wie zijn elektrische auto laadt als er veel stroom is, of stroom teruglevert, betaalt minder netkosten ([punt 11](../11-landbouw-stikstof-stroomnet/README.md) en [punt 26](../26-energierekening/README.md)).
+- Wie zijn elektrische auto laadt als er veel stroom is, of stroom teruglevert, betaalt minder netkosten ([punt 26](../26-energierekening/README.md) en [punt 26](../26-energierekening/README.md)).
 - Laadpalen worden standaard slim: ze kunnen sturen op het moment van laden. Snellaadpunten langs snelwegen en in wijken legt vooral de markt aan, met snelle vergunningen.
 - Geen nieuwe subsidie: het voordeel zit in lagere netkosten en minder dure netuitbreiding.
 
@@ -58,4 +60,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-[← Europa: samen waar het moet, zelf waar het kan](../36-europa/README.md) · [Alle punten](../README.md)
+[← Europa](../36-europa/README.md) · [Alle punten](../README.md)

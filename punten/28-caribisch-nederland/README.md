@@ -31,4 +31,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-[← Dierenwelzijn](../27-dierenwelzijn/README.md) · [Alle punten](../README.md) · [Ontwikkelingshulp →](../29-ontwikkelingshulp/README.md)
+[← Energie en stroomnet](../26-energierekening/README.md) · [Alle punten](../README.md) · [Ontwikkelingshulp →](../29-ontwikkelingshulp/README.md)

@@ -43,8 +43,8 @@ thema:
           - "Wat kost de overstap in box 3?"
       - nr: 17
         map: 17-aow-en-pensioen
-        titel: "AOW"
-        zin: "Op je AOW moet je kunnen rekenen, nu en over dertig jaar. De AOW-leeftijd volgt de levensverwachting en er komen vaste regels in plaats van politieke ruzie, zoals in Zweden."
+        titel: "AOW en pensioen"
+        zin: "Op je AOW en je pensioen moet je kunnen rekenen, nu en over dertig jaar. De AOW-leeftijd volgt de levensverwachting en er komen vaste regels in plaats van politieke ruzie, zoals in Zweden. De overgang naar het nieuwe pensioenstelsel maken we af; daarna krijg je meer keuzevrijheid."
         status: uitgewerkt
       - nr: 21
         map: 21-armoede-en-schulden
@@ -53,11 +53,6 @@ thema:
         status: uitgewerkt
         open_vragen:
           - "Wie beheert het overzicht van schulden en wie stelt de regeling vast?"
-      - nr: 25
-        map: 25-pensioen
-        titel: "Pensioen"
-        zin: "Over je pensioen wil je rust en geen nieuwe verrassingen. We maken de overgang naar het nieuwe stelsel af zonder nieuwe draai. Daarna krijg je meer keuzevrijheid."
-        status: uitgewerkt
   - id: overheid
     titel: "Overheid en bestuur"
     zin: "Een kleinere overheid die rekent en de kiezer laat beslissen over grote veranderingen."
@@ -80,24 +75,12 @@ thema:
           - "Tellen rijen dubbel?"
       - nr: 7
         map: 07-bestuur
-        titel: "Bestuur door vakmensen"
-        zin: "Je wilt bestuurd worden door mensen die weten waar ze over praten. Ministers kiezen we op kennis en ervaring, de Tweede Kamer beslist. Op termijn is er één Kamer."
+        titel: "Bestuur en democratie"
+        zin: "Je wilt bestuurd worden door mensen die weten waar ze over praten. Ministers kiezen we op kennis en ervaring, de Tweede Kamer beslist. Over grote veranderingen die je moeilijk terugdraait, zoals één Kamer, heeft de kiezer het laatste woord."
         status: open-vraag
         open_vragen:
           - "Adviseert de Raad van State alleen, of kan hij een wet tegenhouden?"
           - "Welke grondwetswijzigingen zijn nodig voor één Kamer?"
-      - nr: 20
-        map: 20-invoering
-        titel: "Invoering in acht jaar"
-        zin: "We kunnen niet alles in één keer repareren. Eerst zes prioriteiten, dan het nieuwe stelsel, daarna de belasting omlaag."
-        status: uitgewerkt
-        open_vragen:
-          - "Wat vraagt elke verandering per dienst aan mensen en geld?"
-      - nr: 34
-        map: 34-democratie
-        titel: "Democratie en referendum"
-        zin: "Over grote veranderingen die je moeilijk terugdraait, hoort de kiezer het laatste woord te hebben. Die leggen we aan je voor. Verder geen nieuwe bestuurslagen of ingewikkelde systemen."
-        status: uitgewerkt
   - id: veiligheid
     titel: "Veiligheid en rechtsstaat"
     zin: "Een sterke rechtsstaat, criminelen hard aanpakken en vrijheid voor iedereen."
@@ -109,16 +92,11 @@ thema:
         status: uitgewerkt
       - nr: 19
         map: 19-veiligheid-gemeenten-mobiliteit
-        titel: "Veiligheid, gemeenten en mobiliteit"
-        zin: "In je eigen straat hoor je je veilig te voelen. We pakken misdaadgeld af en maken cannabis legaal en gereguleerd, zodat de criminele achterdeur dichtgaat. Gemeenten krijgen meer eigen ruimte."
+        titel: "Veiligheid en justitie"
+        zin: "In je eigen straat hoor je je veilig te voelen, en wie slachtoffer wordt, wil dat de dader snel en zeker wordt gestraft. We pakken misdaadgeld af, maken snelrecht de regel en zorgen voor genoeg cellen. Cannabis wordt legaal en gereguleerd, zodat de criminele achterdeur dichtgaat."
         status: in-onderzoek
         open_vragen:
           - "Kan landelijke legalisering binnen de VN-verdragen en het Europese recht?"
-      - nr: 33
-        map: 33-justitie-en-gevangenissen
-        titel: "Justitie en gevangenissen"
-        zin: "Wie slachtoffer wordt, wil dat de dader snel en zeker wordt gestraft. Snelrecht wordt de regel, er komen genoeg cellen en gedetineerden werken en betalen mee."
-        status: uitgewerkt
   - id: migratie
     titel: "Migratie en integratie"
     zin: "Bescherming voor wie vlucht, werk als toegang en duidelijke regels voor wie wil blijven."
@@ -145,23 +123,18 @@ thema:
           - "Reageert de automatische prijsstijging te hard of te zacht?"
       - nr: 11
         map: 11-landbouw-stikstof-stroomnet
-        titel: "Groene landbouw, stikstof en stroomnet"
-        zin: "Boeren zorgen voor ons eten en ons landschap en willen weten waar ze aan toe zijn. We betalen hen voor natuur, schoon water en een gezonde bodem, met de kennis van Wageningen en een akkoord naar Deens voorbeeld."
-        status: uitgewerkt
-      - nr: 26
-        map: 26-energierekening
-        titel: "Energierekening"
-        zin: "Je energierekening moet je kunnen betalen, ook als we het klimaat serieus nemen. De vervuiler betaalt en het huishouden houdt over. De belasting op stroom gaat omlaag en de opbrengst van de CO₂-prijs gaat terug naar mensen."
-        status: in-onderzoek
-        open_vragen:
-          - "Hoeveel krijgt een huishouden terug bij welke CO₂-prijs?"
-      - nr: 27
-        map: 27-dierenwelzijn
-        titel: "Dierenwelzijn"
-        zin: "Dieren verdienen een goed leven en boeren verdienen duidelijkheid. Dat vraagt heldere normen voor 2040, een eerlijk label in de winkel en snelle innovatie in de stal."
+        titel: "Groene landbouw, stikstof en dierenwelzijn"
+        zin: "Boeren zorgen voor ons eten en ons landschap en willen weten waar ze aan toe zijn. We betalen hen voor natuur, schoon water en een gezonde bodem, met de kennis van Wageningen en een akkoord naar Deens voorbeeld. Dieren verdienen een goed leven: heldere normen voor 2040, een eerlijk label in de winkel en snelle innovatie in de stal."
         status: in-onderzoek
         open_vragen:
           - "Mag Nederland het label verplichten voor producten uit andere landen?"
+      - nr: 26
+        map: 26-energierekening
+        titel: "Energie en stroomnet"
+        zin: "Je energierekening moet je kunnen betalen, ook als we het klimaat serieus nemen. De vervuiler betaalt en het huishouden houdt over. De belasting op stroom gaat omlaag en de opbrengst van de CO₂-prijs gaat terug naar mensen. Het volle stroomnet breiden we twee keer zo snel uit."
+        status: in-onderzoek
+        open_vragen:
+          - "Hoeveel krijgt een huishouden terug bij welke CO₂-prijs?"
       - nr: 35
         map: 35-water-en-klimaatadaptatie
         titel: "Water en klimaatadaptatie"
@@ -255,8 +228,8 @@ thema:
     punten:
       - nr: 18
         map: 18-defensie-en-europa
-        titel: "Defensie en Europa"
-        zin: "Vrijheid en veiligheid zijn niet vanzelfsprekend. Defensie groeit naar de NAVO-norm, betaald uit de begroting en niet met schulden. We zijn voor de Europese markt en tegen gezamenlijke schulden."
+        titel: "Defensie en buitenland"
+        zin: "Vrijheid en veiligheid zijn niet vanzelfsprekend, en wat er in de wereld gebeurt, merk je ook hier. Defensie groeit naar de NAVO-norm, betaald uit de begroting en niet met schulden. We steunen Oekraïne tot een rechtvaardige vrede, nemen het internationaal recht als maatstaf en doen zaken met China zonder naïef te zijn."
         status: uitgewerkt
       - nr: 28
         map: 28-caribisch-nederland
@@ -272,11 +245,6 @@ thema:
         status: in-onderzoek
         open_vragen:
           - "Kan Nederland strengere visumregels alleen invoeren?"
-      - nr: 31
-        map: 31-buitenland
-        titel: "Buitenland"
-        zin: "Wat er in de wereld gebeurt, merk je ook hier. We steunen Oekraïne tot een rechtvaardige vrede, nemen het internationaal recht als maatstaf en doen zaken met China zonder naïef te zijn."
-        status: uitgewerkt
       - nr: 36
         map: 36-europa
         titel: "Europa: samen waar het moet, zelf waar het kan"

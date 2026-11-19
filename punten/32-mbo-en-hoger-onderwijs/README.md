@@ -34,4 +34,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-[← Buitenland](../31-buitenland/README.md) · [Alle punten](../README.md) · [Justitie en gevangenissen →](../33-justitie-en-gevangenissen/README.md)
+[← Sport en gezond leven](../30-sport-en-gezond-leven/README.md) · [Alle punten](../README.md) · [Water en klimaatadaptatie →](../35-water-en-klimaatadaptatie/README.md)

@@ -1,20 +1,31 @@
-# 19. Veiligheid, gemeenten en mobiliteit
+# 19. Veiligheid en justitie
 
-> In je eigen straat hoor je je veilig te voelen. We pakken misdaadgeld af en maken cannabis legaal en gereguleerd, zodat de criminele achterdeur dichtgaat. Gemeenten krijgen meer eigen ruimte.
+> In je eigen straat hoor je je veilig te voelen, en wie slachtoffer wordt, wil dat de dader snel en zeker wordt gestraft. We pakken misdaadgeld af, maken snelrecht de regel en zorgen voor genoeg cellen. Cannabis wordt legaal en gereguleerd, zodat de criminele achterdeur dichtgaat.
 
 ## Wat we voorstellen
 
 - We pakken georganiseerde misdaad hard aan en pakken crimineel geld af.
-- Gemeenten krijgen zekerheid: een fonds dat meegroeit met de economie, geld bij elke taak en meer eigen verantwoordelijkheid.
+- Snelrecht wordt de regel bij eenvoudige zaken, met meer rechters en officieren van justitie.
+- Het celtekort lossen we op: meer cellen, tweepersoonscellen waar het veilig kan, en niemand meer eerder vrij door ruimtegebrek. Gedetineerden werken in de gevangenis en betalen mee aan de kosten van hun straf.
 - Drugscriminelen pakken we hard aan. Cannabis wordt legaal en gereguleerd voor volwassenen, zodat de criminele achterdeur dichtgaat. Xtc en andere harddrugs blijven verboden. Nieuwe medicijnen tegen zware depressie en PTSS komen snel bij patiënten zodra ze zijn goedgekeurd.
 
 ## Uitwerking
 
 - **Georganiseerde misdaad:** strenge controle in havens en op luchthavens, crimineel vermogen sneller afpakken en meer capaciteit bij recherche, Openbaar Ministerie en rechtspraak.
 - **Rechtspraak op tijd:** uitvoerende diensten in de keten worden ontzien bij de krimp van de overheid ([punt 6: Begroting en doorrekening](../06-begroting-en-rekensom/README.md)).
-- **Gemeenten: zekerheid en eigen verantwoordelijkheid.** Wie een taak krijgt, krijgt het geld erbij. Het gemeentefonds groeit vast mee met de economie (de nominale groei van het bbp), meerjarig vastgelegd in de wet, zodat gemeenten jaren vooruit kunnen plannen. Gemeenten krijgen meer eigen belastingruimte in ruil voor een lagere rijksbelasting, zodat kiezers lokaal kunnen afrekenen op uitgaven. Gemeenten met weinig eigen inkomsten, door een laag gemiddeld inkomen of lage WOZ-waarden, worden via de verdeling van het fonds gecompenseerd, zodat voorzieningen overal op peil blijven. En het Rijk neemt de specialistische jeugdzorg over ([punt 22](../22-jeugdzorg/README.md)), de grootste kostenpost van gemeenten. Op lange termijn groeit het fonds nu ook ongeveer met de economie mee; het verschil is zekerheid. Daarom staat er geen bedrag voor in de rekensom (eigen schatting).
-- **Mobiliteit:** eerst onderhoud van wegen, spoor en bruggen, dan nieuwe aanleg. Op termijn betalen naar gebruik in plaats van belasting op bezit, zonder dat de automobilist per saldo meer betaalt. Uitgewerkt in [punt 37: Mobiliteit](../37-mobiliteit/README.md).
-- **Landelijk gebied:** bereikbaarheid en voorzieningen blijven op peil; minder regels voor wie er wil bouwen of ondernemen.
+
+**Snel en zeker straffen**
+
+Sinds eind 2023 is er [een tekort aan plaatsen in de gevangenissen](https://zoek.officielebekendmakingen.nl/kst-24587-1083.pdf). Gedetineerden komen [vrijwel altijd twee weken eerder vrij](https://nos.nl/l/2583082) om ruimte te maken. Het WODC verwacht dat [de druk op het gevangeniswezen tot 2030 verder toeneemt](https://www.njb.nl/nieuws/wodc-verwacht-dat-cellentekort-nog-groter-wordt/). Volgens DJI is [350 miljoen euro nodig om de bestaande gevangenissen te blijven draaien en 550 miljoen voor extra cellen](https://www.hartvannederland.nl/112/crime/artikelen/gevangenissen-vol-code-zwart-daders-wachten-op-cel-of-komen-vrij).
+
+Een straf moet snel volgen en zeker zijn. Anders verliest de rechtsstaat zijn geloofwaardigheid.
+
+- **Snelrecht.** Bij eenvoudige zaken, zoals winkeldiefstal, geweld tegen hulpverleners en rellen, volgt de straf binnen weken. Er komen meer rechters, officieren van justitie en griffiers.
+- **Genoeg cellen.** Een eenmalige investering in renovatie en nieuwe cellen, en meer gevangenispersoneel met een beter salaris. Tweepersoonscellen worden normaal voor gedetineerden bij wie dat veilig kan; het personeel beslist mee.
+- **Niemand eerder vrij door ruimtegebrek.** Wie een straf krijgt, zit die uit. Voor lichte straffen kan een enkelband een alternatief zijn.
+- **Werken in de gevangenis.** Gedetineerden werken, leren een vak en betalen een deel van de kosten van hun verblijf terug. Die bijdrage komt alleen uit wat ze in de gevangenis verdienen, zodat niemand met een nieuwe schuld vrijkomt. Dat helpt ook bij de terugkeer in de samenleving.
+
+**Wat het kost:** 0,3 tot 0,6 miljard per jaar structureel, plus een eenmalige investering van ongeveer 0,5 miljard in cellen (eigen schatting, op basis van de cijfers van DJI).
 
 **Drugs: criminelen aanpakken, cannabis reguleren, wetenschap volgen**
 
@@ -48,10 +59,11 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 - **Xtc niet legaliseren:** voorstanders noemen dit half werk, omdat de criminele productie blijft. Ons antwoord: Nederland kan de wereldmarkt niet alleen legaliseren, daarom pakken we het aan bij de bron.
 - **Medische psychedelica:** het effect is reëel maar niet groot, en niet voor iedereen geschikt (risico bij aanleg voor psychose). Daarom alleen na goedkeuring en onder begeleiding.
 - **Toets van de lijsten:** critici vrezen dat dit de deur opent naar het afzwakken van verboden. Ons antwoord: de toets kan beide kanten op werken, ook strenger, en het parlement beslist.
-- **Meer belastingruimte voor gemeenten:** lokale lasten gaan per gemeente verschillen. Gemeenten met minder inkomsten moeten hogere tarieven heffen voor dezelfde voorzieningen. Daarom compenseert de verdeling van het gemeentefonds gemeenten met weinig eigen inkomsten.
-- **Betalen naar gebruik:** een heffing per kilometer vraagt registratie van ritten, wat schuurt met privacy. Wie op het platteland woont en ver moet rijden, is er bang voor.
 - **Misdaadgeld afpakken:** dat vraagt veel capaciteit bij politie, OM en rechtspraak, en de opbrengst valt in de praktijk vaak lager uit dan verwacht.
+- **Tweepersoonscellen:** gevangenispersoneel en vakbonden waarschuwen voor meer incidenten. Daarom alleen waar het veilig kan.
+- **Personeel:** nieuwe cellen helpen niet als er geen bewakers zijn; het personeelstekort is volgens DJI het grootste probleem.
+- **Werken en meebetalen:** critici vrezen dat gedetineerden met schulden uit de gevangenis komen, wat terugval juist vergroot. De bijdrage moet daarom passen bij wat iemand verdient.
 
 ---
 
-[← Defensie en Europa](../18-defensie-en-europa/README.md) · [Alle punten](../README.md) · [Invoering in acht jaar →](../20-invoering/README.md)
+[← Defensie en buitenland](../18-defensie-en-europa/README.md) · [Alle punten](../README.md) · [Armoede en schulden →](../21-armoede-en-schulden/README.md)

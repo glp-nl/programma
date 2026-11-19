@@ -24,7 +24,7 @@ We bouwen op onze wereldspelers in chips, zorg, voedsel en water. Groeigeld voor
 
 ## Klimaat zonder subsidieloket
 
-De vervuiler betaalt en wie schoner werkt, verdient. De klimaatdoelen blijven, met kernenergie, wind en zon en een sneller stroomnet ([punt 10](../punten/10-groen/README.md) en [punt 11](../punten/11-landbouw-stikstof-stroomnet/README.md)).
+De vervuiler betaalt en wie schoner werkt, verdient. De klimaatdoelen blijven, met kernenergie, wind en zon en een sneller stroomnet ([punt 10](../punten/10-groen/README.md) en [punt 26](../punten/26-energierekening/README.md)).
 
 ## Een eigen huis binnen bereik
 

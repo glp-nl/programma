@@ -67,4 +67,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-[← Groene landbouw, stikstof en stroomnet](../11-landbouw-stikstof-stroomnet/README.md) · [Alle punten](../README.md) · [Wonen →](../13-wonen/README.md)
+[← Groene landbouw, stikstof en dierenwelzijn](../11-landbouw-stikstof-stroomnet/README.md) · [Alle punten](../README.md) · [Wonen →](../13-wonen/README.md)

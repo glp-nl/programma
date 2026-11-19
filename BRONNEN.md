@@ -16,7 +16,7 @@ Links gecontroleerd op 16 november 2026. Een paar sites (DNB, SVB, Raad van Stat
 
 ## A. Begroting en doorrekening
 
-Voor [punt 6](punten/06-begroting-en-rekensom/README.md), [punt 20](punten/20-invoering/README.md) en alle kostenregels.
+Voor [punt 6](punten/06-begroting-en-rekensom/README.md), het [dossier Uitvoering](dossiers/uitvoering.md) en alle kostenregels.
 
 | Bron | Wat het is | Soort |
 | --- | --- | --- |
@@ -40,7 +40,7 @@ Voor [punt 6](punten/06-begroting-en-rekensom/README.md), [punt 20](punten/20-in
 
 ## C. Klimaat, energie, landbouw en water
 
-Voor [punt 10](punten/10-groen/README.md), [11](punten/11-landbouw-stikstof-stroomnet/README.md), [26](punten/26-energierekening/README.md), [27](punten/27-dierenwelzijn/README.md), [35](punten/35-water-en-klimaatadaptatie/README.md) en [37](punten/37-mobiliteit/README.md).
+Voor [punt 10](punten/10-groen/README.md), [11](punten/11-landbouw-stikstof-stroomnet/README.md), [26](punten/26-energierekening/README.md), [35](punten/35-water-en-klimaatadaptatie/README.md) en [37](punten/37-mobiliteit/README.md).
 
 | Bron | Wat het is | Soort |
 | --- | --- | --- |
@@ -66,7 +66,7 @@ Voor [punt 14](punten/14-zorg/README.md), [15](punten/15-ouderenzorg/README.md),
 
 ## E. Werk, inkomen en armoede
 
-Voor [punt 1 tot 4](punten/01-belasting/README.md), [17](punten/17-aow-en-pensioen/README.md), [21](punten/21-armoede-en-schulden/README.md) en [25](punten/25-pensioen/README.md).
+Voor [punt 1 tot 4](punten/01-belasting/README.md), [17](punten/17-aow-en-pensioen/README.md) en [21](punten/21-armoede-en-schulden/README.md).
 
 | Bron | Wat het is | Soort |
 | --- | --- | --- |
@@ -113,7 +113,7 @@ Voor [punt 12](punten/12-techland/README.md), [16](punten/16-onderwijs/README.md
 
 ## I. Veiligheid, rechtsstaat en bestuur
 
-Voor [punt 5](punten/05-kleinere-overheid/README.md), [7](punten/07-bestuur/README.md), [8](punten/08-rechtsstaat/README.md), [19](punten/19-veiligheid-gemeenten-mobiliteit/README.md), [24](punten/24-digitaal-en-ai/README.md), [33](punten/33-justitie-en-gevangenissen/README.md) en [34](punten/34-democratie/README.md).
+Voor [punt 5](punten/05-kleinere-overheid/README.md), [7](punten/07-bestuur/README.md), [8](punten/08-rechtsstaat/README.md), [19](punten/19-veiligheid-gemeenten-mobiliteit/README.md) en [24](punten/24-digitaal-en-ai/README.md).
 
 | Bron | Wat het is | Soort |
 | --- | --- | --- |
@@ -135,7 +135,7 @@ Voor [punt 5](punten/05-kleinere-overheid/README.md), [7](punten/07-bestuur/READ
 
 ## K. Europa en buitenland
 
-Voor [punt 18](punten/18-defensie-en-europa/README.md), [29](punten/29-ontwikkelingshulp/README.md), [31](punten/31-buitenland/README.md) en [36](punten/36-europa/README.md).
+Voor [punt 18](punten/18-defensie-en-europa/README.md), [29](punten/29-ontwikkelingshulp/README.md) en [36](punten/36-europa/README.md).
 
 | Bron | Wat het is | Soort |
 | --- | --- | --- |
