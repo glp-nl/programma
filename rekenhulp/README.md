@@ -27,8 +27,8 @@ Alleen Python 3 nodig, geen extra pakketten.
 De werkhypothese uit [punt 1](../punten/01-belasting/README.md):
 
 - de drie tarieven van nu: 35,75% tot 38.883 euro, 37,56% tot 80.000 euro en 49,5% daarboven;
-- een algemene korting van 3.770 euro per volwassene, die vanaf 30.000 euro met 8% afbouwt tot nul. Wie alleen woont, krijgt 800 euro extra, die niet afbouwt. Een partner zonder inkomen krijgt 1.500 euro uitbetaald (het zorgdeel, ter vervanging van de zorgtoeslag) of 3.000 euro als er een minderjarig kind is;
-- een werkkorting van 30% van het arbeidsinkomen, tot maximaal 5.400 euro, die vanaf 45.000 euro met 7% afbouwt;
+- een algemene korting van 3.770 euro per volwassene, die vanaf 31.000 euro met 8,5% afbouwt tot nul. Wie alleen woont, krijgt 800 euro extra, die niet afbouwt. Een partner zonder inkomen krijgt 1.500 euro uitbetaald (het zorgdeel, ter vervanging van de zorgtoeslag) of 3.000 euro als er een minderjarig kind is;
+- een werkkorting van 30% van het arbeidsinkomen, tot maximaal 5.250 euro, die vanaf 47.500 euro met 7% afbouwt;
 - een ondernemerskorting van 1.000 euro voor zelfstandigen die aan het urencriterium voldoen, in plaats van de zelfstandigenaftrek;
 - een ouderkorting voor de minstverdienende werkende ouder met een kind onder de 12, die meegroeit met het arbeidsinkomen: 25% van het deel boven 15.000 euro, tot maximaal 3.000 euro;
 - een kindbedrag van 2.250 euro per kind, 1.500 euro extra vanaf 12 jaar en 4.500 euro extra voor alleenstaande ouders. Vanaf 30.000 euro (het hoogste inkomen in het huishouden) daalt het met 6 cent per euro, tot nul.
@@ -95,7 +95,7 @@ python3 rekenhulp.py --marginaal
 | Kostwinner, partner 20.000, kinderen 3 en 7 | 36% (26%) | 42% (62%) | 52% (50%) | 52% (50%) | 59% (58%) | 59% (58%) | 59% (58%) | 51% (64%) | 62% (56%) | 56% (56%) | 50% (56%) |
 | Eenverdiener, kinderen 3 en 7 | 36% (5%) | 42% (54%) | 52% (63%) | 52% (63%) | 59% (72%) | 59% (58%) | 59% (58%) | 51% (64%) | 62% (64%) | 56% (56%) | 50% (56%) |
 
-Tussen 35.000 en 45.000 euro is de druk meestal lager dan nu, behalve voor alleenstaande ouders rond 30.000 euro en kostwinners met een werkende partner. Daarboven is hij soms hoger: vanaf 30.000 euro bouwen de algemene korting en het kindbedrag af, en vanaf 45.000 euro ook de werkkorting. De hoogste druk is 62%, tussen 80.000 en 100.000 euro voor ouders. Die piek hangt samen met het toptarief van 49,5%. Dat gaat als laatste omlaag, naar 45%, als het structurele tekort onder de 1% zit. Onder de 25.000 euro is de druk hoger dan nu, omdat de werkkorting daar al vol is. Huur, hypotheek en eigen bijdragen in de zorg zitten er niet in.
+Tussen 35.000 en 45.000 euro is de druk meestal lager dan nu, behalve voor alleenstaande ouders rond 30.000 euro en kostwinners met een werkende partner. Daarboven is hij soms hoger: vanaf 30.000 euro bouwt het kindbedrag af, vanaf 31.000 euro de algemene korting en vanaf 47.500 euro ook de werkkorting. De hoogste druk is 62%, tussen 80.000 en 100.000 euro voor ouders. Die piek hangt samen met het toptarief van 49,5%. Dat gaat als laatste omlaag, naar 45%, als het structurele tekort onder de 1% zit. Onder de 25.000 euro is de druk hoger dan nu, omdat de werkkorting daar al vol is. Huur, hypotheek en eigen bijdragen in de zorg zitten er niet in.
 
 ## Schuldpad
 
@@ -833,7 +833,7 @@ Opvang 11 uur per dag, 52 weken, tegen de maximumuurprijs. GLP na acht jaar, zon
 
 ## Wat dit model is, en wat niet
 
-Een open rekenhulp per huishouden, [gevalideerd](VALIDATIE.md) tegen gepubliceerde bedragen en gewogen met CBS-data. Statisch: gedragseffecten, zoals meer werken omdat werken meer loont, zijn niet meegerekend. Btw zit er alleen in voor de horeca; de CO₂-prijs met terugsluis ([punt 26](../punten/26-energierekening/README.md)) en box 2 en 3 zitten er niet in. Het is geen model zoals dat van het CPB.
+Een open rekenhulp per huishouden, [gevalideerd](VALIDATIE.md) tegen gepubliceerde bedragen en gewogen met CBS-data. Statisch: gedragseffecten, zoals meer werken omdat werken meer loont, zijn niet meegerekend. Btw zit er alleen in voor de horeca; de CO₂-prijs met terugsluis ([punt 24](../punten/24-energierekening/README.md)) en box 2 en 3 zitten er niet in. Het is geen model zoals dat van het CPB.
 
 ## Wat er wel en niet in zit
 
@@ -856,7 +856,7 @@ Een open rekenhulp per huishouden, [gevalideerd](VALIDATIE.md) tegen gepubliceer
 - gepensioneerden: geen AOW-premie over het inkomen tot de premiegrens, net als nu, maar wel een tijdelijke AOW-bijdrage van 10% over het inkomen tussen 30.000 euro en de premiegrens, tot het structurele tekort onder de 1% zit; plus een kleinere ouderenkorting van 1.200 euro (aanname) ([punt 17](../punten/17-aow-en-pensioen/README.md));
 - boven 150.000 euro een zorgbijdrage van 4,85% zonder maximum, die na acht jaar in de wet vervalt ([punt 14](../punten/14-zorg/README.md));
 - overgangsgarantie: wie door het nieuwe stelsel lager uitkomt dan nu, krijgt het verschil; vergeleken bij dezelfde, al afgebouwde hypotheekrenteaftrek; in het eindbeeld vervalt die;
-- kindtegoed van 150 euro per kind van 4 tot 18 ([punt 30](../punten/30-sport-en-gezond-leven/README.md));
+- kindtegoed van 150 euro per kind van 4 tot 18 ([punt 27](../punten/27-sport-en-gezond-leven/README.md));
 - btw op horeca, logies en bloemen van 9% naar 21%.
 
 **Versimpelingen:**

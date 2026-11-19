@@ -1,4 +1,4 @@
-# 24. Digitale overheid en AI
+# 23. Digitale overheid en AI
 
 > Je gegevens zijn van jou. Je geeft ze maar één keer, zoals in Estland. Je ziet zelf welke dienst ze heeft ingezien. Gebruikt de overheid AI, dan gelden strenge regels en beslist over mensen altijd een mens. Voor innovatie maken we ruimte.
 
@@ -39,9 +39,7 @@ De meeste fouten bij uitkeringen en toeslagen zijn vergissingen door ingewikkeld
   - De overheid voldoet direct aan de Europese AI-verordening, ook met bestaande systemen, en wacht niet tot de [overgangstermijn van eind 2030](https://eerstekamer.nl/9370000/1/j9vvksvji1pf4wd/vmnciz7svxye).
 - **Het sterkste middel blijft eenvoud.** Minder en simpelere regelingen ([punt 1](../01-belasting/README.md) en [punt 2](../02-toeslagen/README.md)): wat niet bestaat, kan niet misbruikt worden.
 
-**Wat het kost:** binnen de bestaande budgetten van de uitvoeringsorganisaties. Minder terugvorderingen en bezwaarzaken besparen uitvoeringskosten. Wat de aanpak van fraude oplevert, is onzeker; daarom staat er geen bedrag voor in de rekensom.
-
-**Wat het kost:** 0,3 tot 0,5 miljard per jaar (eigen schatting) voor de digitale basis en het toezicht. Op termijn bespaart het geld door minder papierwerk en minder fouten.
+**Wat het kost:** 0,3 tot 0,5 miljard per jaar extra (eigen schatting) voor de digitale basis en het toezicht. Dat staat in de doorrekening ([punt 6](../06-begroting-en-rekensom/README.md)). AI bij uitkeringen en toeslagen komt daar niet bovenop: dat betalen de uitvoeringsorganisaties uit hun bestaande budget. Minder terugvorderingen, bezwaarzaken, papierwerk en fouten besparen op termijn uitvoeringskosten. Wat de aanpak van fraude oplevert, is onzeker; daarom staat er geen bedrag voor in de rekensom.
 
 ## Kritiek en tegenargumenten
 
@@ -57,4 +55,4 @@ Wat critici zeggen. Die argumenten horen erbij, ook als ze ons niet uitkomen.
 
 ---
 
-[← Cultuur en media](../23-cultuur-en-media/README.md) · [Alle punten](../README.md) · [Energie en stroomnet →](../26-energierekening/README.md)
+[← Cultuur en media](../22-cultuur-en-media/README.md) · [Alle punten](../README.md) · [Energie en stroomnet →](../24-energierekening/README.md)
