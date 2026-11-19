@@ -21,7 +21,7 @@ bento:
     <p class="label">Open source denktank · plan v{{ site.data.versie.versie }}</p>
     <h1>Nederland weer op koers.</h1>
     <p class="slogan"><span>Groen.</span> <span>Vrij.</span> <span>Eerlijk.</span></p>
-    <p class="hero-lead">Groen Liberaal Platform is een liberale denktank. We werken aan een samenhangend groen-liberaal plan voor Nederland, in de openbaarheid en met bronnen. Werken moet lonen, de vervuiler betaalt en de overheid zegt vooraf wat het kost en wie het betaalt. Iedereen kan meelezen en meeschrijven.</p>
+    <p class="hero-lead">Groen Liberaal Platform is een liberale denktank. We werken aan een samenhangend groen-liberaal plan voor Nederland, in de openbaarheid en met bronnen. Iedereen kan meelezen en meeschrijven.</p>
     <div class="knoppen">
       <a class="btn btn-primair" href="#themas">Bekijk de thema's</a>
       <a class="btn btn-rand" href="#meeschrijven">Schrijf mee</a>
@@ -37,7 +37,6 @@ bento:
       <li>{{ vink }}<p style="margin:0"><strong>Sneller bouwen.</strong><span class="breed"> Meer woningen, zodat een eigen plek binnen bereik komt.</span></p></li>
       <li>{{ vink }}<p style="margin:0"><strong>Betaalbare zorg.</strong><span class="breed"> Goede zorg als je die nodig hebt, met hulp dichtbij.</span></p></li>
     </ul>
-    <p class="klein">Dit is waar we voor staan. Wat een kabinet als eerste doet, staat in <a href="{{ '/dossiers/uitvoering.html' | relative_url }}">de volgorde in acht jaar</a>.</p>
     <a class="btn btn-tint" style="align-self:flex-start" href="#themas">Alle thema's</a>
   </div>
 </section>
@@ -58,8 +57,7 @@ bento:
       <h2 class="h2">Tien thema's, één verhaal.</h2>
       <p class="inleiding">Een samenhangend voorstel, open voor kritiek en verbetering. Per punt de hoofdlijn, de uitwerking, wat het kost en de sterkste tegenargumenten.</p>
     </div>
-      {%- assign aantal_punten = 0 %}{% for t in site.data.punten.thema %}{% assign aantal_punten = aantal_punten | plus: t.punten.size %}{% endfor %}
-      <a class="btn btn-primair" href="{{ '/punten/' | relative_url }}">Alle {{ aantal_punten }} punten</a>
+      <a class="btn btn-primair" href="{{ '/punten/' | relative_url }}">Alle punten</a>
     </div>
     <div class="bento">
       {%- for id in page.bento_volgorde %}
@@ -80,13 +78,13 @@ bento:
   <div class="wrap-wide rk">
     <div class="rk-kop">
       <p class="eyebrow">Belasting zonder toeslagen</p>
-      <h2 class="h2" id="rk-titel">Geen toeslagen meer, één stelsel dat je kunt uitleggen</h2>
-      <p class="inleiding breed">Het stelsel van nu is zo ingewikkeld dat bijna niemand het kan narekenen. Wij maken het eenvoudig. Wat je krijgt, staat vast en hoef je niet terug te betalen.</p>
+      <h2 class="h2" id="rk-titel">Ons voorstel: vaste kortingen in plaats van toeslagen</h2>
+      <p class="inleiding breed">Het stelsel van nu is zo ingewikkeld dat bijna niemand het kan narekenen, en een toeslag moet je soms terugbetalen. We stellen voor de toeslagen in acht jaar te vervangen door vaste bedragen. Hier staat wat er verandert, wat het kost en voor wie het minder gunstig uitpakt.</p>
     </div>
     <div class="raster-3">
-      <div class="kaart"><p class="kaart-titel">Wat verdwijnt</p><p>De toeslagen, in acht jaar en stap voor stap. Ook aftrekposten en een stapel losse kortingen gaan weg. Geen terugvordering achteraf meer.</p></div>
+      <div class="kaart"><p class="kaart-titel">Wat verdwijnt</p><p>De zorgtoeslag, het kindgebonden budget en de kinderopvangtoeslag. De huurtoeslag bouwen we het langzaamst af. Ook aftrekposten en losse kortingen gaan weg, en daarmee de terugvordering achteraf.</p></div>
       <div class="kaart"><p class="kaart-titel">Wat ervoor terugkomt</p><p>Drie kortingen en een kindbedrag. De tarieven blijven zoals ze zijn en kinderopvang wordt rechtstreeks betaald.</p></div>
-      <div class="kaart kaart-groen"><p class="kaart-titel">Werken loont</p><p>Geen toeslag meer die wegvalt als je meer gaat werken. Wie een dag meer werkt, houdt daar ook echt iets van over.</p></div>
+      <div class="kaart kaart-groen"><p class="kaart-titel">Wat het doet</p><p>Er valt geen toeslag meer weg als je meer gaat werken. In ons model gaat 88% van de huishoudens erop vooruit en 8% erop achteruit. Het kost ongeveer 8 miljard per jaar.</p></div>
     </div>
     <div class="knoppen">
       <a class="btn btn-tint" href="{{ '/punten/01-belasting/' | relative_url }}">Zo werkt de belasting</a>
