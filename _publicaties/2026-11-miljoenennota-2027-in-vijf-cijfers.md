@@ -18,7 +18,7 @@ Het kabinet raamt een tekort van 2,3% van het bbp in 2026 en 2,9% in 2027. Daarn
 
 ## 2. De schuld: van 46,9% naar 49,6%
 
-De staatsschuld stijgt zonder nieuw beleid van 45,6% van het bbp in 2026 naar 46,9% in 2027 en 49,6% in 2031. Dat is laag vergeleken met veel andere Europese landen, maar de richting is omhoog.
+De staatsschuld stijgt zonder nieuw beleid van 45,6% van het bbp in 2026 naar 46,9% in 2027 en 49,6% in 2031. De richting is omhoog.
 
 ## 3. Uitgaven en inkomsten: 516,8 tegen 481,2 miljard
 

@@ -50,7 +50,7 @@ We hadden dat kunnen wegpoetsen door een post wat hoger te schatten. Dat doen we
 
 ## Eerlijk over de tegenargumenten
 
-De adviseurs van het kabinet [vinden een tekort van 2% genoeg](https://dnb.nl/media/h22jkun2/position-paper-dnb-tweede-kamer-economische-vooruitzichten-en-het-begrotingsbeleid.pdf). Elk procent minder kost ongeveer 13 miljard euro. Wij kiezen 1%, omdat in dat advies de vergrijzing niet is meegeteld.
+De Nederlandsche Bank [adviseert het tekort terug te brengen tot 2%](https://dnb.nl/media/h22jkun2/position-paper-dnb-tweede-kamer-economische-vooruitzichten-en-het-begrotingsbeleid.pdf). Elk procent minder kost ongeveer 13 miljard euro. Wij kiezen 1%, omdat in dat advies de vergrijzing niet is meegeteld.
 
 Eerdere kabinetten beloofden ook een dalend tekort en haalden het niet. Een pad in de wet is een rem, geen garantie.
 

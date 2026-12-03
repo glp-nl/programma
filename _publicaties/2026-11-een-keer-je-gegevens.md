@@ -69,7 +69,7 @@ Sommigen willen na de toeslagenaffaire helemaal geen algoritmes meer bij de over
 
 ## Digitaal waar het kan, menselijk waar het moet
 
-Een overheid die je gegevens kent, hoeft je niet lastig te vallen. Een overheid die laat zien wat ze ermee doet, verdient vertrouwen. Daar gaat [punt 24 van ons plan]({{ '/punten/23-digitaal-en-ai/' | relative_url }}) over. Lees mee en zeg waar het beter kan.
+Een overheid die je gegevens kent, hoeft je niet lastig te vallen. Een overheid die laat zien wat ze ermee doet, verdient vertrouwen. Daar gaat [punt 23 van ons plan]({{ '/punten/23-digitaal-en-ai/' | relative_url }}) over. Lees mee en zeg waar het beter kan.
 
 ## Bronnen en verantwoording
 

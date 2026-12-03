@@ -36,7 +36,7 @@ De fout zit in het ontwerp. Een bedrag dat afhangt van je inkomen van dit jaar, 
 
 ## Wat wij willen
 
-Wij vervangen de toeslagen door vaste bedragen via de belasting.
+Wij vervangen de toeslagen in acht jaar door vaste bedragen via de belasting.
 
 - **De zorgtoeslag wordt een vaste korting** voor iedere volwassene. Je krijgt haar zonder aanvraag.
 - **Het kindgebonden budget wordt een kindbedrag** dat altijd wordt uitbetaald.
@@ -47,7 +47,7 @@ Een vast bedrag hoeft niemand te schatten. Er is dus ook niets om terug te vorde
 
 ## Eerlijk over de tegenargumenten
 
-Een vast bedrag is minder precies dan een toeslag. Een toeslag kan iemand met een hoge huur en een laag inkomen gerichter helpen. Huurders met een laag inkomen en alleenstaande ouders lopen het grootste risico om erop achteruit te gaan. Daarom houden we de huurtoeslag het langst en krijgen alleenstaande ouders een extra bedrag.
+Een vast bedrag is minder precies dan een toeslag. Een toeslag kan iemand met een hoge huur en een laag inkomen gerichter helpen. Huurders met een laag inkomen en alleenstaande ouders lopen het grootste risico om erop achteruit te gaan. Daarom houden we de huurtoeslag het langst en krijgen alleenstaande ouders 4.500 euro extra in het kindbedrag.
 
 Wie werkt, gaat er in ons stelsel vaker op vooruit dan wie niet werkt. Dat is een keuze. Mensen met een uitkering leveren ongeveer honderd euro per jaar in.
 
