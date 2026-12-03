@@ -71,4 +71,4 @@ Eerlijk vooraf: de bedragen zijn nog niet doorgerekend door het CPB. Wat hier st
 
 ---
 
-[← Naar de voorpagina](../README.md) · [Alle punten](../punten/README.md) · [De rekensom](../punten/06-begroting-en-rekensom/README.md)
+[← Naar de voorpagina](https://groenliberaalplatform.nl/) · [Alle punten](../punten/README.md) · [De rekensom](../punten/06-begroting-en-rekensom/README.md)
