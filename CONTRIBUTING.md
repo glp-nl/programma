@@ -78,7 +78,7 @@ Dit deel is voor wie rechtstreeks in de bestanden werkt.
 **Samenhang.** Een wijziging komt pas in het plan als de rest nog klopt.
 
 - Verandert de koers van een punt, pas dan "Wat we voorstellen" en "Uitwerking" allebei aan.
-- Verandert de kernzin, pas die dan ook aan op de [voorpagina](README.md), in het [overzicht](punten/README.md) en in `_data/punten.yml`, waar de kaarten op de website uit komen.
+- Verandert de kernzin, pas die dan ook aan op de [voorpagina](https://groenliberaalplatform.nl/), in het [overzicht](punten/README.md) en in `_data/punten.yml`, waar de kaarten op de website uit komen.
 - Kost of levert het geld op, pas dan de tabel in de rekensom aan.
 - Kijk of de voorbeelden in [Wat betekent dit voor jou?](voor-jou/README.md) nog kloppen.
 - Wat te groot is voor een punt, komt in een [dossier](dossiers/README.md).
