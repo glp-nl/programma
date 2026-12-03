@@ -17,3 +17,7 @@ Groen Liberaal Platform gebruikt AI als hulpmiddel bij onderzoek en schrijven. A
 AI beslist niets. Wij kiezen de onderwerpen, wegen de cijfers en argumenten, trekken de conclusies en staan met onze naam achter elke tekst. Elk bedrag verwijst naar een openbare bron.
 
 En omdat we open source werken, hoef je ons niet op ons woord te geloven. Elke wijziging is terug te zien op GitHub: wat er veranderde, wie het voorstelde en waarom. Zie je een fout, laat het ons weten.
+
+## Contact
+
+Vragen, een fout of een idee? Open een [melding op GitHub](https://github.com/glp-nl/programma/issues/new/choose) of mail de redactie: [groenliberaalplatform@gmail.com](mailto:groenliberaalplatform@gmail.com).
