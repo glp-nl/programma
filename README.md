@@ -130,7 +130,7 @@ _data/versie.yml          Versie en datum van het plan (site, voettekst en pdf)
 CHANGELOG.md              Wat er per versie veranderde; op de site /plan/wijzigingen/
 _layouts/, _includes/     Opmaak van de website
 _config.yml               Instellingen van de website
-.github/                  Sjablonen en de automatische publicatie
+.github/                  Sjablonen voor meldingen en pull requests
 ```
 
 De website [groenliberaalplatform.nl](https://groenliberaalplatform.nl/) is gebouwd met Jekyll. De huisstijl staat in [DESIGN.md](DESIGN.md).

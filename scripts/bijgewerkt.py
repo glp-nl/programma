@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Schrijft _data/bijgewerkt.json: de datum van de laatste wijziging per dossier en publicatie, uit git.
 
-Draait in de workflow vóór het bouwen van de website (zie .github/workflows/pages.yml), en lokaal met
+Draait vóór het bouwen van de website, lokaal met
   python3 scripts/bijgewerkt.py
 """
 import json
