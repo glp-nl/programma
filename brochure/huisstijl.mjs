@@ -5,10 +5,10 @@ import { PDFDocument } from 'pdf-lib';
 import { writeFileSync, unlinkSync } from 'fs';
 import path from 'path';
 
-export const site = 'https://glu-nl.github.io/programma';
+export const site = 'https://groenliberaalplatform.nl';
 
 // Regel in het colofon van elke pdf (zie /over/#ai).
-export const aiRegel = 'Geschreven met hulp van AI. Inhoud en standpunt: de redactie van het Groen Liberaal Platform. Zo werken we: glu-nl.github.io/programma/over/#ai';
+export const aiRegel = 'Geschreven met hulp van AI. Inhoud en standpunt: de redactie van het Groen Liberaal Platform. Zo werken we: groenliberaalplatform.nl/over/#ai';
 // Kleur van kop- en voetregels (--tekst-muted).
 export const voetKleur = [0x50 / 255, 0x66 / 255, 0x63 / 255];
 

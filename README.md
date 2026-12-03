@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" alt="Groen Liberaal Platform. Groen. Vrij. Eerlijk. Open source denktank, voor nu en de volgende generatie." width="100%">
 </p>
 
-**[Website](https://glu-nl.github.io/programma/)** · **[Waar we voor staan](kern/README.md)** · **[Alle punten](punten/README.md)** · **[Wat betekent dit voor jou?](voor-jou/README.md)** · **[Doorrekening](punten/06-begroting-en-rekensom/README.md)** · **[Dossiers](dossiers/README.md)** · **[Downloads (pdf)](downloads/README.md)** · **[Meeschrijven](CONTRIBUTING.md)**
+**[Website](https://groenliberaalplatform.nl/)** · **[Waar we voor staan](kern/README.md)** · **[Alle punten](punten/README.md)** · **[Wat betekent dit voor jou?](voor-jou/README.md)** · **[Doorrekening](punten/06-begroting-en-rekensom/README.md)** · **[Dossiers](dossiers/README.md)** · **[Downloads (pdf)](downloads/README.md)** · **[Meeschrijven](CONTRIBUTING.md)**
 
 # Nederland weer op koers
 
@@ -99,7 +99,7 @@ Bij elk punt staan de sterkste tegenargumenten. Buitenlandse voorbeelden gebruik
 3. **Toets het.** Groen, vrij en eerlijk. Kost het geld, dan pas je ook de rekensom aan. Elk feit krijgt een bron.
 4. **Bespreek het.** Iedereen kan reageren; de redactie voegt het samen na twee goedkeuringen.
 
-Alle spelregels staan in [CONTRIBUTING.md](CONTRIBUTING.md). Liever eerst overleggen? [Open een issue](https://github.com/GLU-NL/programma/issues/new/choose).
+Alle spelregels staan in [CONTRIBUTING.md](CONTRIBUTING.md). Liever eerst overleggen? [Open een issue](https://github.com/glp-nl/programma/issues/new/choose).
 
 ## Zo zit het project in elkaar
 
@@ -133,16 +133,9 @@ _config.yml               Instellingen van de website
 .github/                  Sjablonen en de automatische publicatie
 ```
 
-De website [glu-nl.github.io/programma](https://glu-nl.github.io/programma/) wordt bij elke wijziging op `main` automatisch opnieuw gebouwd. De huisstijl staat in [DESIGN.md](DESIGN.md).
-
-**Eigen domein: groenliberaalplatform.nl (gekozen 16 november 2026, nog niet actief).** Stappen, in deze volgorde:
-
-1. Registreer `groenliberaalplatform.nl`.
-2. Maak bij de registrar vier A-records voor het domein naar 185.199.108.153, 185.199.109.153, 185.199.110.153 en 185.199.111.153, en een CNAME-record voor `www` naar `glu-nl.github.io`.
-3. Vul bij Settings › Pages › Custom domain `groenliberaalplatform.nl` in. Een bestand `CNAME` is niet nodig: de site wordt gebouwd met GitHub Actions. Zet **Enforce HTTPS** aan zodra GitHub het certificaat heeft uitgegeven.
-4. Vervang daarna overal `glu-nl.github.io/programma` door `groenliberaalplatform.nl` (README, toetsing, PR-sjabloon, `brochure/huisstijl.mjs`, `brochure/kern.html` en `brochure/build-programma.mjs`) en bouw de pdf's opnieuw. Eerder niet, anders wijzen de links naar een domein dat nog niet werkt.
+De website [groenliberaalplatform.nl](https://groenliberaalplatform.nl/) is gebouwd met Jekyll. De huisstijl staat in [DESIGN.md](DESIGN.md).
 
 ## Licentie
 
-- **Tekst** (plan, punten, pdf's): [Creative Commons Naamsvermelding 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl). Vrij te hergebruiken, met bronvermelding. Zie [LICENSE](https://github.com/GLU-NL/programma/blob/main/LICENSE).
-- **Code van de website:** MIT. Zie [LICENSE-CODE](https://github.com/GLU-NL/programma/blob/main/LICENSE-CODE).
+- **Tekst** (plan, punten, pdf's): [Creative Commons Naamsvermelding 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl). Vrij te hergebruiken, met bronvermelding. Zie [LICENSE](https://github.com/glp-nl/programma/blob/main/LICENSE).
+- **Code van de website:** MIT. Zie [LICENSE-CODE](https://github.com/glp-nl/programma/blob/main/LICENSE-CODE).

@@ -11,7 +11,7 @@ Alles wat je schrijft is openbaar: je voorstel, je reacties en je gebruikersnaam
 
 | Wat je wilt | Wat je doet | Wat je nodig hebt |
 | --- | --- | --- |
-| Een fout, een betere bron of een idee melden | [Open een melding](https://github.com/GLU-NL/programma/issues/new/choose) en kies een sjabloon: betere bron, rekenfout, nieuw idee of vraag | Een gratis GitHub-account |
+| Een fout, een betere bron of een idee melden | [Open een melding](https://github.com/glp-nl/programma/issues/new/choose) en kies een sjabloon: betere bron, rekenfout, nieuw idee of vraag | Een gratis GitHub-account |
 | Zelf een tekst verbeteren | Klik onderaan een pagina op "Deze pagina verbeteren". GitHub maakt er een voorstel van | Een gratis GitHub-account |
 | Meekijken als econoom of jurist | Lees de [toetsvraag voor een econoom](toetsing/econoom.md) of de [toetsvraag voor een jurist](toetsing/jurist.md) | Vakkennis; een account hoeft niet |
 
@@ -91,4 +91,4 @@ Dit deel is voor wie rechtstreeks in de bestanden werkt.
 
 **Versies.** Het plan heeft vaste versies. Het versienummer staat in `_data/versie.yml` en wat er per versie veranderde in [CHANGELOG.md](CHANGELOG.md), met inhoud en tekst apart. De pdf's horen bij een versie.
 
-**Wie er in de redactie zit** staat in [CODEOWNERS](https://github.com/GLU-NL/programma/blob/main/.github/CODEOWNERS). De labels voor meldingen staan in [labels.yml](https://github.com/GLU-NL/programma/blob/main/.github/labels.yml).
+**Wie er in de redactie zit** staat in [CODEOWNERS](https://github.com/glp-nl/programma/blob/main/.github/CODEOWNERS). De labels voor meldingen staan in [labels.yml](https://github.com/glp-nl/programma/blob/main/.github/labels.yml).

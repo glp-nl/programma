@@ -26,7 +26,7 @@ In ons plan moet elke regel, heffing en subsidie een meetbaar doel hebben en na 
 
 ## Een idee overnemen of melden
 
-Je mag elk idee vrij gebruiken, als je de bron noemt. Heb je een idee overgenomen, of zie je dat een partij dat deed? [Laat het ons weten](https://github.com/GLU-NL/programma/issues/new/choose), met een link naar de tekst.
+Je mag elk idee vrij gebruiken, als je de bron noemt. Heb je een idee overgenomen, of zie je dat een partij dat deed? [Laat het ons weten](https://github.com/glp-nl/programma/issues/new/choose), met een link naar de tekst.
 
 ---
 

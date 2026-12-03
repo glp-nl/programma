@@ -58,8 +58,8 @@ Beide zijn eigen voorstellen, niet uit een bron.
 
 We verwerken het in het plan, en zeggen er eerlijk bij wat niet houdbaar bleek. Met je toestemming noemen we je naam. Je antwoord mag kort zijn: per vraag een oordeel en de belangrijkste reden, is al veel waard.
 
-Reageren kan via een [issue](https://github.com/GLU-NL/programma/issues) of rechtstreeks per mail.
+Reageren kan via een [issue](https://github.com/glp-nl/programma/issues) of rechtstreeks per mail.
 
 ---
 
-[Website](https://glu-nl.github.io/programma/) · [Toetsvraag voor een econoom](econoom.md)
+[Website](https://groenliberaalplatform.nl/) · [Toetsvraag voor een econoom](econoom.md)

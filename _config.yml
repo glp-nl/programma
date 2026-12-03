@@ -1,7 +1,7 @@
 title: Groen Liberaal Platform (GLP)
 description: Groen. Vrij. Eerlijk. Een open source denktank, voor nu en de volgende generatie. Iedereen kan meeschrijven.
 lang: nl
-github_repo: https://github.com/GLU-NL/programma
+github_repo: https://github.com/glp-nl/programma
 markdown: kramdown
 kramdown:
   auto_ids: true

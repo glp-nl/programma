@@ -57,8 +57,8 @@ Alles is na te rekenen met `python3 rekenhulp.py`, `--marginaal`, `--koopkracht`
 
 We verwerken het in het plan en de rekensom, en zeggen er eerlijk bij wat er verandert. Met je toestemming noemen we je naam. Je antwoord mag kort zijn: per vraag een oordeel en waar we fout zitten, is al veel waard.
 
-Reageren kan via een [issue](https://github.com/GLU-NL/programma/issues) of rechtstreeks per mail.
+Reageren kan via een [issue](https://github.com/glp-nl/programma/issues) of rechtstreeks per mail.
 
 ---
 
-[Website](https://glu-nl.github.io/programma/) · [Toetsvraag voor een jurist](jurist.md)
+[Website](https://groenliberaalplatform.nl/) · [Toetsvraag voor een jurist](jurist.md)

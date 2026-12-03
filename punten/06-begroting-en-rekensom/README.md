@@ -2,7 +2,7 @@
 
 > Wat we nu lenen, betaalt de volgende generatie terug. Het tekort wordt elk jaar kleiner, tot hooguit 1% van het bbp, zodat de staatsschuld daalt en onder de 50% van het bbp blijft. Hier staat de hele rekensom.
 
-**Werkhypothese.** Eigen berekening op basis van officiële bronnen, nog niet onafhankelijk doorgerekend. Reken mee via de [rekenhulp](../../rekenhulp/README.md) of [GitHub](https://github.com/GLU-NL/programma).
+**Werkhypothese.** Eigen berekening op basis van officiële bronnen, nog niet onafhankelijk doorgerekend. Reken mee via de [rekenhulp](../../rekenhulp/README.md) of [GitHub](https://github.com/glp-nl/programma).
 
 ## Wat we voorstellen
 

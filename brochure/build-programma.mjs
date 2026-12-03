@@ -94,7 +94,7 @@ delen.push({ id: 'achter', groen: true, html: groen(`
   <div style="margin-top:auto;display:flex;flex-direction:column;gap:22px;max-width:560px">
     <p class="groot">Lees mee, reken na en schrijf mee.</p>
     <p style="margin:0;font-size:17px;line-height:1.55">Dit plan is open. Iedereen kan voorstellen doen, en partijen mogen er vrij uit putten. De actuele versie, met de rekenhulp en alle bronnen, staat online.</p>
-    <div class="url">glu-nl.github.io/programma</div>
+    <div class="url">groenliberaalplatform.nl</div>
     <div class="streep"></div>
     <div class="klein">Tekst onder Creative Commons Naamsvermelding 4.0: vrij te hergebruiken, met bronvermelding.</div>
     <div class="klein">${aiRegel}</div>

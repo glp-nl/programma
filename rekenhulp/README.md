@@ -1,6 +1,6 @@
 # Rekenhulp: wat betekent het voor jouw portemonnee?
 
-> Wil je alleen weten wat het plan voor jouw huishouden betekent? Gebruik de [rekenhulp op de voorpagina van de website](https://glu-nl.github.io/programma/#reken). Deze pagina is de technische uitleg: het model, de aannames en de bronnen.
+> Wil je alleen weten wat het plan voor jouw huishouden betekent? Gebruik de [rekenhulp op de voorpagina van de website](https://groenliberaalplatform.nl/#reken). Deze pagina is de technische uitleg: het model, de aannames en de bronnen.
 
 Een open rekenvoorbeeld dat per huishouden laat zien hoeveel er per jaar te besteden is: nu, na acht jaar GLP en in het eindbeeld. Iedereen kan de som nalopen en zijn eigen situatie invullen.
 

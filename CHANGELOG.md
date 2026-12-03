@@ -1,6 +1,6 @@
 # Wijzigingen per versie
 
-Wat er per versie van het plan veranderde, in gewone taal. Inhoud en tekst staan apart: een andere formulering is geen ander voorstel. De volledige geschiedenis staat op [GitHub](https://github.com/GLU-NL/programma/commits/main).
+Wat er per versie van het plan veranderde, in gewone taal. Inhoud en tekst staan apart: een andere formulering is geen ander voorstel. De volledige geschiedenis staat op [GitHub](https://github.com/glp-nl/programma/commits/main).
 
 ## v0.4, november 2026
 
@@ -49,4 +49,4 @@ Vergeleken met de pdf van 15 november 2026. Gereconstrueerd uit de wijzigingsges
 
 ## Eerdere versies
 
-Vóór v0.4 had het plan geen versienummers. De eerste tekst is van 14 november 2026. Wat er tot 15 november veranderde, is alleen terug te vinden in de [wijzigingsgeschiedenis op GitHub](https://github.com/GLU-NL/programma/commits/main).
+Vóór v0.4 had het plan geen versienummers. De eerste tekst is van 14 november 2026. Wat er tot 15 november veranderde, is alleen terug te vinden in de [wijzigingsgeschiedenis op GitHub](https://github.com/glp-nl/programma/commits/main).
